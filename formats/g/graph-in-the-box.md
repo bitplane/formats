@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container", "vector"]
 extensions: ["giw", "mas"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Idé-Data"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -15,14 +15,14 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "developer", "specification", "samples", "software that opens it"]
+needs: ["date", "specification", "samples", "original software", "software that opens it"]
 ---
 
 # Graph-in-the-Box presentation
 
-Charts of Graph-in-the-Box for Windows. An older program for DOS, Graph-in-the-Box Executive, took numbers from the screen of other programs and drew them as a chart.
+Charts of Graph-in-the-Box for Windows. Its files name Idé-Data of Sweden as the owner of the rights. An older program for DOS, Graph-in-the-Box Executive, took numbers from the screen of other programs and drew them as a chart.
 
 ## How to recognise it
 
@@ -48,12 +48,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [TrID's list](https://mark0.net/soft-trid-deflist-g.html)
+- [Graph-in-the-Box, release 2](https://archive.org/details/graphintheboxrel00gree) (New England Software, 1987), the handbook of the older program for DOS. It can be borrowed. It was not read.
 
 ## Samples
 
 None recorded yet.
 
 ## Original software
+
+No copy of the program was found, for Windows or for DOS. A copy would help this page most.
 
 - [Compute! 137: Graph-in-the-Box Executive](https://www.atarimagazines.com/compute/issue137/132_GraphintheBox_Exe.php), on the DOS program
 
@@ -72,4 +75,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
+- Maker: the copyright text that TrID found in the `.mas` files
 - [TrID's list](https://mark0.net/soft-trid-deflist-g.html)

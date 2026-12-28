@@ -14,10 +14,10 @@ registry_ids:
   pronom: []
   wikidata: []
   loc: []
-  dexvert: []
-opened_by: "closed program only"
+  dexvert: ["deluxeVideo"]
+opened_by: "original software"
 status: researched
-needs: ["samples", "specification"]
+needs: ["specification", "software that opens it"]
 ---
 
 # Deluxe Video (IFF VDEO)
@@ -32,7 +32,12 @@ TrID's list also gives what comes after it: `VDEO` or `FORM` in files of the fir
 
 ## Versions and variants
 
-None recorded.
+| Version of the program | Year | Next letters, according to TrID |
+|---|---|---|
+| 1.0 | 1986 | `VDEO` or `FORM` |
+| Deluxe Video III 1.06 | 1989 | a `FORM` with `pVID` |
+
+Version III can also use pictures in HAM, high resolution and interlace. It needs Workbench 1.3.
 
 ## What opens it
 
@@ -48,11 +53,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [One file in dexvert's sample collection](https://sembiance.com/fileFormatSamples/video/deluxeVideo/), `Slide.Animy.4`, 12,250 bytes
+- [Deluxe Video III](https://archive.org/details/deluxe-video-iii): sample videos on the disks `DVExamples1` and `DVExamples2`
+- [WORMS1st](https://aminet.net/package/pix/anim/WORMS1st) on Aminet, a "DVideo animation from Poland" of 1996
 
 ## Original software
 
-None recorded yet.
+- [Deluxe Video III](https://archive.org/details/deluxe-video-iii) (1989) for the Amiga: the manual and five disks
+- [Amiga applications](https://archive.org/details/CommodoreAmigaApplicationsADF): Deluxe Video 1.0 (1986) on three disks and Deluxe Video III 1.06 (1989) on four. The names of two disks of 1.0 warn of a virus, Byte Bandit
+
+None of them was opened for this page. The player of Deluxe Video III, `DVPlayer`, may be copied freely.
 
 ## Related formats
 
@@ -64,10 +74,12 @@ None found.
 
 ## Open questions and notes
 
-None recorded yet.
+dexvert knows the format but does not read it. Its author notes that the files are very small, and takes them for projects that need other files.
 
 ## Sources
 
+- Version III: [the manual of Deluxe Video III](https://archive.org/details/deluxe-video-iii)
+- Versions and years: the list of files of [Amiga applications](https://archive.org/details/CommodoreAmigaApplicationsADF)
 - [Just Solve the File Format Problem: VDEO](http://justsolve.archiveteam.org/wiki/VDEO)
 - [TrID's list](https://mark0.net/soft-trid-deflist.html)
 - [Obligement: Deluxe Video Construction Set](http://obligement.free.fr/articles/deluxevideoconstructionset.php)

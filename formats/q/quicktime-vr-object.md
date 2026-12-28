@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples"]
+needs: ["date", "samples"]
 ---
 
 # QuickTime VR object movie
@@ -47,14 +47,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Apple: QuickTime VR file format](https://developer.apple.com/documentation/quicktime-file-format/quicktime_vr_file_format), with the [object sample atom](https://developer.apple.com/documentation/quicktime-file-format/object_sample_atom)
 - [Apple: VRMakeObject](https://developer.apple.com/library/archive/samplecode/vrmakeobject.win/Listings/VRMakeObject_h.html), sample source code that writes both versions
+- [Apple QuickTime VR User's Manual](https://archive.org/details/quick-time-vr-users-manual) (1997), for the program QuickTime VR Authoring Studio: how object movies are made and which settings they have
 
 ## Samples
 
-None found yet.
+None found for certain. [Raven Shield: Medium Armor](https://archive.org/details/rs_mediumarmor_hi) (2002) is a QuickTime VR film of a piece of equipment from a game, and may be one. It was not opened.
 
 ## Original software
 
-None found yet.
+- [QuickTime VR Authoring Tools](https://archive.org/details/quicktime-vr-authoring-tools-cd-rom-july-1995) (Apple, July 1995), a CD for the Macintosh. Its films play on Macintosh and Windows. The ZIP file holds an image of the disc
+
+It was not opened for this page. No copy of the later QuickTime VR Authoring Studio was found.
 
 ## Related formats
 
@@ -76,6 +79,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/QuickTime_VR> (QuickTime VR came out in 1995)
+- Date: <https://en.wikipedia.org/wiki/QuickTime_VR> (QuickTime VR came out in 1995), and [Apple's CD of July 1995](https://archive.org/details/quicktime-vr-authoring-tools-cd-rom-july-1995)
 - <https://developer.apple.com/library/archive/samplecode/vrmakeobject.win/Listings/VRMakeObject_h.html>
 - <https://developer.apple.com/documentation/quicktime-file-format/object_sample_atom>

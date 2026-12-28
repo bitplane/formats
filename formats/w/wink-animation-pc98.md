@@ -7,17 +7,17 @@ extensions: []
 mime_types: []
 platforms: ["NEC PC-98", "FM Towns"]
 developers: ["Akira"]
-first_released: "<=1996"
-date_basis: "sourced limit: the date in a list of downloads"
+first_released: "<=1994"
+date_basis: "sourced limit: the date of a player for the files"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "samples", "specification", "software that opens it"]
 ---
 
 # WINK animation
@@ -37,13 +37,13 @@ None recorded.
 | Program | What it does |
 |---|---|
 | WINK | the player, for PC-98 |
-| [TWINK](https://www.vector.co.jp/soft/towns/art/se009957.html) | a player of the same files for FM Towns, by another author |
+| [TWINK](https://www.vector.co.jp/soft/towns/art/se009957.html) | a player of the same files for FM Towns, by Takashi. Its options are like those of WINK 2.30 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None recorded yet.
+- `WMAKE.DOC` in the archive of [WMAKE 2.03](https://www.vector.co.jp/soft/dos/art/se014088.html), the manual of the program that makes the animations. It was not read. It may tell how the files are built.
 
 ## Samples
 
@@ -51,7 +51,13 @@ None recorded yet.
 
 ## Original software
 
-- [Vector: list of WINK programs](https://www.vector.co.jp/vpack/filearea/dos/art/anime/wink/): WINK 2.57 of August 1996, and WMAKE 2.03, which makes the animations and turns [MAG](../m/makichan-graphics.md) pictures into them. The programs are still offered there
+- [WINK 2.57](https://www.vector.co.jp/soft/dos/art/se016094.html), `wink257.lzh`, July 1996
+- [WMAKE 2.03](https://www.vector.co.jp/soft/dos/art/se014088.html), `wmake203.lzh`, July 1996, with `MTW.EXE` for the MAG pictures
+- [TWINK](https://www.vector.co.jp/soft/towns/art/se009957.html), `tw250.lzh`, September 1994, for FM Towns
+
+None of them was opened for this page. A list of both PC-98 programs:
+
+- [Vector: list of WINK programs](https://www.vector.co.jp/vpack/filearea/dos/art/anime/wink/): both programs, put there on 1 August 1996. WMAKE makes the animations and turns [MAG](../m/makichan-graphics.md) pictures into them
 
 ## Related formats
 
@@ -67,6 +73,7 @@ None recorded yet.
 
 ## Sources
 
+- Dates and names of files: Vector on [WINK](https://www.vector.co.jp/soft/dos/art/se016094.html), [WMAKE](https://www.vector.co.jp/soft/dos/art/se014088.html) and [TWINK](https://www.vector.co.jp/soft/towns/art/se009957.html)
 - [Vector: list of WINK programs](https://www.vector.co.jp/vpack/filearea/dos/art/anime/wink/), in Japanese
 - [Vector: TWINK](https://www.vector.co.jp/soft/towns/art/se009957.html), in Japanese: author of WINK, what it does
 - The other Wink: [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["versions", "samples", "documentation", "specification", "reverse engineering"]
 ---
@@ -34,7 +34,11 @@ No versions were found.
 
 ## What opens it
 
-No open reader was found.
+| Program | What it does |
+|---|---|
+| PrintPartner (DOS) | the program itself |
+
+This comes from the name of the format in TrID's list. No files have been opened to test it. No open reader was found.
 
 ## Documentation
 
@@ -46,7 +50,10 @@ None found yet.
 
 ## Original software
 
-- The [PrintPartner](../p/printpartner.md) page links to copies of the program, which was released mainly as freeware. Whether they include these files was not checked.
+- [PrintPartner 2.0](https://archive.org/details/msdos_PP_shareware) (August 1992) and [PrintPartner 1.1](https://archive.org/details/print-partner-v-1.1) (January 1991), with the manual `PP.DOC`, for DOS
+- The [PrintPartner](../p/printpartner.md) page links to more copies. The program was released mainly as freeware.
+
+None of them was opened for this page. Their lists of files name no `.ban` file, so banners were probably made by the users.
 
 ## Related formats
 
@@ -59,8 +66,10 @@ Not known.
 ## Open questions and notes
 
 - The line break suggests a text file. This was not checked.
+- The manual was not read. It may say how banners are saved.
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/PrintPartner>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PrintPartner Banner)
+- Lists of the files in [PrintPartner 2.0](https://archive.org/details/msdos_PP_shareware) and [PrintPartner 1.1](https://archive.org/details/print-partner-v-1.1)

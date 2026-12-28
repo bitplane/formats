@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Kid Pix | makes and plays the shows |
+| Kid Pix (Windows, Macintosh) | makes and plays the shows |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -44,6 +44,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [TrID's list](https://mark0.net/soft-trid-deflist-k.html)
 - [A school lesson with the slide show](https://invivo.ucalgary.ca/lessons/2/lessonplan/task2/instk5.html), University of Calgary
+- The CD of [Kid Pix Deluxe 3](https://archive.org/details/KidPixDeluxe3Broderbund2000) has a manual with a chapter on slide shows, `KdpxManual.pdf` in the folder `INSTALL/Data`. Only the headings were read, and none of them is about the layout of the files.
+- [Kid Pix Deluxe 4](https://archive.org/details/kid-pix-deluxe-4) comes with a "Kid Pix 4 User Guide"
 
 ## Samples
 
@@ -51,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-- [Wikipedia: Kid Pix](https://en.wikipedia.org/wiki/Kid_Pix)
+- [Kid Pix Deluxe 3](https://archive.org/details/KidPixDeluxe3Broderbund2000) (2000) for Windows, and [another copy](https://archive.org/details/378180B-CD)
+- [Kid Pix Deluxe 3X](https://archive.org/details/KidPixDeluxe3X) for Mac OS X, by Software MacKiev
+- [Kid Pix Deluxe 4](https://archive.org/details/kid-pix-deluxe-4) (2004) for Windows and Macintosh, and [version 4.1](https://archive.org/details/KidPixDeluxe4TheLearningCompany2008) (2008)
+- [Wikipedia: Kid Pix](https://en.wikipedia.org/wiki/Kid_Pix), the history
+
+None of them was opened for this page. The lists of files of version 3 for Windows and version 4 name no `.kpp` file.
 
 ## Related formats
 
@@ -63,7 +70,8 @@ No layout was found. TrID found the words `Slideshow`, `Page_HighNumber`, `Manua
 
 ## Open questions and notes
 
-None recorded yet.
+- Which version of Kid Pix first wrote `.kpp` files was not found. The CD of the older [Kid Pix Studio](https://archive.org/details/KPSWIN) has a file `GALPARK.SHO` of 1995, by its ending perhaps a show in an older format.
+- Whether the present Kid Pix 5 still reads them is not known.
 
 ## Sources
 

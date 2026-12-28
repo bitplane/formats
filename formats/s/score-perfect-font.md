@@ -15,14 +15,14 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
 
 # Score Perfect Professional font (SPF)
 
-Fonts for the text in sheet music made with Score Perfect Professional, a program for the Atari ST. A small tool named `MAKE___SPF` makes them from fonts of the text program Signum!2.
+Fonts for the text in sheet music made with Score Perfect Professional, a program for the Atari ST. A small tool named `MAKE___SPF` makes them from fonts of the text program Signum!2. The program is by Klaus Kleinbrahm.
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ From TrID's list: the text `Score Perfect Professional ` at the start
 
 ## Versions and variants
 
-None recorded.
+The program came out as Score Perfect in 1988 and as Score Perfect Professional in 1990. Version 1.4 of 1992 added `MAKE___SPF`. The last one that was found for the Atari is 4.0 of 2001. Whether the fonts changed is not known.
 
 ## What opens it
 
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 None found from the maker.
 
 - [TOS magazine 11/1992: Score Perfect Professional 1.4](https://stcarchiv.de/tos/1992/11/score-perfect-professional) (review, in German)
+- [TOS magazine 12/1990: Score Perfect Professional](https://www.stcarchiv.de/tos/1990/12/score-perfect-professional) (review, in German)
 
 ## Samples
 
@@ -52,11 +53,16 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Atarimania: Score Perfect Professional](https://www.atarimania.com/utility-atari-st-score-perfect-professional_27744.html) (1990) for the Atari ST. Its copy is marked as changed, as the original is rare
+- [Atarimania: Score Perfect 1.2K](https://www.atarimania.com/utility-atari-st-score-perfect_38629.html) (1988)
+- The CD [Crawly Crypt 1](https://archive.org/details/crawly-crypt-vol.-1) (1994) has it too, according to [AtariUpToDate](https://atariuptodate.de/en/2084/score-perfect-pro). [Another copy](https://archive.org/details/crawlyvol1) of the CD
+- [Score Perfect Professional Lite 5.1](https://archive.org/details/score-perfect-professional-lite-5.1) (2008), the program that followed for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
-None known.
+- [Signum font](../s/signum-font.md): `MAKE___SPF` makes the fonts from these
 
 ## Technical specification
 
@@ -68,5 +74,6 @@ None recorded yet.
 
 ## Sources
 
+- Versions and author: Atarimania on [1988](https://www.atarimania.com/utility-atari-st-score-perfect_38629.html) and [1990](https://www.atarimania.com/utility-atari-st-score-perfect-professional_27744.html), and [AtariUpToDate](https://atariuptodate.de/en/2084/score-perfect-pro)
 - [TrID's list](https://mark0.net/soft-trid-deflist.html): the mark
 - [TOS magazine 11/1992: Score Perfect Professional 1.4](https://stcarchiv.de/tos/1992/11/score-perfect-professional)

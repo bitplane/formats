@@ -5,7 +5,7 @@ also_known_as: ["Medical Reality Modeling Language", "Medical Reality Bundle (MR
 kinds: ["document, catalogue or container"]
 extensions: ["mrml", "mrb"]
 mime_types: []
-platforms: []
+platforms: ["Linux", "macOS", "Windows"]
 developers: ["3D Slicer"]
 first_released: ""
 date_basis: "no source"
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # MRML scene (3D Slicer)
@@ -40,7 +40,7 @@ An `.mrml` file is XML with the root `<MRML`. An `.mrb` file is a ZIP archive wi
 
 | Program | What it does |
 |---|---|
-| [3D Slicer](https://www.slicer.org/) | Reads and writes it |
+| [3D Slicer](https://www.slicer.org/) | Reads and writes it. Its source code is open |
 | Any program that unpacks ZIP files | Takes the files out of an MRB |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -53,11 +53,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [18 scenes among the tests of 3D Slicer](https://github.com/Slicer/Slicer/tree/8f8ff9da92e42c58d7e8ff802d45ac0e1be1c4a3/Libs/MRML/Core/Testing), for example `cube.mrml` and `vol_and_cube.mrml`
+
+No `.mrb` file is among them.
 
 ## Original software
 
-- 3D Slicer
+- [3D Slicer](https://www.slicer.org/), free, for Windows, macOS and Linux
 
 ## Related formats
 
@@ -88,7 +90,8 @@ Places are given in patient coordinates: right, front, up.
 
 ## Sources
 
-- Date: no source
+- Date: no source. [Wikipedia: 3D Slicer](https://en.wikipedia.org/wiki/3D_Slicer) says that the program began in 1998, but not when it got this format
+- Platforms: [Wikipedia: 3D Slicer](https://en.wikipedia.org/wiki/3D_Slicer)
 - [MRML overview](https://slicer.readthedocs.io/en/latest/developer_guide/mrml_overview.html)
 - [Data loading and saving](https://slicer.readthedocs.io/en/latest/user_guide/data_loading_and_saving.html)
 - [vtkMRMLScene.cxx](https://github.com/Slicer/Slicer/blob/8f8ff9da92e42c58d7e8ff802d45ac0e1be1c4a3/Libs/MRML/Core/vtkMRMLScene.cxx)

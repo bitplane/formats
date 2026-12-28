@@ -5,7 +5,7 @@ also_known_as: ["Slicer color table", "Color table file", "Color procedural file
 kinds: ["scientific or geospatial"]
 extensions: ["ctbl", "txt", "csv", "tsv"]
 mime_types: []
-platforms: []
+platforms: ["Linux", "macOS", "Windows"]
 developers: ["3D Slicer"]
 first_released: ""
 date_basis: "no source"
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples"]
+needs: ["date"]
 ---
 
 # 3D Slicer colour table (CTBL)
@@ -38,7 +38,7 @@ The first line begins with `# Color table file` or `# Color procedural file`.
 
 | Program | What it does |
 |---|---|
-| - [3D Slicer](https://www.slicer.org/) | reads and writes it |
+| [3D Slicer](https://www.slicer.org/) | reads and writes it. Its source code is open |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,11 +49,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
+- [21 tables that come with 3D Slicer](https://github.com/Slicer/Slicer/tree/8f8ff9da92e42c58d7e8ff802d45ac0e1be1c4a3/Base/Logic/Resources/ColorFiles), all `.txt`, for example `GenericAnatomyColors.txt` and `Viridis.txt`
+- [Tests of 3D Slicer](https://github.com/Slicer/Slicer/tree/8f8ff9da92e42c58d7e8ff802d45ac0e1be1c4a3/Libs/MRML/Core/Testing/TestData): `ColorTest.ctbl`, `ColorTest.csv` and six more `.csv` files, some with mistakes on purpose
 - Examples in the description
 
 ## Original software
 
-- 3D Slicer
+- [3D Slicer](https://www.slicer.org/), free, for Windows, macOS and Linux
 
 ## Related formats
 
@@ -89,5 +91,6 @@ Texts with a comma stand between quotation marks. There can't be a quotation mar
 ## Sources
 
 - Date: no source
+- Platforms: [Wikipedia: 3D Slicer](https://en.wikipedia.org/wiki/3D_Slicer)
 - [Colors](https://slicer.readthedocs.io/en/latest/developer_guide/modules/colors.html)
 - [vtkMRMLColorTableStorageNode.cxx](https://github.com/Slicer/Slicer/blob/8f8ff9da92e42c58d7e8ff802d45ac0e1be1c4a3/Libs/MRML/Core/vtkMRMLColorTableStorageNode.cxx)

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["printPartnerBorder"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering", "documentation"]
 ---
@@ -34,7 +34,11 @@ The version number is written in the file. Which ones exist was not found.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| PrintPartner (DOS) | the program itself |
+
+This comes from the name of the format in TrID's list. No files have been opened to test it. No open reader for the full picture was found.
 
 ## Documentation
 
@@ -49,7 +53,7 @@ None found.
 - [PrintPartner 1.1](http://cd.textfiles.com/powerpakgold/GRAPHV_E/PRNTPTNR.ZIP) for DOS
 - [PrintPartner 2.0](http://cd.textfiles.com/swheaven1/GRAPHICS/PP20.ZIP) (1992), and [another copy](http://cd.textfiles.com/ibmgopher/PRINTER/PP20.ZIP)
 
-None of them was opened for this page, so whether they include borders is not known. On archive.org there is a scanned booklet.
+None of them was opened for this page. The lists of files of two copies on archive.org, [version 1.1](https://archive.org/details/print-partner-v-1.1) and [version 2.0](https://archive.org/details/msdos_PP_shareware), name no `.bdr` file. On archive.org there is a scanned booklet.
 
 ## Related formats
 

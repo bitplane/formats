@@ -42,6 +42,7 @@ A newer form of ESC/P, with better graphics commands. Pictures are sent with the
 |---|---|
 | PrinterToPDF | turns printer data into a PDF |
 | Netpbm `escp2topbm` | converts black-and-white ESC/P2 pictures, plain or run-length packed; made mainly for testing, and expects only one picture |
+| [unprint](https://github.com/RobertKrawitz/gutenprint-mirror/blob/d5d97f71f34f46ebd5bbb9ef15e80aa357d5165d/test/unprint.c), in Gutenprint's folder `test` | makes a PPM picture from ESC/P2 data, in colour too |
 | Netpbm `pbmtoepson`, `pbmtoescp2` | write |
 | Ghostscript, devices `epson`, `lq850`, `necp6` and others | write |
 
@@ -87,3 +88,4 @@ None recorded yet.
 - [ESC/P Reference Manual](https://files.support.epson.com/pdf/general/escp2ref.pdf), Epson
 - [Wikipedia: ESC/P](https://en.wikipedia.org/wiki/ESC/P)
 - [Netpbm: escp2topbm](https://netpbm.sourceforge.net/doc/escp2topbm.html)
+- Gutenprint, [`unprint.c`](https://github.com/RobertKrawitz/gutenprint-mirror/blob/d5d97f71f34f46ebd5bbb9ef15e80aa357d5165d/test/unprint.c)

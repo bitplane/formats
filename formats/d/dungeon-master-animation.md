@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "samples"]
 ---
 
 # Dungeon Master animation
@@ -36,7 +36,12 @@ Some versions use other files. Chaos Strikes Back for the Atari ST keeps its pic
 
 ## What opens it
 
-None known. The site of the description lists programs that take the older games' files apart, but which of them read these ones wasn't looked at.
+| Program | What it does |
+|---|---|
+| [Animation File Decoder](http://dmweb.free.fr/community/tools/dm-csb-and-dmii-data-files-and-animations-decoders-for-pc/) 1.1 | takes the animations of most versions of the games apart. A script for Windows (VBScript), by the author of the description. It can take several minutes |
+| [ReDMCSB](http://dmweb.free.fr/community/redmcsb/) | the source code of the first two games, worked out again from the programs. Whether it covers the animations was not checked |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
@@ -48,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dungeon Master II for the Amiga](http://dmweb.free.fr/games/dungeon-master-ii/editions/amiga/): six disks
+- [Dungeon Master and Dungeon Master II for DOS](https://archive.org/details/dungeon-master-i-ii-skullkeep)
+- The [Dungeon Master Encyclopaedia](http://dmweb.free.fr/) has disks and discs of the other versions
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -98,5 +107,6 @@ A tile is its name (2 bytes) and 8 × 8 pixels in 32 bytes. A place is 2 bytes a
 
 ## Sources
 
+- [Animation File Decoder](http://dmweb.free.fr/community/tools/dm-csb-and-dmii-data-files-and-animations-decoders-for-pc/) and [ReDMCSB](http://dmweb.free.fr/community/redmcsb/)
 - Date: <https://en.wikipedia.org/wiki/Chaos_Strikes_Back>
 - [Description in the Dungeon Master Encyclopaedia](http://dmweb.free.fr/community/documentation/file-formats/animations/)

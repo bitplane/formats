@@ -7,22 +7,22 @@ extensions: ["avi", "vdo"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["VDOnet"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: a message of July 1996 on the player"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "reverse engineering"]
+needs: ["date", "documentation", "reverse engineering", "software that opens it"]
 ---
 
 # VDOWave (VDOM, VDOW)
 
-Films for slow connections by VDOnet, a rival of RealVideo. Only the outer layer of the pictures is known.
+Films for slow connections by VDOnet, a rival of RealVideo. A server sent them to the program VDOLive Player, and adjusted the quality while they played. Only the outer layer of the pictures is known.
 
 ## How to recognise it
 
@@ -44,13 +44,20 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - PNGCrushCS, [notes on VDOWave](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/codec-investigations.md): description of the outer layer
 
+- [Codec Central on VDOLive](https://education.siggraph.org/static/HyperGraph/video/architectures/VDO.html): how the server and the player worked together. It calls the packing "pyramidal"
+
 ## Samples
 
-- FFmpeg's sample collection, [`VDOM`](https://samples.ffmpeg.org/V-codecs/VDOM/) and [`VDOW`](https://samples.ffmpeg.org/V-codecs/VDOW/)
+- FFmpeg's sample collection, [`VDOM`](https://samples.ffmpeg.org/V-codecs/VDOM/): `Barbie Touch 2.avi` and `VDOMsample.asx`
+- FFmpeg's sample collection, [`VDOW`](https://samples.ffmpeg.org/V-codecs/VDOW/vdo_codec_samples/): six short films
+- [Special ASF files](https://archive.org/details/ASF-WMV): the description names VDOnet's packing. Which film has it is not said.
 
 ## Original software
 
-None recorded yet.
+- The driver for version 2, `vdowave.drv`, is in [FFmpeg's folder `VDOM`](https://samples.ffmpeg.org/V-codecs/VDOM/)
+- [Trust ViCtor II](https://archive.org/details/victor-ii) (1997), the disks of a video card with VDOPhone 2.0 and 3.0, VDOnet's program for calls with pictures. Whether they bring the driver along was not checked
+
+None of them was opened for this page. No copy of the VDOLive server or its tools was found.
 
 ## Related formats
 
@@ -70,5 +77,6 @@ How the pictures in the parts are packed isn't known.
 
 ## Sources
 
-- Date: no source
+- Date: [a message on VDOLive Player](https://austinspring.com/bbs/apps/197/) in The Spring's forum, 25 July 1996
+- [Codec Central on VDOLive](https://education.siggraph.org/static/HyperGraph/video/architectures/VDO.html)
 - [notes on VDOWave](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/codec-investigations.md)

@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "software that opens it"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Canon BJC printer raster
@@ -40,7 +40,10 @@ Ghostscript's table shows that the models differ a lot in what they understand: 
 
 | Program | What it does |
 |---|---|
-| No program that shows the data was found. [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevcdj.c) | writes it (devices `bjc600`, `bjc800` and others) |
+| [unprint](https://github.com/RobertKrawitz/gutenprint-mirror/blob/d5d97f71f34f46ebd5bbb9ef15e80aa357d5165d/test/unprint.c), in Gutenprint's folder `test` | makes a PPM picture from printer data. It reads Canon's commands when the environment variable `UNPRINT` is `canon` |
+| [bjc-unprint](https://github.com/RobertKrawitz/gutenprint-mirror/blob/d5d97f71f34f46ebd5bbb9ef15e80aa357d5165d/test/bjc-unprint.c), in the same folder | makes an XBM picture for each ink |
+| [pixma_parse](https://github.com/RobertKrawitz/gutenprint-mirror/blob/d5d97f71f34f46ebd5bbb9ef15e80aa357d5165d/test/pixma_parse.c), in the same folder | lists the commands and makes a PPM picture. For later models too, with their XML before and after the data |
+| [Ghostscript](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevcdj.c) | writes it (devices `bjc600`, `bjc800` and others) |
 | [Gutenprint](https://github.com/RobertKrawitz/gutenprint-mirror/blob/d5d97f71f34f46ebd5bbb9ef15e80aa357d5165d/src/main/print-canon.c) | writes it for many Canon models |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -50,6 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [gdevcdj.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevcdj.c): Ghostscript's driver for the BJC-600 and BJC-800
 - [gdevbjcl.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevbjcl.c) and [gdevbjcl.h](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevbjcl.h): Ghostscript's list of the commands and of the models that know them
 - [print-canon.c](https://github.com/RobertKrawitz/gutenprint-mirror/blob/d5d97f71f34f46ebd5bbb9ef15e80aa357d5165d/src/main/print-canon.c): Gutenprint's driver, with comments on what is known and what is guessed
+- [Canon BJC-5000 service manual](https://archive.org/details/printermanual-canon-bjc-5000-service-manual) (1998): how the printer works, not the commands
 
 ## Samples
 
@@ -97,6 +101,7 @@ A command is `ESC (`, a letter, a 2-byte count, low byte first, and that many by
 
 ## Sources
 
+- Readers: [unprint.c](https://github.com/RobertKrawitz/gutenprint-mirror/blob/d5d97f71f34f46ebd5bbb9ef15e80aa357d5165d/test/unprint.c), [bjc-unprint.c](https://github.com/RobertKrawitz/gutenprint-mirror/blob/d5d97f71f34f46ebd5bbb9ef15e80aa357d5165d/test/bjc-unprint.c) and [pixma_parse.c](https://github.com/RobertKrawitz/gutenprint-mirror/blob/d5d97f71f34f46ebd5bbb9ef15e80aa357d5165d/test/pixma_parse.c)
 - Date: [gdevcdj.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevcdj.c)
 - [gdevbjcl.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevbjcl.c)
 - [gdevbjcl.h](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevbjcl.h)

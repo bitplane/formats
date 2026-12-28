@@ -2,7 +2,7 @@
 id: ql-page-designer
 name: "QL Page Designer page"
 also_known_as: ["Page Designer 2", "Page Designer 3", "PD2P", "PD2C", "PD3P", "PD3C", "PD2L", "PD2F"]
-kinds: []
+kinds: ["raster", "document, catalogue or container"]
 extensions: ["_page", "_cut", "_pat", "_lift", "_hires"]
 mime_types: []
 platforms: ["Sinclair QL"]
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["software that opens it", "samples"]
+needs: ["date", "software that opens it", "samples", "original software"]
 ---
 
 # QL Page Designer page
@@ -43,7 +43,14 @@ Page Designer 3 reads the files of version 2. Its own pages have a new signature
 
 ## What opens it
 
-No program for current systems was found.
+| Program | What it does |
+|---|---|
+| Page Designer (QL) | the program itself |
+| [BMP](https://www.sinclairql.net/djw/graphics/index.html) (QL) | shows the pages, and turns `PD2` and `PD3` files into BMP or other QL pictures and back |
+| [Graphics Viewer](https://www.sinclairql.net/djw/graphics/index.html) 1.15, `gv115.zip` (QL), by Dilwyn Jones | shows them |
+| [SDUMP Manager](https://www.sinclairql.net/djw/graphics/index.html) (QL), by Dilwyn Jones | writes Page Designer 2 pages from the screen |
+
+This comes from the tool's own source, documentation or format list. No files have been opened to test it. The three other programs can be downloaded. They need a QL or an emulator. No program for current systems was found.
 
 ## Documentation
 
@@ -52,11 +59,13 @@ No program for current systems was found.
 
 ## Samples
 
-None recorded yet.
+No page was found.
+
+- [Fonts for the QL](https://www.sinclairql.net/djw/fonts/index.html): "QL Fonts 1" and "QL Fonts 2" have fonts from the Page Designer packages, and `ppf2526.zip` has two `_hdf` fonts for Page Designer 3. Which layout the first two have was not checked.
 
 ## Original software
 
-Page Designer 1, 2 and 3 for the Sinclair QL, by Dilwyn Jones.
+Page Designer 1, 2 and 3 for the Sinclair QL, by Dilwyn Jones. No copy was found. His own site has other programs of his, but not this one.
 
 ## Related formats
 
@@ -92,6 +101,7 @@ The source gives 32 bytes for the pixels of a `_hires` character, but its own si
 
 ## Sources
 
+- Other programs: [graphics programs](https://www.sinclairql.net/djw/graphics/index.html) and [fonts](https://www.sinclairql.net/djw/fonts/index.html) on Dilwyn Jones's QL pages
 - Date: [Sinclair QL World, December 1988](https://archive.org/download/qlworld-1988/QLWorld_1988-12_text.pdf)
 - Versions and publisher: [Dilwyn Jones in International QL Report, 1992](https://www.timexsinclair.com/article/dilwyn-jones-computing/)
 - [graphics.txt, in graphics.zip](https://www.sinclairql.net/djw/docs/formats/graphics.zip)

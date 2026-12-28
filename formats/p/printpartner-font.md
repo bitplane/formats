@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["printPartnerFont"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["versions", "samples", "documentation", "specification", "reverse engineering"]
+needs: ["versions", "documentation", "specification", "reverse engineering"]
 ---
 
 # PrintPartner font
@@ -30,11 +30,15 @@ Begins with `PrintPartner Fonts v` and a version number, then a line break (TrID
 
 ## Versions and variants
 
-The version number is written in the file. Which ones exist was not found.
+The version number is written in the file. Which ones exist was not found. PrintPartner 1.1 and 2.0 both come with fonts. Those with the same name differ in length.
 
 ## What opens it
 
-No open reader was found.
+| Program | What it does |
+|---|---|
+| PrintPartner (DOS) | the program itself |
+
+This comes from the fonts that are supplied with it. No files have been opened to test it. No open reader was found.
 
 ## Documentation
 
@@ -42,11 +46,15 @@ None found.
 
 ## Samples
 
-None found yet.
+- [PrintPartner 2.0](https://archive.org/details/msdos_PP_shareware): nine `.FON` files in `PP.zip`, for example `ARTNOUV.FON` with 9,446 bytes. The supplied fonts are of April 1992
+- [PrintPartner 1.1](https://archive.org/details/print-partner-v-1.1): eleven `.FON` files, one of them empty. The others are of October 1990
 
 ## Original software
 
-- The [PrintPartner](../p/printpartner.md) page links to copies of the program, which was released mainly as freeware. Whether they include these files was not checked.
+- [PrintPartner 2.0](https://archive.org/details/msdos_PP_shareware) (August 1992) and [PrintPartner 1.1](https://archive.org/details/print-partner-v-1.1) (January 1991), with the manual `PP.DOC`, for DOS
+- The [PrintPartner](../p/printpartner.md) page links to more copies. The program was released mainly as freeware.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -65,4 +73,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/PrintPartner>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PrintPartner Font)
+- Samples and dates: lists of the files in [PrintPartner 2.0](https://archive.org/details/msdos_PP_shareware) and [PrintPartner 1.1](https://archive.org/details/print-partner-v-1.1)
 - [dexvert's list of formats it cannot open](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/UNSUPPORTED.md)

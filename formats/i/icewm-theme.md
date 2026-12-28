@@ -6,18 +6,18 @@ kinds: ["document, catalogue or container"]
 extensions: ["theme"]
 mime_types: []
 platforms: ["Linux", "Unix"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Marko Maček"]
+first_released: "1997"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples"]
+needs: []
 ---
 
 # IceWM theme
@@ -32,7 +32,7 @@ The look of IceWM, a window manager for the X Window System. A theme is a folder
 
 ## Versions and variants
 
-The setting `Look` says how the program draws: `flat`, `metal`, `pixmap`, `gtk`, `win95`, `motif`, `warp3`, `warp4` or `nice`. The number of settings and pictures has grown with the program. The page describes the source code named below.
+The setting `Look` says how the program draws: `flat`, `metal`, `pixmap`, `gtk`, `win95`, `motif`, `warp3`, `warp4` or `nice`. The number of settings and pictures has grown with the program. Its [list of changes](https://github.com/ice-wm/icewm/blob/1d93c1ecd779f34d6dccfd6c4b0808d4cc1599b8/CHANGES) names "some themes capability" for version 0.8.8 and themes with pictures for 0.8.10. Since 0.9.51 (1999) a theme can have several `.theme` files. The page describes the source code named below.
 
 ## What opens it
 
@@ -52,11 +52,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [CrystalBlue](https://github.com/ice-wm/icewm/blob/1d93c1ecd779f34d6dccfd6c4b0808d4cc1599b8/lib/themes/CrystalBlue/default.theme) is one of the themes that come with the program.
+- [themes.ice-wm.org](https://themes.ice-wm.org) leads to more than 450 themes by users.
 - The project has a [collection of themes](https://github.com/ice-wm/themes/tree/63c255a9a06f9af6d80de5234c73ddbb30c24c6b).
 
 ## Original software
 
-IceWM, free software.
+- [IceWM](https://ice-wm.org), free software
+- [Version 0.8.9](https://www.ibiblio.org/pub/Linux/X11/window-managers/) of October 1997 is the oldest source code that was found, `icewm-0.8.9.src.tar.gz`
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -124,7 +128,8 @@ In the looks `pixmap`, `metal`, `flat` and `gtk` one picture holds two states: t
 
 ## Sources
 
-- Date: no source
+- Date: [the list of changes](https://github.com/ice-wm/icewm/blob/1d93c1ecd779f34d6dccfd6c4b0808d4cc1599b8/CHANGES) for 0.8.8, and [the entry of version 0.8.9](https://www.ibiblio.org/pub/Linux/X11/window-managers/icewm-0.8.9.lsm) of 20 October 1997
+- Author: [IceWM's own site](https://ice-wm.org)
 - [IceWM: manual](https://github.com/ice-wm/icewm/blob/1d93c1ecd779f34d6dccfd6c4b0808d4cc1599b8/doc/icewm.md)
 - [IceWM: wpixres.cc](https://github.com/ice-wm/icewm/blob/1d93c1ecd779f34d6dccfd6c4b0808d4cc1599b8/src/wpixres.cc)
 - [IceWM: wmtitle.cc](https://github.com/ice-wm/icewm/blob/1d93c1ecd779f34d6dccfd6c4b0808d4cc1599b8/src/wmtitle.cc)

@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "reverse engineering"]
+needs: ["date", "reverse engineering", "software that opens it"]
 ---
 
 # Syndicate fonts (HFNT01.DAT, HREQ.DAT)
@@ -34,6 +34,10 @@ None recorded.
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Syndicate (DOS) | the game itself |
+
 Neither the libsyndicate manual nor FreeSynd's page names a program for these two files. FreeSynd reads the letters of the menus, which are ordinary sprites (`MFNT-0`).
 
 ## Documentation
@@ -42,11 +46,16 @@ Neither the libsyndicate manual nor FreeSynd's page names a program for these tw
 
 ## Samples
 
-None recorded yet.
+- [Syndicate Plus](https://archive.org/details/msdos_Syndicate_Plus_1994): `HFNT01.DAT` (1,047 bytes) and `HREQ.DAT` (2,719 bytes) in the folder `Syndicat/SYNDICAT/DATA` of the ZIP file. Three more pairs of the same size are in other folders
 
 ## Original software
 
-None recorded yet.
+- [Syndicate Plus](https://archive.org/details/msdos_Syndicate_Plus_1994) (1994) for DOS: Syndicate with the extra part American Revolt
+- [Syndicate](https://archive.org/details/syndicate-1993) (1993) for DOS, five floppy disks
+- [A demo](https://archive.org/details/Syndicate_1020) (1993)
+- [GOG](https://www.gog.com/game/syndicate) still sells the game
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -82,4 +91,5 @@ The manual gives the letters as 8 wide and 16 high. Each entry is a number of ro
 ## Sources
 
 - [Wikipedia: Syndicate](https://en.wikipedia.org/wiki/Syndicate_%281993_video_game%29) (2 July 1993)
+- Names and sizes of the files: the list of files of [Syndicate Plus](https://archive.org/details/msdos_Syndicate_Plus_1994)
 - [libsyndicate manual](https://icculus.org/projects/libsyndicate/libsyndicate.pdf)

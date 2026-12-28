@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["commonGround"]
 opened_by: "unproven decoder only"
 status: researched
-needs: ["samples", "specification"]
+needs: ["specification"]
 ---
 
 # Common Ground Digital Paper
@@ -55,11 +55,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [27 files in dexvert's sample collection](https://sembiance.com/fileFormatSamples/document/commonGround/)
+- [Five files by Tyler Thorsted](https://github.com/thorsted/PRONOM_Research/tree/main/Submissions/CommonGround/Samples), among them `password.dp`, which has a password
+- [Common Ground 3.02](https://archive.org/details/common_ground_desktop_v3.02): eight `.DP` files in the folder `MANUALS`, among them the user guides for Macintosh and Windows
 
 ## Original software
 
-None recorded yet.
+- [Common Ground 1.02](https://archive.org/details/commonground_1993) (1993) for the Macintosh
+- [Common Ground 1.0](https://winworldpc.com/product/common-ground) (1993) for Windows
+- [Common Ground Desktop 3.02](https://archive.org/details/common_ground_desktop_v3.02) (Hummingbird, 1997) for Windows, with readers for UNIX and the source of a program for web servers, `CGWEB.C`
+- The free reader of 1995 is `CGMINIVW.EXE` in `DISKS/INTERNET/TEXT/COMMONGD/WINDOWS` on [a CD of Dr. Dobb's Journal](https://archive.org/details/Dr.DobbsFileFormats)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -89,6 +96,7 @@ In a `DPL2` file the number at offset 0 is 24, the length of the header. The stu
 
 ## Sources
 
+- Programs: their pages under Original software, and the lists of files of [version 3.02](https://archive.org/details/common_ground_desktop_v3.02) and [the CD of Dr. Dobb's Journal](https://archive.org/details/Dr.DobbsFileFormats)
 - Dates and versions: [Tyler Thorsted: Common Ground](https://preservation.tylerthorsted.com/2023/10/20/common-ground/)
 - [Just Solve wiki: Common Ground](http://fileformats.archiveteam.org/wiki/Common_Ground): released 1993, type codes, MIME type
 - `DPL4`: [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

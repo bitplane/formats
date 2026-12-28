@@ -7,17 +7,17 @@ extensions: []
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Intuitive Technologies"]
-first_released: "<=1990"
-date_basis: "limit: named in a magazine of December 1990"
+first_released: "<=1989"
+date_basis: "sourced limit: a magazine of September 1989 names the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
-  dexvert: []
-opened_by: "closed program only"
+  dexvert: ["ultraCardStack"]
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "software that opens it"]
+needs: ["date", "specification", "software that opens it"]
 ---
 
 # UltraCard stack
@@ -30,13 +30,14 @@ TrID's sample files begin with ASCII `STAK`. HyperCard stacks have `STAK` at off
 
 ## Versions and variants
 
-None recorded.
+The program came as UltraCard 1.4.2a and as UltraCard Plus 1.5, both of 1989. Whether their stacks differ is not known.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
-| UltraCard | makes and opens the stacks |
+| UltraCard (Amiga) | makes and opens the stacks |
+| UltraCard Browser (Amiga) | shows stacks, but does not change them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -44,14 +45,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Obligement: hypermedia on the Amiga](http://obligement.free.fr/articles/hypermedia_amiga.php), in French
 - [Compute! 124: AmigaVision](https://www.atarimagazines.com/compute/issue124/P204_1_REVIEWS_AMIGA.php), names UltraCard
+- [Antic's Amiga Plus, December 1989](https://archive.org/details/Antics_AMIGA_Plus_Volume_1_Number_5_1989-12_Antic_Publishing_US), page 19: a review
+- [Amazing Computing, September 1989](https://archive.org/details/amazing-computing-magazine-1989-09): the program at a show in Chicago
+- [Amiga User International, October 1989](https://archive.org/details/Amiga_User_International_1989010)
 
 ## Samples
 
-None recorded yet.
+- [Ten stacks in dexvert's sample collection](https://sembiance.com/fileFormatSamples/document/ultraCardStack/). Some have the ending `.sta`
 
 ## Original software
 
-None recorded yet.
+- [Amiga applications](https://archive.org/details/CommodoreAmigaApplicationsADF): UltraCard 1.4.2a (1989) on two disks, and UltraCard Plus 1.5 (1989)
+
+None of them was opened for this page. No manual was found.
 
 ## Related formats
 
@@ -63,9 +69,11 @@ No layout was found.
 
 ## Open questions and notes
 
-None recorded yet.
+dexvert only takes the texts out of a stack.
 
 ## Sources
 
+- Year: [Amazing Computing, September 1989](https://archive.org/details/amazing-computing-magazine-1989-09). Use and player: [Antic's Amiga Plus](https://archive.org/details/Antics_AMIGA_Plus_Volume_1_Number_5_1989-12_Antic_Publishing_US)
+- Versions: the list of files of [Amiga applications](https://archive.org/details/CommodoreAmigaApplicationsADF)
 - [Obligement: hypermedia on the Amiga](http://obligement.free.fr/articles/hypermedia_amiga.php)
 - [Compute! 124: AmigaVision](https://www.atarimagazines.com/compute/issue124/P204_1_REVIEWS_AMIGA.php)
