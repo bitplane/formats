@@ -50,7 +50,7 @@ None found yet.
 
 ## Original software
 
-None found yet.
+Not found. Aminet was searched on 28 December 2026 for "chunky", "CIFF" and "CHKY".
 
 ## Related formats
 

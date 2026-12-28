@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org has nothing, and the maker's own site refuses automatic readers (on 28 December 2026).
 
 ## Related formats
 

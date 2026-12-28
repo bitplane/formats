@@ -7,8 +7,8 @@ extensions: ["pnt"]
 mime_types: []
 platforms: ["PlayStation 2"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2005"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # High Voltage PNT texture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Codename: Kids Next Door – Operation: V.I.D.E.O.G.A.M.E.](https://archive.org/details/codename-kids-next-door-operation-v.-i.-d.-e.-o.-g.-a.-m.-e._202102), PlayStation 2, image of the European disc
+- [Codename: Kids Next Door – Operation: V.I.D.E.O.G.A.M.E.](https://archive.org/details/codename-kids-next-door-operation-v.-i.-d.-e.-o.-g.-a.-m.-e..-nintendo-game-cube), GameCube
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -81,5 +84,5 @@ The palette has 256 colours of 4 bytes: red, green, blue, opacity. The pixels ar
 
 ## Sources
 
-- Date: no source
+- Date: [scans of the case at archive.org](https://archive.org/details/Codename-Kids-Next-Door-Operation-V.I.D.E.O.G.A.M.E.-ps2-hiresscans)
 - [Game Extractor, `Viewer_JAM_FSTA_PNT_HVSIPNT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_JAM_FSTA_PNT_HVSIPNT.java)

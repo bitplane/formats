@@ -6,9 +6,9 @@ kinds: ["scientific or geospatial"]
 extensions: ["esd"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "<=2016"
-date_basis: "sourced limit: Gwyddion's news list, which says when the reader was added"
+developers: ["Engineering Synthesis Design, Inc."]
+first_released: "<=2001"
+date_basis: "sourced limit: a conference volume of August 2001 names the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["samples", "original software", "documentation"]
 ---
 
 # IntelliWave ESD
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The old address of the maker doesn't answer, his newer site refuses automatic readers, and archive.org has no such program (on 28 December 2026).
 
 ## Related formats
 
@@ -113,5 +113,6 @@ None recorded yet.
 
 ## Sources
 
+- Date, maker: [Optomechanical Design and Engineering](https://archive.org/details/optomechanicalde4444unse), SPIE volume 4444, 2001, by its searchable text
 - Date: [Gwyddion's news list](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/NEWS)
 - [intelliwave.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/intelliwave.c)

@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["gfx"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Rocket Games"]
+first_released: "<=2012"
+date_basis: "sourced limit: the release of the game, 1 April 2012"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation", "original software"]
 ---
 
 # Hot Farm Africa GFX texture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The game was published by Big Fish Games. It is not on archive.org or at Steam, and no page of the publisher was found (on 28 December 2026).
 
 ## Related formats
 
@@ -81,5 +81,5 @@ Numbers have the low byte first. Offsets that aren't listed are not known.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Hot Farm Africa at Gamepressure](https://www.gamepressure.com/games/hot-farm-africa/z0337c)
 - [Game Extractor, `Viewer_PAK_PAK_10_GFX_GFX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PAK_PAK_10_GFX_GFX.java)

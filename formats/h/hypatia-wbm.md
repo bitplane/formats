@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. GARbro names no game; under the name Hypatia archive.org has only another program (on 28 December 2026).
 
 ## Related formats
 

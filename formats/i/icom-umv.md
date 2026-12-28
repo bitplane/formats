@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # UMV video (Dracula Unleashed, Are You Afraid of the Dark)
@@ -51,11 +51,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- On the disc `afraid-1-1-c` below, in `ANIMS`: `AA020006.UMV` (5,017,600 bytes), `A_110A02.UMV` (460,800 bytes) and others
 
 ## Original software
 
-None recorded yet.
+- [Are You Afraid of the Dark? The Tale of Orpheo's Curse](https://archive.org/details/afraid-1-1-c), DOS, 1995, image of the disc
+- [Are You Afraid of the Dark? The Tale of Orpheo's Curse](https://archive.org/details/afraid_of_dark_orpheos_curse_pc_cdrom), DOS, 1994, image of the disc
+- [Dracula Unleashed](https://archive.org/details/msdos_Dracula_Unleashed_1993), DOS, 1993, runs in the browser
+- [Dracula Unleashed](https://archive.org/details/dracula-unleashed_202406)
+
+None of them was opened for this page.
 
 ## Related formats
 

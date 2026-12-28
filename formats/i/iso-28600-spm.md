@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "documentation"]
+needs: ["samples", "documentation"]
 ---
 
 # SPM data transfer format (ISO 28600)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+This is a standard for exchange between the programs of many makers, so there is no single original program.
 
 ## Related formats
 

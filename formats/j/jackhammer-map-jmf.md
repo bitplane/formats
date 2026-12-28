@@ -5,8 +5,8 @@ also_known_as: ["JMF", "Jackhammer map", "JHMF"]
 kinds: ["3D model or scene"]
 extensions: ["jmf"]
 mime_types: []
-platforms: ["Windows"]
-developers: []
+platforms: ["Windows", "Linux"]
+developers: ["Crystice Softworks"]
 first_released: "<=2019"
 date_basis: "sourced limit: the reader in Sledge Formats is of May 2019"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "date"]
+needs: ["samples", "date"]
 ---
 
 # J.A.C.K. map (JMF)
@@ -64,7 +64,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [J.A.C.K. 1.1.3773](https://jack.hlfx.ru/en/download.html), Windows and Linux, the maker's own page. The program has been developed since August 2013
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -151,6 +153,7 @@ The sources disagree in two places. MESS reads strings as UTF-8, while the descr
 
 ## Sources
 
+- Maker, platforms: [the maker's site](https://jack.hlfx.ru/en/) and [its downloads](https://jack.hlfx.ru/en/download.html)
 - [JmfFormat.cs of MESS](https://github.com/pwitvoet/mess/blob/c111de8b8509cfa1c29e4077f6a3ebba2436509d/MESS/Formats/JMF/JmfFormat.cs)
 - [JackhamerJmfFormat.cs of Sledge Formats](https://github.com/LogicAndTrick/sledge-formats/blob/5cceb2eeb3ba3f6251db0481548efa6ce72e9dba/Sledge.Formats.Map/Formats/JackhamerJmfFormat.cs)
 - [The JMF map format](https://github.com/cannister-of-sparrows/Quakeish-Formats/blob/6f2bde07a422554205de6a94cb2647d3364db6dd/JMF/Specification.md)

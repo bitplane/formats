@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["ic1", "ic2", "ic3"]
 mime_types: []
 platforms: ["Atari ST", "Atari STE"]
-developers: []
-first_released: "~1988"
-date_basis: "unsourced estimate"
+developers: ["Imagic Grafik"]
+first_released: "<=1988"
+date_basis: "sourced limit: the review of the program in ST-Computer 3/1988"
 registry_ids:
   just_solve: "Imagic Film/Picture"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["imagic"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: []
 ---
 
 # Imagic Film/Picture
@@ -49,6 +49,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [AtariForumWiki: Imagic](https://temlib.org/AtariForumWiki/index.php/Imagic_Film/Picture_file_format): the full layout
+- [ST-Computer 12/1988, "ST-Ecke"](https://www.stcarchiv.de/st-computer/1988/12/st-ecke), in German: the whole header, the packing and the way a picture is stored as the change from the one before
+- [ST-Computer 3/1988](https://www.stcarchiv.de/st-computer/1988/03/imagic), in German: review of the program
 
 ## Samples
 
@@ -56,7 +58,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+- [Imagic](https://atariuptodate.de/en/575/imagic), Atari ST, by Alexander Beller and Jörg Drücker, published by Application Systems Heidelberg. The free version with demos: [disk 170](https://downloads.atari-home.de/Public_Domain/Serie_ST-Computer/100-199/PDATS170.msa) and [disk 171](https://downloads.atari-home.de/Public_Domain/Serie_ST-Computer/100-199/PDATS171.msa) of ST-Computer
+- [Denise Graphics Interpreter](https://www.atarimania.com/utility-atari-st-denise-graphics-interpreter_45349.html), Atari ST, 1988: the commercial package at Atarimania
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -108,12 +113,14 @@ The data follows at offset 65, or at 68 if packed.
 
 ## Open questions and notes
 
+- The article in ST-Computer 12/1988 describes the header and the packing a third time, from the time of the program. It agrees with the wiki on the header but hasn't been compared with the two descriptions of the packing step by step.
 - The two descriptions of the packing can't both be right for the same file. Either there are two kinds, or one is wrong; no file was opened to find out.
 - The value `C8` at offset 64 is 200, the number of rows, so RECOIL's files may have a different header there.
 
 ## Sources
 
-- Date: no source
+- Date: [ST-Computer 3/1988](https://www.stcarchiv.de/st-computer/1988/03/imagic)
+- Maker: [Imagic at AtariUpToDate](https://atariuptodate.de/en/575/imagic)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Imagic_Film/Picture), CC0
 - [recoil: `recoil.fu` line 13125](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13125)
 - [AtariForumWiki: Imagic](https://temlib.org/AtariForumWiki/index.php/Imagic_Film/Picture_file_format)

@@ -1,6 +1,6 @@
 # All formats
 
-6633 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+6634 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -384,6 +384,7 @@
 | 1987 | [Idrisi raster](formats/i/idrisi-raster.md) | rst img | scientific or geospatial | open tool |
 | ~1987 | [IFF RGB8 / RGBN (Turbo Silver)](formats/i/iff-rgb8-rgbn.md) | rgb8 rgbn | raster | open tool |
 | <=1987 | [ImageWise Picture](formats/i/imagewise-picture.md) | iw | raster | closed program only |
+| <=1987 | [IMG Scan](formats/i/img-scan.md) | rwl raw rwh | raster | open tool |
 | >=1987 | [Intellifont](formats/i/intellifont.md) | type lib typ | vector | closed program only |
 | <=1987 | [Interleaf and QuickSilver document (ILDOC)](formats/q/quicksilver-document.md) | ildoc doc ilboo | document, catalogue or container | original software |
 | 1987 | [IntroCAD (Amiga)](formats/i/introcad.md) | cad | vector | original software |
@@ -482,7 +483,6 @@
 | <=1988 | [Hayes JTFax](formats/h/hayes-jtfax.md) | 001 jtf | fax or scanned page | closed program only |
 | ~1988 | [HDF4](formats/h/hdf4.md) | hdf h4 | scientific or geospatial | open tool |
 | <=1988 | [Hercules Write On! font](formats/h/hercules-write-on-font.md) | wof | game graphics, sprite or bitmap font | open tool |
-| ?1988 | [Hi-Pic Creator](formats/h/hi-pic-creator.md) | hpc | raster | open tool |
 | <=1988 | [Home Video Producer font](formats/h/home-video-producer-font.md) | fnt | game graphics, sprite or bitmap font | original software |
 | <=1988 | [HotShot Graphics picture](formats/h/hotshot-graphics-picture.md) | hsg scr | raster, text or character art | original software |
 | ~1988 | [IBM 23XX printer raster](formats/i/ibm-23xx-printer-raster.md) |  | raster | nothing found |
@@ -490,7 +490,7 @@
 | 1988 | [IFF ANIM](formats/i/iff-anim.md) | anim | animation | open tool |
 | ~1988 | [IFF PBM (DeluxePaint PC)](formats/i/iff-pbm.md) | lbm bbm | raster | open tool |
 | ~1988 | [ILWIS raster map](formats/i/ilwis-raster-map.md) | mpr mpl | scientific or geospatial | open tool |
-| ~1988 | [Imagic Film/Picture](formats/i/imagic-film-picture.md) | ic1 ic2 ic3 | raster | open tool |
+| <=1988 | [Imagic Film/Picture](formats/i/imagic-film-picture.md) | ic1 ic2 ic3 | raster | open tool |
 | <=1988 | [Infocom picture file (MG1, EG1, CG1)](formats/i/infocom-mg1.md) | mg1 eg1 eg2 cg1 | raster, game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | 1988 | [Instant Graphics and Sound](formats/i/instant-graphics-and-sound.md) | ig igs | vector | original software |
 | <=1988 | [InterFont font](formats/i/interfont-font.md) | if | font, vector | original software |
@@ -955,6 +955,7 @@
 | <=1991 | [HSI PAL (Image Alchemy)](formats/h/hsi-pal.md) | pal | raster | original software |
 | <=1991 | [HSI Raw](formats/h/hsi-raw.md) | raw hst | raster | open tool |
 | <=1991 | [Hullform hull](formats/h/hullform-hull.md) | hud | 3D model or scene | original software |
+| <=1991 | [HZK16 Chinese bitmap font](formats/h/hzk16.md) | lib | game graphics, sprite or bitmap font | open tool |
 | <=1991 | [IBM Image Access eXecutive (IAX)](formats/i/ibm-image-access-executive.md) | iax | raster | open tool |
 | ~1991 | [Icon library (hDC Icon Designer)](formats/i/icon-library-hdc-icon-designer.md) | il | icon or cursor | open tool |
 | 1991 | [Icon library (Impact Software)](formats/i/icon-library-impact-software.md) | icl | icon or cursor | open tool |
@@ -1111,8 +1112,10 @@
 | ?1992 | [GPFax](formats/g/gpfax.md) |  | fax or scanned page | open tool |
 | 1992 | [Graphic Workshop Thumbnail](formats/g/graphic-workshop-thumbnail.md) | thn | raster | open tool |
 | <=1992 | [GRN film (Microids)](formats/m/microids-grn.md) | grn | video | open tool |
+| <=1992 | [Hi-Pic Creator](formats/h/hi-pic-creator.md) | hpc | raster | open tool |
 | <=1992 | [HiJaak vector graphic](formats/h/hijaak-vector-graphic.md) | pdw | vector | original software |
 | 1992 | [Hires-Bitmap](formats/h/hires-bitmap.md) | hbm hir hpi gih fgs | raster | open tool |
+| <=1992 | [Hobeta](formats/h/hobeta.md) | $c $s !s $b | document, catalogue or container | open tool |
 | <=1992 | [HyperSlide presentation](formats/h/hyperslide.md) | hsl | document, catalogue or container | original software |
 | <=1992 | [HyperSPOT picture (TIX)](formats/h/hyperspot-tix.md) | tix | raster | original software |
 | 1992 | [IDW (IntelliDraw)](formats/i/idw-intellidraw.md) | idw | vector | original software |
@@ -1128,6 +1131,7 @@
 | <=1992 | [KDV video (NovaLogic)](formats/n/novalogic-kdv.md) | kdv | animation | open tool |
 | 1992 | [KeyCAD Complete](formats/k/keycad-complete.md) | kcf lib | vector | nothing found |
 | ~1992 | [Kodak DCS 200 raw picture (KC2)](formats/k/kodak-dcs-200-kc2.md) | kc2 | camera raw | open tool |
+| <=1992 | [Kosinski compressed art (Mega Drive)](formats/k/kosinski-compressed-art.md) | kos | game graphics, sprite or bitmap font | open tool |
 | 1992 | [KwikDraw](formats/k/kwikdraw.md) | kwk | vector | nothing found |
 | 1992 | [KYG](formats/k/kyg.md) | kyg | raster | open tool |
 | <=1992 | [LaserMaster printer font (LXO)](formats/l/lasermaster-font.md) | lxo | font | original software |
@@ -1328,7 +1332,6 @@
 | 1993 | [IFF FILM (Amiga)](formats/m/murder-film.md) | film | animation | open tool |
 | <=1993 | [Imagemaster catalogue entry](formats/i/imagemaster-catalogue.md) | icat | raster | library |
 | <=1993 | [Imagine 3D animation](formats/i/imagine-animation.md) | 0001 0002 0003 | animation | original software |
-| ~1993 | [IMG Scan](formats/i/img-scan.md) | rwl raw rwh | raster | open tool |
 | ~1993 | [IMPACJ](formats/i/impacj.md) | imj | raster | original software |
 | ~1993 | [IMT (IM Tools)](formats/i/imt-im-tools.md) | imt | raster | library |
 | <=1993 | [IMV video (ICOM Simulations)](formats/i/icom-imv.md) | imv | animation | open tool |
@@ -1345,6 +1348,7 @@
 | <=1993 | [Jigsaw (Walter A. Kuhn)](formats/j/jigsaw.md) | jig sav | raster | open tool |
 | ~1993 | [JW_CAD drawing (DOS)](formats/j/jw-cad-drawing.md) | jwc jwk | vector | original software |
 | 1993 | [KeyCAD drawing](formats/k/keycad-drawing.md) | key sym | vector | nothing found |
+| <=1993 | [King Arthur's K.O.R.T. font](formats/k/kort-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | <=1993 | [Knowledge Adventure KAMv film](formats/k/knowledge-adventure-kamv.md) | mov | video, animation | nothing found |
 | 1993 | [Kompresor do Animatora](formats/k/kompresor-do-animatora.md) | kpr | animation | open tool |
 | <=1993 | [KrisCard COM](formats/k/kriscard-com.md) | com | raster | original software |
@@ -1737,13 +1741,13 @@
 | ~1995 | [Husqvarna HUS embroidery](formats/h/husqvarna-hus-embroidery.md) | hus | vector | open tool |
 | <=1995 | [HyperWorks G picture](formats/h/hyperworks-g.md) | g | raster | open tool |
 | <=1995 | [I.M. Meen textures (IMG)](formats/i/im-meen-textures.md) | img | raster, texture, game graphics, sprite or bitmap font | open tool |
-| ~1995 | [ICEDraw](formats/i/icedraw.md) | idf | text or character art | open tool |
+| <=1995 | [Ice and Fire DAT textures](formats/i/ice-and-fire-dat.md) | dat | texture | open tool |
+| <=1995 | [ICEDraw](formats/i/icedraw.md) | idf | text or character art | open tool |
 | 1995 | [Icon library (Easy Icons)](formats/i/icon-library-easy-icons.md) | icl | icon or cursor | open tool |
 | 1995 | [IFSAF fractal image](formats/i/ifsaf.md) | ifs | raster | original software |
 | <=1995 | [Imageiio/imaginfo (Ulead)](formats/i/imageiio-imaginfo.md) | pe3 pe4 | raster | unproven decoder only |
 | ~1995 | [ImageMagick TXT pixel enumeration](formats/i/imagemagick-txt-pixel-enumeration.md) | txt | text or character art | library |
 | 1995 | [Infini-D scene and object library](formats/i/infini-d-scene.md) | ids id4 | 3D model or scene, animation | original software |
-| ~1995 | [INT95a](formats/i/int95a.md) | int | raster | open tool |
 | 1995 | [Interlace Graphics Editor](formats/i/interlace-graphics-editor.md) | ige | raster | open tool |
 | <=1995 | [Interplay film (MVE)](formats/i/interplay-mve.md) | mve mv8 | video | open tool |
 | <=1995 | [IRIS Performer star chart (STAR)](formats/p/performer-star.md) | star | scientific or geospatial, 3D model or scene | original software |
@@ -1998,6 +2002,7 @@
 | 1996 | [Image Librarian](formats/i/image-librarian.md) | ril | document, catalogue or container | original software |
 | <=1996 | [Imatron electron-beam CT image](formats/i/imatron-ct.md) |  | raster, scientific or geospatial | open tool |
 | <=1996 | [IMX video (Fable)](formats/f/fable-imx.md) | imx | animation | open tool |
+| <=1996 | [INT95a](formats/i/int95a.md) | int | raster | open tool |
 | 1996 | [Interlace Hires Editor](formats/i/interlace-hires-editor.md) | ihe | raster | open tool |
 | 1996 | [InterPainter](formats/i/interpainter.md) | inp ins ing | raster | open tool |
 | <=1996 | [JETPilot graphics](formats/j/jetpilot-graphics.md) |  | game graphics, sprite or bitmap font | original software |
@@ -2399,6 +2404,7 @@
 | <=1998 | [Jazz Jackrabbit 2 tile set (.j2t)](formats/j/jazz-jackrabbit-2-tiles.md) | j2t | raster, game graphics, sprite or bitmap font | open tool |
 | ?1998 | [Jing Tao pic format](formats/j/jing-tao-pic-format.md) | ssl | raster | open tool |
 | 1998 | [JPEG-LS](formats/j/jpeg-ls.md) | jls | raster | library |
+| <=1998 | [Killer Tank BMP texture](formats/k/killer-tank-bmp.md) | bmp | raster, texture | open tool |
 | <=1998 | [Kyle's Quest level](formats/k/kyles-quest-level.md) | kql kq2 | game graphics, sprite or bitmap font, document, catalogue or container | original software |
 | <=1998 | [Lim Slide Show (FGA)](formats/l/lim-slide-show.md) | fga | raster | closed program only |
 | <=1998 | [Liquid Track (LQT)](formats/l/liquid-track.md) | lqt | document, catalogue or container | closed program only |
@@ -2578,6 +2584,7 @@
 | <=1999 | [h.m.p CBF and MBP picture](formats/h/hmp-cbf.md) | cbf mbp | raster | open tool |
 | <=1999 | [Heroes of Might and Magic III PCX](formats/h/heroes-3-pcx.md) | pcx | raster, game graphics, sprite or bitmap font | open tool |
 | <=1999 | [Heroes of Might and Magic III sprite (DEF, D32)](formats/h/heroes-3-def.md) | def d32 | game graphics, sprite or bitmap font, animation | open tool |
+| <=1999 | [High Heat Baseball 2000 TEX textures](formats/h/high-heat-baseball-2000-tex.md) | tex | texture | open tool |
 | <=1999 | [Hill Field IMG and IMA picture](formats/h/hill-field-picture.md) | img ima | raster | open tool |
 | 1999 | [Homeworld LiF](formats/h/homeworld-lif.md) | lif | texture | open tool |
 | <=1999 | [HyperLink III picture](formats/h/hyperlink-iii-picture.md) |  | raster | open tool |
@@ -2748,10 +2755,10 @@
 | <=2000 | [GTX uncompressed runlength raster (RNL)](formats/g/gtx-runlength-raster.md) | rnl | raster, fax or scanned page | original software |
 | ?2000 | [HCI](formats/h/hci.md) | hci hr2 | raster | open tool |
 | <=2000 | [HIBR hyperspectral image (VQ)](formats/h/hibr-hyperspectral-vq.md) | vq | raster, scientific or geospatial | closed program only |
-| <=2000 | [Hobeta](formats/h/hobeta.md) | $c $s !s $b | document, catalogue or container | open tool |
 | <=2000 | [Home Plan Pro drawing](formats/h/home-plan-pro-drawing.md) | pln clp | vector | original software |
 | <=2000 | [HRU](formats/h/hru.md) | hru | raster | unproven decoder only |
 | 2000 | [Huffyuv](formats/h/huffyuv.md) |  | video | open tool |
+| <=2000 | [IGSF sprite (Thomas and Friends)](formats/i/igsf-sprite.md) | igsf | raster, game graphics, sprite or bitmap font | open tool |
 | ~2000 | [Ikura GDL GAN animation](formats/i/ikura-gdl-gan-animation.md) | gan | raster, animation | open tool |
 | <=2000 | [Innerloop LOOP texture (Project I.G.I.)](formats/i/innerloop-loop-texture.md) | tex spr pic | texture, game graphics, sprite or bitmap font | open tool |
 | ~2000 | [IVision IPM](formats/i/ivision-ipm.md) | ipm | scientific or geospatial | open tool |
@@ -2898,6 +2905,7 @@
 | <=2001 | [Hyperspace Delivery Boy! graphics (MPC)](formats/h/hyperspace-delivery-boy-graphics.md) | mpc msd | raster, game graphics, sprite or bitmap font | open tool |
 | <=2001 | [IBM KIPS bitmap](formats/i/ibm-kips-bitmap.md) | kps pal kpl | raster | open tool |
 | ~2001 | [Imacon 3F](formats/i/imacon-3f.md) | fff | camera raw | library |
+| <=2001 | [IntelliWave ESD](formats/i/intelliwave-esd.md) | esd | scientific or geospatial | open tool |
 | <=2001 | [Interheart KG picture](formats/i/interheart-kg.md) | kg | raster | open tool |
 | <=2001 | [IWC (WaveL)](formats/i/iwc-wavel.md) | iwc | raster | unproven decoder only |
 | 2001 | [JNG](formats/j/jng.md) | jng | raster | library |
@@ -3549,6 +3557,7 @@
 | <=2005 | [Gray model (XML, BIN)](formats/g/gray-polygon-model.md) | xml bin | 3D model or scene | closed program only |
 | ~2005 | [Hamamatsu NDPI](formats/h/hamamatsu-ndpi.md) | ndpi | scientific or geospatial | library |
 | <=2005 | [Helion model (3DF)](formats/h/helion-3df.md) | 3df | 3D model or scene | closed program only |
+| <=2005 | [High Voltage PNT texture](formats/h/hvsi-pnt.md) | pnt | raster, texture | open tool |
 | ~2005 | [HTC splashscreen](formats/h/htc-splashscreen.md) | nb img | raster | open tool |
 | <=2005 | [HTEX texture (Sakura Wars: So Long, My Love)](formats/s/sega-htex.md) | htx grd | texture | open tool |
 | <=2005 | [Image Zone Express database (DB)](formats/h/hp-image-zone-express-database.md) | db | document, catalogue or container | closed program only |
@@ -3860,6 +3869,7 @@
 | <=2008 | [EMotion FX model, older form (LMA)](formats/e/emotion-fx-lma.md) | lma | 3D model or scene | open tool |
 | 2008 | [FCB knot cypher (CYP)](formats/f/fcb-knot-cypher.md) | cyp | vector, text or character art | original software |
 | 2008 | [Flipnote Studio PPM](formats/f/flipnote-studio-ppm.md) | ppm | animation | open tool |
+| <=2008 | [Football Manager resource archive (FMF)](formats/f/football-manager-fmf.md) | fmf qfm | document, catalogue or container | open tool |
 | <=2008 | [Furcadia art (FSH, FS2, FOX)](formats/f/furcadia-fox.md) | fox fsh fs2 | game graphics, sprite or bitmap font, animation | open tool |
 | <=2008 | [FXG](formats/f/fxg.md) | fxg | vector | open tool |
 | <=2008 | [GEM engine model (PLY)](formats/g/gem-engine-ply.md) | ply | 3D model or scene, game graphics, sprite or bitmap font | open tool |
@@ -3874,6 +3884,7 @@
 | <=2008 | [KaGuYa animation (ANM and PLT)](formats/k/kaguya-anm.md) | anm plt | animation | open tool |
 | <=2008 | [KaGuYa AP picture](formats/k/kaguya-ap.md) | bg_ cg_ cgw sp_ aps alp prs | raster | open tool |
 | <=2008 | [KaGuYa APS picture parts](formats/k/kaguya-aps.md) | aps parts ap3 | raster | open tool |
+| <=2008 | [Kimi ga Yobu model (LFX)](formats/k/kimi-ga-yobu-lfx.md) | lfx | 3D model or scene | open tool |
 | <=2008 | [KNK Studio drawing](formats/k/knk-studio.md) | knk | vector | original software |
 | <=2008 | [Lambda CLS picture](formats/l/lambda-cls.md) | cls | raster, game graphics, sprite or bitmap font | open tool |
 | <=2008 | [Le Point de Croix d'Edwige pattern (CRX, ACX, MCX, MLX)](formats/p/point-de-croix-edwige-crx.md) | crx acx mcx mlx | vector | closed program only |
@@ -4288,8 +4299,10 @@
 | <=2012 | [GEMF map archive](formats/g/gemf.md) | gemf | scientific or geospatial, document, catalogue or container | library |
 | <=2012 | [Guild Wars 2 model (MODL)](formats/g/guild-wars-2-model.md) | modl | 3D model or scene | open tool |
 | ~2012 | [Hamamatsu DCIMG](formats/h/hamamatsu-dcimg.md) | dcimg | scientific or geospatial | open tool |
+| <=2012 | [Hero of the Kingdom TPX picture](formats/h/hero-of-the-kingdom-tpx.md) | tpx | raster, game graphics, sprite or bitmap font, animation | open tool |
 | <=2012 | [Hiraoka DAT embroidery](formats/h/hiraoka-dat-embroidery.md) | dat | vector | closed program only |
 | <=2012 | [Hiraoka VEP embroidery](formats/h/hiraoka-vep-embroidery.md) | vep | vector | original software |
+| <=2012 | [Hot Farm Africa GFX texture](formats/h/hot-farm-africa-gfx.md) | gfx | raster, texture | open tool |
 | ~2012 | [IHO S-102 bathymetric surface](formats/i/iho-s-102-bathymetric-surface.md) | h5 | scientific or geospatial | open tool |
 | ~2012 | [ImageZero](formats/i/imagezero.md) |  | raster | open tool |
 | <=2012 | [IMG0 texture (Lone Survivor)](formats/l/lone-survivor-img0.md) | tex | texture | open tool |
@@ -4567,7 +4580,6 @@
 | <=2016 | [Haydee models (MESH, SKEL, SKIN, MOTION)](formats/h/haydee-models.md) | mesh skel skeleton skin motion pose mtl dmesh dskel dmot dpose outfit | 3D model or scene, animation | open tool |
 | <=2016 | [Heroes & Generals mesh (BIN)](formats/h/heroes-and-generals-mesh.md) | bin | 3D model or scene | open tool |
 | <=2016 | [Hexels drawing](formats/h/hexels.md) | hxl xml | vector, raster, animation | original software |
-| <=2016 | [IntelliWave ESD](formats/i/intelliwave-esd.md) | esd | scientific or geospatial | open tool |
 | <=2016 | [Invizimals model (MESHDATA)](formats/i/invizimals-meshdata.md) | meshdata_07 meshdata_29 | 3D model or scene | closed program only |
 | <=2016 | [KSLT texture atlas (Koei Tecmo)](formats/k/koei-tecmo-kslt.md) | kslt | texture | open tool |
 | <=2016 | [Leica LOF / XLEF](formats/l/leica-lof-xlef.md) | lof xlef | scientific or geospatial | open tool |
@@ -5601,17 +5613,13 @@
 |  | [hcsystem OPF picture](formats/h/hcsystem-opf.md) | opf | raster | open tool |
 |  | [HDL HOT picture](formats/h/hdl-hot.md) | hot | raster | open tool |
 |  | [Herb Soft GRP picture](formats/h/herb-grp.md) | grp | raster | open tool |
-|  | [Hero of the Kingdom TPX picture](formats/h/hero-of-the-kingdom-tpx.md) | tpx | raster, game graphics, sprite or bitmap font, animation | open tool |
 |  | [Hexagon model (HXN)](formats/h/hexagon-model.md) | hxn | 3D model or scene | original software |
-|  | [High Heat Baseball 2000 TEX textures](formats/h/high-heat-baseball-2000-tex.md) | tex | texture | open tool |
-|  | [High Voltage PNT texture](formats/h/hvsi-pnt.md) | pnt | raster, texture | open tool |
 |  | [Hitachi MRP MR image](formats/h/hitachi-mrp.md) |  | scientific or geospatial | library |
 |  | [HNM film, first versions (Cryo)](formats/c/cryo-hnm-1.md) | hnm | video | open tool |
 |  | [HOOPS Metafile](formats/h/hoops-metafile.md) | hmf | 3D model or scene | library |
 |  | [HOOPS Stream File (HSF)](formats/h/hoops-stream-file.md) | hsf | 3D model or scene, vector | original software |
 |  | [Hoppe mesh (M)](formats/h/hoppe-mesh.md) | m | 3D model or scene | open tool |
 |  | [Horde3D geometry and animation (GEO, ANIM)](formats/h/horde3d-geometry-and-animation.md) | geo anim | 3D model or scene | open tool |
-|  | [Hot Farm Africa GFX texture](formats/h/hot-farm-africa-gfx.md) | gfx | raster, texture | open tool |
 |  | [HotHouse picture file (EGG)](formats/h/hothouse-egg.md) | egg | game graphics, sprite or bitmap font | open tool |
 |  | [Hotkey 2.1 (PCZ)](formats/h/hotkey-pcz.md) | pcz | raster | closed program only |
 |  | [Houdini picture](formats/h/houdini-pic.md) | pic picnc pic.gz pic.Z | raster | original software |
@@ -5633,14 +5641,12 @@
 |  | [HXVS](formats/h/hxvs-ip-camera.md) | 264 265 | video | open tool |
 |  | [HYPACK border file](formats/h/hypack-border.md) | brd b84 | vector, scientific or geospatial | closed program only |
 |  | [Hypatia WBM picture](formats/h/hypatia-wbm.md) | wbm dat | raster | open tool |
-|  | [HZK16 Chinese bitmap font](formats/h/hzk16.md) | lib | game graphics, sprite or bitmap font | open tool |
 |  | [i2 Analyst's Notebook chart (ANB)](formats/i/i2-analysts-notebook.md) | anb anx | vector, document, catalogue or container | original software |
 |  | [I3 fax (I3F)](formats/i/i3-fax.md) | i3f | fax or scanned page | nothing found |
 |  | [iBallDemoZone (BAL)](formats/i/iballdemozone.md) | bal | raster | closed program only |
 |  | [IBG picture (Invitation au voyage)](formats/i/ibg-picture.md) | ibg | raster | open tool |
 |  | [IBM 5577 printer data](formats/i/ibm-5577-printer-data.md) |  | raster, document, catalogue or container | documentation only |
 |  | [IBM film (World Fairy Tales)](formats/w/world-fairy-tales-ibm.md) | tj tj_ | animation | open tool |
-|  | [Ice and Fire DAT textures](formats/i/ice-and-fire-dat.md) | dat | texture | open tool |
 |  | [IcoFX image](formats/i/icofx-image.md) | ifx | raster, icon or cursor | original software |
 |  | [id Tech binary image](formats/i/id-bimage.md) | bimage | raster, texture | open tool |
 |  | [Idea Factory ART2](formats/i/idea-factory-art2.md) | uni | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
@@ -5649,7 +5655,6 @@
 |  | [IFV recording](formats/i/ifv-recording.md) | ifv | video | open tool |
 |  | [iGO and NNG map (FBL)](formats/i/igo-nng-map.md) | fbl fpa hnr 3dl 3dc | scientific or geospatial | unproven decoder only |
 |  | [iGrafx document (IGX, IGT)](formats/i/igrafx-document.md) | igx igt pft aft pfd | vector | original software |
-|  | [IGSF sprite (Thomas and Friends)](formats/i/igsf-sprite.md) | igsf | raster, game graphics, sprite or bitmap font | open tool |
 |  | [IIcon Archive (IMGC)](formats/i/iicon-archive.md) | imgc | document, catalogue or container | closed program only |
 |  | [Ikura GDL YGP picture](formats/i/ikura-gdl-ygp.md) | ygp | raster | open tool |
 |  | [Ikusabune T32 picture](formats/i/ikusabune-t32.md) | t32 | raster | open tool |
@@ -5733,9 +5738,6 @@
 |  | [KID KLZ picture](formats/k/kid-klz.md) | klz | raster | open tool |
 |  | [Kid Pix slide show](formats/k/kid-pix-slide-show.md) | kpp | animation, document, catalogue or container | original software |
 |  | [KID PRT picture](formats/k/kid-prt.md) | prt cps | raster | open tool |
-|  | [Killer Tank BMP texture](formats/k/killer-tank-bmp.md) | bmp | raster, texture | open tool |
-|  | [Kimi ga Yobu model (LFX)](formats/k/kimi-ga-yobu-lfx.md) | lfx | 3D model or scene | open tool |
-|  | [King Arthur's K.O.R.T. font](formats/k/kort-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [Kingdom Hearts 3D texture (CTT, CTRT)](formats/k/kingdom-hearts-ctrt.md) | ctt | texture | open tool |
 |  | [Kingdom Hearts Birth by Sleep font](formats/b/birth-by-sleep-font.md) | inf cod mtx clu | game graphics, sprite or bitmap font | open tool |
 |  | [Kingdom Hearts II layout and sequence (LAD, SED)](formats/k/kingdom-hearts-2-sequence.md) | 2ld 2dd lad sed | animation | open tool |
@@ -5752,7 +5754,6 @@
 |  | [Kogado LSG picture](formats/k/kogado-lsg.md) | lsg | raster | open tool |
 |  | [KOMPAS-3D model](formats/k/kompas-3d-model.md) | m3d a3d | 3D model or scene | open tool |
 |  | [Konami packed tiles (NES)](formats/k/konami-rle-tiles.md) |  | raster, game graphics, sprite or bitmap font | open tool |
-|  | [Kosinski compressed art (Mega Drive)](formats/k/kosinski-compressed-art.md) | kos | game graphics, sprite or bitmap font | open tool |
 |  | [KPDL (Kyocera)](formats/k/kpdl-kyocera.md) |  | document, catalogue or container | library |
 |  | [Kretz ultrasound volume (KRETZFILE)](formats/k/kretz-volume.md) | vol v00 | 3D model or scene, scientific or geospatial | open tool |
 |  | [KrisCards card or template](formats/k/kriscards-card.md) | krs | raster | nothing found |
@@ -8766,6 +8767,7 @@
 - FMAP: see [Mappy tile map (FMP)](formats/m/mappy-fmp.md)
 - FMC: see [Barudan FDR and FMC disk](formats/b/barudan-fdr-fmc-disk.md)
 - FME: see [Dark Forces WAX sprite](formats/d/dark-forces-wax.md)
+- FMF: see [Football Manager resource archive (FMF)](formats/f/football-manager-fmf.md)
 - FMF: see [IBM LinkWay font](formats/l/linkway-font.md)
 - FMP: see [FantaMorph project](formats/f/fantamorph-project.md)
 - FMP: see [Mappy tile map (FMP)](formats/m/mappy-fmp.md)
@@ -11950,6 +11952,7 @@
 - ReqArtD3.art: see [Requiem: Avenging Angel ART textures](formats/r/requiem-avenging-angel-art.md)
 - ResPack: see [The Club texture (ResPack .pct)](formats/t/the-club-pct.md)
 - Resolvable Font: see [Macintosh Japanese bitmap font (fbit and HFNT)](formats/m/mac-fbit-font.md)
+- Resource Archive: see [Football Manager resource archive (FMF)](formats/f/football-manager-fmf.md)
 - Resource Composite File: see [MetaTools composite file (CCmF)](formats/m/metatools-composite-file.md)
 - Retro Studios FONT: see [Metroid Prime font (FONT)](formats/m/metroid-prime-font.md)
 - Retro64 GFX: see [ArcadeLab game graphics](formats/a/arcadelab-gfx.md)

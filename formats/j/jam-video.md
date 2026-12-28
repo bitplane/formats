@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The list of the reader says only that the format turns up in various games, and names none.
 
 ## Related formats
 

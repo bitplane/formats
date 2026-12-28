@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "date"]
+needs: ["developer", "date"]
 ---
 
 # Intrinsic Alchemy scene (IGB)
@@ -50,11 +50,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`1437_potbs.igb.zip`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/1437_potbs.igb.zip): a file of Pirates of the Burning Sea, by the [forum post](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Pirates%20of%20the%20Burning%20Sea%20.IGB%20files%20-%20Alchemy%20engine_2915.md) it came with
 
 ## Original software
 
-None recorded yet.
+Games that hold such files:
+
+- [X-Men Legends II](https://archive.org/details/XML2PC), Windows, American edition by Raven Software, images of three discs; the item also has a changed program file beside them
+- [Marvel: Ultimate Alliance](https://archive.org/details/marvel-ultimate-alliance-region-free-xbox-360), Xbox 360, 2006
+- [X-Men Legends II](https://archive.org/details/Videogame___hygtd), Windows, 2005, Spanish disc
+
+None of them was opened for this page.
 
 ## Related formats
 

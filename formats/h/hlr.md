@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+Not found. archive.org and the list of PC tools at [vtrd.in](https://vtrd.in/pcutilz.php) were looked at on 28 December 2026. The list has converters for Gigascreen pictures, such as [GfxSpeConvertor 0.01](https://vtrd.in/pcutilz/GSC001.ZIP) and [MultiArtist 0.96](https://vtrd.in/pcutilz/MULTA096.zip), but none is said to write `.hlr`.
 
 ## Related formats
 

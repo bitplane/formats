@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["tex"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Team .366"]
+first_released: "<=1999"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["specification"]
 ---
 
 # High Heat Baseball 2000 TEX textures
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- On the disc of 1999 below, in `ART/Animations/UNIFORMS/Away`: `a-Anaheim.tex` (237,868 bytes), `a-AllStars-A.tex` and many more
 
 ## Original software
 
-None recorded yet.
+- [High Heat Baseball 2000, demo](https://archive.org/details/HighHeatBaseball2000Demo), Windows, 1999, published by 3DO
+- [High Heat Baseball 2000](https://archive.org/details/High_Heat_Baseball_2000_3DO_1999), Windows, 1999, image of the disc
+- [High Heat Baseball 2000](https://archive.org/details/psx_highh2k), PlayStation
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -74,6 +78,6 @@ Numbers are 4 bytes long, with the low byte first. After `3TEX` comes the number
 
 ## Sources
 
-- Date: no source
+- Date, maker: [the demo at archive.org](https://archive.org/details/HighHeatBaseball2000Demo)
 - [`Viewer_TEX_3TEX_BMP`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_3TEX_BMP.java)
 - [`Plugin_TEX_3TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_TEX_3TEX.java)

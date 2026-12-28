@@ -6,7 +6,7 @@ kinds: ["texture", "document, catalogue or container"]
 extensions: ["igz"]
 mime_types: []
 platforms: ["PlayStation 4", "Windows", "Nintendo Switch"]
-developers: []
+developers: ["Vicarious Visions"]
 first_released: "<=2017"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # IGZ texture (Crash Bandicoot N. Sane Trilogy)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Crash Bandicoot N. Sane Trilogy](https://store.steampowered.com/app/731490), Windows, at Steam, 2018
+- [Crash Team Racing Nitro-Fueled](https://archive.org/details/crash-team-racing-nitro-fueled-jogo-cusa-13795-usa), PlayStation 4, American edition
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -98,6 +101,7 @@ Switch Toolbox shows the picture upside down from the way it is stored, so the b
 
 ## Sources
 
+- Maker: [Crash Bandicoot N. Sane Trilogy at Steam](https://store.steampowered.com/app/731490)
 - Date: <https://en.wikipedia.org/wiki/Crash_Bandicoot_N._Sane_Trilogy>
 - [`IGZ_Structure.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/CrashBandicoot/IGZ_Structure.cs)
 - [`IGZ_TEX.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/CrashBandicoot/IGZ_TEX.cs)

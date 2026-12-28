@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for "HXVS" on 28 December 2026. FFmpeg's reader names no maker, and its bug tracker refuses automatic readers.
 
 ## Related formats
 

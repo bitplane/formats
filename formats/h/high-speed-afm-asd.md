@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "original software", "documentation", "developer"]
 ---
 
 # ASD (high-speed atomic force microscope)
@@ -54,11 +54,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In the tests of AFMReader: [sample_0.asd](https://github.com/AFM-SPM/AFMReader/blob/0bface03ce384b58550af3267ee84b320034a665/tests/resources/sample_0.asd) (37,233,763 bytes), [sample_1.asd](https://github.com/AFM-SPM/AFMReader/blob/0bface03ce384b58550af3267ee84b320034a665/tests/resources/sample_1.asd) (31,532,819 bytes), [extra_sample.asd](https://github.com/AFM-SPM/AFMReader/blob/0bface03ce384b58550af3267ee84b320034a665/tests/resources/extra_sample.asd) (16,781,539 bytes)
 
 ## Original software
 
-None recorded yet.
+The program was not found for download. RIBM, a maker of such microscopes in Japan, describes [UMEX](https://www.ribm.co.jp/equipment_d/equipment/umex_oti/sub_umex), newer software for measuring with them, in Japanese; the page does not speak of `.asd`.
 
 ## Related formats
 

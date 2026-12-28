@@ -64,7 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+Not found. Neither archive.org nor the Atari collections it holds have the Interlace Character Editor under this name (on 28 December 2026).
 
 ## Related formats
 

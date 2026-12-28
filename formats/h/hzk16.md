@@ -7,8 +7,8 @@ extensions: ["lib"]
 mime_types: []
 platforms: ["DOS", "any"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1991"
+date_basis: "sourced limit: the manual of the 2.13 Chinese system, 1991, names the file"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["developer", "specification"]
 ---
 
 # HZK16 Chinese bitmap font
@@ -50,11 +50,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [shanshanjade/HZK16, folder `16x16`](https://github.com/shanshanjade/HZK16/tree/1ded360be72fe75d97bb68ec0334db1d8de07f14/%E5%AD%97%E5%BA%93/16x16): [HZK16C](https://github.com/shanshanjade/HZK16/blob/1ded360be72fe75d97bb68ec0334db1d8de07f14/%E5%AD%97%E5%BA%93/16x16/HZK16C), [HZK16X](https://github.com/shanshanjade/HZK16/blob/1ded360be72fe75d97bb68ec0334db1d8de07f14/%E5%AD%97%E5%BA%93/16x16/HZK16X), [hzk16f](https://github.com/shanshanjade/HZK16/blob/1ded360be72fe75d97bb68ec0334db1d8de07f14/%E5%AD%97%E5%BA%93/16x16/hzk16f), [hzk16h](https://github.com/shanshanjade/HZK16/blob/1ded360be72fe75d97bb68ec0334db1d8de07f14/%E5%AD%97%E5%BA%93/16x16/hzk16h), 261,696 bytes each
+- [lmshao/hzk-osd, folder `font`](https://github.com/lmshao/hzk-osd/tree/2cf893b956a891bd2456e9de0d8e670ddbe7efd0/font): [hzk16f](https://github.com/lmshao/hzk-osd/blob/2cf893b956a891bd2456e9de0d8e670ddbe7efd0/font/hzk16f), [hzk16h](https://github.com/lmshao/hzk-osd/blob/2cf893b956a891bd2456e9de0d8e670ddbe7efd0/font/hzk16h), [hzk16k](https://github.com/lmshao/hzk-osd/blob/2cf893b956a891bd2456e9de0d8e670ddbe7efd0/font/hzk16k), [hzk16s](https://github.com/lmshao/hzk-osd/blob/2cf893b956a891bd2456e9de0d8e670ddbe7efd0/font/hzk16s), 261,696 bytes each
 
 ## Original software
 
-None recorded yet.
+Which program had the font first is not known. Chinese systems for DOS, which draw their letters from such fonts:
+
+- [UCDOS 7.0](https://archive.org/details/ucdos7), DOS
+- [UCDOS SDK for C/C++](https://archive.org/details/ucdos-sdk), the maker's kit for programmers
+
+In neither was a file named `HZK16` seen: they hold images of disks.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -76,7 +84,7 @@ In the Sherlock Holmes game the two bytes can also be from 0x41 on, between the 
 
 ## Sources
 
-- Date: no source
+- Date: [collection with the manual of the 2.13 Chinese system](https://archive.org/details/laoguangpan.set.21), 1991, in Chinese
 - [`surface.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/sherlock/surface.cpp)
 - [`font.c`](https://github.com/lmshao/hzk-osd/blob/2cf893b956a891bd2456e9de0d8e670ddbe7efd0/font.c)
 - [`hzk.py`](https://github.com/tounan/hzk16/blob/a4391d86966eec1dc5c9a0a5f0f4548dc492f522/hzk.py)

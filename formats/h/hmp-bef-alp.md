@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the games that GARbro names beside BeF, "Akirame Mania na Onna" and "Manatsu no Yoru no Yume".
 
 ## Related formats
 

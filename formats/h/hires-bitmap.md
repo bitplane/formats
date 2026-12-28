@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["c64HiRes"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Hires-Bitmap
@@ -62,7 +62,17 @@ None found yet.
 
 ## Original software
 
-None found yet.
+Fun Graphics Machine 8, Commodore 64, for `.fgs`, is on the disk magazine Loadstar, issue 182. Which side holds it is not known:
+
+- [Loadstar 182, side A](https://archive.org/details/Loadstar_Issue_182_199x_Softdisk_Side_A)
+- [Loadstar 182, side B](https://archive.org/details/Loadstar_Issue_182_199x_Softdisk_Side_B)
+- [Loadstar 182, side C](https://archive.org/details/Loadstar_Issue_182_199x_Softdisk_Side_C)
+- [Loadstar 182, side D](https://archive.org/details/Loadstar_Issue_182_199x_Softdisk_Side_D)
+- [Loadstar 182, side F](https://archive.org/details/Loadstar_Issue_182_199x_Softdisk_Side_F)
+
+GigaPaint was not found: archive.org has only a book on it (on 28 December 2026).
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["kos"]
 mime_types: []
 platforms: ["Sega Mega Drive"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Sega"]
+first_released: "<=1992"
+date_basis: "sourced limit: the prototype of Sonic the Hedgehog 2, 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "documentation", "original software"]
+needs: ["documentation"]
 ---
 
 # Kosinski compressed art (Mega Drive)
@@ -52,11 +52,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [sonicretro/s2disasm, folder `art/kosinski`](https://github.com/sonicretro/s2disasm/tree/3195c1bca23bfd39e9772182f1c8277bbf077ef3/art/kosinski): the packed art of Sonic the Hedgehog 2, for example [ARZ.kos](https://github.com/sonicretro/s2disasm/blob/3195c1bca23bfd39e9772182f1c8277bbf077ef3/art/kosinski/ARZ.kos) (18,448 bytes) and [SpecStag.kos](https://github.com/sonicretro/s2disasm/blob/3195c1bca23bfd39e9772182f1c8277bbf077ef3/art/kosinski/SpecStag.kos) (816 bytes)
 
 ## Original software
 
-None recorded yet.
+The tool that packed the data was not found. Games that hold such data are Sega's Sonic games:
+
+- [Sonic the Hedgehog 2, prototype](https://archive.org/details/sonic-the-hedgehog-2-simon-wai-prototype_202301), Mega Drive, 1992
+- [Sonic the Hedgehog 2, prototype](https://archive.org/details/Sonic_The_Hedgehog_2_Prototype_h3C), Mega Drive
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -92,7 +97,7 @@ A copy may overlap its own result, so a distance of 1 repeats one byte.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [prototype of Sonic the Hedgehog 2](https://archive.org/details/sonic-the-hedgehog-2-simon-wai-prototype_202301) at archive.org
 - [kosinski.cc](https://github.com/flamewing/mdcomp/blob/72c6df405a75d322c5b3722da46c3abb864d3793/src/lib/kosinski.cc)
 - [kosinski.h](https://github.com/Clownacy/clownlzss/blob/50b7e64b409851feb3ad02cb7e087e689e649b9d/decompressors/kosinski.h)
 - [common.h](https://github.com/Clownacy/clownlzss/blob/50b7e64b409851feb3ad02cb7e087e689e649b9d/decompressors/common.h)

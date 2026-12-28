@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["rwl", "raw", "rwh"]
 mime_types: []
-platforms: ["Atari Falcon"]
-developers: []
-first_released: "~1993"
-date_basis: "unsourced estimate"
+platforms: ["Atari ST"]
+developers: ["Seymour-Radix"]
+first_released: "<=1987"
+date_basis: "sourced limit: the manual of 1987"
 registry_ids:
   just_solve: "IMG Scan"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["imgScan"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: []
 ---
 
 # IMG Scan
@@ -54,6 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [AtariForumWiki: IMG Scan](https://temlib.org/AtariForumWiki/index.php/IMG_Scan_file_format)
+- [IMG Scan, manual](https://archive.org/details/IMG_Scan_Manual_1987), 1987; not read for this page
 
 ## Samples
 
@@ -61,7 +62,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+- [IMG Scan 1.86](https://archive.org/details/Img_Scan_v1.86), Atari ST, disk image
+- [IMG Scan](https://archive.org/details/Img_Scan), Atari ST, 1987, disk image
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -77,7 +81,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, maker, platform: [the manual at archive.org](https://archive.org/details/IMG_Scan_Manual_1987)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IMG_Scan), CC0
 - [dexvert: `src/format/image/imgScan.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/imgScan.js)
 - [recoil: `recoil.fu` line 14587](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14587)

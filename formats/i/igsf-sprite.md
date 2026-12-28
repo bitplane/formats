@@ -7,8 +7,8 @@ extensions: ["igsf"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2000"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["documentation"]
 ---
 
 # IGSF sprite (Thomas and Friends)
@@ -50,11 +50,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Inside the archives on the British disc below, for example `Gfx/Map/Act1.gas` (728,052 bytes) and `Gfx/Credits/Credit.gas`
 
 ## Original software
 
-None recorded yet.
+- [Thomas and Friends: Trouble on the Tracks](https://archive.org/details/taftrouble), Windows, British disc of 2000, Hasbro Interactive
+- [Thomas and Friends: Trouble on the Tracks](https://archive.org/details/ThomasFriendsTroubleOnTheTracks), Windows, British disc
+- [Thomas and Friends: Trouble on the Tracks 1.0](https://archive.org/details/thomas-friends-trouble-tracks), Windows, 2001
+- [Thomas and Friends: Trouble on the Tracks](https://archive.org/details/thomas-friends-trouble-on-the-tracks-2001-infogrames-variant), Windows, 2001, edition by Infogrames
+- [Thomas and Friends: Trouble on the Tracks](https://archive.org/details/Thomas_and_Friends_Trouble_on_the_Tracks_Reissue_USA), Windows, American reissue
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -106,6 +112,6 @@ The top row comes first.
 
 ## Sources
 
-- Date: no source
+- Date: [the British disc at archive.org](https://archive.org/details/taftrouble)
 - [Game Extractor, `Viewer_GAS_GAS2_IGSF_IGSF.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_GAS_GAS2_IGSF_IGSF.java)
 - [rnc_propack_source](https://github.com/lab313ru/rnc_propack_source)

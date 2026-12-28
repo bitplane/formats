@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["hpc"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: "?1988"
-date_basis: "unsourced estimate"
+developers: ["Oxyron"]
+first_released: "<=1992"
+date_basis: "sourced limit: version 1.0 in circulation, 26 October 1992"
 registry_ids:
   just_solve: "Hi-Pic Creator"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["hiPic"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: []
 ---
 
 # Hi-Pic Creator
@@ -52,7 +52,9 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- [Hi-Pic Creator 1.0](https://archive.org/details/d64_Hi-Pic_Creator_v1.0_1992-10-26_Oxyron), Commodore 64, by Oxyron, disk image
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -68,6 +70,6 @@ From RECOIL: two bytes of load address, 8,000 bytes of pixels, and the colours f
 
 ## Sources
 
-- Date: no source
+- Date, maker: [the disk of version 1.0 at archive.org](https://archive.org/details/d64_Hi-Pic_Creator_v1.0_1992-10-26_Oxyron)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Hi-Pic_Creator), CC0
 - [recoil: `recoil.fu` line 10710](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10710)

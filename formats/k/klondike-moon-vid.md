@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "developer", "samples"]
 ---
 
 # VID film (Klondike Moon)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Klondike Moon](https://archive.org/details/msdos_Klondike_Moon_1997), DOS, 1997, runs in the browser; the disc is inside as `KlonMoon/CD/KMOON.iso`
+
+It was not opened for this page.
 
 ## Related formats
 

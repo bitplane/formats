@@ -57,7 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+Not found. archive.org was searched on 28 December 2026. It has no such program, but German magazines there show Print Technik as a seller of scanners for the Atari ST, for example [ST Magazin 6/1988](https://archive.org/details/st_magazin_1988-06).
 
 ## Related formats
 

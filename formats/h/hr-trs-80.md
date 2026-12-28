@@ -64,7 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+Not found. archive.org was searched on 28 December 2026 for Grafyx Solution and for graphics programs of the TRS-80. It has only [the manual of another board, High Resolution Graphics by Microware and Micro-Firm](https://archive.org/details/High_Resolution_Graphics_19xx_Microware-Microfirm).
 
 ## Related formats
 

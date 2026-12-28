@@ -5,10 +5,10 @@ also_known_as: ["ITexture"]
 kinds: ["texture"]
 extensions: ["dat"]
 mime_types: []
-platforms: ["PC"]
+platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["developer", "specification"]
 ---
 
 # Ice and Fire DAT textures
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- On the disc below, in `IF/DATA`: `MAZE1.DAT` (3,649,202 bytes) to `MAZE8.DAT`, `MS1.DAT`, `SCENE3D1.DAT` and others
 
 ## Original software
 
-None recorded yet.
+- [Ice and Fire](https://archive.org/details/Ice_and_Fire_Win31_1995), Windows 3.1, 1995, image of the disc
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -84,6 +86,6 @@ The other kinds name textures and figures by their names of 16 bytes: `ITextureM
 
 ## Sources
 
-- Date: no source
+- Date, platform: [the game at archive.org](https://archive.org/details/Ice_and_Fire_Win31_1995)
 - [`Viewer_DAT_ITEXTURE_ITEXTURE`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_ITEXTURE_ITEXTURE.java)
 - [`Plugin_DAT_ITEXTURE`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_DAT_ITEXTURE.java)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # hcsystem OPF picture
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [GARbro, `ImageOPF.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/HCSystem/ImageOPF.cs). A search of public code found only ports of this reader.
+- [Crass, `hcsystem.txt`](https://github.com/shangjiaxuan/Crass-source/blob/4aff113b98fc39fb85f64501ab47c580df779a3d/crass-0.4.14.1/documentation/en/hcsystem.txt): notes of a second reader on the pictures of kind OPF and OP2
 
 ## Samples
 
@@ -50,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Neither GARbro nor Crass names a game or the maker of the engine, so there was no name to search for; archive.org has nothing under "hcsystem" (on 28 December 2026).
 
 ## Related formats
 

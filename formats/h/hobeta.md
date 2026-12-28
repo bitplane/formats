@@ -7,8 +7,8 @@ extensions: ["$c", "$s", "!s", "$b"]
 mime_types: []
 platforms: ["ZX Spectrum"]
 developers: []
-first_released: "<=2000"
-date_basis: "sourced limit; the FAQ that names it was last changed on 2 May 2000"
+first_released: "<=1992"
+date_basis: "sourced limit: HoBeta 2.15 of 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["z80ScreenDumpZXHOB"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: []
 ---
 
 # Hobeta
@@ -54,7 +54,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+- [HoBeta 2.15](https://vtrd.in/pcutilz/HOBET215.ZIP), DOS, 1992, by SP-Cube Co: copies files from disks of TR-DOS to Hobeta files. That the format began with this program is probable by its name, but not proven
+- [HOB2TRD 1.00](https://vtrd.in/pcutilz/HOB2TRD.zip), DOS, 1997, by Igor Eged
+- [Dos2Z80](https://vtrd.in/pcutilz/DOS2Z80.zip), 1993, by MOA
+- [Hobeta 2 SCL](https://vtrd.in/pcutilz/HOB2SCL.zip)
+- [TRDtool 2.22](https://vtrd.in/pcutilz/TRDTOOL.zip), Windows, 2018, by Shiru
+
+All are from [the list of PC tools at vtrd.in](https://vtrd.in/pcutilz.php).
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -83,6 +91,7 @@ None recorded yet.
 
 ## Sources
 
+- Date: [list of PC tools at vtrd.in](https://vtrd.in/pcutilz.php), in Russian
 - [zxtools: `hobeta.py`](https://github.com/codeatcpp/zxtools/blob/e0838abab39c1a89f89702e6fc5141add75c1f51/zxtools/hobeta.py)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 499
 - Date: [The Sinclair FAQ: emulator file formats](https://rk.nvg.ntnu.no/sinclair/faq/fileform.html), which lists it as an "image of a TR-DOS file"

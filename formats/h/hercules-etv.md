@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["etv"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Disney Interactive"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # ETV video (Hercules)
@@ -46,11 +46,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In `HERCULES.rar` of the first item below: `VIDDATA/1.ETV` (1,219,788 bytes) to `VIDDATA/11.ETV` (49,611,359 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Hercules](https://archive.org/details/hercules_202404), Windows, the files of the disc
+- [Hercules, demo](https://archive.org/details/13-hercules-demo-game-shots-disney), Windows 95, Italian, two levels
+- [Hercules](https://archive.org/details/hercules_202507), Windows, Spanish edition of 2001
+- [Hercules](https://archive.org/details/hercules_202601), Windows, Russian edition of 2000
+- [Hercules](https://archive.org/details/Disney_Hrcules_1997_PTBR_), Windows, 1997, Portuguese
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -118,5 +124,6 @@ A copy can overlap what it writes.
 
 ## Sources
 
+- Maker: [the case of the game](https://archive.org/details/70495disneysherculeswindowsfrontcover) at archive.org
 - Date: <https://en.wikipedia.org/wiki/Hercules_(1997_video_game)>
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

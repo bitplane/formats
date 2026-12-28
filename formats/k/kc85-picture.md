@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # KC 85 picture (PIC, PIP/PIF, HIP/HIF)
@@ -57,7 +57,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Which program first wrote which kind is not known. Paint programs for these computers are in one collection:
+
+- [Robotron HC900, KC 85/2, 85/3 and 85/4, TOSEC collection of 2012](https://archive.org/details/Robotron_HC900_KC85_2_KC85_3_KC85_4_2012_04_23): Edipic 3.3 (1990, R. Kaestner and W. Schuetze), KC Plus Paint 4.0 (1991, Torsten Baumbach), Paintbox (1991, X-Soft), Painter 1.0 (1990) and Grafik Programm (1986, MF-Soft)
+
+It was not opened for this page.
 
 ## Related formats
 

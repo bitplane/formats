@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["lfx"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: ""
+developers: ["Leaf"]
+first_released: "<=2008"
+date_basis: "sourced limit: the release of the game, 26 December 2008"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "date"]
+needs: ["samples", "original software"]
 ---
 
 # Kimi ga Yobu model (LFX)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The game is [Kimi ga Yobu, Megiddo no Oka de](https://rpggamers.com/game/kimi-ga-yobu-megiddo-no-oka-de-voices-from-har-megiddo), Windows, by Leaf, published by Aquaplus. archive.org has only [a correction for it](https://archive.org/details/megiddo-crash-fix), and the maker's site shows automatic readers no more than a question about age (on 28 December 2026).
 
 ## Related formats
 
@@ -75,4 +75,5 @@ A **polygon** has 26 bytes, 13 numbers of 16 bits: the number of its corners (up
 
 ## Sources
 
+- Date, maker: [the game at RPG Gamers](https://rpggamers.com/game/kimi-ga-yobu-megiddo-no-oka-de-voices-from-har-megiddo)
 - [`fmt_KimiGaYobu_lfx.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_KimiGaYobu_lfx.py)

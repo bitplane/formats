@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font", "animation"]
 extensions: ["tpx"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Lonely Troops"]
+first_released: "<=2012"
+date_basis: "sourced limit: the release of the first game, 20 December 2012"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Hero of the Kingdom TPX picture
@@ -51,7 +51,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Hero of the Kingdom](https://store.steampowered.com/app/259550), Windows, at Steam
+- [Hero of the Kingdom II](https://store.steampowered.com/app/346560), Windows, at Steam
+- [Hero of the Kingdom 1.6.15](https://archive.org/details/setup_hero_of_the_kingdom_1.6.15_64bit_80319), Windows, installer of GOG
+- [Hero of the Kingdom II 1.3.11](https://archive.org/details/setup_hero_of_the_kingdom_ii_1.3.11_64bit_79502), Windows, installer of GOG
+- [Hero of the Kingdom II 1.3.11](https://archive.org/details/hero-of-the-kingdom-ii-linux-gog-phoenix-games-lab), Linux, 2015
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -78,6 +84,6 @@ The next block follows at once. Blocks of less than 32 bytes, or with a size of 
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Hero of the Kingdom at Steam](https://store.steampowered.com/app/259550)
 - [Game Extractor, `Viewer_ARC_ARCV410_TPX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_ARC_ARCV410_TPX.java)
 - [Game Extractor, `Viewer_TPX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TPX.java)

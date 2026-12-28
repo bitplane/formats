@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["and"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Computer's Dream"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # AND animation (The Koshan Conspiracy)
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- On the disc `msdos_BAT_2_-_The_Koshan_Conspiracy_CD_1992` below, in `KCD/FMV`: `FMV00.AND` (1,762,982 bytes), `FMV02.AND` (14,273,288 bytes) and `FMV03.AND` (34,890,532 bytes)
 
 ## Original software
 
-None recorded yet.
+- [B.A.T. II: The Koshan Conspiracy](https://archive.org/details/msdos_BAT_2_-_The_Koshan_Conspiracy_CD_1992), DOS, 1992, the CD version, runs in the browser
+- [B.A.T. II: The Koshan Conspiracy](https://archive.org/details/BAT_2_Koshan_Conspiracy), DOS, 1992, Ubi Soft, the CD with its manual
+- [B.A.T. II: The Koshan Conspiracy](https://archive.org/details/Koshan-Conspiracy-en-1440k-flux), DOS, English, exact images of the diskettes
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the games that GARbro names, among them Nounai Kanojo, Chichi Ninja and Osananajimi wa Bed Yakuza!.
 
 ## Related formats
 

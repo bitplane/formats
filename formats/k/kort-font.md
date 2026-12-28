@@ -7,8 +7,8 @@ extensions: ["fnt"]
 mime_types: []
 platforms: ["DOS"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1993"
+date_basis: "sourced limit: the date of the file `KORT.FNT` in the shareware package, 30 September 1993"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: []
 ---
 
 # King Arthur's K.O.R.T. font
@@ -47,11 +47,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `KORT.FNT` (2,306 bytes, 30 September 1993) in `kort.zip` of the first item below
 
 ## Original software
 
-None recorded yet.
+- [King Arthur's K.O.R.T.](https://archive.org/details/KingArthursKORT_1020), DOS, shareware, MVP Software
+- [King Arthur's K.O.R.T. Deluxe](https://archive.org/details/msdos_King_Arthurs_KORT_1994), DOS, 1994, runs in the browser
+- [King Arthur's K.O.R.T.](https://archive.org/details/cdrinc_King_Arthurs_Kort_ESX_Interactive), image of a disc by ESX Interactive
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -79,6 +83,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [the shareware package at archive.org](https://archive.org/details/KingArthursKORT_1020)
 - [ModdingWiki, KORT Font](https://moddingwiki.shikadi.net/wiki/KORT_Font)
 - [Westwood Font Editor, `FontFileKort.cs`](https://github.com/Nyerguds/WWFontEditor/blob/ecfe3095662a346cb4875922b214d76ccb541291/WWFontEditor/Domain/FontTypes/FontFileKort.cs)

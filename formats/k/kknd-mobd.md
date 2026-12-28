@@ -6,7 +6,7 @@ kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: ["mobd"]
 mime_types: []
 platforms: ["DOS", "Windows"]
-developers: []
+developers: ["Beam Software"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # MOBD sprite (KKnD)
@@ -49,11 +49,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Inside the packed files of the demo below, for example `LEVELS/640/SPRITES.LVL` (4,861,357 bytes) and `SUPSPR.LVL` in `kknd-demo.ZIP`
 
 ## Original software
 
-None recorded yet.
+- [KKnD, demo](https://archive.org/details/kknd-demo), Windows, 1997, in more than one version
+- [KKnD Xtreme, demo](https://archive.org/details/KKNDXT)
+- [KKnD](https://archive.org/details/KKND_-_Krush_Kill_n_Destroy_1997_Electronic_Arts), 1997, image of the disc
+- [KKnD](https://archive.org/details/msdos_KKND_-_Krush_Kill_N_Destroy_1997), DOS, 1997, runs in the browser
+- [KKnD 2: Krossfire](https://archive.org/details/kknd-2-krossfire), Windows, the files of the game
+- [KKnD 2](https://archive.org/details/krush-kill-n-destroy-ii)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -85,6 +92,7 @@ The first game has no palette in the file.
 
 ## Sources
 
+- Maker: [the demo at archive.org](https://archive.org/details/kknd-demo)
 - Date: <https://en.wikipedia.org/wiki/KKnD_(video_game)>
 - [`KkndFileMobd.py`](https://github.com/bri1234/Kknd2Extractor/blob/8f49e0bafe9d472aa93c736b7ccd86fbb234451e/Kknd2Reader/KkndFileMobd.py)
 - [KKND decompilation notes](https://github.com/Wyrelade/KKND-Decomp/blob/4dfd5b100755421bac28ab9dab452b1db7a9c81f/KKND_NOTES.md)

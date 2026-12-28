@@ -53,7 +53,12 @@ None found yet.
 
 ## Original software
 
-None found yet.
+Which program writes `.g3n` was not found. The Imaging programs for Windows, which the name points to:
+
+- [Imaging for Windows Professional Edition](https://archive.org/details/ImagingforWindowsProfessionalEdition), Windows, 1997
+- [Kodak Imaging Pro 2.6](https://archive.org/details/kodak-imaging-pro.-2.6), Windows, 2000, trial for 60 days
+
+Neither was opened for this page.
 
 ## Related formats
 

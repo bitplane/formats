@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["yqs", "egg"]
 mime_types: []
 platforms: ["Windows", "Sega Saturn"]
-developers: []
+developers: ["Radical Entertainment"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # EGG and YQS video (Independence Day)
@@ -50,7 +50,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Independence Day 1.1](https://archive.org/details/IndependenceDayTheGameCd), Windows 95, 1997, image of the disc
+- [Independence Day](https://archive.org/details/independence-day_202406), Windows, image of the disc, published by Fox Interactive
+- [Día de la Independencia](https://archive.org/details/caras_pc_games_2000_dia_de_la_independencia_dump), Windows, Spanish, given away with a magazine in 2000
+
+Of the version for the Sega Saturn only [the manual](https://archive.org/details/Independence_Day_The_Game_1997_Fox_US) was found.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -127,5 +133,6 @@ This is the YIQ of American television, with u for I and v for Q.
 
 ## Sources
 
+- Maker: [the game at archive.org](https://archive.org/details/IndependenceDayTheGameCd)
 - Date: <https://en.wikipedia.org/wiki/Independence_Day_(video_game)>
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

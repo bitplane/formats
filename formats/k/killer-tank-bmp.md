@@ -7,8 +7,8 @@ extensions: ["bmp"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the demo of the game, November 1998"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["documentation"]
 ---
 
 # Killer Tank BMP texture
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In the demo below: `data/2d/EXP.SPR` (99,554 bytes), `data/2d/hud.spr` and others
 
 ## Original software
 
-None recorded yet.
+- [Killer Tank](https://archive.org/details/killer-tank), Windows, 2000, by 1C, image of the disc
+- Changed copy: [Killer Tank, demo 1.0](https://archive.org/details/killer-tank-demo-v.-1.0), Windows, November 1998, by Electrotech Software and 1C. Files of dgVoodoo2, which make it run on newer systems, were added; no unchanged copy of the demo was found
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -81,5 +84,5 @@ Numbers have the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date: [the demo at archive.org](https://archive.org/details/killer-tank-demo-v.-1.0)
 - [Game Extractor, `Viewer_SPR_2_BMP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_SPR_2_BMP.java)
