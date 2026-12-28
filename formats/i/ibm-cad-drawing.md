@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["ibmCAD3XDrawing"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date"]
 ---
@@ -51,6 +51,8 @@ No open reader was found.
 None found for the file format.
 
 - [IBM CAD/3X on WinWorld](https://winworldpc.com/product/ibm-cad-3x): about the program
+- [IBM CAD, a brochure by IBM](https://archive.org/details/ibm_cad_g580-3104-00), 1988, G580-3104-00: about the program, not the file
+- [IBM CAD, a brochure by CAD/CAM Technologies, Inc.](https://archive.org/details/ibm_cad_cad_cam_technologies_inc_1988) of Schaumburg, Illinois, 1988
 
 ## Samples
 

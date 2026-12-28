@@ -44,8 +44,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found from Matrix Orbital.
-
+- [Matrix Orbital GLK12232-25-WBL, user manual](https://archive.org/details/manualzilla-id-5902601), section 6.5: a bitmap file for the display has 2 bytes `FF FF` as a placeholder, then the width, the height and the pixels, ordered from top to bottom. The rest agrees with Netpbm's file, which leaves out the placeholder
+- [Matrix Orbital GLK24064-25, technical manual](https://archive.org/details/manualzilla-id-7009590): this larger display takes the pixels row by row instead
 - [Manual of Netpbm's `pbmtomatrixorbital`](https://netpbm.sourceforge.net/doc/pbmtomatrixorbital.html)
 
 ## Samples
@@ -73,3 +73,5 @@ From Netpbm's source. One byte for the width, one for the height, then the pixel
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - Date: [manual of `pbmtomatrixorbital`](https://netpbm.sourceforge.net/doc/pbmtomatrixorbital.html)
 - [Netpbm: `pbmtomatrixorbital.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/pbmtomatrixorbital.c)
+- [Matrix Orbital GLK12232-25-WBL, user manual](https://archive.org/details/manualzilla-id-5902601)
+- [Matrix Orbital GLK24064-25, technical manual](https://archive.org/details/manualzilla-id-7009590)

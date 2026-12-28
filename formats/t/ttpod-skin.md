@@ -55,6 +55,9 @@ No other reader was found. 24 skins were taken apart for this page with a short 
 
 - [TTPod 7.6.1, rebuilt](https://github.com/xlzhen-940218/ttpod/tree/200fcf65c498ad8c3bd57731f1b626115f063a88): source code that by its README can be compiled for today's Android. It wasn't built for this page.
 - [Android: TTPod Skin Maker](https://blakbin.blogspot.com/2012/11/android-ttpod-skin-maker.html), a blog post of 2012 on making skins
+- [TTPod 1.2.5](https://archive.org/details/ttpod-1.2.5) and [TTPod 9.0.4](https://archive.org/details/ttpod-9-0-4) for Android
+
+None of them was opened for this page.
 
 ## Related formats
 

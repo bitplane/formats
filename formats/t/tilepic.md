@@ -62,6 +62,7 @@ The original TilePic software is open source, but we have not been able to locat
 ### More links
 
 - [Archive of TilePic website](https://web.archive.org/web/20070819041839/http://elib.cs.berkeley.edu/tilepic/)
+- [Paper on TilePic by Jeff Anderson-Lee and Robert Wilensky](https://archive.org/details/ERIC_ED459812), 2001, pages 343 and 344 of the JCDL proceedings
 - [TilePic: a file format for tiled hierarchical data](https://www.researchgate.net/publication/220924208_TilePic_a_file_format_for_tiled_hierarchical_data) - ResearchGate page about a paper about the format
 
 ## Samples
@@ -93,3 +94,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 444
 - <https://web.archive.org/web/20070503035834/http://elib.cs.berkeley.edu/tilepic/tilepic.5.html>
 - <https://sourceforge.net/projects/tilepicreader/>
+- [Proceedings of JCDL 2001](https://archive.org/details/ERIC_ED459812): the paper on TilePic

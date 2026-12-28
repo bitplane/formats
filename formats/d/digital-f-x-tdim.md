@@ -22,7 +22,7 @@ needs: ["date", "samples", "original software"]
 
 # Digital F/X TDIM
 
-TDIM is a true-colour image file from the company Digital F/X, packed with a simple run-length scheme.
+TDIM is a true-colour image file from Digital F/X of Mountain View, California, packed with a simple run-length scheme.
 
 ## How to recognise it
 
@@ -74,6 +74,7 @@ Pixels have four bytes: one that is not shown (perhaps alpha), then red, green, 
 ## Open questions and notes
 
 A web search found no document on the format, and the pages about the company that came up refused automated requests.
+- In 1991 Digital F/X sold Video F/X, a system for cutting video with a Macintosh. Whether TDIM belongs to it was not found.
 
 ## Sources
 
@@ -81,3 +82,4 @@ A web search found no document on the format, and the pages about the company th
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/DigitalFx`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/DigitalFx)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 117
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/DigitalFx/DigitalFxFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/DigitalFx/DigitalFxFile.cs)
+- [Digital Media, September 1991](https://archive.org/details/DM-V1N04): Digital F/X and Video F/X

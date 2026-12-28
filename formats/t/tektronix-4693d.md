@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Tektronix"]
-first_released: "<=1992"
-date_basis: "sourced limit: Ghostscript's driver has a copyright of 1992"
+first_released: "<=1987"
+date_basis: "sourced limit: the user manual of the printer, September 1987"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [gdev4693.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdev4693.c): the driver, from Washington State University
+- [4693D Color Image Printer, user manual](https://archive.org/details/070-6467-00), first printed in September 1987: about using the printer, not about the data
 
 ## Samples
 
@@ -96,3 +97,4 @@ The pixels follow in rows from the top. A pixel is one byte `00rrggbb`, or two b
 ## Sources
 
 - [gdev4693.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdev4693.c)
+- Date: [4693D Color Image Printer, user manual](https://archive.org/details/070-6467-00)

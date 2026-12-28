@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Tektronix"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1983"
+date_basis: "sourced limit: the manual of the 4105 terminal, September 1983, names the 4695"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -78,5 +78,5 @@ One bit stands for one dot, the highest bit on the left. Zeros at the end of a r
 
 ## Sources
 
-- Date: no source
+- Date: [Tektronix 4105 Programmers Reference](https://archive.org/details/bitsavers_tektronix4rRefSep83_11014995), September 1983: the terminal works with the 4695 Color Graphics Copier
 - [gdevtknk.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevtknk.c)

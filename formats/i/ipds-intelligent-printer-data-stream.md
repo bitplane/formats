@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["IBM mainframe", "printers"]
 developers: ["IBM", "AFP Consortium"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1987"
+date_basis: "sourced limit: the oldest copyright year in the IPDS Reference"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [IBM: IPDS and SCS Technical Reference](https://public.dhe.ibm.com/printers/downloads/jp/manual/pdf/ipds_tech_ref.pdf), S544-5312-07, 2000 (PDF): the commands as used by IBM's Network Printers and Infoprint printers
 - [AFP Consortium: publications](https://afpconsortium.org/publications.html): the current IPDS Reference and the references for its image and graphics parts
+- [IBM: Intelligent Printer Data Stream Reference](https://archive.org/details/bitsavers_ibminfoprielligentPrinterDataStreamReference200211_6842032), S544-3417-06, seventh edition, November 2002: the full description of the data stream
 
 ## Samples
 
@@ -94,6 +95,6 @@ Packing: 01 IBM MMR, 03 none, 06 RL4, 81 fax group 3 (two-dimensional), 82 fax g
 
 ## Sources
 
-- Date: no source
+- Date: [IPDS Reference, seventh edition](https://archive.org/details/bitsavers_ibminfoprielligentPrinterDataStreamReference200211_6842032), whose copyright is of 1987 and 2002
 - [IBM: IPDS and SCS Technical Reference](https://public.dhe.ibm.com/printers/downloads/jp/manual/pdf/ipds_tech_ref.pdf)
 - [AFP Consortium: publications](https://afpconsortium.org/publications.html)

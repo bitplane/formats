@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 
 # Photomatrix CAT
 
-A picture format known only from XnView's list, where it is called "Photomatrix". What program or company that was is not known.
+A picture format known only from XnView's list, where it is called "Photomatrix". It may belong to Photomatrix, Inc., an American maker of document scanners that was called Xscribe until October 1996. Its program for scanning was Photomatrix Image Capture Software (PICS), for Windows. No source names the ending `.cat`.
 
 ## How to recognise it
 
@@ -68,3 +68,4 @@ Not written yet.
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 340
+- [Photomatrix, Inc., yearly report of 1997](https://archive.org/details/micro_IA41159606_1386)

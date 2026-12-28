@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples", "original software", "developer"]
 ---
 
 # IMNET image
 
-A format for scanned black-and-white documents, from a system named IMNET.
+A format for scanned black-and-white documents, probably from IMNET Corporation, whose systems stored and sent scanned documents over a network. Its customers included Citibank and the Social Security Administration.
 
 ## How to recognise it
 
@@ -70,3 +70,4 @@ None recorded yet.
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/ImnetImage`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ImnetImage)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 198
+- [Annual report of Communications & Cable Inc., 1988](https://archive.org/details/micro_IA41159608_0743), which bought IMNET in December 1988

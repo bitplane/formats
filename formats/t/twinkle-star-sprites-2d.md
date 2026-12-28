@@ -6,7 +6,7 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["2d"]
 mime_types: []
 platforms: ["Sega Saturn"]
-developers: []
+developers: ["ADK"]
 first_released: "<=1998"
 date_basis: "sourced limit: TWINK at Vector"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "reverse engineering"]
+needs: ["date", "reverse engineering"]
 ---
 
 # Twinkle Star Sprites picture (2D)
@@ -43,6 +43,7 @@ None recorded.
 No description was found.
 
 - [TWINK at Vector](https://www.vector.co.jp/soft/dos/art/se063679.html), in Japanese
+- [Guide book to the Saturn game](https://archive.org/details/tss-mook) (Japanese): about the game, not the file
 
 ## Samples
 

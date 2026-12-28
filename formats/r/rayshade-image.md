@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Rayshade for 386 PCs](https://archive.org/details/RAYSH386_ZIP) (1993), with its texts and example scenes. It is not known if it writes the file that XnView means
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples", "original software", "developer"]
 ---
 
 # Skantek SKN
 
-A scanned page or fax in black and white. The name is in XnView's format list. Who made the format was not found.
+A scanned page or fax in black and white. The name is in XnView's format list. It is probably from Skantek Corporation of Warren, New Jersey, which sold large scanners for drawings in 1985. No source says so directly.
 
 ## How to recognise it
 
@@ -72,3 +72,4 @@ None recorded yet.
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Skantek`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Skantek)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 409
+- [High Technology, October 1985](https://archive.org/details/high-technology-1985-10): Skantek's SK-1010 scanner, for turning drawings into CAD data

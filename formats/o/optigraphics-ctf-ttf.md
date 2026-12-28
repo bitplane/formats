@@ -6,9 +6,9 @@ kinds: ["fax or scanned page"]
 extensions: ["ctf", "ttf"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1990"
-date_basis: "unsourced estimate"
+developers: ["Optigraphics"]
+first_released: "<=1990"
+date_basis: "sourced limit: a test report of June 1990 names Optigraphics TIFF files"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["date", "versions", "documentation", "specification", "samples"]
 
 # Optigraphics CTF / TTF
 
-Scanned pages or drawings. The name comes from XnView's format list, which has two kinds: Optigraphics (`.ctf`) and Optigraphics Tiled (`.ttf`). Nothing was found about the maker.
+Scanned pages or drawings. The name comes from XnView's format list, which has two kinds: Optigraphics (`.ctf`) and Optigraphics Tiled (`.ttf`). The maker was Optigraphics Corporation of San Diego, whose systems stored scanned engineering drawings. Alpharel bought the company in 1993.
 
 ## How to recognise it
 
@@ -43,7 +43,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found.
+No description by the maker was found.
+
+- [Raster tests of the CALS project, June 1990](https://archive.org/details/DTIC_ADA312769): one test picture was "Converted from an Optigraphics TIFF File", which fits what PNGCrushCS found
 
 ## Samples
 
@@ -67,6 +69,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Raster tests of the CALS project](https://archive.org/details/DTIC_ADA312769), 14 June 1990
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Tiff/TiffFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Tiff/TiffFile.cs)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 308
+- [Annual report of Alpharel, 1994](https://archive.org/details/micro_IA41159610_0694): about Optigraphics

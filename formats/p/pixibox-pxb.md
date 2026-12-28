@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "versions", "samples"]
+needs: ["date", "versions", "samples", "developer"]
 ---
 
 # Pixibox PXB
 
-A picture format known mainly from XnView's list. PNGCrushCS says Pixibox was a French paint and animation program, but gives no source.
+A picture format known mainly from XnView's list. It is probably from Pixibox, a French animation studio in Arcueil. Pixibox wrote its own software from 1987 on and later sold it as Pixiscan, a program for drawn films on Silicon Graphics workstations and PCs.
 
 ## How to recognise it
 
@@ -66,9 +66,11 @@ According to PNGCrushCS, which worked from XnView's converter: low byte first, w
 ## Open questions and notes
 
 - TrID has no definition for it, and no web page about the program could be opened.
+- That the file belongs to Pixiscan is a guess from the name. No copy of the program was found.
 
 ## Sources
 
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Pixibox`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Pixibox)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 348
+- [Computer Graphics World, June 1994](https://archive.org/details/computer-graphics-world-june-1994): Pixibox and Pixiscan

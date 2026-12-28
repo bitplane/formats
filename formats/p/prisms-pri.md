@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PRISMS 6.4](https://archive.org/details/sideffects_prisms64_irix) (1995) for Silicon Graphics workstations: the program with this name. Its guide to getting started lists many endings, but not `.pri`
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -73,3 +75,4 @@ The only layout found is from PNGCrushCS, which worked it out from XnView's conv
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Prisms`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Prisms)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 372
 - <https://en.wikipedia.org/wiki/SideFX> (the PRISMS program)
+- [PRISMS 6.4](https://archive.org/details/sideffects_prisms64_irix)

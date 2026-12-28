@@ -6,7 +6,7 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["PlayStation"]
-developers: []
+developers: ["ArtDink"]
 first_released: "<=1995"
 date_basis: "sourced limit: AQUABMP at Vector"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "extension", "samples", "reverse engineering"]
+needs: ["date", "extension", "samples", "reverse engineering"]
 ---
 
 # Aquanaut's Holiday map
@@ -43,6 +43,7 @@ None recorded.
 No description was found.
 
 - [AQUABMP at Vector](https://www.vector.co.jp/soft/dos/art/se019880.html), in Japanese
+- [Aquanaut's Holiday: Memories of Summer 1996, manual](https://archive.org/details/AquanautHolidayMemoriesOfSummer1996Ps) (Japanese): of a later edition of the game; names ArtDink
 
 ## Samples
 
@@ -68,3 +69,4 @@ None recorded yet.
 
 - Date: [AQUABMP 0.10 at Vector](https://www.vector.co.jp/soft/dl/dos/art/se019880.html), whose file is of 7 July 1995
 - [AQUABMP at Vector](https://www.vector.co.jp/soft/dos/art/se019880.html)
+- [Aquanaut's Holiday: Memories of Summer 1996, manual](https://archive.org/details/AquanautHolidayMemoriesOfSummer1996Ps)

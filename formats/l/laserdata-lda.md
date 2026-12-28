@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "versions", "samples", "documentation"]
+needs: ["date", "versions", "samples", "documentation", "developer"]
 ---
 
 # LaserData LDA
 
-A scanned black-and-white page in a file called LaserData in XnView's format list. Who made it was not found.
+A scanned black-and-white page in a file called LaserData in XnView's format list. It is probably from LaserData Inc. of Massachusetts, which made systems for storing scanned documents.
 
 ## How to recognise it
 
@@ -45,7 +45,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found.
+No description of the file was found.
+
+- [The National Agricultural Text Digitizing Project](https://archive.org/details/micro_IA41153625_0040), 1992: its better workstation was "based upon the LaserData proprietary formats". It used LaserData's program LaserView under MS-DOS
 
 ## Samples
 
@@ -85,3 +87,5 @@ In uncompressed files a set bit is white.
 - Date: no source
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/LaserData`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/LaserData)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 248
+- [The National Agricultural Text Digitizing Project](https://archive.org/details/micro_IA41153625_0040), a report of 1992
+- [Computerworld, 5 April 1993](https://archive.org/details/computerworld2714unse): an advertisement of LaserData

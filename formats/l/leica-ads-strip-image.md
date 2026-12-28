@@ -7,8 +7,8 @@ extensions: ["sup", "ads", "odf"]
 mime_types: []
 platforms: []
 developers: ["Leica"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the ADS40 was in use in November 2002"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -76,5 +76,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [A NASA report on the ADS40](https://archive.org/details/NASA_NTRS_Archive_20050160949): pictures taken with it from November 2002 on
 - [PCI Geomatics: ADS40, ADS80 and ADS100](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/ADS4080.html)

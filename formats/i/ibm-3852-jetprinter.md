@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["IBM"]
-first_released: "<=1992"
-date_basis: "sourced limit: Ghostscript's driver was written in September 1992"
+first_released: "<=1984"
+date_basis: "sourced limit: an IBM manual of May 1984 names the printer"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -76,3 +76,4 @@ The data of a row are the five bytes `80 1F 00 54 54` and then three equal parts
 ## Sources
 
 - [gdev3852.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdev3852.c)
+- Date: [Introducing the IBM 3270 Personal Computer/G and /GX Workstations](https://archive.org/details/bitsavers_ibmpc3270GtheIBM3270PersonalComputerGandGXWorkstat_12390554), May 1984, which names the IBM 3852 Color Ink Jet Printer

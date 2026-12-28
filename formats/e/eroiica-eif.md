@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["fax or scanned page"]
 extensions: ["eif"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "~1994"
-date_basis: "unsourced estimate"
+platforms: ["Windows"]
+developers: ["Parallax69 Software International"]
+first_released: "<=1998"
+date_basis: "sourced limit: a Czech magazine of 1998 on the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -55,7 +55,7 @@ None found yet.
 
 ## Original software
 
-An archived copy of eroiica.com from 2007 has no useful text.
+No copy of the program was found. An archived copy of eroiica.com from 2007 has no useful text.
 
 ## Related formats
 
@@ -71,6 +71,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [CHIPweek 36/1998](https://archive.org/details/cz-chipweek) (Czech): Technodat of Zlín is to sell Eroiica by Parallax69 Software International, of Brno. A new version for Windows 95 and NT was to be shown at the Invex fair in 1998
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Eroiica`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Eroiica)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 142

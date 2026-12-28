@@ -7,15 +7,15 @@ extensions: ["tnc"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Midnight Blue Software"]
-first_released: "<=1997"
-date_basis: "estimate, with a sourced limit of <=1997"
+first_released: "<=1996"
+date_basis: "sourced limit: version 1.11 of the program"
 registry_ids:
   just_solve: "SuperJPG thumbnail cache"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---
@@ -52,6 +52,9 @@ No open reader for the full picture was found.
 ## Original software
 
 - SuperJPG for Windows, shareware: a 1997 copy is [on archive.org](https://archive.org/details/MB_SuperJPG)
+- [SuperJPG 1.11](https://archive.org/details/MB_SuperJPG-1) (1996) and [SuperJPG 2.2](https://archive.org/details/MB_SuperJPG-2) (1997)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -67,6 +70,6 @@ Not written yet.
 
 ## Sources
 
-- Date: [a copy of the program from 1997](https://archive.org/details/MB_SuperJPG) on archive.org
+- Date: [SuperJPG 1.11](https://archive.org/details/MB_SuperJPG-1), a copy of 1 June 1996. It was not checked if this version already makes the file
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SuperJPG_thumbnail_cache), CC0
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html)

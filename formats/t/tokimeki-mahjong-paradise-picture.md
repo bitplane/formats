@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None is linked here.
+- [Tokimeki Mahjong Paradise: Dear My Love](https://archive.org/details/arcade_tmmjprd), an arcade game of 1997 by Media and Sonnet with almost the same name
+
+It was not opened for this page. The Saturn disc was not found.
 
 ## Related formats
 

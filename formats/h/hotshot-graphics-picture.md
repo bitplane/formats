@@ -44,6 +44,7 @@ No description was found.
 
 - [TrID's definition](https://mark0.net/soft-trid-deflist-h.html), `hsg-hotshot.trid.xml` in its pack of definitions, from 15 files
 - [WinWorld](https://winworldpc.com/product/hotshot-graphics): what the program is
+- [LaserJet Unlimited](https://archive.org/details/laserjetunlimite00nace), a book of 1988 that speaks of the program. Only extracts from a search were seen
 
 ## Samples
 

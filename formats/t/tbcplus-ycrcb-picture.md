@@ -49,6 +49,7 @@ No description of the bytes was found.
 - [ycbcr.datatype 1.0](https://aminet.net/package/util/dtype/ycbcrdatatype) at Aminet: the guide in the package tells more about the colours. The small file `Devs/Datatypes/P422` has the mark
 - [TBCPlus](https://amiga.resource.cx/exp/tbcplus) at the Amiga Hardware Database: what the card does
 - [GraphicConverter's list of formats](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/), saved in 2014, which gives the ending
+- [Review of the TBCPlus](https://archive.org/details/australian-commodore-and-amiga-review-the-volume-11-issue-10-1994-10-storm-front-studios-au) in Australian Commodore and Amiga Review, October 1994
 
 ## Samples
 

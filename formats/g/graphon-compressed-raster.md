@@ -43,6 +43,7 @@ No open reader for the full picture was found.
 ## Documentation
 
 - [Netpbm: pbmtogo](https://netpbm.sourceforge.net/doc/pbmtogo.html)
+- [GraphOn 14 User's Guide](https://archive.org/details/bitsavers_graphon901sGuide1990_4781046), 1990: says that programs send compressed pictures to the terminal, and has the control codes in an appendix. Only parts of it were read
 
 ## Samples
 
@@ -69,3 +70,4 @@ From Netpbm's source: a few commands that begin with the escape character set up
 - Date: no source
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [Netpbm: pbmtogo](https://netpbm.sourceforge.net/doc/pbmtogo.html) and its [source](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/pbmtogo.c)
+- [GraphOn 14 User's Guide](https://archive.org/details/bitsavers_graphon901sGuide1990_4781046)

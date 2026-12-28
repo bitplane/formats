@@ -22,7 +22,7 @@ needs: ["date", "versions", "documentation", "specification", "samples", "revers
 
 # Olicom Fax
 
-Fax pages. The name comes from XnView's format list, and nothing was found about the program that made them.
+Fax pages. The name comes from XnView's format list, and the program behind it is not certain. Olitec, a French maker of modems, sold its modems with programs named Olicom and OLIFAX for Windows.
 
 ## How to recognise it
 
@@ -42,7 +42,9 @@ No open program that reads it was found.
 
 ## Documentation
 
-None found.
+No description of the file was found.
+
+- [Un passeport pour le monde](https://archive.org/details/un-passeport-pour-le-monde-olitec), Olitec's handbook for its modem programs, in French. It does not name the ending `.ofx`
 
 ## Samples
 
@@ -50,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Olicom and Olifax-Voix](https://archive.org/details/olitec_fr_v2) (1999), which may be the program
+
+It was not opened for this page.
 
 ## Related formats
 

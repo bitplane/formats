@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples"]
 ---
@@ -57,6 +57,7 @@ None recorded yet.
 
 - Blackmagic RAW SDK; Windows, macOS, Linux; viewer, free; the format owner's own
 - Only the cameras write it
+- [Blackmagic RAW 5.1](https://archive.org/details/blackmagic-raw-5.1) (2025) for Windows, macOS and Linux
 
 ## Related formats
 

@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None is linked here.
+- [Magic Knight Rayearth, a trial version of the American edition](https://archive.org/details/MagicKnightRayearthOct81998prototype), 8 October 1998. It is not known if it still has the four files
+
+It was not opened for this page.
 
 ## Related formats
 

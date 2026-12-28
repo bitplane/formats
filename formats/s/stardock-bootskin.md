@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["reverse engineering"]
 ---
 
 # Stardock BootSkin
@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [XP-tan v3.1](https://archive.org/details/xp-tan-v-3.1) (2009): a ZIP archive with `bootskin.ini` and two BMP pictures in the folder `XPtan`
 
 ## Original software
 
@@ -83,3 +83,4 @@ Both pictures use 4 bits for each pixel.
 - [The Art of Making BootSkins](https://forums.stardock.com/1886/the-art-of-making-bootskins)
 - [BootSkin Vista guide, questions](https://archive.stardock.com/products/bootskin/help/appx_b_faq.htm)
 - [BootSkin Vista guide, loading](https://archive.stardock.com/products/bootskin/help/load_a_bootskin.htm)
+- [XP-tan v3.1](https://archive.org/details/xp-tan-v-3.1), a skin of 2009

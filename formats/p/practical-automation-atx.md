@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Practical Automation"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2003"
+date_basis: "sourced limit: the user manual of the ATX 23/24"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -47,6 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [gdevatx.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevatx.c): the driver
+- [ATX 23/24 user's manual](https://archive.org/details/manualzilla-id-5760066), 2003: gives 203 dpi and rows of 576 and 832 dots, and the commands for asking the printer's state. It leaves the commands for pictures to the Windows driver
+- [ITK user's manual](https://archive.org/details/manualzilla-id-5838140). It was not read for this page
 
 ## Samples
 
@@ -82,5 +84,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [ATX 23/24 user's manual](https://archive.org/details/manualzilla-id-5760066), version 1.03, dated 9/2/03
 - [gdevatx.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevatx.c)

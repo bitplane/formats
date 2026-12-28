@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Star"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: a price list of April 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -78,5 +78,5 @@ A column of 48 dots has 6 bytes from top to bottom. The LOWEST bit of each byte 
 
 ## Sources
 
-- Date: no source
+- Date: [micom BASIC, April 1992](https://archive.org/details/micomBASIC_1992-04) (Japanese), with the printer in a price list
 - [gdevj100.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/gdevj100.c)

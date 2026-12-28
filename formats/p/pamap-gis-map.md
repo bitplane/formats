@@ -5,10 +5,10 @@ also_known_as: ["GDA"]
 kinds: ["raster", "vector"]
 extensions: ["hdr", "rfl", "vfl", "dfl"]
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["IBM PC", "VAX"]
+developers: ["PAMAP Graphics"]
+first_released: "<=1989"
+date_basis: "sourced limit: a comparison of such systems from 1989"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "platform", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # PAMAP GIS map
@@ -30,7 +30,7 @@ Four files with one name and the endings `.hdr`, `.rfl`, `.vfl` and `.dfl`. The 
 
 ## Versions and variants
 
-None recorded.
+In 1989 PAMAP ran on the IBM PC and on computers by DEC (VAX), Data General and Intergraph.
 
 ## What opens it
 
@@ -71,9 +71,10 @@ There may also be `.rpt` and `.key` files. Raster layers of one map may have dif
 
 ## Open questions and notes
 
-None recorded yet.
+- PAMAP Graphics Ltd. was in Victoria, British Columbia. In Montana the state's forestry division used the program.
 
 ## Sources
 
-- Date: no source
+- Date: [A comparison of geographic information systems, 1989](https://archive.org/details/micro_IA40243223_1285), which gives the price of PAMAP as 5,000 to 45,000 US dollars
 - [PCI Geomatics: PAMAP (GDA)](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N258.html)
+- [Report of GIS technology, Montana, 1996](https://archive.org/details/reportofgistechn00gist): who used it

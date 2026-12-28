@@ -6,7 +6,7 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["PC Engine"]
-developers: []
+developers: ["Red Company", "Hudson"]
 first_released: "<=1995"
 date_basis: "sourced limit: YUNAPBMP at Vector"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "extension", "samples", "reverse engineering"]
+needs: ["date", "extension", "samples", "reverse engineering"]
 ---
 
 # Galaxy Fraulein Yuna picture (PC Engine)
@@ -70,3 +70,4 @@ None recorded yet.
 - Date: [YUNAPBMP 0.10 at Vector](https://www.vector.co.jp/soft/dl/dos/art/se019888.html), whose file is of 9 July 1995
 - [YUNAPBMP](https://www.vector.co.jp/soft/dos/art/se019888.html)
 - [YUNAPBAT](https://www.vector.co.jp/soft/dos/art/se019889.html)
+- [Manual of a later Yuna game for the PlayStation, 1998](https://archive.org/details/GingaOjousamaDensetsuYunaFinalEditionManualJPPlayStation), which names Red Company and Hudson
