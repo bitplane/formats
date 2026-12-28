@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["ddr", "img"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["NASA Goddard Space Flight Center"]
 first_released: "<=1988"
 date_basis: "sourced limit: the first date in the source of the header reader, January 1988"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "developer", "original software"]
+needs: ["samples", "original software"]
 ---
 
 # LAS image (Land Analysis System)
@@ -51,6 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [read_las_ddr.pro](https://github.com/gina-alaska/ndvi-metrics/blob/158c490477cc20dd281b8b4049fe9e1869279f09/bin/imgproc/read_las_ddr.pro), a reader for the DDR file in IDL, 1999
 - [CATALYST: LAS](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N231.html)
 - [Paper on LAS 4.0](https://pubs.usgs.gov/publication/70140571), 1988, abstract only
+- [Overview of the Land Analysis System](https://archive.org/details/NASA_NTRS_Archive_19870013735), NASA, 1986: what the program does; not read for the format
+- [The Land Analysis System (LAS) for multispectral image processing](https://archive.org/details/NASA_NTRS_Archive_19910014741), NASA, 1991
 
 ## Samples
 
@@ -58,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 and has only papers of NASA on the program, listed above. The web archive did not answer for the pages of the US Geological Survey, which looked after later versions.
 
 ## Related formats
 
@@ -112,6 +114,7 @@ The text part follows, then the number part. A record with the name `DELETED` is
 
 ## Sources
 
+- Maker: [The Land Analysis System (LAS)](https://archive.org/details/NASA_NTRS_Archive_19910014741), 1991
 - [ddr.h](https://github.com/asfadmin/ASF_MapReady/blob/08fc854eb30280f82c3c7c15ab62cee3e4adcc49/include/ddr.h)
 - [c_lsread.c](https://github.com/asfadmin/ASF_MapReady/blob/08fc854eb30280f82c3c7c15ab62cee3e4adcc49/src/asf_meta/c_lsread.c)
 - [c_putbdr.c](https://github.com/asfadmin/ASF_MapReady/blob/08fc854eb30280f82c3c7c15ab62cee3e4adcc49/src/asf_meta/c_putbdr.c)

@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["dict", "data"]
 mime_types: []
 platforms: ["Nintendo 3DS"]
-developers: []
+developers: ["Next Level Games"]
 first_released: "<=2013"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Texture of Luigi's Mansion: Dark Moon
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Luigi's Mansion 2](https://archive.org/details/ovvabc123-luigis-mansion-2-v-00), Nintendo 3DS, Europe, 2013
+- [Luigi's Mansion: Dark Moon](https://archive.org/details/luigis-mansion-dark-moon-usa-en-fr-es_202606), Nintendo 3DS, USA
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -90,6 +93,7 @@ The pixels are in the tiles of the 3DS, with the bottom row first.
 
 ## Sources
 
+- Maker: [Wikipedia: Luigi's Mansion: Dark Moon](https://en.wikipedia.org/wiki/Luigi%27s_Mansion:_Dark_Moon)
 - Date: <https://en.wikipedia.org/wiki/Luigi%27s_Mansion:_Dark_Moon>
 - [`TexturePOWE.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/NLG/LM2/TexturePOWE.cs)
 - [`LM2_DICT.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/NLG/LM2/LM2_DICT.cs)

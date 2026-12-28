@@ -7,8 +7,8 @@ extensions: ["dpg"]
 mime_types: []
 platforms: ["Nintendo DS"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2006"
+date_basis: "sourced limit: the source code of a changed MoonShell of 28 December 2006"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["samples", "documentation", "developer"]
 ---
 
 # MoonShell DPG
@@ -53,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MoonShell 2.10](https://archive.org/details/Moonshell-V2_10), Nintendo DS, February 2010: the player
+- [MoonShell for the EZ-Flash IV](https://archive.org/details/EZ4Moonshell), 2006, with `dpgtools.7z`, tools that make the files
+- [MoonShell 1.51 for the EZ-Flash V, source code](https://archive.org/details/ez5moonshell151src), December 2006
+- [DPG for X 2.3.3.0](https://archive.org/details/dpg4x-2.3.3.0_setup), Windows, 2013: a later converter that is free
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -91,6 +96,6 @@ The pictures are a stream in MPEG-1 video (ISO/IEC 11172-2).
 
 ## Sources
 
-- Date: no source
+- Date: [ez5moonshell151src at archive.org](https://archive.org/details/ez5moonshell151src)
 - [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Dpg/SPEC.md)
 - [DPG](https://dpg4x.sourceforge.net/dpg.html)

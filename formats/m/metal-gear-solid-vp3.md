@@ -6,9 +6,9 @@ kinds: ["video"]
 extensions: ["vp3"]
 mime_types: []
 platforms: ["GameCube"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Konami Computer Entertainment Japan", "Silicon Knights"]
+first_released: "<=2004"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["samples", "documentation"]
 ---
 
 # Metal Gear Solid: The Twin Snakes film
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Metal Gear Solid: The Twin Snakes](https://archive.org/details/metal-gear-solid-the-twin-snakes-gamecube), GameCube
+- [Metal Gear Solid: The Twin Snakes](https://archive.org/details/metal-gear-solid-the-twin-snakes-ggspa-4), GameCube, Europe, 2004
+- [Metal Gear Solid: The Twin Snakes](https://archive.org/details/metal-gear-solid-the-twin-snakes-usa-disc-1-disc-2.-7z), GameCube, USA, both discs
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -84,6 +88,6 @@ Numbers have the high byte first.
 
 ## Sources
 
-- Date: no source
+- Date, makers: [Wikipedia: The Twin Snakes](https://en.wikipedia.org/wiki/Metal_Gear_Solid:_The_Twin_Snakes)
 - [`mgsts.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/mgsts.c)
 - [`SPEC.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/MgsVp3/SPEC.md)

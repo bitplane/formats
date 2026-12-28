@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software"]
+needs: ["developer"]
 ---
 
 # MikuMikuDance model, extended (PMX)
@@ -50,11 +50,17 @@ The first text calls itself unfinished.
 
 ## Samples
 
-None recorded yet.
+- In the archive of PMX Editor 0.2 below: `_plugin/CSScript/SampleScript/旧仕様/S027_Path.pmx` (499 bytes, October 2010)
 
 ## Original software
 
-None recorded yet.
+- [PMX Editor](https://archive.org/details/pmxeditor-english-v.20-backup), Windows, 2010, with English texts
+- [PMX Editor 0.2.5.7](https://archive.org/details/pmxeditor-0.2.5.7-win), Windows
+- [MikuMikuDance 9.32](https://archive.org/details/mikumikudance-ver.9.32-backup), Windows
+- [MikuMikuDance 7.39](https://archive.org/details/mikumikudance-ver.7.39-backup), Windows
+- [MikuMikuDance 1.30](https://archive.org/details/mikumikudance-e130), Windows, March 2008, older than this format
+
+None of them was opened for this page.
 
 ## Related formats
 

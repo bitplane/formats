@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["anm"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["P.A.S. Systems"]
+first_released: "<=1994"
+date_basis: "sourced limit: the CD of 1994; the game itself is of 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: []
 ---
 
 # ANM animation (Maelstrom)
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In the items `maelstrom-1992` and `maelstrom_20160213` below: `AN01SC01.ANM` (30,578 bytes), `AN01SC02.ANM` (253,472 bytes), `AN03SC01.ANM` (54,622 bytes) and more
 
 ## Original software
 
-None recorded yet.
+- [Maelstrom](https://archive.org/details/maelstrom_20160213), DOS, 1992
+- [Maelstrom](https://archive.org/details/maelstrom-1992), DOS, the CD of 1994
+- [Maelstrom](https://archive.org/details/maelstrom-cdrom), DOS, image of the CD, 1994
+- [Maelstrom 1.1](https://archive.org/details/greyfalken-redump-maelstrom-the-ultimate-galactic-strategy-game-usa), DOS, USA, published by Merit Studios
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -105,5 +110,5 @@ The rest of a column stays as it was. The tool shows 10 frames in a second.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Maelstrom at archive.org](https://archive.org/details/maelstrom-cdrom)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

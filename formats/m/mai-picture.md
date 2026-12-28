@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the maker that GARbro names, Matsuri Kikaku, and for its games Girigiri Scoop, Chikan Sharyou, Hime Musha and Warusa.
 
 ## Related formats
 

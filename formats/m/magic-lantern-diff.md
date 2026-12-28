@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["diff"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Terra Nova Development"]
+first_released: "<=1994"
+date_basis: "sourced limit: the demonstration animations of version 1.5 on Aminet, 13 April 1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["original software", "specification"]
 ---
 
 # Magic Lantern DIFF animation
@@ -47,11 +47,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [ML-HAM6](https://aminet.net/pix/anim/ML-HAM6.readme) on Aminet, an animation with the player of version 1.5, April 1994; the same for other graphics cards: [ML-EGS](https://aminet.net/pix/anim/ML-EGS.readme), [ML-HAM8](https://aminet.net/pix/anim/ML-HAM8.readme), [ML-OPAL](https://aminet.net/pix/anim/ML-OPAL.readme), [ML-PICASSO](https://aminet.net/pix/anim/ML-PICASSO.readme), [ML-RETINA](https://aminet.net/pix/anim/ML-RETINA.readme), [ML-SPECTRUM](https://aminet.net/pix/anim/ML-SPECTRUM.readme)
 
 ## Original software
 
-None recorded yet.
+The program itself was not found; archive.org and Aminet were searched on 28 December 2026. The free player comes with the animations above. Magazines describe the program:
+
+- [Australian Commodore and Amiga Review, February 1994](https://archive.org/details/Australian_Commodore_and_Amiga_Review_The_Volume_11_Issue_2_1994-02_Saturday_Magazine_AU)
+- [Amiga Byte 50](https://archive.org/details/AmigaByte50), 1994, in Italian, on version 1.5
+- [Amiga Byte 55](https://archive.org/details/AmigaByte55), 1995, in Italian, on version 2.0
 
 ## Related formats
 
@@ -112,6 +116,6 @@ With fewer than 8 bits for a pixel, a block holds one plane, the lowest bit firs
 
 ## Sources
 
-- Date: no source
+- Date, maker: [ML-HAM6 on Aminet](https://aminet.net/pix/anim/ML-HAM6.readme)
 - [NihAV EOFDEC 0.1.5, source archive](https://nihav.org/na_eofdec-0.1.5.tar.bz2)
 - [description](https://wiki.multimedia.cx/index.php?title=Magic_Lantern_DIFF)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "developer", "samples"]
 ---
 
 # Minecraft 3DS texture (3DST)
@@ -52,7 +52,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Minecraft: New Nintendo 3DS Edition, updates](https://archive.org/details/Minecraft-New-3DS), New Nintendo 3DS
+
+Perhaps a changed copy, because its page calls it modified, without saying what was done; no unchanged copy of the whole game was found:
+
+- [Minecraft: New Nintendo 3DS Edition](https://archive.org/details/minecraft-new-nintendo-3-ds-edition-usa.-3ds), New Nintendo 3DS, USA
+
+Neither was opened for this page.
 
 ## Related formats
 

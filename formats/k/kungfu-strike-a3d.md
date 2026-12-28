@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["a3d"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: ""
+developers: ["Qooc Software"]
+first_released: "<=2012"
+date_basis: "sourced limit: the release of the game, 24 July 2012"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "date"]
+needs: ["samples"]
 ---
 
 # KungFu Strike model (A3D)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Kung Fu Strike - The Warrior's Rise](https://store.steampowered.com/app/212030), Windows, at Steam, 2012
+- [KungFu Strike Demo](https://store.steampowered.com/app/214710), Windows, free trial at Steam
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -73,4 +76,5 @@ Numbers have the low byte first and 4 bytes.
 
 ## Sources
 
+- Date, maker: [Kung Fu Strike at Steam](https://store.steampowered.com/app/212030)
 - [`fmt_KungfuStrike_a3d.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_KungfuStrike_a3d.py)

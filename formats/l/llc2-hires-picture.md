@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the computer, and the web for its picture files; neither gave a program that writes them.
 
 ## Related formats
 

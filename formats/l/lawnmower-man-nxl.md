@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["nxl"]
 mime_types: []
 platforms: ["DOS", "Classic Mac OS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["The Sales Curve"]
+first_released: "<=1994"
+date_basis: "sourced limit: the dates of the files on the disc, January 1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: []
 ---
 
 # NXL video (The Lawnmower Man)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- On the disc below: `CONTINUE.NXL` (1,316,032 bytes), `INTRO.NXL` (36,812,096 bytes), `CREDITS.NXL`, `END.NXL`, `MBANX/ACCESS.NXL` and others
 
 ## Original software
 
-None recorded yet.
+- [The Lawnmower Man](https://archive.org/details/TheLawnmowerManMSDOS), DOS, image of the CD
+- [The Lawnmower Man](https://archive.org/details/the-lawnmower-man-r-2), image of a CD with the same files
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -118,5 +121,6 @@ From 64 on come 3 × 2<sup>d</sup> bytes of palette and the pixels. With the enl
 
 ## Sources
 
-- Date: no source
+- Date: [the file list of the disc](https://archive.org/details/TheLawnmowerManMSDOS)
+- Maker: [Wikipedia: The Lawnmower Man](https://en.wikipedia.org/wiki/The_Lawnmower_Man_%28video_game%29)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

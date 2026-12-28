@@ -1463,6 +1463,7 @@
 | <=1994 | [Actor98 PIC picture](formats/a/actor98-pic.md) | pic | raster | open tool |
 | 1994 | [AFNI BRIK / HEAD](formats/a/afni-brik-head.md) | BRIK HEAD | scientific or geospatial | open tool |
 | <=1994 | [American Laser Games film (MM)](formats/a/american-laser-games-mm.md) | mm | video | open tool |
+| <=1994 | [ANM animation (Maelstrom)](formats/m/maelstrom-1992-anm.md) | anm | animation | open tool |
 | 1994 | [Apple QuickTake raw](formats/a/apple-quicktake-raw.md) | qtk | camera raw | open tool |
 | <=1994 | [Arena font (FONT_x.DAT)](formats/a/arena-font.md) | dat | game graphics, sprite or bitmap font | open tool |
 | <=1994 | [Argonaut AVS (Creature Shock)](formats/a/argonaut-avs.md) | avs | animation, game graphics, sprite or bitmap font | open tool |
@@ -1559,6 +1560,7 @@
 | <=1994 | [Looking Glass resource bitmap](formats/l/looking-glass-res-bitmap.md) | res image | raster, game graphics, sprite or bitmap font, animation | open tool |
 | 1994 | [Lords of the Realm animation (VAS)](formats/l/lords-of-the-realm-vas.md) | vas | animation | open tool |
 | 1994 | [Ludek Maker](formats/l/ludek-maker.md) | ldm | vector | open tool |
+| <=1994 | [Magic Lantern DIFF animation](formats/m/magic-lantern-diff.md) | diff | animation | open tool |
 | 1994 | [Marathon shapes collections](formats/m/marathon-shapes.md) | shpA shps | game graphics, sprite or bitmap font, texture, animation | open tool |
 | <=1994 | [MASL animation (MSL, MAS)](formats/m/masl-animation.md) | msl mas ak5 pkn | animation | closed program only |
 | <=1994 | [Media Station pictures (CXT)](formats/m/media-station-graphics.md) | cxt | raster, game graphics, sprite or bitmap font, animation, document, catalogue or container | open tool |
@@ -1576,6 +1578,7 @@
 | <=1994 | [NOVA picture (PC-98 game)](formats/n/nova-pc-98-picture.md) |  | raster, game graphics, sprite or bitmap font | original software |
 | 1994 | [Novastorm Media](formats/n/novastorm-media.md) | fa fza mza flm | animation, video | nothing found |
 | 1994 | [Novastorm sprites and pictures](formats/n/novastorm-sprites-and-pictures.md) | spr img | game graphics, sprite or bitmap font | nothing found |
+| <=1994 | [NXL video (The Lawnmower Man)](formats/l/lawnmower-man-nxl.md) | nxl | animation | open tool |
 | <=1994 | [Org Plus and Microsoft Organization Chart](formats/o/orgplus-chart.md) | opx ops opw org | vector | library |
 | 1994 | [OS/2 Boot Logo](formats/o/os-2-boot-logo.md) | lgo | raster | open tool |
 | <=1994 | [Painter paper grain](formats/p/painter-paper-grain.md) | pap | texture | original software |
@@ -2431,6 +2434,7 @@
 | 1998 | [MindManager map (MMAP, MMP)](formats/m/mindmanager.md) | mmap mmat xmmap xmmat mmp | vector, document, catalogue or container | open tool |
 | 1998 | [MiraMon map (MMM, MMZ, MMZX)](formats/m/miramon-map.md) | mmm mmz mmzx | scientific or geospatial, document, catalogue or container | original software |
 | <=1998 | [Multimedia Builder project](formats/m/multimedia-builder-project.md) | mbd | document, catalogue or container | closed program only |
+| <=1998 | [MV film (Moving Puzzles)](formats/m/moving-puzzles-mv.md) | mv | animation | open tool |
 | <=1998 | [Neato MediaFACE label](formats/m/mediaface-label.md) | ntf mfp ntp ntt | document, catalogue or container | original software |
 | <=1998 | [Neversoft RLE image](formats/n/neversoft-rle.md) | rle bmr zlb | raster, game graphics, sprite or bitmap font | open tool |
 | <=1998 | [NHL FaceOff textures](formats/n/nhl-faceoff-textures.md) | dat tex tif | texture | open tool |
@@ -2608,6 +2612,7 @@
 | ?1999 | [Kaboom Studios bitmap block](formats/k/kaboom-studios-bitmap-block.md) | bmb | game graphics, sprite or bitmap font | open tool |
 | <=1999 | [Kombi raster frame (KMR)](formats/k/kombi-raster-frame.md) | kmr kmf | raster | original software |
 | 1999 | [Landsat FAST-L7A](formats/l/landsat-fast-l7a.md) | fst | scientific or geospatial | open tool |
+| <=1999 | [Lionel Traintown BMX sprites](formats/l/lionel-traintown-bmx.md) | bmx | raster, game graphics, sprite or bitmap font | open tool |
 | <=1999 | [MapInfo Interchange Format](formats/m/mapinfo-mif-mid.md) | mif mid | vector, scientific or geospatial | library |
 | <=1999 | [MapInfo table](formats/m/mapinfo-tab.md) | tab map dat id ind | vector, scientific or geospatial | library |
 | <=1999 | [mar345 image](formats/m/mar345.md) | mar1200 mar1600 mar1800 mar2000 mar2300 mar2400 mar3000 mar3450 | scientific or geospatial | open tool |
@@ -2615,6 +2620,7 @@
 | <=1999 | [Melco EXP embroidery](formats/m/melco-exp-embroidery.md) | exp | vector | open tool |
 | 1999 | [Metasequoia document (MQO)](formats/m/metasequoia-mqo.md) | mqo mqoz mqx mqm | 3D model or scene | open tool |
 | <=1999 | [MicroDot-II icon](formats/m/microdot-ii-icon.md) | img | icon or cursor, raster | open tool |
+| <=1999 | [Milestone PCX](formats/m/milestone-pcx.md) | pcx | raster, game graphics, sprite or bitmap font | open tool |
 | 1999 | [MIX (PhotoDraw)](formats/m/mix-photodraw.md) | mix | raster | original software |
 | 1999 | [Mixed Raster Content (ITU-T T.44)](formats/m/mixed-raster-content-t44.md) | mrc | raster | closed program only |
 | ~1999 | [MVG](formats/m/mvg.md) | mvg | vector | library |
@@ -2938,6 +2944,7 @@
 | 2001 | [MJ2](formats/m/mj2.md) | mj2 mjp2 | animation | open tool |
 | 2001 | [mkwinfont font description](formats/m/mkwinfont-fd.md) | fd | game graphics, sprite or bitmap font, text or character art | open tool |
 | 2001 | [MNG](formats/m/mng.md) | mng | animation | library |
+| <=2001 | [Monopoly Tycoon TT texture](formats/m/monopoly-tycoon-tt.md) | tt | raster, texture | open tool |
 | 2001 | [MP4 and the ISO base media format](formats/m/mp4-iso-media.md) | mp4 m4v 3gp 3g2 f4v mj2 | video | open tool |
 | <=2001 | [MSH model (Lego Island 2)](formats/l/lego-island-2-msh.md) | msh | 3D model or scene | open tool |
 | 2001 | [MU Online textures (OZJ, OZT, OZB)](formats/m/mu-online-textures.md) | ozj ozt ozb ozp mmk | texture | open tool |
@@ -3448,6 +3455,7 @@
 | <=2004 | [MapInfo geoset (GST)](formats/m/mapinfo-geoset.md) | gst | scientific or geospatial | original software |
 | <=2004 | [MD5 mesh and animation](formats/m/md5-mesh-and-animation.md) | md5mesh md5anim md5camera | 3D model or scene, animation | open tool |
 | <=2004 | [Mebius MCG picture](formats/m/mebius-mcg.md) | mcg msk | raster | open tool |
+| <=2004 | [Metal Gear Solid: The Twin Snakes film](formats/m/metal-gear-solid-vp3.md) | vp3 | video | open tool |
 | <=2004 | [Michigan: Report from Hell TME textures](formats/m/michigan-report-from-hell-tme.md) | tme gmd gmf | texture | open tool |
 | <=2004 | [MSH model (RF Online)](formats/r/rf-online-msh.md) | msh | 3D model or scene | open tool |
 | <=2004 | [MyPhotoZip photo](formats/m/myphotozip.md) |  | raster | original software |
@@ -3683,9 +3691,11 @@
 | <=2006 | [Leica LIF](formats/l/leica-lif.md) | lif lifext | scientific or geospatial | open tool |
 | <=2006 | [LiLiM ABM picture](formats/l/lilim-abm.md) | abm | raster, animation | open tool |
 | <=2006 | [Liquid Entertainment font (LFN)](formats/l/liquid-entertainment-lfn.md) | lfn | game graphics, sprite or bitmap font | original software |
+| <=2006 | [Made Man WIM texture](formats/m/made-man-wim.md) | wim | raster, texture | open tool |
 | <=2006 | [MapInfo Workspace](formats/m/mapinfo-workspace.md) | wor mws | document, catalogue or container, scientific or geospatial | open tool |
 | <=2006 | [Medieval II: Total War texture](formats/m/medieval-ii-texture.md) | texture | texture, game graphics, sprite or bitmap font | open tool |
 | 2006 | [Microsoft XNA Compiled Format](formats/m/microsoft-xna-compiled-format.md) | xnb | texture | open tool |
+| <=2006 | [MoonShell DPG](formats/m/moonshell-dpg.md) | dpg | video | open tool |
 | <=2006 | [MT Framework model (Capcom MOD and MRL)](formats/m/mt-framework-mod.md) | mod mrl | 3D model or scene | open tool |
 | <=2006 | [Mustangpeak thumbnail album](formats/m/mustangpeak-thumbnail-album.md) | album | document, catalogue or container, raster | library |
 | <=2006 | [Nanonis SXM](formats/n/nanonis-sxm.md) | sxm dat | scientific or geospatial | open tool |
@@ -3790,6 +3800,7 @@
 | <=2007 | [MegaTexture (.mega)](formats/d/doom-3-megatexture.md) | mega | texture | original software |
 | <=2007 | [Morpheus layout](formats/m/morpheus-layout.md) | aml | animation | original software |
 | <=2007 | [MT Framework texture (Capcom)](formats/c/capcom-mt-framework-tex.md) | tex | texture | open tool |
+| <=2007 | [MTV Video](formats/m/mtv-video.md) | mtv amv | video | open tool |
 | <=2007 | [MyScript Notes page](formats/m/myscript-notes.md) | notes | vector | open tool |
 | <=2007 | [mySewnet machine font (VF3)](formats/m/mysewnet-vf3-font.md) | vf3 | vector | original software |
 | <=2007 | [Nitro Stunt Racing TEX texture](formats/n/nitro-stunt-racing-tex.md) | tex | texture | open tool |
@@ -4061,6 +4072,7 @@
 | <=2009 | [Zebra TTP font and logotype](formats/z/zebra-ttp-kiosk-printer-font-logo.md) |  | game graphics, sprite or bitmap font, raster | documentation only |
 | <=2010 | [3D World Studio mesh (SMF)](formats/0-9/3d-world-studio-mesh.md) | smf | 3D model or scene | library |
 | <=2010 | [3dMD face scan (TSB)](formats/0-9/3dmd-tsb.md) | tsb | 3D model or scene, scientific or geospatial | original software |
+| <=2010 | [4A Engine texture (Metro 512, 1024 and 2048)](formats/m/metro-4a-texture.md) | 512 1024 2048 512c 1024c 2048c | raster, texture | open tool |
 | <=2010 | [Adobe HTTP Dynamic Streaming (F4M, F4F)](formats/a/adobe-hds-f4f.md) | f4m f4f f4x abst | video, document, catalogue or container | library |
 | <=2010 | [Agisoft Metashape and PhotoScan files](formats/a/agisoft-metashape.md) | psx psz oc3 tls | 3D model or scene, scientific or geospatial | open tool |
 | <=2010 | [AIPD](formats/a/aipd.md) | apd aipd | scientific or geospatial | open tool |
@@ -4327,8 +4339,10 @@
 | <=2012 | [Infinity Engine Enhanced Edition font (FNT)](formats/i/infinity-engine-ee-fnt.md) | fnt | game graphics, sprite or bitmap font | original software |
 | <=2012 | [Inspiration document (ISF)](formats/i/inspiration-document.md) | isf | vector, document, catalogue or container | original software |
 | <=2012 | [KG-Chart cross stitch chart (STH)](formats/k/kg-chart-sth-pattern.md) | sth sthbw sthmb | vector | closed program only |
+| <=2012 | [KungFu Strike model (A3D)](formats/k/kungfu-strike-a3d.md) | a3d | 3D model or scene | open tool |
 | <=2012 | [Laesser MST embroidery](formats/l/laesser-mst-embroidery.md) | mst | vector | closed program only |
 | <=2012 | [Legend of Grimrock model (MODEL)](formats/l/legend-of-grimrock-model.md) | model | 3D model or scene | open tool |
+| <=2012 | [Little Inferno BGRA picture](formats/l/little-inferno-bgra.md) | bgra | raster, game graphics, sprite or bitmap font | open tool |
 | <=2012 | [Lune of Eden model (MES, SKM)](formats/l/lune-of-eden-model.md) | mes skm | 3D model or scene | closed program only |
 | 2012 | [Lytro LFP](formats/l/lytro-lfp.md) | lfp lfr | camera raw | open tool |
 | <=2012 | [MakerBot S3G and X3G toolpath](formats/m/makerbot-s3g-x3g.md) | s3g x3g | 3D model or scene | open tool |
@@ -4606,6 +4620,7 @@
 | 2016 | [Lepton](formats/l/lepton.md) | lep ujg | raster | library |
 | 2016 | [Mad Studio](formats/m/mad-studio.md) | gr0 gr1 gr2 gr3 an2 an4 an5 tl4 spr mpl msl | raster | open tool |
 | <=2016 | [MagicaVoxel VOX](formats/m/magicavoxel-vox.md) | vox | 3D model or scene | open tool |
+| <=2016 | [Majiro RCT and RC8 pictures](formats/m/majiro-image.md) | rct rc8 | raster | open tool |
 | <=2016 | [Mapbox Vector Tile](formats/m/mapbox-vector-tile.md) | mvt pbf | vector, scientific or geospatial | library |
 | 2016 | [Mi Band 2 font (HMZK)](formats/m/mi-band-2-font.md) | hmzk ft | game graphics, sprite or bitmap font | open tool |
 | <=2016 | [Microsoft Fresh Paint](formats/f/fresh-paint.md) | fppx | raster | original software |
@@ -4731,6 +4746,7 @@
 | <=2019 | [Jaw3D model (JAW)](formats/j/jaw3d-jaw.md) | jaw | 3D model or scene | closed program only |
 | 2019 | [JPEG XS](formats/j/jpeg-xs.md) | jxs jxsc jxsi jxss | raster | open tool |
 | <=2019 | [Kill la Kill IF model (MDL)](formats/k/kill-la-kill-if-mdl.md) | mdl | 3D model or scene | open tool |
+| <=2019 | [Malie DZI picture list](formats/m/malie-dzi.md) | dzi | raster, document, catalogue or container | open tool |
 | 2019 | [MIAF](formats/m/miaf.md) |  | raster | library |
 | <=2019 | [NeoX mesh](formats/n/neox-mesh.md) | mesh gim mtg | 3D model or scene | open tool |
 | ~2019 | [Pixelorama PXO](formats/p/pixelorama-pxo.md) | pxo | animation | open tool |
@@ -4929,7 +4945,6 @@
 |  | [3D World Studio map (3DW)](formats/0-9/3d-world-studio-map.md) | 3dw | 3D model or scene | open tool |
 |  | [3DO stream](formats/0-9/3do-stream.md) | str film stream | video | open tool |
 |  | [3hs Theme (HSTX)](formats/0-9/3hs-theme.md) | hstx | raster, document, catalogue or container | open tool |
-|  | [4A Engine texture (Metro 512, 1024 and 2048)](formats/m/metro-4a-texture.md) | 512 1024 2048 512c 1024c 2048c | raster, texture | open tool |
 |  | [8088 Corruption film (TMV)](formats/0-9/8088-corruption-tmv.md) | tmv | video, text or character art | open tool |
 |  | [8bit mapped color (CLR)](formats/0-9/8bit-mapped-color.md) | clr | raster | closed program only |
 |  | [9Dragons model (X3D)](formats/n/nine-dragons-x3d.md) | x3d | 3D model or scene | open tool |
@@ -5024,7 +5039,6 @@
 |  | [Animator Pro tween (TWE)](formats/a/animator-tween.md) | twe | vector, animation | original software |
 |  | [Anime Game System CG](formats/a/anime-game-system-cg.md) | cg | raster, animation | open tool |
 |  | [Ankh GPD and MSK](formats/a/ankh-gpd.md) | gpd msk | raster | open tool |
-|  | [ANM animation (Maelstrom)](formats/m/maelstrom-1992-anm.md) | anm | animation | open tool |
 |  | [Anomaly Defenders DDS texture](formats/a/anomaly-defenders-dds.md) | dds | texture | open tool |
 |  | [AnotherRoom GR1 picture](formats/a/anotherroom-gr1.md) | gr1 | raster | open tool |
 |  | [Anycubic Photon Workshop archive (PWSZ)](formats/a/anycubic-pwsz.md) | pwsz pm7 pm7m pm4u | raster, vector | open tool |
@@ -5764,7 +5778,6 @@
 |  | [KrisCards card or template](formats/k/kriscards-card.md) | krs | raster | nothing found |
 |  | [KScript KGP picture](formats/k/kscript-kgp.md) | kgp | raster | open tool |
 |  | [KScript KSL mask](formats/k/kscript-ksl.md) | ksl | raster | open tool |
-|  | [KungFu Strike model (A3D)](formats/k/kungfu-strike-a3d.md) | a3d | 3D model or scene | open tool |
 |  | [Kuvio diagram (KUV)](formats/k/kuvio-diagram.md) | kuv | vector | open tool |
 |  | [KVIrc theme package](formats/k/kvirc-theme.md) | kvt kvc | document, catalogue or container, raster | open tool |
 |  | [KyPlot document](formats/k/kyplot.md) | kyp fun | document, catalogue or container, vector | original software |
@@ -5809,11 +5822,9 @@
 |  | [Linearity Curve](formats/l/linearity-curve.md) | curve vectornator | vector | open tool |
 |  | [Linearity Move animation](formats/l/linearity-move.md) | move | animation | original software |
 |  | [LinePack (Acorn Replay)](formats/a/acorn-linepack.md) |  | video | open tool |
-|  | [Lionel Traintown BMX sprites](formats/l/lionel-traintown-bmx.md) | bmx | raster, game graphics, sprite or bitmap font | open tool |
 |  | [LiquidArt image](formats/l/liquidart-image.md) | lai | raster | nothing found |
 |  | [Lispix Ripple](formats/l/lispix-ripple.md) | rpl raw | scientific or geospatial | library |
 |  | [LiteStep Theme](formats/l/litestep-theme.md) | lsz | raster, document, catalogue or container | open tool |
-|  | [Little Inferno BGRA picture](formats/l/little-inferno-bgra.md) | bgra | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Living Scenes (LPS, SAW)](formats/l/living-scenes.md) | lps saw | raster | closed program only |
 |  | [Lixel CyberColor (LCC, LCC2)](formats/l/lcc-xgrids-gaussian-splats.md) | lcc lcc2 lci bin | 3D model or scene | open tool |
 |  | [LMLM4](formats/l/lmlm4.md) | lml | video | open tool |
@@ -5829,22 +5840,18 @@
 |  | [Macintosh font suitcase](formats/m/mac-font-suitcase.md) | dfont suit sui rsrc | document, catalogue or container | open tool |
 |  | [Macintosh Japanese bitmap font (fbit and HFNT)](formats/m/mac-fbit-font.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Macintosh Type 1 font (LWFN)](formats/m/mac-type-1-font.md) |  | vector | library |
-|  | [Made Man WIM texture](formats/m/made-man-wim.md) | wim | raster, texture | open tool |
 |  | [Madori Windows floor plan](formats/m/madori-windows-plan.md) | mdw | vector | original software |
 |  | [Magellan map (IMI)](formats/m/magellan-imi.md) | imi | scientific or geospatial, document, catalogue or container | unproven decoder only |
 |  | [MAGES. plain console picture](formats/m/mages-console-picture.md) |  | raster, texture | open tool |
-|  | [Magic Lantern DIFF animation](formats/m/magic-lantern-diff.md) | diff | animation | open tool |
 |  | [Magic Lantern video (MLV)](formats/m/magic-lantern-mlv.md) | mlv m00 m01 m02 | video, camera raw | open tool |
 |  | [Magic Picture image](formats/m/magic-picture-mim.md) | mim | raster | original software |
 |  | [MagicDraw UML diagram](formats/m/magicdraw-uml.md) | mdxml mdzip | vector | open tool |
 |  | [MagicYUV](formats/m/magicyuv.md) |  | video | open tool |
 |  | [MAGIX Video (MXV)](formats/m/magix-video-mxv.md) | mxv | video | library |
-|  | [Majiro RCT and RC8 pictures](formats/m/majiro-image.md) | rct rc8 | raster | open tool |
 |  | [Make The Cut! project (MTC)](formats/m/make-the-cut-project.md) | mtc | vector | original software |
 |  | [Maker Interchange Format (MIF)](formats/f/framemaker-mif.md) | mif | document, catalogue or container, vector | original software |
 |  | [MakerBot instruction file](formats/m/makerbot-instruction-file.md) | makerbot | 3D model or scene | open tool |
 |  | [Makkoya font](formats/m/makkoya-font.md) | fnt | font, game graphics, sprite or bitmap font | nothing found |
-|  | [Malie DZI picture list](formats/m/malie-dzi.md) | dzi | raster, document, catalogue or container | open tool |
 |  | [Manchester Scene Description Language (MSDL)](formats/m/msdl-manchester.md) | msdl | 3D model or scene | open tool |
 |  | [Map Markup Language](formats/m/mapml.md) | mapml | vector, scientific or geospatial | library |
 |  | [MapView (OGF2)](formats/m/mapview-ogf2.md) | ogf2 | raster | closed program only |
@@ -5865,7 +5872,6 @@
 |  | [MeshLab project (MLP, MLB)](formats/m/meshlab-project.md) | mlp mlb | 3D model or scene | open tool |
 |  | [Metacity theme](formats/m/metacity-theme.md) | xml | document, catalogue or container | open tool |
 |  | [MetaImage](formats/m/metaimage.md) | mha mhd | scientific or geospatial, raster | library |
-|  | [Metal Gear Solid: The Twin Snakes film](formats/m/metal-gear-solid-vp3.md) | vp3 | video | open tool |
 |  | [MetaPost mpx](formats/m/metapost-mpx.md) | mpx | vector | open tool |
 |  | [Metop EPS native format](formats/m/metop-eps-native.md) | nat | scientific or geospatial | open tool |
 |  | [Mets Images files](formats/m/mets-images.md) | mbt m3t md2 mpl | raster, document, catalogue or container | nothing found |
@@ -5880,7 +5886,6 @@
 |  | [MicroVision GPC picture](formats/m/microvision-gpc.md) | gtx | raster | open tool |
 |  | [Mii data](formats/m/mii-data.md) | rcd rsd cfsd ffsd charinfo mii mae miigx | 3D model or scene | open tool |
 |  | [MikuMikuDance sphere map](formats/m/mikumikudance-sphere-map.md) | sph spa | texture, raster | open tool |
-|  | [Milestone PCX](formats/m/milestone-pcx.md) | pcx | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Milestones schedule](formats/m/milestones-schedule.md) | mls ml3 ml4 ml5 ml6 ml7 ml8 ml9 mla mlb mld mle mlf mlg mlh mlj mlp mlq | document, catalogue or container, vector | original software |
 |  | [MilkShape 3D model](formats/m/milkshape-3d-model.md) | ms3d txt | 3D model or scene, animation | open tool |
 |  | [MindGenius map (MGMF, MGMX)](formats/m/mindgenius.md) | mgmf mgmx mgmt mgtx | vector, document, catalogue or container | closed program only |
@@ -5901,8 +5906,6 @@
 |  | [modo scene (LXO)](formats/m/modo-lxo.md) | lxo lxp lxe lxl | 3D model or scene | open tool |
 |  | [MOLA gridded topography table (EGDR)](formats/m/mola-egdr.md) | tab | scientific or geospatial | nothing found |
 |  | [Molecular Constructor molecule (MC)](formats/m/molecular-constructor.md) | mc | 3D model or scene, scientific or geospatial | original software |
-|  | [Monopoly Tycoon TT texture](formats/m/monopoly-tycoon-tt.md) | tt | raster, texture | open tool |
-|  | [MoonShell DPG](formats/m/moonshell-dpg.md) | dpg | video | open tool |
 |  | [Morfit WorldBuilder world](formats/m/morfit-worldbuilder-wld.md) | wld | 3D model or scene | open tool |
 |  | [Motion Graphics template](formats/m/motion-graphics-template.md) | mogrt aegraphic prgraphic | animation, vector, document, catalogue or container | library |
 |  | [Motion JPEG](formats/m/mjpeg-video.md) | mjpg mjpeg | video | open tool |
@@ -5918,14 +5921,12 @@
 |  | [MSU Lossless Video (MSUD)](formats/m/msu-lossless-video.md) | avi | video | open tool |
 |  | [MSU Screen Capture Lossless (SCLS)](formats/m/msu-screen-capture.md) | avi | video | open tool |
 |  | [MTcad drawing](formats/m/mtcad-drawing.md) | dra par | vector | original software |
-|  | [MTV Video](formats/m/mtv-video.md) | mtv amv | video | open tool |
 |  | [MTXT texture (MercurySteam)](formats/m/mercury-steam-mtxt.md) | bin | texture | open tool |
 |  | [Multi-Vue icon](formats/m/multi-vue-icon.md) |  | raster, icon or cursor | open tool |
 |  | [Multipaint page](formats/m/multipaint.md) | bin | raster | open tool |
 |  | [MuPAD graphics (XVC, XVZ)](formats/m/mupad-vcam-graphics.md) | xvc xvz | vector, scientific or geospatial | original software |
 |  | [Muppet Treasure Island SPR picture](formats/m/muppet-treasure-island-spr.md) | spr | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Musaic Box texture](formats/m/musaic-box-tex.md) |  | texture | open tool |
-|  | [MV film (Moving Puzzles)](formats/m/moving-puzzles-mv.md) | mv | animation | open tool |
 |  | [MVI1 and MVI2 (Ikarion)](formats/i/ikarion-mvi.md) | mvi | animation | open tool |
 |  | [MVImage (BRUSH)](formats/m/mvimage-brush.md) | brush | raster | closed program only |
 |  | [MVR CCTV](formats/m/mvr-cctv.md) | mvr | video | open tool |
@@ -6008,7 +6009,6 @@
 |  | [Nusoft (WIP)](formats/n/nusoft-wip.md) | wip | raster | closed program only |
 |  | [NUT texture package (NTP3, NTWU, NTWD, NTXR)](formats/n/nut-ntp3-ntwu.md) | nut ntxr | texture | open tool |
 |  | [NXEngine sprite information (SIF)](formats/n/nxengine-sif.md) | sif | game graphics, sprite or bitmap font | open tool |
-|  | [NXL video (The Lawnmower Man)](formats/l/lawnmower-man-nxl.md) | nxl | animation | open tool |
 |  | [NxLib DCG picture](formats/n/nxlib-dcg.md) | dcg | raster | open tool |
 |  | [NXTCH texture (Level-5)](formats/l/level-5-nxtch.md) | nxtch | texture | open tool |
 |  | [Nyx image bank](formats/n/nyx-image-bank.md) |  | game graphics, sprite or bitmap font | original software |

@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The name was searched for on archive.org, GitHub and the web on 28 December 2026.
 
 ## Related formats
 

@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tex"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Holistic Design"]
 first_released: "<=2002"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Mall Tycoon TEX texture
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Mall Tycoon](https://archive.org/details/mall-tycoon-2002-holistic-take-2-interactive-cd), Windows, 2002, the CD
+- [Mall Tycoon](https://archive.org/details/malltycoon_202110), Windows
+- [Mall Tycoon](https://archive.org/details/Mall_Tycoon_-_Win98_Eng), Windows, English
+- [Mall Tycoon](https://archive.org/details/Mall_Tycoon-DE-trgf), Windows, German
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -79,5 +84,6 @@ Numbers have the low byte first.
 
 ## Sources
 
+- Maker: [Wikipedia: Mall Tycoon](https://en.wikipedia.org/wiki/Mall_Tycoon)
 - Date: <https://en.wikipedia.org/wiki/Mall_Tycoon>
 - [`Viewer_MUK_MUKFILE_2_TEX_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_MUK_MUKFILE_2_TEX_TEX.java)

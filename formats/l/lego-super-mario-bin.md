@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "developer", "samples", "specification"]
 ---
 
 # LEGO Super Mario BIN pictures
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [LEGO Super Mario 2.5.1](https://archive.org/details/lego-super-mario-v-2.5.1-unknown), Android
+
+It was not opened for this page.
 
 ## Related formats
 

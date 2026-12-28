@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["tt"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Deep Red Games"]
+first_released: "<=2001"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Monopoly Tycoon TT texture
@@ -54,7 +54,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Monopoly Tycoon, demo](https://archive.org/details/monopoly-tycoon-the-times-demo-uk), Windows, given away with The Times
+- [Monopoly Tycoon, demo 1.0](https://archive.org/details/kelloggs_monopoly_tycoon), Windows, 2002, given away by Kellogg's
+- [Monopoly Tycoon](https://archive.org/details/monopoly_tycoon_pc_cd_es), Windows, 2001, Spanish
+- [Monopoly Tycoon](https://archive.org/details/Nova_MonopolyTycoon-Alt3_USA), Windows, USA
+- [Monopoly Tycoon 1.2](https://archive.org/details/MonopolyTycoon1.2), the patch of 2001
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -81,5 +87,5 @@ Numbers have the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: Monopoly Tycoon](https://en.wikipedia.org/wiki/Monopoly_Tycoon)
 - [Game Extractor, `Viewer_BIN_26_TT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BIN_26_TT.java)

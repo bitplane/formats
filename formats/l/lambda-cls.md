@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. GARbro names the game Amairo Senki for this engine; archive.org was searched on 28 December 2026 for that name.
 
 ## Related formats
 

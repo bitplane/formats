@@ -45,6 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [GoDot: Mandelbrot Construction Set loader](https://www.godot64.de/german/l_mcs.htm): the parts of the file and the packing (in German)
 - [GoDot: l_MCS.a](https://github.com/godot64/GoDot/blob/d08cc20e79235b5d9b0e6bc75cb73772e9ce5a80/loaders/l_MCS.a): the loader's source
 - [GoDot: s_MCSfli.a](https://github.com/godot64/GoDot/blob/d08cc20e79235b5d9b0e6bc75cb73772e9ce5a80/savers/s_MCSfli.a): the saver's source
+- [64'er 11/1994](https://archive.org/details/64ermagazin199411), in German: describes GoDot's loader and calls the Mandelbrot Construction Set a program for FLI pictures
+- [GO64! 12/1999](https://archive.org/details/GO64_1999-12_CSW_Verlag_DE_en): says that the program is from the magazine 64'er
 
 ## Samples
 
@@ -52,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026, titles and texts. By GO64! the program came from the magazine 64'er, so one of the magazine's disks probably has it; which one is not known.
 
 ## Related formats
 

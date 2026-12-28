@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["bmx"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Dynamix"]
+first_released: "<=1999"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Lionel Traintown BMX sprites
@@ -56,7 +56,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lionel Traintown, demo](https://archive.org/details/LionelTrainTown_zip), Windows, 1999
+- [3-D Ultra Lionel Traintown](https://archive.org/details/3d-trains), Windows, 1999
+- [3-D Ultra Lionel Traintown](https://archive.org/details/Sierra_Lionel_Trains_Traintown_3D_Ultra_Win95_1999_Eng), Windows, 1999, English
+- [3-D Ultra Lionel Traintown Deluxe](https://archive.org/details/TRAINTOWNDL), Windows, 2000; the pictures lie inside its archives `AutoRun.tbv` and `Train/DataGame.tbv` (183,910,400 bytes)
+- [3-D Ultra Lionel Traintown Deluxe](https://archive.org/details/S7099910), Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -108,5 +114,5 @@ The top row comes first.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [3-D Ultra Lionel Traintown at archive.org](https://archive.org/details/3d-trains)
 - [Game Extractor, `Viewer_TBV_TBVOL_BMX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TBV_TBVOL_BMX.java)

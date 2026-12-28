@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org and Aminet were searched on 28 December 2026. The readme of [mariaconv](https://aminet.net/gfx/conv/mariaconv.readme) says that the disk of the game has pictures named `maria1` to `maria9`, `mariaoption` and `Mariatitle`.
 
 ## Related formats
 

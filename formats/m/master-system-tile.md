@@ -52,7 +52,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The maker's own kits for games were not found on archive.org on 28 December 2026. Later programs by others that edit such tiles:
+
+- [Tile Layer Pro 1.1](https://archive.org/details/tlp11), Windows, 2001
+- [Tile Molester](https://archive.org/details/tm_20230212), 2005
+
+Neither was opened for this page.
 
 ## Related formats
 

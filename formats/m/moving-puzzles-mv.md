@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["mv"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Ravensburger Interactive"]
+first_released: "<=1998"
+date_basis: "sourced limit: discs of the series of 1998"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # MV film (Moving Puzzles)
@@ -50,7 +50,21 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Discs of the series; in the file lists that were looked at the films lie in larger files such as `MAIN.MVA` and `MEDIA.PAK`, and no `.mv` was seen:
+
+- [Moving Puzzle Wild Life](https://archive.org/details/MPWild), Windows
+- [Moving Puzzle Sea World](https://archive.org/details/mpsea-w), Windows
+- [Moving Puzzle Action Flights](https://archive.org/details/MPAction), Windows
+- [Moving Puzzle Cats](https://archive.org/details/MPCats), Windows
+- [Moving Puzzle Fun Sports](https://archive.org/details/MPFun), Windows
+- [Moving Puzzle Nature Events](https://archive.org/details/MPNat), Windows
+- [Moving Puzzle Jungle World](https://archive.org/details/MPJungle), Windows
+- [Moving Puzzle Motor Sports](https://archive.org/details/MPMotor), Windows
+- [Moving Puzzle Sport](https://archive.org/details/MOVPUZ), Windows, 1998, Danish
+- [Moving Puzzle: Oceanos Vivos](https://archive.org/details/moving-puzzle-oceanos-vivos), Windows, 1998
+- [Moving Puzzle: Backstreet Boys](https://archive.org/details/moving-puzzle-backstreet-boys-europe), Windows, Europe
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -111,5 +125,5 @@ The sums keep only their low 8 bits.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Moving Puzzle: Oceanos Vivos at archive.org](https://archive.org/details/moving-puzzle-oceanos-vivos)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

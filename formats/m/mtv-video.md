@@ -7,8 +7,8 @@ extensions: ["mtv", "amv"]
 mime_types: []
 platforms: ["media players"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2007"
+date_basis: "sourced limit: the files on the driver disc below, July 2007"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["samples", "documentation", "developer"]
 ---
 
 # MTV Video
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MaxJam Audio Photo Video Player, driver disc](https://archive.org/details/maxjam-audio-photo-video-player-driver-disk), by its page with "MTV Video Converter" for Windows and a manual
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -91,5 +93,5 @@ A picture has 2 bytes for each pixel, high byte first: red 5 bits, green 6, blue
 
 ## Sources
 
-- Date: no source
+- Date: [the file list of the disc](https://archive.org/details/maxjam-audio-photo-video-player-driver-disk)
 - [`mtv.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/mtv.c)

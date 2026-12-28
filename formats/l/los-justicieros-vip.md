@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["vip"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Dinamic Multimedia"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software"]
+needs: []
 ---
 
 # VIP video (Los Justicieros)
@@ -46,11 +46,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- On the disc of the first item below, in `FILES`: `CLAPS.VIP` (28,529 bytes), `ENOUGH.VIP` (15,386 bytes), `EX_DOCT.VIP` (159,395 bytes), February 1996
 
 ## Original software
 
-None recorded yet.
+- [Los Justicieros](https://archive.org/details/pcfsite-los-justicieros), DOS, image of the CD
+- [Los Justicieros](https://archive.org/details/Los_Justicieros_Spain), DOS, Spain
+- [Los Justicieros](https://archive.org/details/msdos_Los_Justicieros_1996), DOS, 1996
+
+None of them was opened for this page.
+
+The game follows a laserdisc game for arcades: [Los Justicieros (Zorton Brothers)](https://archive.org/details/los-justicieros-zorton-brothers-picmatic-1993-cav-pal-spanish), Picmatic, 1993.
 
 ## Related formats
 
@@ -124,5 +130,6 @@ The 4 bytes are 16 bits for the pixels (2 bytes) and two colours. A bit 0 means 
 
 ## Sources
 
+- Maker: [Wikipedia: Los Justicieros](https://en.wikipedia.org/wiki/Los_Justicieros_%28video_game%29)
 - Date: <https://en.wikipedia.org/wiki/Los_Justicieros_(video_game)>
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tme", "gmd", "gmf"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
+developers: ["Grasshopper Manufacture"]
 first_released: "<=2004"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "original software", "specification"]
 ---
 
 # Michigan: Report from Hell TME textures
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the title and the numbers of the discs; it has only the [cover](https://archive.org/details/sles-53073-spain-covers_JPG), the [manual](https://archive.org/details/sles-53073-spain-manual_JPG) and the [label of the Japanese disc](https://archive.org/details/michigan-disc), and films of the game.
 
 ## Related formats
 
@@ -97,6 +97,7 @@ In pixels of 4 bits the low half of a byte is the left one. Full opacity is 128.
 
 ## Sources
 
+- Maker: [Wikipedia: Michigan: Report from Hell](https://en.wikipedia.org/wiki/Michigan:_Report_from_Hell)
 - Date: <https://en.wikipedia.org/wiki/Michigan:_Report_from_Hell>
 - [`Viewer_GMD_GMDF_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_GMD_GMDF_TEX.java)
 - [`Plugin_GMD_GMDF`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_GMD_GMDF.java)

@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["bin"]
 mime_types: []
 platforms: ["Wii"]
-developers: []
+developers: ["Ubisoft Montpellier", "Ubisoft Milan", "Ubisoft Paris"]
 first_released: "<=2010"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Michael Jackson: The Experience BIN textures
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Michael Jackson: The Experience](https://archive.org/details/michael-jackson-the-experience-walmart-edition), Wii, USA
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -80,6 +82,7 @@ The next header follows at once. The bottom row of the picture comes first. At t
 
 ## Sources
 
+- Maker: [Wikipedia: Michael Jackson: The Experience](https://en.wikipedia.org/wiki/Michael_Jackson:_The_Experience), for the Wii version
 - Date: <https://en.wikipedia.org/wiki/Michael_Jackson:_The_Experience>
 - [`Viewer_BIN_37_BINTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BIN_37_BINTEX.java)
 - [`Plugin_BIN_37`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_BIN_37.java)

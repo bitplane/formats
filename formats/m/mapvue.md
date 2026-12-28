@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["map"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ADE Phase Shift"]
 first_released: "<=2009"
 date_basis: "sourced limit: Gwyddion's news list, which says when the reader was added"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "original software", "documentation"]
 ---
 
 # MapVue
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [mapvue.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/mapvue.c), Gwyddion's reader, in a copy of its source on GitHub
 
 The reader refers to a description of the format, but does not say where it is.
+- [ADE MicroXAM-100 Optical Profilometer](https://archive.org/details/manualzilla-id-5974323), a laboratory's manual that names MapVue as the program that works on the measured pictures
 
 ## Samples
 
@@ -52,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org and the web were searched on 28 December 2026; there are only manuals and papers that name the program. The web archive did not answer for the site of the maker, phase-shift.com.
 
 ## Related formats
 
@@ -88,5 +89,6 @@ None recorded yet.
 
 ## Sources
 
+- Maker: [manual of the MicroXAM-100](https://archive.org/details/manualzilla-id-5974323)
 - Date: [Gwyddion's news list](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/NEWS)
 - [mapvue.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/mapvue.c)

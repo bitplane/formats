@@ -6,7 +6,7 @@ kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["PlayStation", "Windows"]
-developers: []
+developers: ["Psygnosis"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # ANIM sprites (The Adventures of Lomax)
@@ -52,7 +52,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Adventures of Lomax, demo](https://archive.org/details/ADVLOMAX), Windows, 1997; its file list shows no level files by name
+- [The Adventures of Lomax](https://archive.org/details/LOMAX95), Windows
+- [The Adventures of Lomax](https://archive.org/details/lomax-psygnosis-1997-pc), Windows, 1997
+- [The Adventures of Lomax](https://archive.org/details/Lomax_201802), Windows
+- [The Adventures of Lomax](https://archive.org/details/psx_lomax), PlayStation, 1996
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -85,6 +91,7 @@ Apart from the length of a chunk, numbers have the low byte first.
 
 ## Sources
 
+- Maker: [Wikipedia: The Adventures of Lomax](https://en.wikipedia.org/wiki/The_Adventures_of_Lomax)
 - Date: <https://en.wikipedia.org/wiki/The_Adventures_of_Lomax>
 - [`lomax.py`](https://github.com/moralrecordings/mrcrowbar/blob/e09f767b137d385ac00928f07214b0f11eac72f0/mrcrowbar/lib/games/lomax.py)
 - [file formats](https://github.com/szymon-sicinski/lomax-modern/blob/9f4aa928296fb88928f5884736db3936cdb16058/docs/file-formats.md)

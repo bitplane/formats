@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tex"]
 mime_types: []
 platforms: ["Windows", "Xbox"]
-developers: []
+developers: ["Climax Brighton"]
 first_released: "<=2002"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # MotoGP: Ultimate Racing Technology TEX texture
@@ -51,7 +51,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The pictures lie inside the `.ark` archives of the games.
+
+- [MotoGP: Ultimate Racing Technology](https://archive.org/details/moto-gp_202403), Windows, 2002, disc with `pcdata/bikes/bikes.ark` (14,775,912 bytes) and `frontend.ark`
+- [MotoGP: Ultimate Racing Technology 2](https://archive.org/details/MotoGP_Ultimate_Racing_Technology_2_Win98_2004_Eng), Windows
+- [MotoGP: Ultimate Racing Technology 2](https://archive.org/details/motogp-2-pc), Windows
+- [MotoGP: Ultimate Racing Technology 3, demo](https://archive.org/details/MotoGP3_20140425), Windows, 2005
+- [MotoGP: Ultimate Racing Technology 3](https://archive.org/details/motogp-3-pc), Windows, 2005, disc with `pcdata/frontend.ark`
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -101,5 +109,6 @@ Numbers have the low byte first.
 
 ## Sources
 
+- Maker: [Wikipedia: MotoGP: Ultimate Racing Technology](https://en.wikipedia.org/wiki/MotoGP:_Ultimate_Racing_Technology)
 - Date: <https://en.wikipedia.org/wiki/MotoGP:_Ultimate_Racing_Technology>
 - [`Viewer_ARK_2_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_ARK_2_TEX.java)

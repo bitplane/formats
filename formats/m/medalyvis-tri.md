@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. archive.org and the web were searched on 28 December 2026 for "MedAlyVis"; only the programs that import the files name it.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # LRIT and HRIT weather satellite files
@@ -60,11 +60,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Sample data of the Japan Meteorological Agency](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/sample_hrit.html): HRIT and LRIT files of Himawari-8 and Himawari-9, for example [IMG_DK01IR1_201703080230.zip](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/hsd_sampleC/IMG_DK01IR1_201703080230.zip)
 
 ## Original software
 
-None recorded yet.
+The program that makes the files at the ground stations was not found. Programs of the weather services themselves:
+
+- [Converter from Himawari Standard Data to HRIT](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/hsd_sample/sample_code_hrit122.zip), source code of the Japan Meteorological Agency, from [its page of sample data](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/spsg_sample.html)
+- [Converter from HRIT to NetCDF](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/hsd_sample/sample_code_hnetcdf.zip), from the same page
+- [PublicDecompWT](https://gitlab.eumetsat.int/open-source/PublicDecompWT), source code of EUMETSAT, unpacks the wavelet compression in the files of the second Meteosat satellites
+
+None of them was opened for this page.
 
 ## Related formats
 

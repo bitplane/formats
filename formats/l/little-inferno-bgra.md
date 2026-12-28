@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["bgra"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Tomorrow Corporation"]
+first_released: "<=2012"
+date_basis: "sourced limit: the release of the game, 19 November 2012"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Little Inferno BGRA picture
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Little Inferno](https://store.steampowered.com/app/221260), Windows, at Steam, 2012
+- [Little Inferno 1.2](https://archive.org/details/LittleInferno1.2EuSouAndroid), Android
+- [Little Inferno 2.0.2](https://archive.org/details/little_inferno_2.0.2_ios_9.0), iOS
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -73,5 +77,5 @@ Numbers have the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Little Inferno at Steam](https://store.steampowered.com/app/221260)
 - [Game Extractor, `Viewer_NoExt_4_BGRA.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_NoExt_4_BGRA.java)

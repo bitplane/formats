@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["pcx"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Milestone"]
+first_released: "<=1999"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Milestone PCX
@@ -50,7 +50,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Superbike World Championship](https://archive.org/details/superbike_202103), Windows, 1999, image of the disc; the archives are there as files, such as `Gfx/DUCATI.MIX` (26,735 bytes), `Gfx/COCKPIT.MIX` (222,703 bytes) and `Data/Bikes.mix`
+
+Later games of the same maker; whether they still have such pictures is not proven:
+
+- [Superbike 2000, demo](https://archive.org/details/Superbike2000Demo), Windows
+- [Superbike 2000](https://archive.org/details/superbike-2000-pc), Windows, 2000, USA
+- [Superbike 2001, demo](https://archive.org/details/superbike), Windows, 2000
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -81,9 +89,10 @@ The run packing of PCX isn't used. The reader knows only files with version 5 in
 
 - A search of public code found no other reader.
 - The reader takes the palette as blue, green and red, unlike plain PCX. We found nothing to check this against.
-- The reader names no game. "Milestone" may be the maker of the games, but the source doesn't say so.
+- The reader of the pictures names no game, but [Game Extractor's reader of the archives](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_MIX_4.java) (`.mix`) names Superbike World Championship.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [Wikipedia: Superbike World Championship](https://en.wikipedia.org/wiki/Superbike_World_Championship_%28video_game%29)
+- Game: [Plugin_MIX_4.java](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_MIX_4.java)
 - [Game Extractor, `Viewer_MIX_4_PCX_MILESTONE.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_MIX_4_PCX_MILESTONE.java)

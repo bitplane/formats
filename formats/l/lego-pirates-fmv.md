@@ -6,7 +6,7 @@ kinds: ["video"]
 extensions: ["fmv"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Traveller's Tales"]
 first_released: "<=2011"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "samples", "original software", "specification"]
+needs: ["date", "platform", "samples", "specification"]
 ---
 
 # FMV film (Lego Pirates of the Caribbean)
@@ -51,7 +51,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Which version holds the `FMV` files is not said; the reader is part of a tool that is mostly for files of Nintendo consoles.
+
+- [LEGO Pirates of the Caribbean](https://archive.org/details/lego-pirates-of-the-caribbean-the-video-game-europe-en-fr-de-es-it-nl-sv-no-da.-3ds), Nintendo 3DS, Europe
+- [LEGO Pirates of the Caribbean](https://archive.org/details/lego-pirates-of-the-caribbean-the-video-game-feb-7-2011-debug-prototype-nintendo-ds), Nintendo DS, prototype of 7 February 2011
+- [LEGO Pirates of the Caribbean](https://archive.org/details/lego-pirates-of-the-caribbean-the-video-game.-wii), Wii
+- [LEGO Pirates of the Caribbean](https://store.steampowered.com/app/311770), Windows, at Steam
+- [LEGO Pirates of the Caribbean](https://archive.org/details/redump_disc_80424), disc with Polish and Russian
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -140,6 +148,7 @@ For U and V: 17, 18, 24, 47 in the first row, then 18, 21, 26, 66, then 24, 26, 
 
 ## Sources
 
+- Maker: [the game at Steam](https://store.steampowered.com/app/311770)
 - Date: <https://en.wikipedia.org/wiki/Lego_Pirates_of_the_Caribbean:_The_Video_Game>
 - [reader](https://github.com/Gericom/EveryFileExplorer/blob/f9f00d193c9608d71c9a23d9f3ab7e752f4ada2a/LegoPirates/FMV.cs)
 - [description](https://wiki.multimedia.cx/index.php?title=Lego_Pirates_of_the_Caribbean_FMV)

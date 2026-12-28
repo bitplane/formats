@@ -6,7 +6,7 @@ kinds: ["3D model or scene"]
 extensions: ["fpm"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["EA Salt Lake"]
 first_released: "<=2008"
 date_basis: "sourced limit: the year of the game for Windows"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Littlest Pet Shop model (FPM)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Perhaps a changed copy: the game as it was installed, not the disc. What may have been changed is not known, and no unchanged copy was found.
+
+- [Littlest Pet Shop](https://archive.org/details/littlest-pet-shop-windows), Windows, October 2008, with the archives `data.big` and `data2.big` (512,712,720 bytes)
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -91,5 +95,6 @@ After some fields of 2 bytes come the number of indices, the bytes per corner po
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/"Littlest_Pet_Shop_(video_game)">
+- Maker: [Wikipedia: Littlest Pet Shop](https://en.wikipedia.org/wiki/Littlest_Pet_Shop_%28video_game%29)
+- Date: <https://en.wikipedia.org/wiki/Littlest_Pet_Shop_%28video_game%29>
 - [Viewer_SHD_MRTS_FPM_FPM7.java](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_SHD_MRTS_FPM_FPM7.java)

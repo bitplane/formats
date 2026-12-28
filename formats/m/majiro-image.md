@@ -7,8 +7,8 @@ extensions: ["rct", "rc8"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2016"
+date_basis: "sourced limit: the release of the game below, 27 January 2016"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Majiro RCT and RC8 pictures
@@ -65,7 +65,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+A game that is said to use the engine:
+
+- [Narcissu 10th Anniversary Anthology Project](https://store.steampowered.com/app/426690), by Stage-nana, Windows, at Steam, 2016
+
+Perhaps a changed copy, because it has a starter program that is not from the maker; the unchanged game is the one at Steam:
+
+- [Narcissu 10th Anniversary Anthology Project](https://archive.org/details/narcissu.-10th.-anniversary.-anthology.-project.-update), Windows, 2019; its page says that the game was moved to the Majiro engine, and its list shows the archives `data.arc`, `scenario.arc` and others
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -122,7 +130,7 @@ The place comes from a fixed list. "Left 1" is the unit just before; in the rows
 
 ## Sources
 
-- Date: no source
+- Date: [the game at Steam](https://store.steampowered.com/app/426690)
 - [GARbro, `ImageRCT.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Majiro/ImageRCT.cs)
 - [`ImageRC8.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Majiro/ImageRC8.cs)
 - [arc_unpacker, `rct_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/majiro/rct_image_decoder.cc)

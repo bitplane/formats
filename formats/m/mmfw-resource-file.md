@@ -5,7 +5,7 @@ also_known_as: ["MMFW Pictures"]
 kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["mmp", "pic", "mma", "mms", "snd"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "<=1996"
 date_basis: "sourced limit: archiveteam"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "original software", "second reader", "documentation"]
+needs: ["date", "developer", "second reader", "documentation"]
 ---
 
 # MMFW resource file
@@ -53,10 +53,21 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - dexvert's collection, named on the [archiveteam page](http://fileformats.archiveteam.org/wiki/MMFW_resource_file)
+- On the disc of Magic Artist below: `HD.MMP` (42,827,189 bytes), `app.MMP` (25,683,457 bytes), `stmp1.MMP`, `HD.MMA` (16,943,564 bytes) and `Hd.mms`; named by their endings only, the contents were not looked at
 
 ## Original software
 
-None recorded yet.
+Programs whose file lists show such files:
+
+- [Disney's Magic Artist, demo](https://archive.org/details/dma_20211102), Windows, 1997: `DMA/Data/HD.mms` (45,304 bytes), `pack.mms` (85,795 bytes)
+- [Disney's Magic Artist](https://archive.org/details/Magic_Artist_G0996_Disney_1997), Windows
+- [Disney's The Little Mermaid Print Studio](https://archive.org/details/Disneys_Little_Mermaid_Print_Studio_Disney_1997), Windows, 1997: `MPS.MMS` (409,991 bytes)
+- [Print Paks Family Fun Kit 1.1](https://archive.org/details/print-pack-family-fun-kitv-1.1-1996), Windows, 1996: `FUNKIT.MMS` (148,175 bytes)
+- [Print Paks Family Fun Kit 2.0](https://archive.org/details/print-paks-family-fun-kit), Windows, 1996
+- [Print Paks Pop-Up Greetings Kit II](https://archive.org/details/greeting_202311), Windows, 1997
+- [Bill Nye the Science Guy: Stop the Rock!](https://archive.org/details/bill-nye-the-science-guy-stop-the-rock-1996_202408), Windows, 1996, by Pacific Interactive: `DATA/THEROCK.MMS` (430,192 bytes)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -121,6 +132,7 @@ All of this was worked out from files by the author of Deark, unless noted. The 
 
 ## Sources
 
+- Platform: [the programs on archive.org](https://archive.org/details/Magic_Artist_G0996_Disney_1997)
 - Date: [archiveteam wiki](http://fileformats.archiveteam.org/wiki/MMFW_resource_file)
 - [mmfw.c](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/mmfw.c)
 - [fmtutil-cmpr.c](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/src/fmtutil-cmpr.c)

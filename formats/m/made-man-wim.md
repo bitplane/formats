@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["wim"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["SilverBack Studios"]
+first_released: "<=2006"
+date_basis: "sourced limit: a build of the game of 16 July 2006"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Made Man WIM texture
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Made Man, demo](https://archive.org/details/MadeMan_201405), Windows, 2007
+- [Made Man, build of 16 July 2006](https://archive.org/details/made-man-dev-build), image of the disc, from before the release
+- [Made Man: Confessions of the Family Blood](https://archive.org/details/made-man-confessions-of-the-family-blood), 2006
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -91,6 +95,7 @@ With any other value at offset 44 the pixels have 4 bytes: blue, green, red and 
 
 ## Sources
 
-- Date: no source
+- Date: [the build at archive.org](https://archive.org/details/made-man-dev-build)
+- Maker: [Wikipedia: Made Man](https://en.wikipedia.org/wiki/Made_Man_%28video_game%29)
 - [Game Extractor, `Viewer_MFS_WIM_WIMG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_MFS_WIM_WIMG.java)
 - [XeNTaX wiki backup, page "Made Man WIM"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)

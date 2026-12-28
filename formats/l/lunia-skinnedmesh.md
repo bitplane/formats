@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "developer", "samples"]
 ---
 
 # Lunia mesh (SKINNEDMESH)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lunia Z](https://archive.org/details/lunia-z-thumb), Windows, installer of version 10132 by Valofe, February 2023, in Korean: a later edition of the game. That it still has the same files is not proven
+
+It was not opened for this page.
 
 ## Related formats
 

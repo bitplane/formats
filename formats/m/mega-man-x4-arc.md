@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font", "document, catalogue or containe
 extensions: ["arc"]
 mime_types: []
 platforms: ["PlayStation", "Windows"]
-developers: []
+developers: ["Capcom"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Mega Man X4 ARC graphics
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Mega Man X4](https://archive.org/details/psx_megamnx4), PlayStation
+- [Mega Man X4](https://archive.org/details/megamanx4europe), PlayStation, Europe
+- [Mega Man X4, prototype](https://archive.org/details/MegaManX4Apr291997prototype), 29 April 1997
+- [Rockman X4](https://archive.org/details/Rockman_X4_Media_Kite_Japan), Windows, Japan
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -78,6 +83,7 @@ Graphics have no header: one byte for each pixel, rows of 128 pixels. The height
 
 ## Sources
 
+- Maker: [Wikipedia: Mega Man X4](https://en.wikipedia.org/wiki/Mega_Man_X4)
 - Date: <https://en.wikipedia.org/wiki/Mega_Man_X4>
 - [`Viewer_ARC_12_ARCTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_ARC_12_ARCTEX.java)
 - [`Plugin_ARC_12`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_ARC_12.java)
