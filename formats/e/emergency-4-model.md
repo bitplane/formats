@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Emergency 4 model (V3O, VMO)
@@ -52,7 +52,8 @@ A plain `.v3o` is text and starts with `[VNUM=`, for example `[VNUM=1.43]`. The 
 
 ## Original software
 
-None recorded yet.
+- [Emergency 4, German demo](https://www.emergency-planet.com/files/file/282-emergency-4-german/) of Sixteen Tons Entertainment, on a site of players
+- [Emergency 4 Deluxe](https://store.steampowered.com/app/757210/EMERGENCY_4_Deluxe/), sold on Steam
 
 ## Related formats
 

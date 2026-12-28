@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "developer", "samples"]
 ---
 
 # Cartography Shop map (CSM)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Cartography Shop 4.1](https://www.flat2d.com/Cartography.html), a copy on the site of Flat2D
 
 ## Related formats
 

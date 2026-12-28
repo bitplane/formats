@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # UniPlot page (IPW, IPZ)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [UniPlot 3.21](https://web.archive.org/web/20010824234236/http://www.uniplot.de:80/bin/up321.exe), kept by the web archive in 2001
+- [UniPlot 4.00](https://web.archive.org/web/20031211225115/http://www.uniplot.de:80/bin/up400.exe), kept in 2003
+- [UniPlot Viewer](https://www.uniplot.com/viewer.html), free, on the maker's site; the download asks for a password from the maker
 
 ## Related formats
 

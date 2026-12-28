@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # EasySIGN drawing (ES, ESW)
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [EasySIGN 2027.1.0](https://www.easysign.com/software/download/), the maker's download page, for 64-bit and 32-bit Windows
 
 ## Related formats
 

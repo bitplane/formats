@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "specification", "original software"]
+needs: ["samples", "specification"]
 ---
 
 # ZX-Paintbrush map (ZXM)
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ZX-Paintbrush](https://sourcesolutions.itch.io/zx-paintbrush) for Windows: a portable package of the last release, made by Source Solutions
 
 ## Related formats
 

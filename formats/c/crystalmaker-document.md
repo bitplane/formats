@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # CrystalMaker document (CMTX, CMDF, CMDX)
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [CrystalMaker 11](https://crystalmaker.com/crystalmaker/download/) for Mac and Windows, with a free demonstration mode
+- [CrystalMaker 10](https://crystalmaker.com/crystalmaker/download/legacy.html) for Mac and Windows, the maker's page of older versions
+- [CrystalMaker for Mac](https://archive.org/details/tucows_205434_CrystalMaker), the Tucows copy of 2004 at the Internet Archive
 
 ## Related formats
 

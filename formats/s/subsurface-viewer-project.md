@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # SubsurfaceViewer project (SVP)
@@ -50,7 +50,7 @@ The Dutch models DGM, REGIS II, GeoTOP and DGMdeep can be [asked for at DINOloke
 
 ## Original software
 
-None recorded yet.
+- [SubsurfaceViewer](https://www.dinoloket.nl/en/subsurfaceviewer), free: TNO sends the installer along with a model that is ordered on this site
 
 ## Related formats
 

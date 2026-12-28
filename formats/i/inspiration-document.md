@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Inspiration document (ISF)
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Inspiration 7.0, 8.0, 9.0 and 9.2](https://archive.org/details/inspiration-software) for Windows, at the Internet Archive
 
 ## Related formats
 

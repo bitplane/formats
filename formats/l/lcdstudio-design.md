@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # LCDStudio design (XDS)
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [LcdStudio 2.1 build 810](http://www.lcdstudio.com/site20/download.php) for Windows, on the maker's page; it needs the .NET Framework 2.0
 
 ## Related formats
 

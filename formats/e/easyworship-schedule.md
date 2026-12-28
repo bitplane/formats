@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # EasyWorship schedule (EWS, EWSX)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [EasyWorship 2009 trial](http://digitalhotcakes.com/EasyWorship/free_trial.html) for 30 days, on the site of a reseller
 
 ## Related formats
 

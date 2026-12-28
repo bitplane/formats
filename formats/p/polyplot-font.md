@@ -49,11 +49,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Polyplot.zip](https://web.archive.org/web/20051018145754/http://www.polyplot.de:80/Download-Center/Polyplot.zip), the program file for updating version 5.2 or later, kept by the web archive in 2005. A full installer was not found
 
 ## Related formats
 
-None known.
+- [PolyPlot map files](../p/polyplot-map.md): the maps, layers and symbols of the program
 
 ## Technical specification
 

@@ -3,7 +3,7 @@ id: pprint-image
 name: "PPrint picture, stencil and pattern"
 also_known_as: []
 kinds: ["raster", "document, catalogue or container"]
-extensions: ["ima", "frm", "pat"]
+extensions: ["ima", "frm", "pat", "pag", "col"]
 mime_types: []
 platforms: ["Amiga"]
 developers: []
@@ -31,6 +31,8 @@ Files of PPrint, a program for page layout on the Amiga.
 | `.ima`, picture | `IMAGE`, 0x00 | 22 |
 | `.frm`, stencil | `DFORM`, 0x00 | 7 |
 | `.pat`, pattern | `DTP.PATT`, 0x00 | 3 |
+| `.pag`, page | `DTPAGE`, 0x00 | 4 |
+| `.col`, colour map | `COLMAP`, 0x00 | 2 |
 
 ## Versions and variants
 
@@ -47,6 +49,7 @@ None recorded.
 - [TrID: `ima-pprint`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/i/ima-pprint.trid.xml): the first bytes
 - [TrID: `frm-pprint`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/frm-pprint.trid.xml): the first bytes
 - [TrID: `pat-pprint`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/pat-pprint.trid.xml): the first bytes
+- [TrID list, P](https://mark0.net/soft-trid-deflist-p.html) and [C](https://mark0.net/soft-trid-deflist-c.html): `.pag` and `.col`
 
 ## Samples
 

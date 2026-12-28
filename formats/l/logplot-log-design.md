@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # LogPlot log design (LDFX, LDF)
@@ -51,7 +51,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [LogPlot archived versions](https://www.rockware.com/support/logplot-support/logplot-downloads/logplot-archived-versions/), the maker's page of older installers
+- [LogPlot](https://www.rockware.com/product/logplot/), with a trial that works in full for two weeks
 
 ## Related formats
 

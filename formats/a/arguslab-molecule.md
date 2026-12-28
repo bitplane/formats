@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # ArgusLab molecule (AGL)
@@ -49,7 +49,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ArgusLab](http://www.arguslab.com/arguslab.com/ArgusLab.html) for Windows, free, on the maker's page
+- [arguslab.zip](https://web.archive.org/web/20151002184807/http://www.arguslab.com/arguslab.com/ArgusLab_files/arguslab.zip), the same file kept by the web archive in 2015
 
 ## Related formats
 

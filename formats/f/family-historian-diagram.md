@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "specification", "original software"]
+needs: ["date", "specification"]
 ---
 
 # Family Historian diagram type (FHD, FHDX)
@@ -49,7 +49,8 @@ None recorded.
 
 ## Original software
 
-None recorded yet.
+- [Download archive](https://www.family-historian.co.uk/downloads/download-archive) of the maker, with versions 7 and 6 and the trial of version 6
+- [30-day trial of version 8](https://www.family-historian.co.uk/downloads/free-30-day-trial)
 
 ## Related formats
 

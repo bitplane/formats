@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # JavaView geometry (JVX)
@@ -48,7 +48,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [javaviewFull.zip](https://web.archive.org/web/20051025151621/http://www.javaview.de:80/download/data/javaviewFull.zip), the full package of JavaView, kept by the web archive in 2005
+- [javaview_3_97_000.zip](https://web.archive.org/web/20070121210803/http://javaview.de:80/download/beta/javaview_3_97_000.zip), beta 3.97, kept in 2007
 
 ## Related formats
 

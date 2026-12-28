@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "developer", "samples"]
 ---
 
 # Loksim3D object (L3DOBJ)
@@ -49,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Loksim3D 2.11](https://www.loksim3d.de/de/addons/loksim3d-211-setup-vollversion) for Windows, full setup on the makers' site
 
 ## Related formats
 

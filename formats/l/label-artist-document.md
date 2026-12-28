@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Label Artist label (LAFX)
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Label Artist-II V2.0.8p2](https://www.bixolon.com/download_view.php?idx=132) for Windows, on a printer page of Bixolon
 
 ## Related formats
 
