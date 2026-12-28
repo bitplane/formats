@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["reverse engineering"]
 ---
@@ -47,6 +47,7 @@ No description was found.
 ## Samples
 
 - `INSANE.BNR` (466 bytes, 1991), in the archive of [BannerMania 1.0](https://archive.org/details/BannerMania1.01989) at the Internet Archive
+- `FSAL.BNR` (466 bytes), in [another copy of the program](https://archive.org/details/Bannermania): [direct link](https://archive.org/download/Bannermania/Bannermania/data/FSAL.BNR)
 
 ## Original software
 
@@ -85,3 +86,4 @@ No description was found. This is what can be seen in one sample of 466 bytes, a
 
 - [BannerMania at WinWorld](https://winworldpc.com/product/bannermania)
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/b/bnr.trid.xml)
+- File list of [the other copy](https://archive.org/details/Bannermania)

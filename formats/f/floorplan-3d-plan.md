@@ -40,7 +40,7 @@ The objects are laid out in nearly the same way in all three, so one reader can 
 
 ## What opens it
 
-No open reader was found.
+No open reader was found, and nothing that says whether the program still runs on a current system.
 
 | Program | What it does |
 |---|---|

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -55,7 +55,7 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- [Freelance Plus 3.0](https://archive.org/details/lotus-freelance-plus-3.0-1989) (1989) for DOS, nine disks. It was not opened for this page
 
 ## Related formats
 

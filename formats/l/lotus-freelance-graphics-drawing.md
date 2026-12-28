@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
@@ -55,7 +55,9 @@ None found.
 
 ## Original software
 
-- Freelance Graphics 1.0 (1991) and 2.0 for Windows on archive.org
+- [Freelance Plus 3.0](https://archive.org/details/lotus-freelance-plus-3.0-1989) (1989) for DOS, nine disks
+- Freelance Graphics for Windows: [1.0](https://archive.org/details/lotusfreelancegraphics1.0forwindows1.0199110english3.51.44mb) (1991), [2.0](https://archive.org/details/lotus-freelance-graphics-for-windows-2.0-2.0-1993-01-english-3.5-1.44-mb) (1993) and [2.1](https://archive.org/details/lotusfreelancegraphics2.1forwindows3.0199408english3.51.44mb) (1994)
+- [A set of copies](https://archive.org/details/LotusFreelanceGraphics) with Freelance 2 for DOS and versions for Windows
 - Freelance itself can save PowerPoint files
 - Whether it writes the DOS version's drawings was not checked
 

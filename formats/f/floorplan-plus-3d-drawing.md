@@ -34,7 +34,7 @@ All samples have 101 as the number at offset 50, probably the version. Disks of 
 
 ## What opens it
 
-No open reader was found.
+No open reader was found, and nothing that says whether the program still runs on a current system.
 
 | Program | What it does |
 |---|---|

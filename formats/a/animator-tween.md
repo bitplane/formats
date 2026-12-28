@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Animator Pro tween (TWE)
@@ -51,7 +51,8 @@ Two small files stand beside the source: [`TESTTWEE.TWE`](https://github.com/Ani
 
 ## Original software
 
-[Source of Animator Pro](https://github.com/AnimatorPro/Animator-Pro/blob/b1e3c5abcdaa757bdd758975e83cf088b4290b06/README.markdown)
+- [Source of Animator Pro](https://github.com/AnimatorPro/Animator-Pro/blob/b1e3c5abcdaa757bdd758975e83cf088b4290b06/README.markdown)
+- [Animator Pro 1.3a](https://archive.org/details/aa-13a), DOS, five disks. Not opened for this page
 
 ## Related formats
 

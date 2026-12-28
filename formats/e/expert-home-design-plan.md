@@ -34,7 +34,7 @@ None known. The Windows programs of the same name were not looked at.
 
 ## What opens it
 
-Only the original programs are known.
+Only the original programs are known. Nothing was found that says whether they still run on a current system.
 
 ## Documentation
 

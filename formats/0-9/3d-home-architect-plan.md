@@ -47,7 +47,7 @@ Which releases of the program these belong to isn't known.
 
 ## What opens it
 
-No open reader was found.
+No open reader was found, and nothing that says whether the program still runs on a current system.
 
 | Program | What it does |
 |---|---|

@@ -293,7 +293,7 @@
 | ~1986 | [Interpaint](formats/i/interpaint.md) | iph ipt | raster | open tool |
 | 1986 | [LdPic](formats/l/ldpic.md) | bbg | raster | open tool |
 | 1986 | [LogoWriter page](formats/l/logowriter-page.md) | lwr | raster, vector | original software |
-| ~1986 | [Lotus Freelance Graphics drawing](formats/l/lotus-freelance-graphics-drawing.md) | drw | vector | closed program only |
+| ~1986 | [Lotus Freelance Graphics drawing](formats/l/lotus-freelance-graphics-drawing.md) | drw | vector | original software |
 | ~1986 | [Lotus Manuscript graphics](formats/l/lotus-manuscript-graphics.md) | bit rle | vector | open tool |
 | ~1986 | [Lumena CEL](formats/l/lumena-cel.md) | cel | raster | closed program only |
 | ~1986 | [Lumena PIX/BPX](formats/l/lumena-pix-bpx.md) | pix bpx | raster | nothing found |
@@ -561,7 +561,7 @@
 | ?1989 | [Atari ST Picworks](formats/a/atari-st-picworks.md) | cp3 | raster | open tool |
 | 1989 | [Autodesk Animator palette (COL)](formats/a/animator-pro-col.md) | col | raster | original software |
 | 1989 | [Autodesk Animator polygon (PLY)](formats/a/animator-polygon.md) | ply | vector | original software |
-| <=1989 | [BannerMania banner](formats/b/bannermania-banner.md) | bnr | vector | closed program only |
+| <=1989 | [BannerMania banner](formats/b/bannermania-banner.md) | bnr | vector | original software |
 | <=1989 | [BannerMania font](formats/b/bannermania-font.md) | fnt | vector | original software |
 | <=1989 | [BitFax](formats/b/bitfax.md) | bfx | fax or scanned page | closed program only |
 | ~1989 | [C64 FLI Editor](formats/c/c64-fli-editor.md) | fed | raster | open tool |
@@ -730,7 +730,7 @@
 | ~1990 | [Faxable PCX](formats/f/faxable-pcx.md) | fcx | fax or scanned page | library |
 | ~1990 | [Faxable TIFF](formats/f/faxable-tiff.md) | ftf | fax or scanned page | library |
 | 1990 | [Fractal Lab curve](formats/f/fractal-lab-curve.md) | cs fr | vector | original software |
-| ~1990 | [Freelance metafile](formats/f/freelance-metafile.md) | gmf | vector | closed program only |
+| ~1990 | [Freelance metafile](formats/f/freelance-metafile.md) | gmf | vector | original software |
 | <=1990 | [Fremont / Frecom Fax96](formats/f/fremont-frecom-fax96.md) | fax f96 | fax or scanned page | closed program only |
 | 1990 | [Fullscreen Construction Kit](formats/f/fullscreen-construction-kit.md) | kid | raster | open tool |
 | ?1990 | [GED](formats/g/ged.md) | ged | raster | open tool |
