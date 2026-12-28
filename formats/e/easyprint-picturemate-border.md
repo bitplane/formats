@@ -6,7 +6,7 @@ kinds: ["raster", "document, catalogue or container"]
 extensions: ["fd2"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Epson"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "developer"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # EasyPrint PictureMate borders (FD2)
@@ -52,7 +52,7 @@ None recorded yet.
 - [EPSON PictureMate Printer Software](https://archive.org/details/picture-mate) (2004), with Film Factory, for Windows and Mac
 - [EPSON PictureMate Deluxe Viewer Edition](https://archive.org/details/epsonpicturemate_202003) (2005)
 
-The list of the last one shows no `.fd2` file; the other two have no list that can be read. None of them was opened for this page.
+The list of the last one shows no `.fd2` file; the other two have no list that can be read.
 
 ## Related formats
 
@@ -66,9 +66,10 @@ No description was found. Only the first bytes are known.
 
 - The XML text has words such as `simple-page-master` and `page-sequence-master`, which belong to XSL Formatting Objects, a language for page layout.
 - The marks are from TrID alone. No description of the files was found.
-- The maker is probably Epson: PictureMate is its printer, and the files name `schema.epson.net`
+- The files name `schema.epson.net`
 
 ## Sources
 
 - Date: no source
 - [TrID: `fd2`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/fd2.trid.xml)
+- [Epson PictureMate disc of 2005](https://archive.org/details/picture-mate-2005): the maker

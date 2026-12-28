@@ -6,7 +6,7 @@ kinds: ["3D model or scene", "scientific or geospatial"]
 extensions: ["wfr"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Source Signal Imaging"]
 first_released: "<=2001"
 date_basis: "sourced limit: a reader for MATLAB of 2001"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "original software", "developer"]
+needs: ["samples", "date", "original software"]
 ---
 
 # EMSE wireframe
@@ -83,3 +83,4 @@ None recorded yet.
 
 - Date: [emse_read_wfr](https://eeg.sourceforge.net/doc_m2html/bioelectromagnetism/emse_read_wfr.html), whose history gives 2001 and names older code of 1998
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
+- [Article of 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3858817) that names the maker of EMSE

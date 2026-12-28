@@ -6,7 +6,7 @@ kinds: ["vector"]
 extensions: ["scut", "ecs5"]
 mime_types: []
 platforms: ["Windows", "macOS"]
-developers: []
+developers: ["EasyCutStudio.com"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Easy Cut Studio project
@@ -56,8 +56,6 @@ None recorded yet.
 
 - [Download page of the maker](https://www.easycutstudio.com/download.html): trial of version 6, for Windows and macOS
 
-It was not opened for this page.
-
 ## Related formats
 
 - [Sure Cuts A Lot project](../s/sure-cuts-a-lot.md): files of a program with the former name of this one
@@ -68,7 +66,7 @@ Not described in the sources opened here. The words found by TrID show that it k
 
 ## Open questions and notes
 
-The program was not opened for this page.
+The copyright line of the site names the maker only as EasyCutStudio.com.
 
 ## Sources
 

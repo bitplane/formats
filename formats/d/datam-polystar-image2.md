@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["ps2", "psi", "p16"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Datam Polystar"]
+first_released: "<=2005"
+date_basis: "sourced limit: the year of North Wind"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date", "specification", "second reader"]
+needs: ["date", "specification", "second reader"]
 ---
 
 # Datam Polystar [image2]
@@ -83,10 +83,11 @@ The palette is in plain order.
 
 ## Open questions and notes
 
+- The maker given here is that of North Wind. The makers of the other games were not looked up.
 - No other reader was found under this name in GARbro or Verviewer.
 - Still to find: ending of the plain files
 
 ## Sources
 
-- Date: no source
+- Date: [Game Encyclopedias: PlayStation 2, N to R](https://archive.org/details/game-encyclopedias-daddarulekonge), file `PS2/ps2-v4_N-R.pdf`: North Wind, 28 April 2005, made and published by Datam Polystar
 - [PS2 Visual Novel Tool, `datamPolystar.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/datamPolystar.gd)

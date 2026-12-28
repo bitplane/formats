@@ -6,7 +6,7 @@ kinds: ["3D model or scene", "document, catalogue or container"]
 extensions: ["ds3"]
 mime_types: []
 platforms: ["Windows", "macOS", "Linux"]
-developers: ["huxingyi"]
+developers: ["Jeremy Hu (huxingyi)"]
 first_released: "<=2018"
 date_basis: "sourced limit: the program's repository starts in March 2018; the present reader of the files was added to it in November 2021"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "developer"]
+needs: ["samples"]
 ---
 
 # Dust3D project
@@ -98,7 +98,6 @@ The model is XML with the root element `canvas`. Below it are the lists `nodes`,
 
 - No description and no reader by other people was found: a search of the repositories on GitHub in December 2026 gave nothing.
 - The files hold no finished mesh. To show a model, a program has to build the surface from the nodes as Dust3D does.
-- The developer's account on GitHub is huxingyi. The name Jeremy Hu could not be confirmed from the files opened for this page.
 
 ## Sources
 
@@ -106,3 +105,4 @@ The model is XML with the root element `canvas`. Below it are the lists `nodes`,
 - [snapshot_xml.cc](https://github.com/huxingyi/dust3d/blob/12d5e9b7ff9d0f8544da9ac460483b4e27a00d37/dust3d/base/snapshot_xml.cc)
 - [document.cc](https://github.com/huxingyi/dust3d/blob/12d5e9b7ff9d0f8544da9ac460483b4e27a00d37/application/sources/document.cc)
 - [document_saver.cc](https://github.com/huxingyi/dust3d/blob/12d5e9b7ff9d0f8544da9ac460483b4e27a00d37/application/sources/document_saver.cc)
+- [GitHub account of the maker](https://github.com/huxingyi): his name

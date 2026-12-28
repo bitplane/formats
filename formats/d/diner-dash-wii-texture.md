@@ -22,7 +22,7 @@ needs: ["date", "samples", "specification", "developer", "software that opens it
 
 # Diner Dash texture (Wii)
 
-Textures in the Wii version of the game Diner Dash.
+Textures in the Wii version of the game Diner Dash. The first Diner Dash was made by Gamelab; Wikipedia doesn't say who made the Wii version.
 
 ## How to recognise it
 

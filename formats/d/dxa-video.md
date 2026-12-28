@@ -5,7 +5,7 @@ also_known_as: ["Feeble Files DXA", "ScummVM DXA", "Epic video"]
 kinds: ["video"]
 extensions: ["dxa"]
 mime_types: []
-platforms: []
+platforms: ["Amiga", "Classic Mac OS"]
 developers: ["Adventure Soft"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "platform"]
+needs: ["date", "samples"]
 ---
 
 # DXA film (The Feeble Files)
@@ -153,6 +153,7 @@ The upper and lower half of that byte are moved to these places in the 16 bits. 
 
 - FFmpeg reads method 12 in the same way as 13, with four parts. ScummVM reads it as one row. The two can't both be right.
 - FFmpeg also has the methods 4 and 5: pixels that aren't packed, and 5 the same as 3. Method 4 isn't finished there, as it copies a field that was never filled. ScummVM doesn't know them.
+- The platforms are those of the editions of The Feeble Files for which ScummVM has a rule of its own for the names of DXA films.
 - FFmpeg takes only widths and heights that can be divided by 4.
 
 ## Sources
@@ -161,3 +162,4 @@ The upper and lower half of that byte are moved to these places in the 16 bits. 
 - FFmpeg, [`dxa.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/dxa.c): the name of the game
 - [`dxa.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/dxa.c)
 - [`dxa_decoder.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/dxa_decoder.cpp)
+- ScummVM, [`animation.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/engines/agos/animation.cpp): the films of the Amiga and Macintosh editions

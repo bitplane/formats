@@ -5,7 +5,7 @@ also_known_as: ["Mozilla Firebird theme", "Mozilla skin"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["jar"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["Mozilla"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["documentation", "versions", "samples", "platform"]
+needs: ["documentation", "versions", "samples"]
 ---
 
 # Firefox complete theme
@@ -98,3 +98,4 @@ There is no fixed list of pictures. The style sheets name them and cut out the p
 - [Mozilla, JAR packaging](https://www-archive.mozilla.org/build/jar-packaging)
 - [Packaging Firefox themes](https://www.twistermc.com/1163/packaging-firefox-themes/)
 - [Changes for Firefox 3.6](https://www.twistermc.com/2461/firefox-36)
+- [Wikipedia: Firefox early version history](https://en.wikipedia.org/wiki/Firefox_early_version_history): the platforms

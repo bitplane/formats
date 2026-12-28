@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["M2"]
+first_released: "<=2003"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date", "extension", "specification", "second reader"]
+needs: ["date", "extension", "specification", "second reader"]
 ---
 
 # Di Gi Charat Fantasy FL
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-The game itself.
+- Di Gi Charat Fantasy Excellent, 2003, PlayStation 2. No copy of the disc was found among the items of the Internet Archive, searched by title
+- [Di Gi Charat Fantasy](https://archive.org/details/di-gi-charat-fantasy), Broccoli, 2001, the earlier game for Windows. Whether it has such pictures is not known
 
 ## Related formats
 
@@ -104,6 +105,6 @@ The next part follows right after the pixels.
 
 ## Sources
 
-- Date: no source
+- Date: [PSX Data Center: Digi Charat Fantasy Excellent](https://psxdatacenter.com/psx2/games2/SLPM-65395.html), 20 November 2003, published by Broccoli. Also the maker
 - [PS2 Visual Novel Tool, `diGiCharat.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/diGiCharat.gd)
 - [`comFuncs.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/comFuncs.gd)

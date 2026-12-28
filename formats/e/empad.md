@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["raw", "xml"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Cornell University"]
 first_released: "<=2020"
 date_basis: "sourced limit: the release notes of HyperSpy, version 1.6.0, which added a reader"
 registry_ids:
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "developer"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # EMPAD
 
-Diffraction patterns from the EMPAD, a detector for electron microscopes. The patterns are bare numbers in a `.raw` file, and an `.xml` file says how the scan was made.
+Diffraction patterns from the EMPAD, a detector for electron microscopes that was developed at Cornell University. The patterns are bare numbers in a `.raw` file, and an `.xml` file says how the scan was made.
 
 ## How to recognise it
 
@@ -81,3 +81,4 @@ None recorded yet.
 - [empad.rst](https://github.com/hyperspy/rosettasciio/blob/ca69d3588af72aaefbac4373204925fbc4239466/doc/supported_formats/empad.rst)
 - [empad.py](https://github.com/LiberTEM/LiberTEM/blob/d6aa0fa8be9cd069ddbb419aa82dbbf2ac6684a3/src/libertem/io/dataset/empad.py)
 - [empad.py](https://github.com/py4dstem/py4DSTEM/blob/68746cd7a586e614685769c6b437997fd353b53e/py4DSTEM/io/filereaders/empad.py)
+- [Cornell Chronicle](https://news.cornell.edu/node/287170): the maker of the detector

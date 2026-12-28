@@ -5,8 +5,8 @@ also_known_as: ["FalconView File"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["drw", "mdb", "accdb"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Georgia Tech Research Institute"]
 first_released: "<=2000"
 date_basis: "sourced limit: a description of the format of 15 May 2000 is named in a manual"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "samples", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # FalconView drawing
@@ -90,3 +90,4 @@ The numbers of the types, and how size and style are written, are not known.
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/falconview/falconview.htm)
 - [on its shapes](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/falconview/Feature_Representation.htm)
 - [ViewPoint User's Guide 2.1.2](https://archive.org/details/manualzilla-id-6866008)
+- [Wikipedia: FalconView](https://en.wikipedia.org/wiki/FalconView): the maker and the platform

@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font", "animation"]
 extensions: ["mni", "pal"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Apogee Software"]
+first_released: "<=1993"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "developer"]
+needs: ["date", "samples"]
 ---
 
 # Duke Nukem II graphics (MNI, PAL)
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Duke Nukem II](https://archive.org/details/apogee-duke-nukem-ii), Apogee Software, DOS, disc image
 
 ## Related formats
 
@@ -112,7 +112,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: Duke Nukem II](https://en.wikipedia.org/wiki/Duke_Nukem_II), 3 December 1993. Also the maker
 - [Actor Info](https://moddingwiki.shikadi.net/wiki/Duke_Nukem_II_Actor_Info)
 - [Full-screen Images](https://moddingwiki.shikadi.net/wiki/Duke_Nukem_II_Full-screen_Images)
 - [Palette Formats](https://moddingwiki.shikadi.net/wiki/Duke_Nukem_II_Palette_Formats)

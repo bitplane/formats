@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["um"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Crossroads", "LK Avalon"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer"]
+needs: ["date"]
 ---
 
 # UM video (Dark Moon)
@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-The ZIP file of [Dark Moon](https://archive.org/details/msdos_Dark_Moon_1996) has `INTRO.UM`, `OUTRO.UM` and `GAMEOVER.UM` in the folder `MOV`, by its list. It was not opened for this page.
+The ZIP file of [Dark Moon](https://archive.org/details/msdos_Dark_Moon_1996) has `INTRO.UM`, `OUTRO.UM` and `GAMEOVER.UM` in the folder `MOV`, by its list.
 
 ## Original software
 
-- [Dark Moon](https://archive.org/details/msdos_Dark_Moon_1996) (DOS, 1996). It was not opened for this page.
+- [Dark Moon](https://archive.org/details/msdos_Dark_Moon_1996) (DOS, 1996). It was also sold with two other games as "3 w 1"
 
 ## Related formats
 
@@ -79,3 +79,5 @@ The frames go on to the end of the file.
 
 - Date: [Dark Moon](https://archive.org/details/msdos_Dark_Moon_1996)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
+- [VGTimes: Dark Moon](https://vgtimes.com/games/dark-moon-1996/release-dates/): made by Crossroads
+- [Świat Gier Komputerowych, August 1997](https://archive.org/details/swiat_gier_komputerowych_56-1997-8), in Polish: "3 w 1" by LK Avalon

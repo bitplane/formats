@@ -5,7 +5,7 @@ also_known_as: ["DDSX"]
 kinds: ["texture"]
 extensions: ["ddsx"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Gaijin Entertainment"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "platform", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # DDSx (Dagor Engine)
@@ -118,3 +118,4 @@ None recorded yet.
 - [`ddsxTexMipOrder.h`](https://github.com/GaijinEntertainment/DagorEngine/blob/9639942de5a8e5b01d91977f60ed82cda22d5f41/prog/engine/sharedInclude/3d/ddsxTexMipOrder.h)
 - [`ddsx2dds.cpp`](https://github.com/GaijinEntertainment/DagorEngine/blob/9639942de5a8e5b01d91977f60ed82cda22d5f41/prog/tools/converters/ddsx2dds/ddsx2dds.cpp)
 - [TrID's list](https://mark0.net/soft-trid-deflist-d.html)
+- [Dagor Engine, `README.md`](https://github.com/GaijinEntertainment/DagorEngine/blob/9639942de5a8e5b01d91977f60ed82cda22d5f41/README.md): the toolkit runs on Windows 10

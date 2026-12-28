@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Amiga", "Amiga CDTV", "Amiga CD32"]
-developers: []
-first_released: "<=1995"
-date_basis: "sourced limit: the date of the files in the Amiga datatype that reads it, March 1995"
+developers: ["Commodore"]
+first_released: "<=1992"
+date_basis: "sourced limit: the copyright year of the CDTV Developer Reference Manual"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "developer"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # debox.library image
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [DeBox datatype 40.2](https://aminet.net/util/dtype/DeBox_DT40.2.readme) by Christian Buchner, with source code
+- [CDTV Developer Reference Manual](https://archive.org/details/CDTV_Developer_Reference_Manual), Commodore, 1992: names the library and SBox, the packing program. It has no layout
 
 ## Samples
 
@@ -52,7 +53,7 @@ None recorded yet.
 
 - Defender of the Crown II for the Amiga CD32, in the [Redump collection](https://archive.org/details/RedumpAmigaCD32), and its [manual](https://archive.org/details/Defender_Of_The_Crown_II_1993_Commodore) (1993)
 
-The disc was not opened for this page. The CD "Hören und Sehen" was not found; the Internet Archive and the web were searched. The program that made the pictures is not known.
+The CD "Hören und Sehen" was not found; the Internet Archive and the web were searched. Commodore gave developers a packing program, SBox, on its CDTV Tools Disk. No copy of the disk was found; the Internet Archive was searched by title.
 
 ## Related formats
 
@@ -128,4 +129,5 @@ Methods 2 and 5 start with 2 bytes that give the length of a row. They fill the 
 
 ## Sources
 
+- Date: [CDTV Developer Reference Manual](https://archive.org/details/CDTV_Developer_Reference_Manual), copyright 1992 by Commodore
 - [DeBox datatype 40.2](https://aminet.net/util/dtype/DeBox_DT40.2.readme)

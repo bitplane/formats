@@ -1088,6 +1088,7 @@
 | <=1992 | [CorelDRAW two-colour patterns (BPT)](formats/c/coreldraw-pattern-list.md) | bpt | raster, document, catalogue or container | original software |
 | 1992 | [CorelSHOW presentation](formats/c/corelshow.md) | shw shr shb | document, catalogue or container | open tool |
 | <=1992 | [Dark Seed pictures (PIC, NSP, IMG)](formats/d/dark-seed-graphics.md) | pic nsp img pal | raster, game graphics, sprite or bitmap font | open tool |
+| <=1992 | [debox.library image](formats/d/debox-image.md) |  | raster | open tool |
 | 1992 | [DEFF (Data Exchange File Format)](formats/d/deff.md) | aci cri pdi | scientific or geospatial | open tool |
 | <=1992 | [Diashow Maker](formats/d/diashow-maker.md) |  | raster | open tool |
 | <=1992 | [Digital Pictures film (SGA)](formats/d/digital-pictures-sga.md) | sga | video, game graphics, sprite or bitmap font | open tool |
@@ -1307,6 +1308,7 @@
 | 1993 | [Doom ENDOOM text screen](formats/d/doom-endoom-text-screen.md) | lmp endstrf endtext loading | text or character art | open tool |
 | 1993 | [Doom picture format / flat](formats/d/doom-picture-format-flat.md) | lmp titlepic interpic | game graphics, sprite or bitmap font | open tool |
 | 1993 | [DrawPlus](formats/d/drawplus.md) | dpp dpx dpa smf | vector | nothing found |
+| <=1993 | [Duke Nukem II graphics (MNI, PAL)](formats/d/duke-nukem-ii-graphics.md) | mni pal | game graphics, sprite or bitmap font, animation | open tool |
 | <=1993 | [Duke Nukem II map tiles (CZone)](formats/d/duke-nukem-ii-czone.md) | mni | raster, game graphics, sprite or bitmap font | open tool |
 | <=1993 | [Eagle Eye Mysteries animation (ANM)](formats/e/eagle-eye-mysteries-animation.md) | anm a ani | animation | open tool |
 | <=1993 | [Eagle Eye Mysteries font (FNT)](formats/e/eagle-eye-mysteries-fnt.md) | fnt | game graphics, sprite or bitmap font | open tool |
@@ -1708,7 +1710,6 @@
 | <=1995 | [Dark Forces CMP](formats/d/dark-forces-cmp.md) | cmp | game graphics, sprite or bitmap font | original software |
 | <=1995 | [Dark Forces movement (VUE)](formats/d/dark-forces-vue.md) | vue | animation | open tool |
 | <=1995 | [Dark Forces WAX sprite](formats/d/dark-forces-wax.md) | wax fme | animation, game graphics, sprite or bitmap font | open tool |
-| <=1995 | [debox.library image](formats/d/debox-image.md) |  | raster | open tool |
 | <=1995 | [Delphine Software film (CIN)](formats/d/delphine-cin.md) | cin | video | open tool |
 | <=1995 | [Descent font (FNT)](formats/d/descent-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | <=1995 | [DJP picture](formats/d/djp.md) | djp | raster | closed program only |
@@ -3324,6 +3325,7 @@
 | <=2003 | [Cheetah3D scene (JAS)](formats/c/cheetah3d-jas.md) | jas | 3D model or scene, animation | open tool |
 | 2003 | [Corel Designer](formats/c/corel-designer.md) | des | vector | original software |
 | 2003 | [Debugmode Wink tutorial](formats/d/debugmode-wink.md) | wnk wtp wfc | animation, document, catalogue or container | original software |
+| <=2003 | [Di Gi Charat Fantasy FL](formats/d/di-gi-charat-fl.md) |  | game graphics, sprite or bitmap font | open tool |
 | 2003 | [Diagram Designer drawing and template palette](formats/d/diagram-designer.md) | ddd ddt | vector | open tool |
 | <=2003 | [Digital Monkey PKT picture](formats/d/digital-monkey-pkt.md) | pkt msk | raster | open tool |
 | <=2003 | [Drawing for Children symbol (TXT)](formats/d/drawing-for-children-symbol.md) | txt | 3D model or scene | closed program only |
@@ -3489,6 +3491,7 @@
 | <=2004 | [Createc DAT](formats/c/createc-dat.md) | dat | scientific or geospatial | open tool |
 | <=2004 | [Critical Seeker picture packet (DSL)](formats/c/criticalseeker-picture-packet.md) | dsl | document, catalogue or container, raster | original software |
 | <=2004 | [CryEngine geometry (CGF, CHR, CGA, CAF)](formats/c/cryengine-geometry.md) | cgf chr cga caf | 3D model or scene | open tool |
+| <=2004 | [Digimix CPX](formats/d/digimix-cpx.md) |  | game graphics, sprite or bitmap font | open tool |
 | <=2004 | [Diji Album (ALB, XDL)](formats/d/diji-album.md) | alb xdl | document, catalogue or container | closed program only |
 | <=2004 | [Dino and Aliens model (MSH)](formats/d/dino-and-aliens-msh.md) | msh | 3D model or scene | open tool |
 | <=2004 | [Discus CD label](formats/d/discus-cd-label.md) | cdl cd4 | document, catalogue or container, raster, vector | original software |
@@ -3639,6 +3642,7 @@
 | <=2005 | [CeledyDraw drawing](formats/c/celedydraw-drawing.md) | cdw | vector, document, catalogue or container | original software |
 | 2005 | [Comic Life (COMICDOC, COMICLIFE)](formats/c/comic-life.md) | comicdoc cl2doc cl2arc comiclife | document, catalogue or container | open tool |
 | <=2005 | [CPCL (Comtec Printer Control Language)](formats/c/cpcl-comtec-printer-control-language.md) |  | document, catalogue or container | open tool |
+| <=2005 | [Datam Polystar [image2]](formats/d/datam-polystar-image2.md) | ps2 psi p16 | raster | open tool |
 | <=2005 | [DDJ texture (Silkroad Online)](formats/s/silkroad-ddj.md) | ddj | texture | open tool |
 | <=2005 | [Dead Days model (WTF)](formats/d/dead-days-wtf.md) | wtf | 3D model or scene | closed program only |
 | <=2005 | [DeLorme drawing layer](formats/d/delorme-draw-an1.md) | an1 | vector, scientific or geospatial | open tool |
@@ -5417,7 +5421,6 @@
 |  | [Dashen font (PFT)](formats/d/dashen-font.md) | pft | game graphics, sprite or bitmap font | open tool |
 |  | [Dat Painter (CME)](formats/d/dat-painter.md) | cme | raster | closed program only |
 |  | [DataCAD AEC](formats/d/datacad-aec.md) | aec | vector | original software |
-|  | [Datam Polystar [image2]](formats/d/datam-polystar-image2.md) | ps2 psi p16 | raster | open tool |
 |  | [Daytona USA BIN texture](formats/d/daytona-usa-bin-texture.md) | bin | texture | open tool |
 |  | [DAZ High Definition Morph (DHDM)](formats/d/daz-hd-morph-dhdm.md) | dhdm | 3D model or scene | open tool |
 |  | [dbForge database diagram (DBD)](formats/d/dbforge-diagram.md) | dbd | vector | original software |
@@ -5437,13 +5440,11 @@
 |  | [DeskMate clip art](formats/d/deskmate-clip-art.md) | clp | vector | original software |
 |  | [DeskScapes Dream](formats/d/deskscapes-dream.md) | dream | animation, document, catalogue or container | original software |
 |  | [DevExpress skin](formats/d/devexpress-skin.md) | skin xml blob skinproj skinres skn | document, catalogue or container, raster, vector | original software |
-|  | [Di Gi Charat Fantasy FL](formats/d/di-gi-charat-fl.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [DiagrammPlus graph (GRA, FKT, FBL, TEX, SUP)](formats/d/diagrammplus-graph.md) | gra fkt fbl tex sup | vector, scientific or geospatial | original software |
 |  | [DiagTransfer chess diagram (DTR)](formats/d/diagtransfer-diagram.md) | dtr | document, catalogue or container | original software |
 |  | [DiaSlide picture and effect (DSP, DSE)](formats/d/diaslide-picture.md) | dsp dse | raster, animation | original software |
 |  | [DICOM resources (RES)](formats/d/dicom-resources.md) | res | document, catalogue or container | closed program only |
 |  | [Digifax G3 page](formats/d/digifax-g3.md) | fax | fax or scanned page | open tool |
-|  | [Digimix CPX](formats/d/digimix-cpx.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Digital Animations model (MDO)](formats/d/digital-animations-mdo.md) | mdo | 3D model or scene, game graphics, sprite or bitmap font | nothing found |
 |  | [Digital Works TX texture](formats/d/digital-works-tx.md) | tx tmx | raster, texture | open tool |
 |  | [DigitalPro (CMP)](formats/d/digitalpro-cmp.md) | cmp | raster | closed program only |
@@ -5467,7 +5468,6 @@
 |  | [Dreamcast PVP palette](formats/d/dreamcast-pvp-palette.md) | pvp | texture | open tool |
 |  | [Dreamland object (A3D)](formats/d/dreamland-a3d-object.md) | a3d | 3D model or scene | open tool |
 |  | [DREF layered picture](formats/e/emote-dref.md) | dref | raster, document, catalogue or container | open tool |
-|  | [Duke Nukem II graphics (MNI, PAL)](formats/d/duke-nukem-ii-graphics.md) | mni pal | game graphics, sprite or bitmap font, animation | open tool |
 |  | [Dwarf Fortress CMV](formats/d/dwarf-fortress-cmv.md) | cmv ccmv | animation, text or character art | open tool |
 |  | [DXA film (The Feeble Files)](formats/d/dxa-video.md) | dxa | video | open tool |
 |  | [DYMO label (LABEL, DYMO)](formats/d/dymo-label.md) | label dymo | vector, document, catalogue or container | open tool |

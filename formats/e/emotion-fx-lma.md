@@ -6,7 +6,7 @@ kinds: ["3D model or scene"]
 extensions: ["lma"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Mystic Game Development"]
 first_released: "<=2008"
 date_basis: "sourced limit: a forum thread of 12 December 2008 is about the files of Granado Espada"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "developer"]
+needs: ["samples", "date"]
 ---
 
 # EMotion FX model, older form (LMA)
@@ -64,7 +64,7 @@ None recorded yet.
 
 - [Downloader of Soldier Front, US version](https://archive.org/details/soldierfront_us_downloader)
 
-It was not opened. It probably only fetches the game from a server.
+It probably only fetches the game from a server.
 
 ## Related formats
 
@@ -92,7 +92,7 @@ This is the form of Soldier Front, after `Lma.hpp`. After the mark come three by
 
 ## Open questions and notes
 
-The link to EMotion FX is a conclusion of the programmers from the name of a material, not a statement of the makers.
+For Soldier Front the link to EMotion FX is a conclusion of the programmers from the name of a material. For Granado Espada, Wikipedia names EMotion FX as the part that moves the figures.
 
 The name was searched for by itself on archive.org, the repositories of GitHub and the web on 28 December 2026; what was found is linked above.
 
@@ -104,3 +104,5 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 - [Soldier Front 1 .LMA .FXM Models And Animation.](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Soldier%20Front%201%20.LMA%20.FXM%20Models%20And%20Animation._24620.md)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)
+- [Wikipedia: Granado Espada](https://en.wikipedia.org/wiki/Granado_Espada): it uses EMotion FX
+- [Gothic 3 manual](https://archive.org/details/Gothic_3_manual): Mystic Game Development owns EMotion FX

@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Sega", "3D Ages"]
+first_released: "<=2004"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "second reader"]
+needs: ["date", "second reader"]
 ---
 
 # Digimix CPX
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-The game itself.
+- [Sega Ages 2500 Series Vol. 12: Puyo Puyo Tsuu Perfect Set](https://archive.org/details/slpm62400), 2004, PlayStation 2, Japanese disc
 
 ## Related formats
 
@@ -76,9 +76,9 @@ The result has one byte for each pixel, in the mixed order that the graphics chi
 ## Open questions and notes
 
 - No other reader was found under this name in GARbro or Verviewer.
-- Still to find: proof of the maker
+- The reader calls the format Digimix. What the name stands for is not known
 
 ## Sources
 
-- Date: no source
+- Date: [the disc](https://archive.org/details/slpm62400), 24 May 2004. The item also names the makers
 - [PS2 Visual Novel Tool, `digimix.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/digimix.gd)
