@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Angel Studios TEX texture
@@ -53,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Midtown Madness 2, trial version](https://archive.org/details/mm2trial_111), November 2000, published by Microsoft, for Windows
+- [Midnight Club: Street Racing](https://archive.org/details/midnight-club-street-racing-ps2-classics-slus-20063), 2000, for the PlayStation 2
+- [Red Dead Revolver](https://archive.org/details/REDDEADREVOLVER), for the PlayStation 2
+- [Red Dead Revolver, prototype of 15 January 2002](https://archive.org/details/red-dead-revolver-jan-15-2002-prototype.-7z), an unfinished version
+
+None of them was opened for this page.
 
 ## Related formats
 

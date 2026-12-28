@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Art of Illusion scene
@@ -47,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Art of Illusion 3.2.1](https://archive.org/details/art-of-illusion-3.2.1): `Fur.aoi` in `ArtOfIllusion/Scripts/Objects`, and libraries such as `Metal.aoi` and `Wood.aoi` in `ArtOfIllusion/Textures and Materials/Library`, January 2021 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Art of Illusion 3.2.1](https://archive.org/details/art-of-illusion-3.2.1), 2023, with an installer for Windows and a copy that needs no installation
+- [Release 3.2.1 on GitHub](https://github.com/ArtOfIllusion/ArtOfIllusion/releases/tag/v3.2.1), from the makers
+
+None of them was opened for this page.
 
 ## Related formats
 

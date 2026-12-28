@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["DOS"]
 developers: ["Ascaron"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the year of the game, by the item of its [German disc](https://archive.org/details/poleposition_201708)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "extension", "samples", "original software"]
+needs: ["date", "extension", "samples"]
 ---
 
 # ANI animation (Ascaron)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Pole Position](https://archive.org/details/poleposition_201708), Ascon, 1996, the German disc for DOS
+- [Pole Position, Gold Edition](https://archive.org/details/pole-position_202403), Ascaron, 1997, a later edition
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -90,5 +93,5 @@ One frame lasts as long as its block of sound. If the block has less than 256 sa
 
 ## Sources
 
-- Date: no source
+- Date: the year of the game, by the item of its [German disc](https://archive.org/details/poleposition_201708)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

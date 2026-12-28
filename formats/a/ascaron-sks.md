@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # SKS video (Ascaron)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Patrician II, demo](https://archive.org/details/Patrician2_DemoUK_Intro_exe), 2001, for Windows
+- [Patrizier II](https://archive.org/details/patrizier-2-german), November 2000, the German disc, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

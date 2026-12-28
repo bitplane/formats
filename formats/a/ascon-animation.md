@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["DOS"]
 developers: ["Ascon"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the year on the item of the [disc of Gloriana](https://archive.org/details/gloriana)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "extension", "samples", "original software"]
+needs: ["date", "extension", "samples"]
 ---
 
 # Ascon animation (AN15)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+Perhaps the `.ANM` files in `ELISABET/ANI` on the [disc of Gloriana](https://archive.org/details/gloriana), such as `T03.ANM` (April 1996) and `GAL02.ANM` (August 1996). They were chosen by their names only and not opened.
 
 ## Original software
 
-None recorded yet.
+- [Gloriana](https://archive.org/details/gloriana), a disc image, for DOS
+- [Gloriana](https://archive.org/details/msdos_Gloriana_1996), for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -117,5 +120,5 @@ After the head come the brightness, the first and the second colour plane. The c
 
 ## Sources
 
-- Date: no source
+- Date: the year on the item of the [disc of Gloriana](https://archive.org/details/gloriana)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

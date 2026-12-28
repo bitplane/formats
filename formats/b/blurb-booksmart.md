@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "samples", "original software", "specification"]
 ---
 
 # Blurb BookSmart book (BOOK)

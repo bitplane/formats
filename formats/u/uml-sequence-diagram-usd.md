@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "developer", "platform", "samples", "documentation", "reverse engineering"]
+needs: ["date", "developer", "platform", "samples", "original software", "documentation", "reverse engineering"]
 ---
 
 # UML Sequence Diagram (USD)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # American Laser Games film (MM)
@@ -52,7 +52,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Crime Patrol, demo](https://archive.org/details/CPDEMO_zip), August 1994, for DOS
+- [Mad Dog McCree](https://archive.org/details/PCMadDog_), for DOS
+- [Crime Patrol](https://archive.org/details/msdos_Crime_Patrol_1994), 1994, for DOS
+- [Drug Wars](https://archive.org/details/drug-wars-1995-american-laser-games), 1995
+- [The Last Bounty Hunter](https://archive.org/details/TheLastBountyHunterPCCD-ROMALG0002891995), 1995
+
+None of them was opened for this page.
 
 ## Related formats
 

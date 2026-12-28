@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # HUF film (Arc Developments)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Johnny Bazookatone](https://archive.org/details/msdos_Johnny_Bazookatone_1996), 1996, a disc image, for DOS
+
+It was not opened for this page.
 
 ## Related formats
 

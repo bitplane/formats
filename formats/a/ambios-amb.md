@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Ambios Technology and TrueMap. The maker's site, ambiostech.com, was looked at in the web archive, as of January 2009; no download was seen.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["original software", "date", "samples", "platform", "MIME type"]
+needs: ["date", "samples", "platform", "MIME type"]
 ---
 
 # arivis SIS image
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Page of arivis Pro](https://www.zeiss.com/microscopy/en/products/software/arivis-pro.html), ZEISS: the present program of arivis, with a trial for 30 days on request. The page also leads to the maker's SIS Converter, a program that turns other pictures into SIS files
+
+Neither program was opened for this page.
 
 ## Related formats
 

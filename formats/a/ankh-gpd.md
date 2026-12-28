@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Blaze of Destiny and Mozu. The address of the maker's site was not found.
 
 ## Related formats
 

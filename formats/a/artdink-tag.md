@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [A-Train 6](https://archive.org/details/ps-2-c-00000-a-train-6-europe-ps-2-classic), Artdink, the European version for the PlayStation 2, packed for the PlayStation 3
+
+Which games hold such files is not known to us, and whether this one holds files of the kind was not checked. On the front page of the maker's site, artdink.co.jp, no download was seen.
 
 ## Related formats
 

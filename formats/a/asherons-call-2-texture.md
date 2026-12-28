@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Asheron's Call 2; only a manual was there. The maker's site, asheronscall.com, did not answer, and its copy of 2004 in the web archive did not open.
 
 ## Related formats
 

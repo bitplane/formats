@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Anasys Instruments. The maker's site now leads to that of Bruker, which refuses automated readers, so it was not searched.
 
 ## Related formats
 

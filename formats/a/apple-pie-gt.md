@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Metal Mover Jastrike](https://archive.org/details/metal-mover-jastrike), Apple Pie, August 1995, for the PC-98
+- [Dengeki Division](https://archive.org/details/dengeki-division), Apple Pie, November 1993, for the PC-98
+
+The format is known from games for Windows. Whether these games for the PC-98 hold files of the kind was not checked. The address of the maker's site was not found.
 
 ## Related formats
 

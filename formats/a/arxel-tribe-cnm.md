@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # CNM and CI2 film (Arxel Tribe)
@@ -46,11 +46,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [The Final Cut](https://archive.org/details/alfred-hitchcock-the-final-cut-disc-1), disc 1: CI2 films in `data/01/PLA`, such as `A01_BIR_E01.CI2` of August 2001 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Ring: The Legend of the Nibelungen](https://archive.org/details/ringusa), four discs, for Windows
+- [Faust: The Seven Games of the Soul](https://archive.org/details/faust-the-seven-games-of-the-soul), for Windows
+- [Casanova](https://archive.org/details/casanovacd2_20200301), two discs, in Italian
+- [Ring II: Twilight of the Gods](https://archive.org/details/ring-ii-twilight-of-the-gods-usa), 2003, the Canadian edition
+- [Alfred Hitchcock: The Final Cut](https://archive.org/details/alfred-hitchcock-the-final-cut-disc-1), files of 2001, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

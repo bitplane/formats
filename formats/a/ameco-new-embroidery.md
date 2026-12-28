@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Ameco together with embroidery. The address of the maker's site was not found. The site ameco.com belongs to another firm today.
 
 ## Related formats
 

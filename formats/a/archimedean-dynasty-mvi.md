@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # MVI film (Archimedean Dynasty)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Archimedean Dynasty](https://archive.org/details/msdos_Archimedean_Dynasty_1996), 1996, for DOS
+- [Archimedean Dynasty, prototype of 16 October 1996](https://archive.org/details/ArchimedeanDynasty19961016), for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

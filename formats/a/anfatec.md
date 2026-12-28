@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["txt", "par", "int"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Anfatec"]
 first_released: "<=2010"
 date_basis: "sourced limit: Gwyddion's news list, which says when the reader was added"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Anfatec microscope data
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Anfatec Scan 19f](https://www.anfatec.net/de/Support/2_SPM/sxm19f.zip), June 2010, the last version for Windows XP, with an example of its settings
+- [Anfatec Scan 21.B](https://www.anfatec.net/de/Support/2_SPM/SXM21B.zip), October 2013
+- [Software page of the maker](https://www.anfatec.de/support/02_spm/sxm_softwaresupport.html), also version 26.38 of 2019 and 28.29 of April 2026
+
+None of them was opened for this page.
 
 ## Related formats
 

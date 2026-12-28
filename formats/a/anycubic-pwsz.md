@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows", "macOS"]
 developers: ["Anycubic"]
 first_released: ""
-date_basis: ""
+date_basis: "no source"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Anycubic Photon Workshop archive (PWSZ)
@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://store.anycubic.com/pages/firmware-software), Photon Workshop 4.3.0 of December 2026 and older ones, free, for Windows and macOS
+- [Photon Workshop 3.3.6](https://archive.org/details/anycubic-photon-workshop-v-3.3.6), for macOS, with manuals
+
+None of them was opened for this page.
 
 ## Related formats
 

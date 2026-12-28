@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Allods Online, also in Russian. Of the maker's sites, allods.com and allods.ru did not answer; allods.com is not in the web archive, and the copy of allods.ru of 2010 there did not open.
 
 ## Related formats
 

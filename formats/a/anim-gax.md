@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Yin-Yang! X-Change Alternative](https://archive.org/details/yin-yang-x-change-alternative), Crowd, 2007, for Windows, a game for adults
+
+GARbro has its reader for GAX among those for Crowd. Whether this game holds GAX files was not checked. archive.org was also searched for ANIM, X-Change R and Eve to Iu Na no Omocha in December 2026, without a find. The address of the maker's site was not found.
 
 ## Related formats
 

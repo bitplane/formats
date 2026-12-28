@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "platform", "samples"]
+needs: ["date", "platform", "samples", "original software"]
 ---
 
 # ArcPad layer definition (APL)

@@ -7,8 +7,8 @@ extensions: ["stex"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Artifex Mundi"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2018"
+date_basis: "sourced limit: the [version of My Brother Rabbit](https://archive.org/details/my_brother_rabbit_linux-gog-phoenix-games-lab) of September 2018"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Artifex Mundi STEX texture
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [My Brother Rabbit](https://archive.org/details/my_brother_rabbit_linux-gog-phoenix-games-lab), 2018, the version for Linux
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -80,5 +82,5 @@ See the table. Numbers have the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date: the [version of My Brother Rabbit](https://archive.org/details/my_brother_rabbit_linux-gog-phoenix-games-lab) of September 2018
 - [`Viewer_CUB_CUB10_STEX_STEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_CUB_CUB10_STEX_STEX.java)

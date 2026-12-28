@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Alice Soft VSP
@@ -59,7 +59,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dalk](https://archive.org/details/dalk-pc98), December 1992
+- [Rance IV](https://archive.org/details/rance4-pc98), December 1993, a game for adults
+- [AmbivalenZ](https://archive.org/details/ambivalenz), April 1994
+
+All three are games by Alice Soft on disks for the PC-98. Which engine each one uses was not checked, and none was opened for this page.
 
 ## Related formats
 

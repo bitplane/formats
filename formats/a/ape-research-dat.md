@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for A.P.E. Research. The maker's site, aperesearch.com, is a shop today, and no software was seen there. Its front page of 2013 in the web archive has no links that work.
 
 ## Related formats
 

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Jake Hunter, also by its Japanese name, on the Nintendo 3DS. On the front page of the maker's site, arcsystemworks.jp, no download was seen.
 
 ## Related formats
 

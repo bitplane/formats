@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Arc/Info generate file
@@ -54,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ARC/INFO 7.0.2](https://archive.org/details/esri-arcinfo-702-for-the-decstation), Esri, for the DECstation
+- [ArcInfo Workstation 8.1 and 9.1](https://archive.org/details/arcinfo-workstation-81-91), Esri, for Windows and Unix
+- [ArcInfo Workstation 10.0](https://archive.org/details/arcinfo-workstation-10-0), Esri, 2010, called the last version
+
+None of them was opened for this page.
 
 ## Related formats
 

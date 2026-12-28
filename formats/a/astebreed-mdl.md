@@ -7,8 +7,8 @@ extensions: ["mdl"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Edelweiss"]
-first_released: "<=2013"
-date_basis: "sourced limit: the year of the game"
+first_released: "<=2012"
+date_basis: "sourced limit: the [first trial of the game](https://archive.org/details/astebreed-version-trial-c82), August 2012"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Astebreed model (MDL)
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Astebreed, trial C82](https://archive.org/details/astebreed-version-trial-c82), Edelweiss, August 2012, for Windows
+- [Astebreed, trial C83](https://archive.org/details/astebreed-ver.trial-c83), December 2012
+- [Astebreed, trial C84](https://archive.org/details/astebreed-ver.trial-c84), August 2013
+- [Astebreed](https://archive.org/details/Nova_Astebreed_JPN), the full game, the Japanese disc
+
+None of them was opened for this page.
 
 ## Related formats
 

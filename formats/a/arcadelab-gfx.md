@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "second reader"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # ArcadeLab game graphics
@@ -50,7 +50,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Marbles Deluxe](https://web.archive.org/web/20020605232353/http://www.retro64.com:80/marbles.exe), Retro64, the maker's own copy, saved in June 2002, for Windows
+- [Bugatron](https://web.archive.org/web/20020605231733/http://www.retro64.com:80/bugatron.exe), the maker's own copy, saved in June 2002
+- [Cosmo Bots](https://web.archive.org/web/20051105223137/http://www.retro64.com/cosmobots.exe), the maker's own copy, saved in November 2005
+- [Bugatron 1.00](https://archive.org/details/bugatron_100_freeware), December 2000, free
+- [Water Bugs](https://archive.org/details/WaterBugs), 2005
+
+None of them was opened for this page. Which of them hold `.gfx` files is not known.
 
 ## Related formats
 

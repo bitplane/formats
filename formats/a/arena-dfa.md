@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "specification", "original software"]
+needs: ["date", "samples", "documentation", "specification"]
 ---
 
 # DFA animation (The Elder Scrolls: Arena)
@@ -52,7 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Arena 1.06](https://archive.org/details/arena-106), the version on floppy disks
+- [Arena](https://archive.org/details/Arena_201601), a disc image, `Arena.iso`
+- [Arena](https://archive.org/details/TheElderScrollsArena_1020), with a demo, `arenadmo.zip`. The item says that Bethesda has made the game free
+
+None of them was opened for this page.
 
 ## Related formats
 

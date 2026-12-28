@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Alternativa3D model (A3D)
@@ -55,7 +55,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- The maker's plug-in for Autodesk 3ds Max, for the versions [2010](https://web.archive.org/web/20120715195414/http://alternativaplatform.com/public/plugins_3dsmax2010.zip), [2011](https://web.archive.org/web/20121031115105/http://alternativaplatform.com/public/plugins_3dsmax2011.zip) and [2012](https://web.archive.org/web/20121031114945/http://alternativaplatform.com/public/plugins_3dsmax2012.zip), saved in 2012
+- [Alternativa3D](https://github.com/AlternativaPlatform/Alternativa3D/tree/91927dff32ef131c30a0b48fc44187bc91a639fd), the library itself, with source code. Its front page leads to the plug-ins
+
+The plug-ins were not opened for this page.
 
 ## Related formats
 

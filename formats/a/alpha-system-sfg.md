@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Shikigami no Shiro EX](https://archive.org/details/shikigami-no-shiro-ex), August 2002; the item does not name the platform
+- [Shikigami no Shiro 2](https://archive.org/details/shiki2), for Windows
+
+Both are games of the maker, who writes the name Alfa System. Whether they hold SFG files was not checked. The address of the maker's site was not found.
 
 ## Related formats
 

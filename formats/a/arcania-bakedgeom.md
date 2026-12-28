@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Arcania: Gothic 4 static model (BAKEDGEOM)
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Arcania: Gothic 4, demo](https://archive.org/details/2-c-22591-e-692-ceb-013-d-34064755254-b-6-ecdb-882-f-34-a), for the Xbox 360
+- [Arcania: Gothic 4](https://archive.org/details/arcania-gothic-4-europe-en-fr-de-es-it), the European disc; the item does not name the platform
+- [Arcania: Gothic 4](https://archive.org/details/arcani-a-gothic-4_202405), 2010, the Russian edition
+- [Arcania: Gothic 4, prototype of 30 March 2010](https://archive.org/details/ArcaniaGothic4Mar302010prototype), for the Xbox 360
+
+None of them was opened for this page.
 
 ## Related formats
 

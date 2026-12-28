@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # CDA film (Alien Incident)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The [demo](https://archive.org/details/ALIEN_20180825): `Alien.cda` in `ALIEN.zip`, 12 May 1996 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Alien Incident, demo](https://archive.org/details/ALIEN_20180825), Housemarque, 1996, for DOS: it only shows the game
+- [Alien Incident](https://archive.org/details/alien-incident.-7z), the full game, 1996, for DOS, packed for the MiSTer computer
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Anet N4 and N7 sliced model
@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [N4 Firmware Update & Slicing Software V1.09](https://archive.org/details/n-4-firware-update-slicing-software-v-1.09), the program Alprint for the N4 and N7, by the description of the item, with new firmware for the N4
+
+It was not opened for this page.
 
 ## Related formats
 

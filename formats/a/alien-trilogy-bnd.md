@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Alien Trilogy graphics
@@ -50,11 +50,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The [installed game](https://archive.org/details/at_20251025): in `Alien Trilogy/GAME/CD/GFX` of `Alien Trilogy.zip` files such as `BONESHIP.BND` (September 1996), `FLAME.B16` (August 1996) and `OPTGFX.B16`, and in `GAME/CD/LANGUAGE` such as `PNL0GFXE.16` (November 1996). None was opened
 
 ## Original software
 
-None recorded yet.
+- [Alien Trilogy](https://archive.org/details/at_20251025), the installed game of 1996, for DOS
+- [Alien Trilogy, disc image](https://archive.org/details/msdos_Alien_Trilogy_1996), 1996, for DOS
+- [Alien Trilogy](https://archive.org/details/psx_alientri), for the PlayStation, USA
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["agi"]
 mime_types: []
 platforms: ["PlayStation 2"]
 developers: ["Artdink"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2008"
+date_basis: "sourced limit: the files on the [disc of Arcana Heart](https://archive.org/details/arcana-heart-ntsc-ps-2-iso), March 2008"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Artdink AGI
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Arcana Heart](https://archive.org/details/arcana-heart-ntsc-ps-2-iso), for the PlayStation 2, files of March 2008
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -105,7 +107,7 @@ Rows go from top to bottom.
 
 ## Sources
 
-- Date: no source
+- Date: the files on the [disc of Arcana Heart](https://archive.org/details/arcana-heart-ntsc-ps-2-iso), March 2008
 - [PS2 Visual Novel Tool, `ecole.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/ecole.gd)
 - [GARbro, `ImageAGI.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Artdink/ImageAGI.cs)
 - [Verviewer, `Artdink AGI.cs`](https://github.com/icey9527/Verviewer/blob/19946ffdfbf590e9447adc985e6341fbd3928df5/Images/Artdink%20AGI.cs)

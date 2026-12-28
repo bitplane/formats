@@ -7,8 +7,8 @@ extensions: ["pdv"]
 mime_types: []
 platforms: ["Classic Mac OS", "macOS", "Windows"]
 developers: ["Apple"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the file `QTRPZA.QTC` of [QuickTime 2 for Windows](https://archive.org/details/qt-2_20240901), 27 March 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Apple Video (RPZA)
@@ -52,7 +52,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [QuickTime 2.02 for Windows](https://archive.org/details/qt-2_20240901), Apple, files of March 1995. `BIN/QTRPZA.QTC` in `QT2.zip` is the part for this packing, by its name
+- [QuickTime 1.0 for Developers](https://archive.org/details/QuickTime10forDevelopers), Apple, 1991, for Classic Mac OS
+- [QuickTime 1.5 for Developers](https://archive.org/details/QuickTime15forDevelopers), Apple, 1992, for Classic Mac OS
+- [QuickTime, beta release](https://archive.org/details/QuickTimeTheBetaRelease), Apple, 1991, for Classic Mac OS
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -105,6 +110,6 @@ The mix is made for red, green and blue alone, rounded down.
 
 ## Sources
 
-- Date: no source
+- Date: the file `QTRPZA.QTC` of [QuickTime 2 for Windows](https://archive.org/details/qt-2_20240901)
 - [`rpza.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/rpza.c)
 - [`rpza.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/image/codecs/rpza.cpp)

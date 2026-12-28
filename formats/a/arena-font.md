@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Arena font (FONT_x.DAT)
@@ -48,11 +48,15 @@ No second description was searched for beyond the UESP wiki, which refuses autom
 
 ## Samples
 
-None recorded yet.
+- The [disc image](https://archive.org/details/Arena_201601): `FONT_A.DAT` to `FONT_D.DAT`, `FONT_S.DAT`, `FONT4.DAT`, `ARENAFNT.DAT`, `CHARFNT.DAT` and `TEENYFNT.DAT` in `program files/Bethesda Softworks/Arena/ARENA` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Arena 1.06](https://archive.org/details/arena-106), the version on floppy disks
+- [Arena](https://archive.org/details/Arena_201601), a disc image, `Arena.iso`
+- [Arena](https://archive.org/details/TheElderScrollsArena_1020), with a demo, `arenadmo.zip`. The item says that Bethesda has made the game free
+
+None of them was opened for this page.
 
 ## Related formats
 

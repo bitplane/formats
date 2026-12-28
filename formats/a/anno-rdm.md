@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Anno model and animation (RDM)
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Anno 2070, demo](https://archive.org/details/anno-2070-demo-uk_202404), Related Designs, December 2011, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # All Dogs Go To Heaven graphics archive (DB0 to DB6)
@@ -55,11 +55,13 @@ No description from the maker was found. Engie File Converter's author also work
 
 ## Samples
 
-None recorded yet.
+- The [same ZIP file](https://archive.org/details/Various_DOS_Abandonware_Ark): `mrh_dogc.db0` to `mrh_dogc.db6` and `mrh_doge.db0` to `mrh_doge.db6`, beside a program for each set (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Various DOS Abandonware Ark](https://archive.org/details/Various_DOS_Abandonware_Ark), a collection of DOS games: the game is in `All Dogs Go To Heaven (1989)(Mgm Interactive).zip`
+
+It was not opened for this page.
 
 ## Related formats
 
