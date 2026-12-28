@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # FABTEX texture (Pokémon Art Academy)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Pokémon Art Academy, European release](https://archive.org/details/pokemon-art-academy-europe-en-fr-de-es-it), Nintendo 3DS, 2014 (ZIP)
+
+It was not opened for this page.
 
 ## Related formats
 

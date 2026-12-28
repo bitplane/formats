@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Shadow of the Horned Rat sprite (.bop, .fol, .pal)
@@ -58,7 +58,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Warhammer: Shadow of the Horned Rat (Classic)](https://store.steampowered.com/app/4280870/Warhammer_Shadow_of_the_Horned_Rat_Classic/), sold on Steam since 13 April 2026; openHornedRat names it as one of the editions that it can use
+- [the game for the PlayStation](https://archive.org/details/psx_warhmrat), 1996, American release; whether it has the same files is not known
+
+None of them was opened for this page.
 
 ## Related formats
 

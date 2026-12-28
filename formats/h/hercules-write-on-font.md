@@ -7,8 +7,8 @@ extensions: ["wof"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Hercules"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1988"
+date_basis: "sourced limit: a book of 1988 names the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["date", "samples", "original software"]
 
 # Hercules Write On! font
 
-Fonts for Write On!, a program for printing text that came on the disk of the InColor graphics card by Hercules. A program named `CVF.EXE` made them from other fonts.
+Fonts for Write On!, a program for printing text that came on the disk of the InColor graphics card by Hercules. An advertisement in PC World offered a free copy with every Graphics Card Plus or InColor Card. A program named `CVF.EXE` made them from other fonts.
 
 ## How to recognise it
 
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The Internet Archive was searched for the program's name and for the cards of Hercules. The [two diskettes of the Graphics Card Plus](https://archive.org/details/hercules-graphics-card-plus-gb-112) there have fonts of the card (`RAMFONT/*.FNT`), but not Write On!. The maker's driver page, saved in 1998, only covers later cards.
 
 ## Related formats
 
@@ -85,6 +85,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Desktop publishing](https://archive.org/details/desktoppublishin0000barr), 1988, found by its text
+- The free copy: [PC World](https://archive.org/details/pcworld61unse), an advertisement, found by its text
 - [monobit: `writeon.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/raw/writeon.py)
 - [John Elliott: PSF Tools](https://www.seasip.info/Unix/PSF/index.html)

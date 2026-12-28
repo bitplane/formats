@@ -5,10 +5,10 @@ also_known_as: ["IAVF"]
 kinds: ["document, catalogue or container", "video"]
 extensions: ["avi", "tsh"]
 mime_types: []
-platforms: []
+platforms: ["DOS", "Windows"]
 developers: ["Take-Two Interactive"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the dates of the `.tsh` files on a demo disc of Black Dahlia"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # IAVF video
@@ -47,11 +47,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Files with the ending `.tsh` in the demos of Black Dahlia: `RESOURCE/CIN100A2.TSH` and seven more in [demo #2](https://archive.org/details/Black_Dahlia_demo2), `SCENE/BDINTRO.TSH` (58,185,821 bytes) and 15 more in [demo #3](https://archive.org/details/Black_Dahlia_demo_big). Only the ending was seen; the files were not opened
 
 ## Original software
 
-None recorded yet.
+- [demo #1 of Black Dahlia](https://archive.org/details/Black_Dahlia_promo), 1997
+- [demo #2](https://archive.org/details/Black_Dahlia_demo2), 1997
+- [demo #3](https://archive.org/details/Black_Dahlia_demo_big), 1998, for DOS and Windows
+- [Black Dahlia 1.00](https://archive.org/details/black-dahlia-us-1998-win-1.00), the game by Take-Two Interactive, 1998, eight discs
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -108,6 +113,6 @@ At 145 (0x91) the orders start. Each has a number (2 bytes), three values of 4 b
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [file list of the demo](https://archive.org/details/Black_Dahlia_demo2)
 - [description](https://wiki.multimedia.cx/index.php?title=IAVF)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

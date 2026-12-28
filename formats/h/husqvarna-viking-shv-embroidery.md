@@ -56,10 +56,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [EmbroidePy sample set](https://github.com/EmbroidePy/samples/tree/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e) (MIT licence): ten `.shv` files, 1,270 to 7,095 bytes, made with Wilcom and Wings My Editor. There are no menu files. Not opened here.
+- [Husqvarna design disk 138](https://archive.org/details/husqvarna-embroidery-disk-138), a raw copy of a diskette for the Designer I
+- [design disk 36, Summer Flowers, disk 2](https://archive.org/details/embroidery-36-summer-flowers-disk-2), another raw copy. What is on the two disks was not seen
 
 ## Original software
 
-None recorded yet.
+Not found. The Internet Archive was searched for the name of the machine and has only design disks. The disc of the [Professional Embroidery System 5](https://archive.org/details/husqvarna-viking-professional-embroidery-system-5-1998) (1998) has no `.shv` files in its list. The files were made for the machine; [Embird Plus 7.20](https://archive.org/details/tucows_250854_Embird_Plus) (2002) is a program of another maker.
 
 ## Related formats
 

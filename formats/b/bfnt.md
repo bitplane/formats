@@ -45,6 +45,7 @@ The version byte of revision 1.6 is 16 hex: the main number in the high four bit
 | [BFNT Converter](https://github.com/jz5/BfntConverter) (Windows) | shows a file as one sheet of characters, and converts it from and to other picture formats |
 | [master.lib](https://github.com/koizuka/master.lib) (DOS, PC-98) | a library for games; loads fonts, and pictures with 16 colours |
 | [Picture Fan](https://iooiau.net/picturefan/help/formats.html) (Windows, closed) | reads files with 1 to 8 bits per pixel; the characters are set side by side |
+| [bfv](https://www.vector.co.jp/soft/dos/writing/se004566.html) by 秋山 光弘 (DOS, PC-98, 1993) | shows a file, also the linked form of revision 1.5 |
 | [BFBMP](https://www.vector.co.jp/soft/dos/art/se029528.html) (DOS) | turned files with 2 to 16 colours into BMP |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.

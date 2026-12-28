@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The Internet Archive was searched for the maker's name, and the list of files saved from the maker's site imatron.com shows reports, no programs.
 
 ## Related formats
 

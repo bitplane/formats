@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Heroes of Might and Magic II BMP cursor
@@ -47,11 +47,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The [demo](https://archive.org/details/HeroesofMightandMagicIITheSuccessionWars_1020) has the archive `DATA/HEROES2.AGG` (43,362,148 bytes), which should hold such files. It wasn't opened
 
 ## Original software
 
-None recorded yet.
+- [demo of The Succession Wars](https://archive.org/details/HeroesofMightandMagicIITheSuccessionWars_1020), 1996 (`h2demo.zip`)
+- [The Succession Wars, German disc](https://archive.org/details/heroes-of-might-and-magic-ii), 1996
+- [The Succession Wars for the Macintosh](https://archive.org/details/heroes-of-might-and-magic-ii-the-succession-war-us-1996-mac), version 1.0, 1996, American release
+- [The Price of Loyalty](https://archive.org/details/PCD_520-D91), the expansion, 1997
+- [Heroes of Might and Magic 2: Gold Edition](https://www.gog.com/en/game/heroes_of_might_and_magic_2_gold_edition), sold by GOG
+
+None of them was opened for this page.
 
 ## Related formats
 

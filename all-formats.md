@@ -1,6 +1,6 @@
 # All formats
 
-6536 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+6540 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -473,6 +473,7 @@
 | 1988 | [H.261](formats/h/h261-video.md) | h261 261 | video | open tool |
 | <=1988 | [Hayes JTFax](formats/h/hayes-jtfax.md) | 001 jtf | fax or scanned page | closed program only |
 | ~1988 | [HDF4](formats/h/hdf4.md) | hdf h4 | scientific or geospatial | open tool |
+| <=1988 | [Hercules Write On! font](formats/h/hercules-write-on-font.md) | wof | game graphics, sprite or bitmap font | open tool |
 | ?1988 | [Hi-Pic Creator](formats/h/hi-pic-creator.md) | hpc | raster | open tool |
 | <=1988 | [Home Video Producer font](formats/h/home-video-producer-font.md) | fnt | game graphics, sprite or bitmap font | original software |
 | <=1988 | [HotShot Graphics picture](formats/h/hotshot-graphics-picture.md) | hsg scr | raster, text or character art | original software |
@@ -669,6 +670,7 @@
 | 1989 | [TypeStyler](formats/t/typestyler.md) | tsdx tsx | vector | original software |
 | <=1989 | [UltraCard stack](formats/u/ultracard-stack.md) |  | document, catalogue or container | original software |
 | ~1989 | [UltraDesign drawing](formats/u/ultradesign-drawing.md) | uvw ulb | vector | nothing found |
+| <=1989 | [USKCG user characters](formats/u/uskcg-user-characters.md) | sys | game graphics, sprite or bitmap font | original software |
 | 1989 | [Vivid scene](formats/v/vivid-scene.md) | v vc vo vs | 3D model or scene | open tool |
 | >=1989 | [Wild Vision Hawk V9 picture](formats/w/wild-vision-hawk-v9.md) |  | raster | open tool |
 | 1989 | [Word for DOS screen capture](formats/w/word-for-dos-screen-capture.md) | scr | raster | open tool |
@@ -927,6 +929,7 @@
 | <=1991 | [FM Towns MOV2 movie](formats/f/fm-towns-mov2.md) | mov | animation, video | open tool |
 | ~1991 | [FM Towns TK4 graphic](formats/f/fm-towns-tk4-graphic.md) | tk4 | raster | original software |
 | 1991 | [Font Mania font](formats/f/font-mania-font.md) | com | game graphics, sprite or bitmap font | open tool |
+| 1991 | [FontWave font](formats/f/fontwave-font.md) |  | font | original software |
 | 1991 | [form·Z project](formats/f/form-z-project.md) | fmz | 3D model or scene | original software |
 | 1991 | [GIFEXE](formats/g/gifexe.md) | exe | raster | open tool |
 | 1991 | [GoDot](formats/g/godot.md) | 4bt clp | raster | open tool |
@@ -963,6 +966,7 @@
 | <=1991 | [MAKIchan Graphics](formats/m/makichan-graphics.md) | mag max mki | raster | open tool |
 | ~1991 | [Mapletown Network](formats/m/mapletown-network.md) | ml1 mx1 nl3 | raster | open tool |
 | <=1991 | [MapViewer map](formats/m/mapviewer-map.md) | gsm | vector | original software |
+| <=1991 | [Matsutake user characters](formats/m/matsutake-user-characters.md) |  | game graphics, sprite or bitmap font | closed program only |
 | <=1991 | [Microsoft Test screen file](formats/m/microsoft-test-screen.md) | scn wts | raster, document, catalogue or container | original software |
 | <=1991 | [MOEP map file](formats/b/bc-moep.md) |  | vector, scientific or geospatial | closed program only |
 | ~1991 | [NEOchrome Master](formats/n/neochrome-master.md) | neo rst | raster | open tool |
@@ -2129,6 +2133,7 @@
 | <=1997 | [Hollywood Monsters pictures](formats/h/hollywood-monsters-graphics.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 | 1997 | [HP PPA (Printing Performance Architecture)](formats/h/hp-ppa.md) | ppa | raster | open tool |
 | <=1997 | [HyperWorks I24 picture](formats/h/hyperworks-i24.md) | i24 | raster | open tool |
+| <=1997 | [IAVF video](formats/i/iavf-video.md) | avi tsh | document, catalogue or container, video | open tool |
 | 1997 | [IceWM theme](formats/i/icewm-theme.md) | theme | document, catalogue or container | open tool |
 | <=1997 | [Icon Archiver archive](formats/i/icon-archiver.md) |  | icon or cursor, document, catalogue or container | open tool |
 | ~1997 | [Ignition PIC and TEX](formats/i/ignition-pic.md) | pic tex | game graphics, sprite or bitmap font | open tool |
@@ -2793,6 +2798,7 @@
 | <=2001 | [GrayPaint](formats/g/graypaint.md) | pdb | raster | original software |
 | <=2001 | [HP Photo Album](formats/h/hp-photo-album.md) | albm | document, catalogue or container | closed program only |
 | <=2001 | [Hyperspace Delivery Boy! graphics (MPC)](formats/h/hyperspace-delivery-boy-graphics.md) | mpc msd | raster, game graphics, sprite or bitmap font | open tool |
+| <=2001 | [IBM KIPS bitmap](formats/i/ibm-kips-bitmap.md) | kps pal kpl | raster | open tool |
 | ~2001 | [Imacon 3F](formats/i/imacon-3f.md) | fff | camera raw | library |
 | <=2001 | [Interheart KG picture](formats/i/interheart-kg.md) | kg | raster | open tool |
 | <=2001 | [IWC (WaveL)](formats/i/iwc-wavel.md) | iwc | raster | unproven decoder only |
@@ -2950,7 +2956,6 @@
 | <=2002 | [HF heightfield image](formats/h/hf-heightfield-image.md) | hf | raster | closed program only |
 | <=2002 | [HR (TRS-80)](formats/h/hr-trs-80.md) | hr | raster | open tool |
 | <=2002 | [I.T.R. surface (TER, LST, DAT)](formats/i/itr-surface.md) | ter lst dat | 3D model or scene | closed program only |
-| <=2002 | [IBM KIPS bitmap](formats/i/ibm-kips-bitmap.md) | kps pal kpl | raster | open tool |
 | <=2002 | [Icon library](formats/i/icon-library.md) | icl dll | icon or cursor | open tool |
 | <=2002 | [Image Systems RLC2](formats/i/image-systems-rlc2.md) | rlc ig4 igs | fax or scanned page | closed program only |
 | <=2002 | [Imaging Fax](formats/i/imaging-fax.md) | g3n | fax or scanned page | open tool |
@@ -5472,7 +5477,6 @@
 |  | [hcsystem OPF picture](formats/h/hcsystem-opf.md) | opf | raster | open tool |
 |  | [HDL HOT picture](formats/h/hdl-hot.md) | hot | raster | open tool |
 |  | [Herb Soft GRP picture](formats/h/herb-grp.md) | grp | raster | open tool |
-|  | [Hercules Write On! font](formats/h/hercules-write-on-font.md) | wof | game graphics, sprite or bitmap font | open tool |
 |  | [Hero of the Kingdom TPX picture](formats/h/hero-of-the-kingdom-tpx.md) | tpx | raster, game graphics, sprite or bitmap font, animation | open tool |
 |  | [Hexagon model (HXN)](formats/h/hexagon-model.md) | hxn | 3D model or scene | original software |
 |  | [High Heat Baseball 2000 TEX textures](formats/h/high-heat-baseball-2000-tex.md) | tex | texture | open tool |
@@ -5507,7 +5511,6 @@
 |  | [HZK16 Chinese bitmap font](formats/h/hzk16.md) | lib | game graphics, sprite or bitmap font | open tool |
 |  | [i2 Analyst's Notebook chart (ANB)](formats/i/i2-analysts-notebook.md) | anb anx | vector, document, catalogue or container | original software |
 |  | [I3 fax (I3F)](formats/i/i3-fax.md) | i3f | fax or scanned page | nothing found |
-|  | [IAVF video](formats/i/iavf-video.md) | avi tsh | document, catalogue or container, video | open tool |
 |  | [IBG picture (Invitation au voyage)](formats/i/ibg-picture.md) | ibg | raster | open tool |
 |  | [IBM 5577 printer data](formats/i/ibm-5577-printer-data.md) |  | raster, document, catalogue or container | documentation only |
 |  | [IBM film (World Fairy Tales)](formats/w/world-fairy-tales-ibm.md) | tj tj_ | animation | open tool |
@@ -6523,6 +6526,7 @@
 |  | [Z-MAP Plus vector data](formats/z/zmap-plus-vector.md) | dat | vector, scientific or geospatial | closed program only |
 |  | [ZBrush MatCap material (ZMT)](formats/z/zbrush-matcap.md) | zmt | texture | original software |
 |  | [zDraw image](formats/z/zdraw-image.md) | zmi | raster | original software |
+|  | [Zeig's mir Colorbild](formats/z/zeigs-mir-colorbild.md) | z04 z08 z16 z24 z32 | raster | closed program only |
 |  | [Zeiss Axio CSM 700 LMS](formats/z/zeiss-axio-csm-lms.md) | lms | scientific or geospatial, raster | library |
 |  | [Zeiss Cirrus OCT raw cube (IMG)](formats/z/zeiss-cirrus-img.md) | img bin | scientific or geospatial | library |
 |  | [Zeng Hsing ZHS embroidery](formats/z/zeng-hsing-zhs-embroidery.md) | zhs | vector | open tool |
@@ -8775,6 +8779,7 @@
 - FoNt: see [Westwood BitFont](formats/w/westwood-bitfont.md)
 - Font Chameleon: see [FontChameleon font descriptor](formats/f/font-chameleon.md)
 - FontForge font: see [Spline Font Database (SFD)](formats/s/spline-font-database.md)
+- FontPro font: see [FontWave font](formats/f/fontwave-font.md)
 - FontRec: see [Macintosh bitmap font (FONT and NFNT)](formats/m/mac-nfnt-font.md)
 - FontTools XML: see [TTX font](formats/t/ttx-font.md)
 - FontTypeV2: see [Palm OS font](formats/p/palm-os-font.md)
@@ -12880,6 +12885,9 @@
 - USGS DEM: see [USGS ASCII DEM](formats/u/usgs-ascii-dem.md)
 - USID: see [Universal Spectroscopic and Imaging Data](formats/u/usid.md)
 - USK: see [UltraPlayer skin](formats/u/ultraplayer-skin.md)
+- USKCG.SYS: see [USKCG user characters](formats/u/uskcg-user-characters.md)
+- USKCG16.SYS: see [USKCG user characters](formats/u/uskcg-user-characters.md)
+- USKCG24.SYS: see [USKCG user characters](formats/u/uskcg-user-characters.md)
 - USM: see [CRI Sofdec2 USM](formats/c/cri-sofdec2-usm.md)
 - UTAGE: see [Utage encrypted image](formats/u/utage-encrypted-image.md)
 - UTF: see [TXM texture library (Freelancer)](formats/f/freelancer-txm.md)
@@ -13864,6 +13872,7 @@
 - xvimage: see [VIFF](formats/v/viff.md)
 - yumimi-ablk: see [Animations of Yumimi Mix (ACUT and ABLK)](formats/y/yumimi-mix-animation.md)
 - yumimi-cut: see [Animations of Yumimi Mix (ACUT and ABLK)](formats/y/yumimi-mix-animation.md)
+- z3d: see [Zeig's mir Colorbild](formats/z/zeigs-mir-colorbild.md)
 - zargo: see [ArgoUML project](formats/a/argouml-zargo.md)
 - zx-state: see [ZX Spectrum snapshot (SZX)](formats/z/zx-spectrum-szx.md)
 - ÖPNV-Datenmodell 5.0: see [VDV 451 transfer file (VDV 452 route data)](formats/v/vdv-451.md)
@@ -13876,6 +13885,7 @@
 - 日比谷計画: see [Sharp X68000 user fonts (Hibiya, Dennou, TC/IOCS)](formats/x/x68000-user-fonts.md)
 - 書体倶楽部: see [Shotai Club vector font (VF1, VF2)](formats/s/shotai-club-font.md)
 - 書院 図形: see [Sharp Shoin figure](formats/s/sharp-shoin-figure.md)
+- 松茸外字: see [Matsutake user characters](formats/m/matsutake-user-characters.md)
 - 标文通: see [Uniform Office Format (UOF)](formats/u/uniform-office-format.md)
 - 花子: see [Hanako drawing](formats/h/hanako.md)
 - 電脳フォント: see [Sharp X68000 user fonts (Hibiya, Dennou, TC/IOCS)](formats/x/x68000-user-fonts.md)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Himawari Standard Data
@@ -50,11 +50,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- The Meteorological Satellite Center has a [page with sample data](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/spsg_sample.html).
+- The Meteorological Satellite Center has a [page with sample data](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/sample_hisd.html), for example [band 1 of the whole disk, 23 June 2017](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/hsd_sampleB/HS_H08_20170623_0250_B01_FLDK.zip)
 
 ## Original software
 
-None recorded yet.
+The agency makes the files itself. No program of its own for that was found, but it offers [example programs in C](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/spsg_sample.html):
+
+- [sample_code_130.zip](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/hsd_sample/sample_code_130.zip), July 2017, reads version 1.3
+- [sample_code_121.zip](https://www.data.jma.go.jp/mscweb/en/himawari89/space_segment/hsd_sample/sample_code_121.zip), June 2015, reads version 1.2
+- on the same page, programs that turn the files into SATAID, HRIT and NetCDF files
+
+None of them was opened for this page.
 
 ## Related formats
 

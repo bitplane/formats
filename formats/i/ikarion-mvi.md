@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Das Hexagon-Kartell](https://archive.org/details/msdos_Hexagon-Kartell_Das_1996), DOS, 1996, two discs
+- [Das Hexagon-Kartell on the disc of Bestseller Games 27](https://archive.org/details/bestseller-games-27), November 1998, full version
+- [Caribbean Disaster](https://archive.org/details/caribbean-disaster-pc-joker-09-98), DOS, full version from PC Joker 9/98
+
+These are games of the maker. It is not known which of them has `.mvi` files: the lists show only images of the discs. The lists of Mad News, Pinball Wizard 2000 and Zeppelin show none.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["kps", "pal", "kpl"]
 mime_types: []
 platforms: []
 developers: ["IBM"]
-first_released: "<=2002"
-date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1988"
+first_released: "<=2001"
+date_basis: "sourced limit: a newsletter of May 2001 names it; our estimate without a source: about 1988"
 registry_ids:
   just_solve: "IBM KIPS bitmap"
   pronom: []
@@ -59,7 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+Not found. The Internet Archive was searched for the name in titles and texts, which gave only lists of formats. None of them says what kind of program KIPS was.
 
 ## Related formats
 
@@ -82,7 +82,8 @@ None recorded yet.
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
+- Date, as a limit: [VOICE Newsletter, May 2001](https://archive.org/details/os2-voice-newsletter-2001-05), in a list of formats
+- [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IBM_KIPS_bitmap), CC0
 - [wuimg: `src/auto.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/auto.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 195
