@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "developer", "samples", "specification"]
 ---
 
 # Spider-Man 3 APK texture
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Kung Fu Panda](https://archive.org/details/Activision_Kung_Fu_Panda_DVD_Windows_2008_Eng) (Activision, 2008, Windows): the DVD
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -81,9 +83,13 @@ These are the numbers and letters of Direct3D 9. There, 21 means blue first.
 ## Open questions and notes
 
 - This rests on one reader.
+- The DVD of Kung Fu Panda has `.apk` archives in the folder `Setup/Data`, such as `Textures/Arial.apk`, `shanghai/art.apk` and `global/buttons.apk`.
+- Which version of Spider-Man 3 has `.apk` archives isn't clear. Wikipedia names two makers: Treyarch for Windows, Xbox 360 and PlayStation 3, and Vicarious Visions for the PlayStation 2, PSP and Wii. No copy with such files was found.
+- The Windows version of Kung Fu Panda is by Beenox Shift.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Spider-Man_3_%28video_game%29>
 - [`Viewer_APK_APKF_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_APK_APKF_TEX.java)
 - [`Plugin_APK_APKF`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_APK_APKF.java)
+- <https://en.wikipedia.org/wiki/Kung_Fu_Panda_(video_game)> and <https://en.wikipedia.org/wiki/Spider-Man_3_(video_game)>: makers

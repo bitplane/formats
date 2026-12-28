@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["gra1", "gra2"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Hasbro Interactive"]
+first_released: "<=1999"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Scrabble 2 GRA1 and GRA2 pictures
@@ -47,11 +47,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Scrabble 2](https://archive.org/details/scrabblev-20): `SCRABBLEV20.ISO` has `Background.gra`, `Board.gra`, `Bingo.gra` and `GB.gra` in the folder `Graphics`
 
 ## Original software
 
-None recorded yet.
+- [Scrabble 2](https://archive.org/details/scrabblev-20) (Hasbro Interactive, 1999, Windows): the CD
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -90,5 +92,5 @@ In a `2ARG` file the 32 bytes in the middle have this meaning:
 
 ## Sources
 
-- Date: no source
 - [Game Extractor, `Viewer_GRA_GRA2_2ARG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_GRA_GRA2_2ARG.java)
+- [Scrabble 2 on archive.org](https://archive.org/details/scrabblev-20): publisher and year

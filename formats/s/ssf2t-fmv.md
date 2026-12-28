@@ -5,10 +5,10 @@ also_known_as: ["AFMV", "Machine Hunter FMV", "Eurocom FMV"]
 kinds: ["animation"]
 extensions: ["fmv"]
 mime_types: []
-platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["DOS", "Windows"]
+developers: ["Eurocom"]
+first_released: "<=1995"
+date_basis: "sourced limit: the year of the DOS game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Super Street Fighter II Turbo FMV
@@ -49,11 +49,16 @@ This comes from the tool's own source. No files have been opened to test it. For
 
 ## Samples
 
-None recorded yet.
+- [Super Street Fighter II Turbo, floppy version](https://archive.org/details/SuperStreetFighterIITurbo): `EURO6.FMV` and `GAMETEK.FMV` in the folder `SSF2T/INTRO`
 
 ## Original software
 
-None recorded yet.
+- [Super Street Fighter II Turbo, floppy version](https://archive.org/details/SuperStreetFighterIITurbo) (GameTek, 1995, DOS)
+- [Super Street Fighter II Turbo, CD version](https://archive.org/details/SuperStreetFighterIITurbo_201811) (1995, DOS)
+- [Machine Hunter, demo](https://archive.org/details/machinst) (Eurocom, 1997, Windows)
+- [Machine Hunter](https://archive.org/details/MACHINEHUNTER) (1997, Windows): the Italian CD
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -104,6 +109,6 @@ A group starts with four bytes a, b, c and d, each counting 4 pixels. Leave a ×
 
 ## Sources
 
-- Date: no source
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
 - [ModdingWiki, Super Street Fighter II TURBO Movie Format](https://moddingwiki.shikadi.net/wiki/Super_Street_Fighter_II_TURBO_Movie_Format)
+- [Super Street Fighter II Turbo, CD version, on archive.org](https://archive.org/details/SuperStreetFighterIITurbo_201811): year

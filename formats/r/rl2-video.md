@@ -6,7 +6,7 @@ kinds: ["video"]
 extensions: ["rl2"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Philips POV Entertainment"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of the game for DOS"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # RL2 film (Voyeur)
@@ -48,11 +48,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Voyeur, demo](https://archive.org/details/VOYDEMO): `VOYDEMO.zip` has films such as `A1100100.RL2`, `A2050100.RL2` and `Z1110510.RL2`
+- [Voyeur, CD](https://archive.org/details/voyeur_202010): `Voyeur.iso`, folder `VOYEUR`
 
 ## Original software
 
-None recorded yet.
+- [Voyeur, demo](https://archive.org/details/VOYDEMO) (Interplay, 1994, DOS), and [another copy of the demo](https://archive.org/details/Voyeur_demo)
+- [Voyeur, CD](https://archive.org/details/voyeur_202010) (1994, DOS)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -118,3 +122,4 @@ The background itself is packed as a picture without background.
 - [`rl2.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/rl2.c)
 - [`rl2.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/rl2.c)
 - [`animation.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/engines/voyeur/animation.cpp)
+- <https://en.wikipedia.org/wiki/Voyeur_(video_game)>: maker of the game

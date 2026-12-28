@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched by title for the name, without a result. GARbro names no game for this format.
 
 ## Related formats
 

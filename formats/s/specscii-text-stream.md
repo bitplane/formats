@@ -58,7 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched, titles and full text, without a result. The BASIC of the computer makes such files too, because they hold what its `PRINT` command takes.
 
 ## Related formats
 

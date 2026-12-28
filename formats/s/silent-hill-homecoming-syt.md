@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["syt"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Double Helix Games"]
+first_released: "<=2008"
+date_basis: "sourced limit: the year of the Windows version"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Silent Hill: Homecoming SYT textures
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Silent Hill: Homecoming, files from Steam](https://archive.org/details/silent-hill-homecoming-oct-2008-steam2) (Konami, October 2008, Windows)
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -94,8 +96,9 @@ Rows go from top to bottom.
 ## Open questions and notes
 
 - A search of public code found no other reader.
+- The textures are inside `.PAK` archives. The files from Steam have them in folders such as `19001_1/Engine/pak/pc`, for example `M15_045_010_77.PAK`.
 
 ## Sources
 
-- Date: no source
 - [Game Extractor, `Viewer_PAK_PAK_13_SYT_SYT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PAK_PAK_13_SYT_SYT.java)
+- <https://en.wikipedia.org/wiki/Silent_Hill:_Homecoming>: maker and year

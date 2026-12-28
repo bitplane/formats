@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["sar"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
+developers: ["Vincenzo Saraceno", "Idea"]
 first_released: "<=1991"
 date_basis: "sourced"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["sar"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Saracen Paint
@@ -58,7 +58,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Saracen Paint, with the manual](https://archive.org/details/saracenpaint) (Vincenzo Saraceno, Idea, 1991, Commodore 64): a disk image and the manual in several languages
+- [Saracen Paint, another disk image](https://archive.org/details/d64_Saracen_Paint_1990_Idea_Software) (dated 1990 in its title)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -84,3 +87,4 @@ None recorded yet.
 - <https://commodore.software/downloads/download/43-hi-res-graphics-editors/11549-saracen-paint>
 - [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)
 - [GoDot: Saracen Paint loader](https://www.godot64.de/german/l_saracenp.htm)
+- [Saracen Paint on archive.org](https://archive.org/details/saracenpaint): author and publisher

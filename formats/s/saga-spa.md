@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["spa"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Silverlode Interactive"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [SAGA](https://playsaga.com/downloads.php) (2008, Windows, free): the maker's site still has the whole client as one [installer](https://www.playsaga.com/sagainstaller.exe) of 534 MB, last changed in May 2016
+- [SAGA on Steam](https://store.steampowered.com/app/376140/SAGA/) (Silverlode Interactive and Wasatch Games, free)
+
+Game Extractor says only "Saga". This online game by Silverlode Interactive is probably the one, but no source ties the two. It was not opened for this page.
 
 ## Related formats
 
@@ -90,3 +93,4 @@ Numbers have the low byte first.
 
 - Date: no source
 - [Game Extractor, `Viewer_SPA_SP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_SPA_SP.java)
+- <https://en.wikipedia.org/wiki/Saga_(2008_video_game)>: maker of the game

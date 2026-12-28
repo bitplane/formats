@@ -6,7 +6,7 @@ kinds: ["texture", "document, catalogue or container"]
 extensions: ["mtx"]
 mime_types: []
 platforms: ["Windows", "PlayStation 2"]
-developers: []
+developers: ["The Collective"]
 first_released: "<=2003"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Slayer engine textures (MTX)
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Indiana Jones and the Emperor's Tomb, demo](https://archive.org/details/cgcd-152) (LucasArts, 2003, Windows): `IndianaJones/indyetdemo.exe` on the disc of Computer Games, July 2003
+- [Indiana Jones and the Emperor's Tomb](https://archive.org/details/indiana-jones-and-the-emperors-tomb-usa-disc-1) (2003, Windows): the first disc
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -101,3 +104,4 @@ The rest isn't known.
 - [Template and scripts of a forum member](https://reshax.com/topic/211-slayer-engine-indiana-jones-and-the-emperors-tomb-pc-msh-and-mtx-files/)
 - [table](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_MTX_MULTITEX.java)
 - [pictures](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_MTX_MULTITEX_MTXTEX.java)
+- <https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Emperor's_Tomb>: maker

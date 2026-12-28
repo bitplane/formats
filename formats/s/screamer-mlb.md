@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["mlb"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Graffiti"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Screamer MLB textures
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Screamer, demo](https://archive.org/details/Screamer_1020) (Graffiti, 1995, DOS)
+- [Screamer, full game](https://archive.org/details/screamer-1995_202611) (1995, DOS)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -81,6 +84,7 @@ Numbers have 4 bytes, the low byte first.
 
 - Game Extractor doesn't use the list of textures and shows one large picture. It only doubles the values of the palette, so its pictures are darker than they should be.
 - In the archives of the game (`.DAT`) the names are scrambled and the files can be packed with LZW. ScreamerTrilogy explains both.
+- The textures lie inside the `.DAT` archives. The demo has them in the folder `GFX`, such as `MAP1.DAT`, the full game in `SCREAMER/GFX`, such as `MAP1H.DAT`.
 
 ## Sources
 
@@ -88,3 +92,4 @@ Numbers have 4 bytes, the low byte first.
 - [`Viewer_MLB_MLBTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_MLB_MLBTEX.java)
 - [`Plugin_MLB`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_MLB.java)
 - [`archive_formats.py`](https://github.com/ronaldmannak/ScreamerTrilogy/blob/fb7fb8160eb971b2cf96dde1b8ef63501bf27cce/NativeRenderer/Games/screamer/Runtime/Tools/archive_formats.py)
+- [Screamer, demo, on archive.org](https://archive.org/details/Screamer_1020): maker

@@ -64,7 +64,7 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (full text) and the web. No original program and no sample was found
+- Searched for this name: archive.org (full text), GitHub and the web. No original program and no sample was found
 - PictView writes the format, so a sample can be made with it.
 
 ## Sources

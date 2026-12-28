@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["spx"]
 mime_types: []
 platforms: ["Atari ST", "Atari STE"]
-developers: []
+developers: ["Electronic Images"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -64,7 +64,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+Not found. The [Atari ST collection of TOSEC](https://archive.org/details/Atari_ST_TOSEC_2012_04_23) was searched for the group and for Spectrum 512, and archive.org by title. The collection has Spectrum 512 itself, `Spectrum 512 v1.01 (1987)`, in its folder for applications.
 
 ## Related formats
 

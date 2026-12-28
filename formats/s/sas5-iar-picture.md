@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["iar"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "<=2008"
-date_basis: "sourced limit: the date of the oldest program that has it"
+developers: ["Solfa"]
+first_released: "<=2007"
+date_basis: "sourced limit: the date of the oldest game in the list below, 25 May 2007"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # SAS5 IAR picture
@@ -56,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Games of Studio Ryokucha](https://archive.org/details/studio-ryokucha_20231223) (Windows). GARbro lists these three for the engine: Katakoi no Tsuki (片恋いの月, 25 May 2007), Magica Ride (マジカライド, 4 July 2008) and Katakoi no Tsuki Extra (片恋いの月えくすとら, 31 October 2008). Shukufuku no Kane (祝福の鐘の音は、桜色の風と共に) is there too, as a disc image
+
+The maker's titles are for adults. None of them was opened for this page.
 
 ## Related formats
 
@@ -154,3 +156,4 @@ A distance of 1 is the byte just before. There is no window with a start value.
 
 - [GARbro, `ArcIAR.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Sas5/ArcIAR.cs)
 - [Crass, `sas5.cpp`](https://github.com/shangjiaxuan/Crass-source/blob/4aff113b98fc39fb85f64501ab47c580df779a3d/cui/sas5/sas5.cpp)
+- [Games of Studio Ryokucha on archive.org](https://archive.org/details/studio-ryokucha_20231223): dates of the games

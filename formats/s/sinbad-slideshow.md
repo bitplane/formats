@@ -52,7 +52,7 @@ A decoder in [bitplane/datatypes](https://github.com/bitplane/datatypes/blob/a9a
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched, titles and full text, without a result. The list of the [Atari ST collection of TOSEC](https://archive.org/details/Atari_ST_TOSEC_2012_04_23) has only two games with Sinbad in their names.
 
 ## Related formats
 

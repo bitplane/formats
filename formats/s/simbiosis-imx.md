@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["imx"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "?2003"
-date_basis: "unsourced estimate"
+platforms: ["DOS", "Windows"]
+developers: ["Simbiosis Interactive"]
+first_released: "<=1996"
+date_basis: "sourced limit: the year of the only game that Simbiosis Interactive published"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Simbiosis IMX
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fable](https://archive.org/details/FABLE1996-BRDISC) (Simbiosis Interactive, 1996), in English
+- [Fable, edition for the USA](https://archive.org/details/Nova_Fable1996_USA) (1996)
+- [Fable, in German](https://archive.org/details/fable-g) (1996)
+- [Fable, in Italian](https://archive.org/details/fable-italian) (1996)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -62,10 +67,10 @@ Low byte first. The header has the number of frames and the frame rate. Then com
 
 ## Open questions and notes
 
-None recorded yet.
+- FFmpeg doesn't name the game. The description of the German copy of Fable says that it is the only game that Simbiosis Interactive published, so the films are most likely from it. No `.imx` file was seen in the lists of files, because the discs are kept as images.
 
 ## Sources
 
-- Date: no source
 - [ffmpeg: `libavcodec/imx.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/imx.c)
 - [ffmpeg: `libavformat/imx.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/imx.c)
+- [Fable, in German, on archive.org](https://archive.org/details/fable-g): maker and year

@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["bmap"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["VCC Entertainment"]
+first_released: "<=2001"
+date_basis: "sourced limit: the year in the name of the older game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # RTL Ski Jumping BMAP picture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Skoki Narciarskie 2001](https://archive.org/details/skoki-narciarskie-2001-gra) (VCC Entertainment, 2001, Windows): the CD, in Polish
+- [Skoki Narciarskie 2002](https://archive.org/details/skoki-narciarskie-2002) (VCC and Axel Springer, 2001, Windows), in Polish: a smaller package without the music
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -78,8 +81,10 @@ Each pixel has 4 bytes: blue, green, red and opacity. The top row comes first, a
 
 - The comment in Game Extractor's code says red comes first, but the code takes blue first.
 - A search of public code found no other reader.
+- The two games in Polish are by the same maker and have the same years. They are probably the Polish editions of RTL Ski Jumping 2001 and RTL Skispringen 2002, but no source that says so was found.
+- An older game of the series, [Skispringen 2000](https://archive.org/details/Skispringen2000RTL), keeps its data in a `.pak` file.
 
 ## Sources
 
-- Date: no source
 - [Game Extractor, `Viewer_ES_ES_BMAP_BMAP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_ES_ES_BMAP_BMAP.java)
+- [Skoki Narciarskie 2001 on archive.org](https://archive.org/details/skoki-narciarskie-2001-gra): maker

@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["texture"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "<=2012"
-date_basis: "sourced limit: the year of the game"
+developers: ["Hakama"]
+first_released: "<=2021"
+date_basis: "sourced limit: the day the Windows version came out, 7 December 2021"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Rune Factory 4 Special texture
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Rune Factory 4 Special](https://store.steampowered.com/app/1580240/) (XSEED Games, 2021, Windows), on Steam
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -120,3 +122,5 @@ In the files of the game there are only 2001 and B01, says rf4-modkit. The pixel
 - [`Viewer_MBUNDLE_BPLIST00_TEXTURE_RES`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_MBUNDLE_BPLIST00_TEXTURE_RES.java)
 - [`texture.py`](https://github.com/arryndoestech/rf4-modkit/blob/799828a433d0e5be537b977918d5a7c773ad1200/rf4s_modkit/texture.py)
 - [`Program.cs`](https://github.com/darkxex/Rune-Factory-4-Special-Texture-Extractor/blob/b7c0f0944e274a4f6eaf85b8623bbea10ccd11a6/RF4STextureExtractor/Program.cs)
+- [Rune Factory 4 Special on Steam](https://store.steampowered.com/app/1580240/): day of the Windows version
+- <https://en.wikipedia.org/wiki/Rune_Factory_4>: maker of the Special version

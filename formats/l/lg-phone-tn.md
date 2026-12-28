@@ -64,7 +64,7 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (full text). Nothing found is known to be the original program or a sample. The web has not been searched for this name alone yet
+- Searched for this name: archive.org (full text) and GitHub. Nothing found is known to be the original program or a sample. The web has not been searched for this name alone yet
 
 ## Sources
 

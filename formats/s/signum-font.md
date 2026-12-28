@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["e24", "p9", "p24", "l30"]
 mime_types: []
 platforms: ["Atari ST"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Application Systems Heidelberg"]
+first_released: "<=1987"
+date_basis: "sourced limit: the date of Signum 2.00 in the TOSEC collection, 6 November 1987"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Signum font (E24, P9, P24, L30)
@@ -54,11 +54,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The [Atari ST collection of TOSEC](https://archive.org/details/Atari_ST_TOSEC_2012_04_23) has `Signum Fonts Collection Disk 1` and `Disk 2` in the folder `Compilations/Applications/Applications`
 
 ## Original software
 
-None recorded yet.
+- The [Atari ST collection of TOSEC](https://archive.org/details/Atari_ST_TOSEC_2012_04_23) has `Signum v2.00 (1987-11-06)`, `Signum v2.01 (1988-02-23)` in German on two disks and `Signum v4.00 (1997-04-03)`, in its folders for applications
+- [Scarabus](https://archive.org/details/Scarabus) (Atari ST): an editor for the fonts
+
+Signum 2.00 is there only in copies marked as bad. Changed copy: Signum! 3 is there only as a cracked version by Elite; no unchanged copy was found in that list. No program was opened for this page.
 
 ## Related formats
 
@@ -107,7 +110,6 @@ The printer files do not say how far to move after a character. Rows are counted
 
 ## Sources
 
-- Date: no source
 - monobit's source names the pages of the Signum Document Toolbox as its base
 - [screen fonts](https://sdo.dseiler.eu/formats/eset.html)
 - [printer fonts](https://sdo.dseiler.eu/formats/pset.html)
@@ -116,3 +118,4 @@ The printer files do not say how far to move after a character. Rows are counted
 - [`printer.rs`](https://github.com/Xiphoseer/sdo-tool/blob/47826eb3ee9c99182f249431654131b37d0988c5/crates/signum/src/chsets/printer.rs)
 - [`signum.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/apps/signum.py)
 - Fonts of Signum!3 and 4: [TrID](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/font-signum!3.trid.xml), from 187 files
+- [Atari ST collection of TOSEC](https://archive.org/details/Atari_ST_TOSEC_2012_04_23): versions and dates

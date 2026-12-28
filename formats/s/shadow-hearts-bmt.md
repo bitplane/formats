@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["bmt", "tex", "bin"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
+developers: ["Sacnoth", "Nautilus"]
 first_released: "<=2001"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Shadow Hearts BMT texture
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Shadow Hearts: Covenant, Director's Cut](https://archive.org/details/shadow-hearts-covenant-directors-cut-playstation2-ntsc-j) (Nautilus, 2005, PlayStation 2): both discs, in Japanese
+
+It was not opened for this page.
+
+An unchanged copy of the first game was not found on archive.org.
 
 ## Related formats
 
@@ -95,9 +99,11 @@ A colour has red, green, blue and opacity, one byte each. Full opacity is 128. I
 
 - For 4-bit pictures of the first game the reader doesn't trust the number of colours and works it out from the length of the file. It counts 16 bytes for the header there, though it has read 20. One of the two must be wrong.
 - This rests on one reader.
+- The first disc of Covenant has the archives `BTLDATA.PKB`, `COMMON.PKB`, `EFFECT.PKB`, `FIELD.PKB` and `MENU.PKB`. Which of them have the textures was not checked.
 
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Shadow_Hearts_%28video_game%29>
 - [`Viewer_PKBARC_BMT`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PKBARC_BMT.java)
 - [`Viewer_PKB_2_BMT`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PKB_2_BMT.java)
+- <https://en.wikipedia.org/wiki/Shadow_Hearts:_Covenant> and <https://en.wikipedia.org/wiki/Shadow_Hearts_(video_game)>: makers

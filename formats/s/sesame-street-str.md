@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The game is not named by the reader. The file lists of twelve items with Sesame Street programs on archive.org were looked at, and none shows a file with the ending `.str`: among them [Numbers](https://archive.org/details/sesame_street_numbers_1995), [Let's Make a Word!](https://archive.org/details/kinder1), [Get Set to Learn!](https://archive.org/details/GETSET), [Letters](https://archive.org/details/ssletters1998), [Elmo's Preschool](https://archive.org/details/elmopreschool1996), [Elmo Through the Looking-Glass](https://archive.org/details/ELMOGLASS), [The Three Grouchketeers](https://archive.org/details/3grouchketeers) and [Elmo in Grouchland](https://archive.org/details/sesame-street-elmo-grouchland).
 
 ## Related formats
 

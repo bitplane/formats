@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched, titles and full text, without a result. Gwyddion's reader names no program that writes the format, and spml.net, the address in its name space, belongs to a conference today.
 
 ## Related formats
 

@@ -56,7 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched, titles and full text, for the computer and its card, without a result. The old address of the maker, scorpion.ru, is for sale today.
 
 ## Related formats
 

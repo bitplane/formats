@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["bmp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Revistronic"]
+first_released: "<=2000"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Rocko's Quest BMP picture
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Rocko's Quest](https://archive.org/details/rockos.-quest) (Revistronic, Windows)
+- [Grouch](https://archive.org/details/grouch_202211) (Big City Games, 2000, Windows): the same game under another name
+- [Grouch, in Polish](https://archive.org/details/play-cd-08-2002.w), on the disc of the magazine Play, 8/2002: `pelne/Grouch_full_PL.EXE`
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -74,8 +78,9 @@ Each pixel has 4 bytes: blue, green, red, and a transparency. The last one is th
 ## Open questions and notes
 
 - A search of public code found no other reader.
+- `Rockos.Quest.zip` on archive.org has the archives in the folder `Rocko's Quest/RData/Cast`, such as `Agg.r3d` and `Grouch.r3d`. The pictures are inside such archives.
 
 ## Sources
 
-- Date: no source
 - [Game Extractor, `Viewer_R3D_ZORRA_BMP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_R3D_ZORRA_BMP.java)
+- [Grouch on archive.org](https://archive.org/details/grouch_202211): maker, year, and that both names are one game

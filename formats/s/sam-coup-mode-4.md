@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["samCoupeMode4"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # SAM Coupé Mode 4
@@ -54,7 +54,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Flash!](https://www.worldofsam.org/products/flash) (Bo Jangeborg, MGT, 1989): the paint program that came with the computer; the page has version 1.1 as a disk image and a link to a scan of the manual
+- [SAMPaint](https://www.worldofsam.org/products/sampaint) (Graham Burtenshaw, FRED Publishing, 1993): a later paint program, as a disk image
+- The [SAM Coupé collection of TOSEC](https://archive.org/details/Sam_Coupe_TOSEC_2012_04_23) has both, `Flash Disc v1.1` and `Sam Paint`, in its folders for applications
+
+The computer's own BASIC saves screens too. No program was opened for this page.
 
 ## Related formats
 
@@ -94,3 +98,4 @@ None recorded yet.
 - [Writing a SAM Coupé SCREEN$ Converter in Python](https://www.martinfitzpatrick.com/writing-a-sam-coupe-screen-converter-in-python/)
 - [World of SAM: Screen Modes](https://www.worldofsam.org/products/screen-modes)
 - [Manual of the ssx viewer](https://github.com/flatduckrecords/ssx/blob/9fb4b2d6940b971fd2b79758856b05339de4d720/README.md)
+- World of SAM: [Flash!](https://www.worldofsam.org/products/flash) and [SAMPaint](https://www.worldofsam.org/products/sampaint)

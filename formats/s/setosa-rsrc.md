@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the name, and GitHub for a repository, without a result.
 
 ## Related formats
 

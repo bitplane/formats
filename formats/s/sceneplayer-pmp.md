@@ -7,8 +7,8 @@ extensions: ["pmp"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: the release of the game Nyuukan Nurse, 30 January 2004, as given on archive.org"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. GARbro's list of games names Eraburu, Fuurin no Uta, Nyuukan Nurse and two others. archive.org was searched by title and has none of them, only the [opening film of Nyuukan Nurse](https://archive.org/details/nn_demo), which gives 30 January 2004 as the day the game came out.
 
 ## Related formats
 
@@ -70,7 +70,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [item with the opening film of Nyuukan Nurse](https://archive.org/details/nn_demo), whose description says that its date is the day the game was released
 - [GARbro, `ImagePMP.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/ScenePlayer/ImagePMP.cs)
 - [arc_unpacker, `pmp_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/scene_player/pmp_image_decoder.cc)
 - [arc_conv, `conv_pmp.asm`](https://github.com/amayra/arc_conv/blob/d620a97eda557e74f3ae50cc39826da2e23fd9fe/arc_conv/conv_pmp.asm)

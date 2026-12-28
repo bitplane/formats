@@ -6,7 +6,7 @@ kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: ["bob"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Blue Byte Software"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # BOB figures (The Settlers II)
@@ -48,11 +48,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [The Settlers II, demo](https://archive.org/details/TheSettlersIIVeniVidiVici_1020): `settlers2.zip` has `CARRIER.BOB`, `CARRIER2.BOB` and `JOBS.BOB` in the folder `SETTLER2/DATA/BOBS`
 
 ## Original software
 
-None recorded yet.
+- [The Settlers II: Veni, Vidi, Vici, demos](https://archive.org/details/TheSettlersIIVeniVidiVici_1020) (Blue Byte, 1996, DOS)
+- [Die Siedler II](https://archive.org/details/die-siedler-ii) (1996, DOS): the German CD
+- [The Settlers II: Gold Edition](https://archive.org/details/msdos_The_Settlers_II_Gold_Edition_1997) (1997, DOS)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -101,3 +105,4 @@ The palette is in another file. For the player's colour, the reader puts (byte +
 - [`ArchivItem_Bitmap_Player.cpp`](https://github.com/Return-To-The-Roots/libsiedler2/blob/62d848dfcfc9d6be715953377b838ac24f995106/src/ArchivItem_Bitmap_Player.cpp)
 - [BOB composite sprites](https://github.com/WelshProgrammer/RobigoEngine/blob/a6c17d13c4c20cc8e3eb300ba88cfc84e5154d64/docs/formats/bob.md)
 - [the row packing](https://github.com/WelshProgrammer/RobigoEngine/blob/a6c17d13c4c20cc8e3eb300ba88cfc84e5154d64/docs/formats/lst.md)
+- <https://en.wikipedia.org/wiki/The_Settlers_II>: maker

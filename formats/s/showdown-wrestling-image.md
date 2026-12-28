@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["8image", "16image"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Acclaim Studios Austin"]
+first_released: "<=2004"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched by title and has no PlayStation 2 disc of the game. There are two versions for the Xbox from before its release: [one of 13 March 2004](https://archive.org/details/ShowdownLegendsofWrestlingMar132004prototype) and [one of 25 May 2004](https://archive.org/details/ShowdownLegendsofWrestlingMay252004prototype). Whether they use the same files is not known.
 
 ## Related formats
 
@@ -83,5 +83,5 @@ Numbers have the low byte first. Rows go from top to bottom, and nothing is pack
 
 ## Sources
 
-- Date: no source
 - [Game Extractor, `Viewer_DR_DR12_8IMAGE.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DR_DR12_8IMAGE.java)
+- <https://en.wikipedia.org/wiki/Showdown:_Legends_of_Wrestling>: maker and year

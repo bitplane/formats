@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+TeXnicard, a program for making cards, writes the format. No copy was found: archive.org was searched, titles and full text, GitHub for a repository, and the address of the project on zzo38computer.org did not answer.
 
 ## Related formats
 

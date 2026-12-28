@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font", "animation"]
 extensions: ["spr", "psx"]
 mime_types: []
 platforms: ["PlayStation"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Runecraft"]
+first_released: "<=2001"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Spec Ops: Covert Assault SPR sprites
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Spec Ops: Covert Assault](https://archive.org/details/psx_specopca) (Take-Two, 2001, PlayStation): the disc for the USA
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -85,5 +87,5 @@ The pixels are numbers of colours, top row first, not packed. With 4 bits, the l
 
 ## Sources
 
-- Date: no source
 - [Game Extractor, `Viewer_WAD_21_SPR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_WAD_21_SPR.java)
+- [Spec Ops: Covert Assault on archive.org](https://archive.org/details/psx_specopca): maker and year

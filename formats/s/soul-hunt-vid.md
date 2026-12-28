@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["vid"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Compro Games"]
+first_released: "<=1996"
+date_basis: "sourced limit: the dates of the films in the demo of Surface Tension, 1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # VID video (Soul Hunt)
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Surface Tension, demo](https://archive.org/details/STDEMO): `STDEMO-CD.rar` has `CALIB.VID`, `CAR.VID` and `CREDITSC.VID` in the folder `MENUS`
+- [Surface Tension](https://archive.org/details/msdos_Surface_Tension_1996): `SurfaceT/ST/AST.TC/AST1.VID`, `SurfaceT/ST/IO.TC/IO1.VID` and others
 
 ## Original software
 
-None recorded yet.
+- [Surface Tension, demo](https://archive.org/details/STDEMO) (Compro Games, 1996, DOS)
+- [Surface Tension](https://archive.org/details/msdos_Surface_Tension_1996) (1996, DOS)
+- [Surface Tension, in German](https://archive.org/details/surface-tension-deutsch) (DOS)
+
+None of them was opened for this page. A copy of Soul Hunt was not found on archive.org. The [disc of Computer Life, October 1995](https://archive.org/details/computer-life-199510) has only pictures of it, in the folder `COMPRO/SOULHUNT`.
 
 ## Related formats
 
@@ -110,5 +115,5 @@ Samples are cut to 0 to 255 when they are written, but the running sum isn't.
 
 ## Sources
 
-- Date: no source
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
+- [Surface Tension, demo, on archive.org](https://archive.org/details/STDEMO): maker

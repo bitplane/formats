@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["asc"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "<=2009"
-date_basis: "sourced limit: Gwyddion's news list, which says when the reader was added"
+platforms: ["Windows"]
+developers: ["Image Metrology"]
+first_released: "<=2001"
+date_basis: "sourced limit: the user's guide of SPIP 2.2, copyright 1998-2001, lists the format"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [spip-asc.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/spip-asc.c), Gwyddion's reader and writer, in a copy of its source on GitHub
+- [User's and reference guide of SPIP 2.2](https://archive.org/details/manualzilla-id-6923583) (1998-2001), page 183: SPIP saves pictures and curves in this form, for use in other programs. The lines of the file are not described there
 
 ## Samples
 
@@ -50,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. SPIP itself, by Image Metrology, is no longer sold. Its successor at Digital Surf, [MountainsSPIP](https://www.digitalsurf.com/spip-has-evolved-into-mountainsspip/), has a free trial, but whether it writes this text format is not known. No copy of SPIP itself was found on archive.org.
 
 ## Related formats
 
@@ -81,3 +82,4 @@ None recorded yet.
 
 - Date: [Gwyddion's news list](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/NEWS)
 - [spip-asc.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/spip-asc.c)
+- [Digital Surf: SPIP has evolved into MountainsSPIP](https://www.digitalsurf.com/spip-has-evolved-into-mountainsspip/): maker and successor of SPIP

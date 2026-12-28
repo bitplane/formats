@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for "SDR2" together with video recorders and surveillance cameras, without a result. FFmpeg's reader doesn't name a maker, so no maker's site could be looked at.
 
 ## Related formats
 

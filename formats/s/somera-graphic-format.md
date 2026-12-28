@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["sgf"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Bialplen"]
 first_released: "<=2000"
 date_basis: "sourced"
 registry_ids:
@@ -54,7 +54,12 @@ None found. The layout comes from wuimg.
 
 ## Original software
 
-None recorded yet.
+Two games of Bialplen are on archive.org. Whether they hold `.sgf` pictures is not known, because their file lists can't be seen:
+
+- [The Zodiac Saints](https://archive.org/details/ZodiacSaints-Bialplen) (about 2001, Windows)
+- [Trivial Quest del País Vasco](https://archive.org/details/TrivialQuest-PaisVasco) (2001)
+
+The collection Touch Games was not found on archive.org.
 
 ## Related formats
 
@@ -73,3 +78,4 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/Somera_Graphic_Format>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Somera_Graphic_Format), CC0
 - [wuimg: `src/lib/sgf.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/sgf.c)
+- [Trivial Quest del País Vasco on archive.org](https://archive.org/details/TrivialQuest-PaisVasco): says that Bialplen was a company in Bilbao

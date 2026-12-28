@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["imc", "pac"]
 mime_types: []
 platforms: ["Atari ST", "Atari STE"]
-developers: []
-first_released: "~1987"
-date_basis: "unsourced estimate"
+developers: ["Application Systems Heidelberg"]
+first_released: "<=1987"
+date_basis: "sourced limit: the date of Signum 2.00 in the TOSEC collection, 6 November 1987"
 registry_ids:
   just_solve: "Signum! Compressed Image (IMC)"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["signumBitmap"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Signum! Compressed Image (IMC)
@@ -58,7 +58,9 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- The [Atari ST collection of TOSEC](https://archive.org/details/Atari_ST_TOSEC_2012_04_23) has `Signum v2.00 (1987-11-06)`, `Signum v2.01 (1988-02-23)` in German on two disks and `Signum v4.00 (1997-04-03)`, in its folders for applications
+
+Signum 2.00 is there only in copies marked as bad. Changed copy: Signum! 3 is there only as a cracked version by Elite; no unchanged copy was found in that list. No program was opened for this page.
 
 ## Related formats
 
@@ -98,7 +100,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Signum!_Compressed_Image_(IMC)), CC0
 - [wuimg: `src/lib/signum.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/signum.c)
 - [The Signum! image format (IMC)](https://github.com/Xiphoseer/sdo-tool/blob/47826eb3ee9c99182f249431654131b37d0988c5/docs/formats/bimc.md), also [on the project's site](https://sdo.dseiler.eu/formats/bimc)
+- [Atari ST collection of TOSEC](https://archive.org/details/Atari_ST_TOSEC_2012_04_23): versions and dates

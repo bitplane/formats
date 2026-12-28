@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. GARbro's list of games names Fortune Cookie, Rasetsu no Koku and Stray Sheep. archive.org was searched by title and has none of them.
 
 ## Related formats
 

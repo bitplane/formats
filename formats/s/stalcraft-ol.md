@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["ol"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["EXBO"]
 first_released: "<=2023"
 date_basis: "sourced limit: the tool that reads it was put online in September 2023"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # STALCRAFT texture (OL)
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [STALZONE](https://store.steampowered.com/app/1818450/) (EXBO, 2022, Windows, free to play), on Steam: the game that was called STALCRAFT
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -97,3 +99,4 @@ In a cube both lists have 6 × n numbers: the six sides of the largest size, the
 - [template](https://github.com/onejeuu/sc-file/blob/e7695acfd60e5fcbb9bfc6b576b047be30b7f036/templates/OL.bt)
 - [notes on all files of the game](https://github.com/onejeuu/sc-file/blob/e7695acfd60e5fcbb9bfc6b576b047be30b7f036/docs/dev/en/Game%20Formats.md)
 - [reader for the map of the game](https://github.com/Gor7yo/stalzone-info/blob/8428a412069a45365c8c917fc4a201e235c832b6/scripts/map/ol.mjs)
+- [STALZONE on Steam](https://store.steampowered.com/app/1818450/): maker

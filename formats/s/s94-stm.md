@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for S94 and scanning tunneling microscopes, titles and full text, without a result. Gwyddion's reader doesn't name a maker, so no maker's site could be looked at.
 
 ## Related formats
 

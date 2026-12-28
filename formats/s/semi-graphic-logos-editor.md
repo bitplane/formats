@@ -50,7 +50,7 @@ The layout comes from RECOIL.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched, titles and full text, without a result, and the list of a [collection of Atari 8-bit files](https://archive.org/details/atari-8bit-non-tosec-coll) has no file with this name.
 
 ## Related formats
 

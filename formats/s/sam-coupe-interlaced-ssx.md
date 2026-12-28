@@ -63,7 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. No program that is said to write `.lce` or `.ssx` is named in the list of the [SAM Coupé collection of TOSEC](https://archive.org/details/Sam_Coupe_TOSEC_2012_04_23). In its folder of demos on `.dsk` disks it has `ZZZ-UNK-interlaced rgb viewer pics (19xx) (pd).zip`, a viewer for interlaced pictures; whether it uses `.lce` is not known. The usual paint programs of the computer are on the page [SAM Coupé Mode 4](../s/sam-coup-mode-4.md).
 
 ## Related formats
 

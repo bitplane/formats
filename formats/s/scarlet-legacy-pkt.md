@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched, titles and full text, without a result. The name scarletlegacy.com belonged to another site in 2008 and 2009, so no address of the maker is known.
 
 ## Related formats
 
