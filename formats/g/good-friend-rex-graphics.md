@@ -7,17 +7,17 @@ extensions: ["jsf", "jaf", "mbf", "til"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["KidNkiD"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the first game on the disc images is packed on 11 December 2002. The money for the game was given in April 2000"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "specification", "software that opens it"]
+needs: ["date", "samples", "specification", "software that opens it"]
 ---
 
 # Good Friend Rex graphics
@@ -59,7 +59,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [White Heart Baekgu, 1 to 3](https://archive.org/details/3-p-2) (Windows), by KidNkid: the first game is called Rex in Europe, the third Rex 2. Three disc images
+- [Rex 2](https://archive.org/details/Rex-2) (2004, Windows), Russian edition
+- [White Heart Baekgu](https://archive.org/details/baekgu), a Korean disc of the first game
+
+That Good Friend Rex is this game is likely from the name and the maker, but no source says it. None of them was opened for this page.
 
 ## Related formats
 
@@ -72,13 +76,14 @@ Not described in the sources opened here. The animations name `.jsf` files, and 
 ## Open questions and notes
 
 - TrID names the maker as KidNkiD. The portfolio is from N-LogSoft, a company in Seoul. No source says how the two belong together, or that it is the same version of the game.
-- No copy of the game was found.
+- The discs hold the games in packed installers, so it was not seen that they have files of these kinds.
 
 ## Sources
 
-- Date: no source
+- Date: [White Heart Baekgu, or Rex](https://archive.org/details/3-p-2), dates of the files
 - [TrID: sprite file](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/j/jsf-rex.trid.xml)
 - [TrID: animation file](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/j/jaf-rex.trid.xml)
 - [TrID: map bitmap](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/m/mbf-rex.trid.xml)
 - [TrID: tile set](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/t/til-rex.trid.xml)
 - [N-LogSoft portfolio of 2004](https://archive.org/details/n-log-soft-portfolio)
+- [White Heart Baekgu, 1 to 3](https://archive.org/details/3-p-2)

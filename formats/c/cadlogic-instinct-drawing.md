@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["dp"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Cadlogic"]
-first_released: ""
-date_basis: "unsourced estimate"
+first_released: "<=1989"
+date_basis: "sourced limit: the book [Windows 2 et 386 facile](https://archive.org/details/windows2et386fac0000morl) (1989) names Instinct Plus"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["cadlogicInstinctDrawing"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering", "platform"]
+needs: ["date", "versions", "specification", "samples", "original software", "reverse engineering"]
 ---
 
 # Cadlogic Instinct drawing
@@ -38,7 +38,8 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+- [Windows 2 et 386 facile](https://archive.org/details/windows2et386fac0000morl) (1989), in French, page 326: places Instinct Plus between drafting and desktop publishing (book to borrow; only the search result was read)
+- [InfoWorld: Understanding Windows](https://archive.org/details/infoworldunderst0000tima) (1991), page 220: names the program and its maker, Cadlogic Systems Corporation (the same)
 
 ## Samples
 
@@ -46,7 +47,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the text of its books and magazines.
 
 ## Related formats
 
@@ -62,6 +63,8 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Windows 2 et 386 facile](https://archive.org/details/windows2et386fac0000morl)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Cadlogic Instinct Drawing)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Cadlogic Instinct Drawing`
+- [Windows 2 et 386 facile](https://archive.org/details/windows2et386fac0000morl)
+- [InfoWorld: Understanding Windows](https://archive.org/details/infoworldunderst0000tima)

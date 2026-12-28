@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "reverse engineering"]
+needs: ["date", "samples", "documentation", "reverse engineering"]
 ---
 
 # IRIS Showcase presentation
@@ -55,7 +55,10 @@ None recorded yet.
 
 ## Original software
 
-None found on its own. By the university's guide it came with every Silicon Graphics workstation, at the time of IRIX 5.2.
+- [Desktop Special Edition 1.0 for Support Customers](https://archive.org/details/desktop-special-edition-1.0-for-support-customers) (September 1995, IRIX 5.3 or 6.1): the item names Showcase 3.3.2
+- [Desktop Special Edition 1.1](https://archive.org/details/SGIDesktopSpecialEdition11) (1995); whether it has Showcase was not checked
+
+By the university's guide the program came with every Silicon Graphics workstation, at the time of IRIX 5.2. None of them was opened for this page.
 
 ## Related formats
 
@@ -75,3 +78,4 @@ The layout isn't known. TrID calls the files it knows version 3, and the byte af
 - Date: no source
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/sc.trid.xml)
 - [Showcase](https://sites.cc.gatech.edu/scivis/userguide/resources/software/showcase.html)
+- [Desktop Special Edition 1.0](https://archive.org/details/desktop-special-edition-1.0-for-support-customers)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "specification", "original software"]
+needs: ["samples", "specification"]
 ---
 
 # Microsoft Paint project
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Paint](https://apps.microsoft.com/detail/9pcfs5b6t72h) in the Microsoft Store, free, for Windows. It was not opened for this page.
 
 ## Related formats
 

@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+InterFont itself was not found. The items of the Internet Archive were searched by title and maker, and the text of its books and magazines.
+
+- [InterChange](https://archive.org/details/SyndesisInterChange) (1990, Amiga), a program of the same maker for changing 3D files from one kind to another. It was not opened for this page.
 
 ## Related formats
 

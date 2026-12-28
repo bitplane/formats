@@ -7,8 +7,8 @@ extensions: ["gfi", "gfx", "gim", "gix", "gna", "gnx", "gwx", "gwz"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Genigraphics"]
-first_released: "<=2005"
-date_basis: "sourced limit: [Smart Computing Reference Series](https://archive.org/details/reference-series-v9i3), volume 9, number 3, 2005; the program is older"
+first_released: "<=1992"
+date_basis: "sourced limit: [Microsoft PowerPoint version 3 for Windows step by step](https://archive.org/details/microsoftpowerpo00john) (1992) has a part on GraphicsLink"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software", "documentation"]
+needs: ["date", "samples", "specification", "documentation"]
 ---
 
 # Genigraphics GraphicsLink presentation (GFX, GNX)
@@ -41,6 +41,7 @@ Eight endings are given, all with the same words: `.gfi`, `.gfx`, `.gim`, `.gix`
 ## Documentation
 
 - [Smart Computing Reference Series, volume 9, number 3](https://archive.org/details/reference-series-v9i3): a list of file endings
+- [Microsoft PowerPoint version 3 for Windows step by step](https://archive.org/details/microsoftpowerpo00john) (1992), from page 227: making a file for Genigraphics and sending it with GraphicsLink (book to borrow; only the search result was read)
 
 ## Samples
 
@@ -48,7 +49,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Microsoft PowerPoint 4.0](https://archive.org/details/microsoft-powerpoint-4.0) (1994, Windows): the disks have the Genigraphics driver, `GENIGRPH.DR_`
+- [Microsoft PowerPoint 3](https://winworldpc.com/product/powerpoint/3x) (1992, Windows and Mac), at WinWorld
+
+By books of 1992 and 1994, GraphicsLink came with both. None of them was opened for this page.
 
 ## Related formats
 
@@ -65,3 +69,4 @@ None recorded yet.
 ## Sources
 
 - [Smart Computing Reference Series, volume 9, number 3](https://archive.org/details/reference-series-v9i3)
+- [Microsoft PowerPoint version 3 for Windows step by step](https://archive.org/details/microsoftpowerpo00john)

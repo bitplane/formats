@@ -39,6 +39,7 @@ No program was found that opens it.
 ## Documentation
 
 - [TrID's list](https://mark0.net/soft-trid-deflist-m.html): the mark
+- [Digit, August 2002](https://archive.org/details/DigitAugust2002): tells of an audio and video mixer made in India by Monarch Video Vision. It does not name the file
 
 ## Samples
 
@@ -46,7 +47,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the text of its books and magazines.
 
 ## Related formats
 
@@ -63,3 +64,4 @@ None recorded yet.
 ## Sources
 
 - [TrID's list](https://mark0.net/soft-trid-deflist-m.html)
+- [Digit, August 2002](https://archive.org/details/DigitAugust2002)

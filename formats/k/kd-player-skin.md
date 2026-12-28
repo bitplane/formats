@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # KD Player skin (KDS, KDI)
@@ -45,11 +45,14 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- [Skins on the site of the player](http://web.archive.org/web/20100102051204/http://www.easter-eggs.net.ru/KDPlayer/Skins/index.php), copy of January 2010: links to ZIP files with skins, such as `Black_Skin` and `Walkman`, for several sizes of screen. The ZIP files were not tried
 
 ## Original software
 
-None recorded yet.
+- KD Player 0.9.6 (December 2008) and 0.5.6, on [the site of the player](http://web.archive.org/web/20100102052650/http://www.easter-eggs.net.ru/KDPlayer/index.php), copy of January 2010, with links to the files for each size of screen. Whether these links still work was not tested
+- Perhaps a changed copy: [S60 assorted apps](https://archive.org/details/s60_assorted_apps), file `code.google.com--snifan-blogspot.zip`, has KD Player 0.5.6 and 0.9.6 in ZIP files that are named after a colour
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -67,3 +70,4 @@ The `.kds` file places the parts of the `.kdi` picture and sets the size and col
 
 - [KD Player on Wikipedia, copy at the Wayback Machine](http://web.archive.org/web/2010/http://en.wikipedia.org/wiki/KD_Player)
 - [TrID definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/k/kds.trid.xml)
+- [KD Player, copy of January 2010](http://web.archive.org/web/20100102052650/http://www.easter-eggs.net.ru/KDPlayer/index.php)

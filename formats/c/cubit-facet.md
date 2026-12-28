@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "second reader", "original software"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # Cubit facet file (FAC)
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Coreform Cubit](https://coreform.com/products/downloads/), the version sold today, for Windows and Linux. It needs a licence; there are free ones for a trial and for students. It was not opened for this page.
 
 ## Related formats
 
@@ -72,3 +72,4 @@ None recorded yet.
 
 - Date: no source
 - [Cubit 15.8: Importing Facet Files](https://www.sandia.gov/files/cubit/15.8/help_manual/WebHelp/geometry/import/importing_facet.htm)
+- [Coreform Cubit](https://coreform.com/products/coreform-cubit/)

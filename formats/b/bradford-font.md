@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["specification", "samples", "original software", "software that opens it"]
+needs: ["specification", "samples", "software that opens it"]
 ---
 
 # Bradford font (BF2)
@@ -34,6 +34,7 @@ From TrID's list: `BF` and the byte `02`, for version 2 of the program
 - Version 2.0 has a copyright of 1988 by Concom Enterprises
 
 Whether version 1 used the same font files is not known.
+- Version 2.04 is on a shareware disc of October 1993
 
 ## What opens it
 
@@ -58,7 +59,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- `BRADFORD.ZIP`, 157,228 bytes, April 1994, in [a shareware collection of 1995](http://cd.textfiles.com/pslv4nv03/WORDS/DOS/EPS_FILE/)
+- Version 2.04 in [All Fritz, October 1993](https://archive.org/details/AllFritz): `All Fritz.zip`, file `FILES/UTILREEN/BRAD204.LZH`. The list on the disc speaks of over 45 fonts
+
+Both are for DOS and are whole programs, by their lists. None of them was opened for this page.
 
 ## Related formats
 
@@ -77,3 +81,4 @@ None recorded yet.
 - Date: [Club-80 newsletters](https://archive.org/details/CommonMicroComputerClubs), with version 2.0 by Concom Enterprises
 - [TrID's list](https://mark0.net/soft-trid-deflist.html): the mark
 - [List of a shareware collection, 1995](http://cd.textfiles.com/pslv4nv03/FILES.BBS)
+- [All Fritz](https://archive.org/details/AllFritz): `FILES.TXT`

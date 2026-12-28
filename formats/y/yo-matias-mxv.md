@@ -5,10 +5,10 @@ also_known_as: ["Yo-Matias MXV", "Archivo MXV"]
 kinds: ["animation"]
 extensions: ["mxv"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Caiman"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: `Logo.MXV` on the disc of Yo Matías: Fantasmas y Calabazas is dated 26 October 1999"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: []
 ---
 
 # MXV video (Yo Matías)
@@ -49,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Yo Matías: Fantasmas y Calabazas](https://archive.org/details/yomatias2): `yomatias2.iso`, folder `Videos`, 14 files, for example `Logo.MXV` and `Introduccion.MXV`. They were not opened
 
 ## Original software
 
-None recorded yet.
+- [Yo Matías: Fantasmas y Calabazas](https://archive.org/details/yomatias2) (2001, Windows), the disc of the game. It was not opened for this page.
 
 ## Related formats
 
@@ -109,5 +109,5 @@ Unpacked there are the pixels, row by row from the top. With 16 bits the lowest 
 
 ## Sources
 
-- Date: no source
+- Date: [Yo Matías: Fantasmas y Calabazas](https://archive.org/details/yomatias2), date of `Videos/Logo.MXV`
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

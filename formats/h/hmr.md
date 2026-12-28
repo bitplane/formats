@@ -47,7 +47,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Which program of the maker wrote these files is not known. The file lists of [MicroStation 4](https://archive.org/details/ustationv4) (1990), [MicroStation 5](https://archive.org/details/ustnv5) (1993) and a [demo of MicroStation PowerDraft](https://archive.org/details/microstation_powerdraft_15_perces_demo1996) (1996) have no `.hmr` file.
 
 ## Related formats
 

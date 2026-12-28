@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "documentation", "samples", "original software", "platform", "extension"]
+needs: ["date", "documentation", "samples", "extension", "platform", "original software"]
 ---
 
 # O2 Interactive packed picture (RunL)
@@ -48,7 +48,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Epson Print Adventure](https://archive.org/details/epson-stylus-color-440-print-adventure) (1998, Windows), with the picture files of the program in the folder `English/PrintAdv`
+- [Epson Print Adventure](https://archive.org/details/EPSONPRINTADVENTURE) (1999), another edition
+
+These are by the same maker. Which of their files start with `RunL` is not known. None of them was opened for this page.
 
 ## Related formats
 

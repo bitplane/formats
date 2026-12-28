@@ -5,7 +5,7 @@ also_known_as: ["System independent font", "External bitmap font"]
 kinds: ["font", "game graphics, sprite or bitmap font"]
 extensions: ["sif", "xbf"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["SEGGER"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "original software", "platform", "samples", "specification", "MIME type"]
+needs: ["date", "samples", "specification", "MIME type"]
 ---
 
 # emWin font (SIF and XBF)
@@ -55,7 +55,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Font Converter, demo version](https://www.segger.com/products/user-interface/emwin/tools/tools-overview/), SEGGER, for Windows: the program that makes these fonts
+- [emWin, simulation and trial version](https://www.segger.com/downloads/emwin/), SEGGER
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -74,3 +77,4 @@ None recorded yet.
 - Date: no source
 - [emWin fonts](https://kb.segger.com/emWin_Fonts)
 - [emWin user guide](https://doc.segger.com/UM03001_emWin.html)
+- [emWin tools](https://www.segger.com/products/user-interface/emwin/tools/tools-overview/), SEGGER

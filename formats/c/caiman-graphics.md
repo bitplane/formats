@@ -5,7 +5,7 @@ also_known_as: ["GFX Data File"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["dat"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Caiman"]
 first_released: "~1998"
 date_basis: "unsourced estimate"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["caimanGraphics"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "samples", "original software"]
+needs: ["date", "versions"]
 ---
 
 # Caiman graphics
@@ -47,10 +47,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: caimanGraphics](https://sembiance.com/fileFormatSamples/image/caimanGraphics/)
+- [Yo Matías: Fantasmas y Calabazas](https://archive.org/details/yomatias2): `yomatias2.iso`, folder `Gfx`, 12 `.DAT` files, for example `Escalera.DAT`. They were not opened
 
 ## Original software
 
-None recorded yet.
+- [Yo Matías: Fantasmas y Calabazas](https://archive.org/details/yomatias2) (2001, Windows), the disc of the game. It was not opened for this page.
 
 ## Related formats
 

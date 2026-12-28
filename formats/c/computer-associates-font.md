@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker.
 
 ## Related formats
 
@@ -62,6 +62,7 @@ No description was found. Only the first bytes are known.
 
 - That `.stf` is an ending of such files is a guess from the name inside them.
 - This page rests on TrID alone. Searches in public source code and in the software collections of archive.org gave no description.
+- A program of the maker that may be worth a look: [CA-Cricket Graph 1.3.1](https://archive.org/details/ca-cricket_graph_131) (1991, Windows). Nothing says that it has these fonts
 
 ## Sources
 

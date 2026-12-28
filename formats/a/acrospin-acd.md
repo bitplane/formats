@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Manual of snap3dv](https://github.com/teuben/nemo/blob/ff3d3ef9b81cb51e97f32c014d780646b961bad9/man/man1/snap3dv.1): the form with points only
 - [acro.cmd](https://github.com/squall321/KooSurfaceEvolver/blob/1f805ba1d024699cc5a7ef4eb84ee32db7ba00e9/examples/workshop/fe/acro.cmd) and [line3d.cpp](https://github.com/LegalizeAdulthood/iterated-dynamics/blob/1874ec377bdb8a62119aaf9975b1444bf087d478/libid/geometry/line3d.cpp): two writers of the form with lines
 - [Derive User Group Newsletter 24](https://archive.org/details/Derive_User_Group_Newsletter_24) (December 1996): Josef Böhm on ACD, his tool that writes these files from formulas of the program Derive
+- [Derive User Manual, version 3](https://archive.org/details/deriveusermanual0000unse): how Derive saves a 3D plot as an AcroSpin file (book to borrow; only the search result was read)
 
 ## Samples
 
@@ -54,7 +55,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+AcroSpin itself was not found. The items of the Internet Archive were searched by title and maker, and the text of its books and magazines.
+
+A program that writes the files:
+
+- [Derive 3.14](https://archive.org/details/derive314cas) (1996, DOS). It was not opened for this page.
 
 ## Related formats
 
@@ -104,3 +109,4 @@ R0C0 R0C1
 - [Derive User Group Newsletter 24](https://archive.org/details/Derive_User_Group_Newsletter_24)
 - [Dr. Dobb's Journal, February 1990: letter on AcroSpin](https://archive.org/details/dr-dobbs-journal-161-vol-15-no-2-1990-02)
 - [The AMATYC Review, 1995-96: advertisement of MathWare](https://archive.org/details/micro_IA41153347_0140)
+- [Derive User Manual, version 3](https://archive.org/details/deriveusermanual0000unse)

@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["font", "game graphics, sprite or bitmap font"]
 extensions: ["fnt"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Caiman"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2000"
+date_basis: "sourced limit: the fonts on the disc of Yo Matías: Fantasmas y Calabazas are dated 17 November 2000"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "original software", "platform"]
+needs: ["documentation"]
 ---
 
 # Caiman font
@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| games by Caiman | the programs themselves; no copy found |
+| games by Caiman (Windows) | the programs themselves |
 
 ## Documentation
 
@@ -44,11 +44,11 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- [Yo Matías: Fantasmas y Calabazas](https://archive.org/details/yomatias2): `yomatias2.iso`, folder `Gfx`, `LetrasSendra1.FNT` to `LetrasSendra4.FNT` and `LetrasChicasSendra1.FNT` to `LetrasChicasSendra4.FNT`. They were not opened
 
 ## Original software
 
-None recorded yet.
+- [Yo Matías: Fantasmas y Calabazas](https://archive.org/details/yomatias2) (2001, Windows), the disc of the game. It was not opened for this page.
 
 ## Related formats
 
@@ -65,5 +65,5 @@ No description was found. Only the first bytes are known.
 
 ## Sources
 
-- Date: no source
+- Date: [Yo Matías: Fantasmas y Calabazas](https://archive.org/details/yomatias2), dates of the files in `Gfx`
 - [TrID: `fnt-caiman`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/fnt-caiman.trid.xml)

@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Cybermate delta animation (DLT)
@@ -34,7 +34,9 @@ None recorded.
 
 ## What opens it
 
-None known.
+| Program | What it does |
+|---|---|
+| Cybermate (Atari ST, closed) | the program itself |
 
 ## Documentation
 
@@ -46,7 +48,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Cybermate for the Atari ST, 1987, Antic Publishing: [version 1.0](https://www.atarimania.com/utility-atari-st-cybermate_25886.html) and [version 1.1](https://www.atarimania.com/utility-atari-st-cybermate_35026.html), at Atarimania
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -68,8 +72,10 @@ Since the bits are flipped, the film can also run backwards with the same data. 
 ## Open questions and notes
 
 - The page rests on the maker's description. It doesn't give the speed.
+- Atarimania names Mark Kimball as the programmer of Cybermate
 
 ## Sources
 
 - Date: <https://temlib.org/AtariForumWiki/index.php?title=Cybermate_Delta_Animation_file_format&action=raw>
 - [The maker's description](https://temlib.org/AtariForumWiki/index.php?title=Cybermate_Delta_Animation_file_format&action=raw)
+- [Atarimania: Cybermate 1.1](https://www.atarimania.com/utility-atari-st-cybermate_35026.html)
