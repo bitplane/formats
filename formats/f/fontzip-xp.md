@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Digitope"]
 first_released: "<=2003"
-date_basis: "sourced limit: the date of the program's entry at a download site"
+date_basis: "sourced limit: the date of the program's entry at Tucows, 1 August 2003"
 registry_ids:
   just_solve: ""
   pronom: []

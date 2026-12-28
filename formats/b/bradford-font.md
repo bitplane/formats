@@ -7,17 +7,17 @@ extensions: ["bf2"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Aaron Contorer"]
-first_released: "<=1994"
-date_basis: "sourced limit: the date of the program in a shareware list"
+first_released: "<=1988"
+date_basis: "sourced limit: the copyright year of version 2.0. Version 1.20 is of 1985, but the known mark belongs to version 2"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "software that opens it"]
+needs: ["specification", "samples", "original software", "software that opens it"]
 ---
 
 # Bradford font (BF2)
@@ -30,7 +30,10 @@ From TrID's list: `BF` and the byte `02`, for version 2 of the program
 
 ## Versions and variants
 
-None recorded.
+- Version 1.20 of the program was described in a club magazine in December 1985. A club newsletter of June 1986 calls it public domain, with letters in five sizes
+- Version 2.0 has a copyright of 1988 by Concom Enterprises
+
+Whether version 1 used the same font files is not known.
 
 ## What opens it
 
@@ -43,6 +46,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 None found from the maker.
+
+- [ACG-NJ Club News, December 1985](https://archive.org/details/acgnj-news-1985-12), an article on version 1.20 by the author of the program
+- [Newsletter of a Morrow users' group, June 1986](https://archive.org/details/bitsavers_morrowbamd986_2957889), a review
 
 - [List of a shareware collection, 1995](http://cd.textfiles.com/pslv4nv03/FILES.BBS): `BRADFORD.ZIP`, with a description of the program
 
@@ -68,5 +74,6 @@ None recorded yet.
 
 ## Sources
 
+- Date: [Club-80 newsletters](https://archive.org/details/CommonMicroComputerClubs), with version 2.0 by Concom Enterprises
 - [TrID's list](https://mark0.net/soft-trid-deflist.html): the mark
 - [List of a shareware collection, 1995](http://cd.textfiles.com/pslv4nv03/FILES.BBS)

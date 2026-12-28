@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "developer", "software that opens it"]
+needs: ["date", "samples"]
 ---
 
 # Nintendo 3DS banner (CBMD)
@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Unknown | no program was looked for |
+| [3dstool](https://github.com/dnasdw/3dstool/blob/e31a569b130d30eccd3f41ef5691cb2aca77e4f6/README.md) (free, MIT licence) | takes the banner apart into its scenes and its sound, and puts it together; since version 1.0.7 (January 2015) |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -93,4 +93,5 @@ The bits are taken from the high end. A distance of 1 is the byte before.
 
 - Date: <https://en.wikipedia.org/wiki/Nintendo_3DS>
 - [3dbrew, CBMD](https://www.3dbrew.org/wiki/CBMD)
+- [3dstool, readme](https://github.com/dnasdw/3dstool/blob/e31a569b130d30eccd3f41ef5691cb2aca77e4f6/README.md)
 - [Kuriimu2, `Lz11Decoder.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/src/lib/Kompression/Decoder/Nintendo/Lz11Decoder.cs)

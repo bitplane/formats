@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification"]
 ---
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Repeat Signage, a paid program for Windows, with a [free trial](https://www.repeatsoftware.com/Downloads.aspx) at the site of the maker. It was not downloaded for this page
 
 ## Related formats
 

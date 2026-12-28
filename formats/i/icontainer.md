@@ -7,8 +7,8 @@ extensions: ["icontainer"]
 mime_types: []
 platforms: ["macOS"]
 developers: ["Panic", "The Iconfactory"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2007"
+date_basis: "sourced limit: news of CandyBar 3, 28 November 2007"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -74,5 +74,5 @@ The layout is not described in the sources found. According to the makers a set 
 
 ## Sources
 
-- Date: no source
+- Date: [CandyBar 3.0 released for Leopard exclusively](https://www.mactech.com/2007/11/28/candybar-3-0-released-for-leopard-exclusively), MacTech
 - [What are iContainers?](https://iconfactory.com/help/help_icontainer.html)

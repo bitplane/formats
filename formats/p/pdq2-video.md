@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "developer", "extension", "software that opens it", "reverse engineering"]
+needs: ["date", "samples", "developer", "extension", "reverse engineering"]
 ---
 
 # PDQ2 (The Incredible Hulk: The Pantheon Saga)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-- The Incredible Hulk: The Pantheon Saga, for DOS and Saturn
+- The Incredible Hulk: The Pantheon Saga, for DOS and Saturn. The Internet Archive has the [DOS version](https://archive.org/details/msdos_Incredible_Hulk_The_-_The_Pantheon_Saga_1997) (1997) and an [early version](https://archive.org/details/TheIncredibleHulkThePantheonSagaNov41996prototype) of 4 November 1996 by its title. Neither was opened for this page
 
 ## Related formats
 

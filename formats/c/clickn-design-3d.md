@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows", "Macintosh"]
 developers: ["Stomp Inc"]
 first_released: "<=2001"
-date_basis: "sourced limit: the disc at the Internet Archive"
+date_basis: "sourced limit: the program file on the disc at the Internet Archive, 18 December 2001"
 registry_ids:
   just_solve: ""
   pronom: []

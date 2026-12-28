@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Merlin's Deluxe Font Editor](http://cd.textfiles.com/goldmedal/volume3/PRINT/MDFEDIT.ARJ) (July 1994), on a shareware CD. It was not opened for this page
 
 ## Related formats
 

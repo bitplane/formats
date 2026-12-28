@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["NiceLabel", "Loftware"]
 first_released: "<=2002"
-date_basis: "sourced limit: a copy of August 2002"
+date_basis: "sourced limit: the date of the program's entry at Tucows, August 2002"
 registry_ids:
   just_solve: ""
   pronom: []

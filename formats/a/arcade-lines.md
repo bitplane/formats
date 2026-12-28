@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Lobstersoft"]
 first_released: "<=2003"
-date_basis: "sourced limit: the year of version 1.24"
+date_basis: "sourced limit: the year given at the Internet Archive for version 1.24"
 registry_ids:
   just_solve: ""
   pronom: []

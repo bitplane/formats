@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Knowledge Adventure"]
 first_released: "<=1993"
-date_basis: "sourced limit: the year of the program"
+date_basis: "sourced limit: the year in the title of the program at the Internet Archive"
 registry_ids:
   just_solve: ""
   pronom: []

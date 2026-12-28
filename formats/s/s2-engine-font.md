@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["S2 Engine"]
 first_released: "<=2013"
-date_basis: "sourced limit: the year of version 1.4.5 beta"
+date_basis: "sourced limit: the year given at the Internet Archive for version 1.4.5 beta"
 registry_ids:
   just_solve: ""
   pronom: []

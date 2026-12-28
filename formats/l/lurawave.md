@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["luraWave"]
 opened_by: "closed program only"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # LuraWave

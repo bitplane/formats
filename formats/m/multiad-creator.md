@@ -8,7 +8,7 @@ mime_types: ["application/vnd.multiad.creator"]
 platforms: ["Macintosh"]
 developers: ["Multi-Ad"]
 first_released: "<=1997"
-date_basis: "sourced limit: the year of Multi-Ad Creator 2"
+date_basis: "sourced limit: the year in the title of a copy of Multi-Ad Creator 2 at the Internet Archive"
 registry_ids:
   just_solve: ""
   pronom: []

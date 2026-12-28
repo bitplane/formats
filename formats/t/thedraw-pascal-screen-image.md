@@ -6,9 +6,9 @@ kinds: ["text or character art"]
 extensions: ["pas", "imm"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: "~1987"
-date_basis: "unsourced estimate"
+developers: ["TheSoft Programming Services"]
+first_released: ">=1986"
+date_basis: "sourced limit: the first release of TheDraw, 5 January 1986"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -63,6 +63,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [TheDraw](https://en.wikipedia.org/wiki/TheDraw), Wikipedia
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (TheDraw Pascal screen Image)
 - <https://archive.org/details/thedraw463r>

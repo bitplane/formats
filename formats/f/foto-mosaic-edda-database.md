@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-- Foto-Mosaic-Edda, Windows, from [its maker](https://fmedda.com/en/home); whether it can still be downloaded was not checked
+- Foto-Mosaic-Edda, Windows, from [its maker](https://fmedda.com/en/home); its [download page](https://fmedda.com/en/download) now offers Rapid-Mosaic, free for Windows
 
 ## Related formats
 

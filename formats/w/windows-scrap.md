@@ -7,8 +7,8 @@ extensions: ["shs"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: Windows 95 is the first Windows that supports the files"
 registry_ids:
   just_solve: "SHS"
   pronom: ["fmt/1303"]
@@ -70,6 +70,6 @@ The names of the streams other than `ITEM000FMT` are not listed in the sources t
 
 ## Sources
 
-- Date: no source
+- Date: [Shell Scrap Object File](https://en.wikipedia.org/wiki/Shell_Scrap_Object_File), Wikipedia
 - [SHS, File Formats Wiki](http://fileformats.archiveteam.org/wiki/SHS)
 - [PRONOM, fmt/1303](https://pronom.nationalarchives.gov.uk/fmt/1303.xml)

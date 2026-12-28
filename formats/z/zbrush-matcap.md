@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "specification", "platform"]
 ---
@@ -52,7 +52,7 @@ Just Solve links to Pixologic's library of MatCaps.
 
 ## Original software
 
-None recorded yet.
+ZBrush, a paid program by Pixologic.
 
 ## Related formats
 

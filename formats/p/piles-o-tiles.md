@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["F1 Software"]
 first_released: "<=2002"
-date_basis: "sourced limit: the copy at the Internet Archive"
+date_basis: "sourced limit: the installer at the Internet Archive, a file of 21 October 2002"
 registry_ids:
   just_solve: ""
   pronom: []

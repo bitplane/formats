@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Nova Development"]
 first_released: "<=2003"
-date_basis: "sourced limit: the year of version 2.0"
+date_basis: "sourced limit: the year given at the Internet Archive for version 2.0"
 registry_ids:
   just_solve: ""
   pronom: []

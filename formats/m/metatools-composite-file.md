@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q105850631"]
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "reverse engineering", "samples"]
 ---
@@ -59,6 +59,11 @@ See the pages for Power Goo and Bryce.
 
 - [Kai's Power Tools 3 demo](https://archive.org/details/KPT3DEMO_zip), MetaTools, 1996
 - [Final version for Corel Painter](https://www.paintshoppro.com/en/support/free-downloads.html)
+- [Kai's Power Tools 3 for the Macintosh](https://archive.org/details/KPT3CD) (1995)
+- [Kai's Power Tools 3.0.2 for Windows](https://archive.org/details/KPT302) (1996)
+- [KPT 5](https://archive.org/details/kpt-5) (1998)
+
+These three discs were not opened for this page.
 
 ## Related formats
 

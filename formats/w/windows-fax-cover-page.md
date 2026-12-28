@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["windowsFAXCover"]
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "reverse engineering"]
+needs: ["date", "reverse engineering"]
 ---
 
 # Windows Fax cover page (CPE)

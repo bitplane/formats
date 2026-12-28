@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
 first_released: "<=1997"
-date_basis: "sourced limit: a disc of FrontPage 98 from 1997"
+date_basis: "sourced limit: the year given at the Internet Archive for a disc of FrontPage 98"
 registry_ids:
   just_solve: ""
   pronom: []

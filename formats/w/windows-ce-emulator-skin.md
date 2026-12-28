@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
 first_released: "<=2004"
-date_basis: "sourced limit: the emulator of Windows CE 5.0"
+date_basis: "sourced limit: the date given at the Internet Archive for the emulator of Windows CE 5.0, 27 August 2004"
 registry_ids:
   just_solve: ""
   pronom: []

@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["dlt"]
 mime_types: []
 platforms: ["Atari ST"]
-developers: []
+developers: ["Tom Hudson"]
 first_released: "<=1987"
 date_basis: "sourced limit: the maker's description is dated April 1987"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["developer", "samples", "original software"]
+needs: ["samples", "original software"]
 ---
 
 # Cybermate delta animation (DLT)

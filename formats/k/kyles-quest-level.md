@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["versions", "samples"]
+needs: ["versions"]
 ---
 
 # Kyle's Quest level
@@ -52,6 +52,11 @@ No description of the files was found.
 
 - `Tutorial.kq2` and the finished `tutorial.pdb`, in the archive of the editor in [this item](https://archive.org/details/kq2palmos)
 - `KQ_Levelpacks.zip` in [this item](https://archive.org/details/kq1palmos): finished levels for the first game, as `.pdb`
+- [Kyle's Quest](https://archive.org/details/tucows_34559_Kyle_s_Quest) with `Bones.pdb` (October 1998)
+- [Arkham for Kyle's Quest](https://archive.org/details/tucows_34580_Arkham_for_Kyle_s_Quest) with `Arkham.pdb` (October 1999)
+- [Kyle's Quest: Odyssey](https://archive.org/details/tucows_210448_Kyles_Quest_Odyssey) with `odyssey.pdb` and `Odyssey.qce` (July 2001)
+
+These three were not opened for this page.
 
 ## Original software
 
@@ -110,6 +115,7 @@ After the zero byte that ends a name or a path, leftovers of older text can stan
 
 - The events
 - How the picture data in the `.pdb` file is stored
+- What `Odyssey.qce` in the Odyssey archive is. It may be the file of the level editor
 
 ## Sources
 

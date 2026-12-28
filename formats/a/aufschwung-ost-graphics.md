@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["bpl"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Sunflowers"]
+first_released: "<=1993"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -68,5 +68,5 @@ Only the four letters at the start are known. The bytes after the start aren't d
 
 ## Sources
 
-- Date: no source
+- Date: [Aufschwung Ost at My Abandonware](https://www.myabandonware.com/game/aufschwung-ost-1yq)
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/b/bpl-ao.trid.xml)

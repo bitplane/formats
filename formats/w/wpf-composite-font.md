@@ -7,17 +7,17 @@ extensions: ["compositefont"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: ""
-date_basis: "no source"
+first_released: "2006"
+date_basis: "sourced: Windows Presentation Foundation came with .NET Framework 3.0 on 6 November 2006"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "library"
 status: researched
-needs: ["date", "samples"]
+needs: []
 ---
 
 # Windows composite font
@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Windows Presentation Foundation | uses them |
+| [Windows Presentation Foundation](https://github.com/dotnet/wpf) (Windows, free under the MIT licence since 2018) | uses them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Four composite fonts in the source of Windows Presentation Foundation](https://github.com/dotnet/wpf/tree/239f8da8fbf8cf2a6cd0c793f0d02679bf4ccf6a/src/Microsoft.DotNet.Wpf/src/PresentationCore/Fonts): `GlobalMonospace`, `GlobalSansSerif`, `GlobalSerif` and `GlobalUserInterface`. They were not opened for this page
 
 ## Original software
 
@@ -75,5 +75,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [.NET Framework version history](https://en.wikipedia.org/wiki/.NET_Framework_version_history) and [Windows Presentation Foundation](https://en.wikipedia.org/wiki/Windows_Presentation_Foundation)
 - [Microsoft: FontFamily class](https://learn.microsoft.com/en-us/dotnet/api/system.windows.media.fontfamily)

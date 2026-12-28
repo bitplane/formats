@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "documentation", "samples"]
+needs: ["date", "samples"]
 ---
 
 # Code V (QMS printer language)
@@ -45,6 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 None found from QMS.
 
+- [Tally Genicom 6600 user manual](https://archive.org/details/manualsbase-id-386013), with a chapter on Code V
+- [QMS 2025 User's Guide](https://archive.org/details/manualzz-id-1135197): names Code V as a trademark of QMS
 - [Printronix: IGP/VGL Emulation for Thermal Printers, Programmer's Reference Manual](https://fs.tscprinters.com/de/dl/3/6562), 2016 (PDF), on the site of TSC: the commands of VGL
 - [Undocumented Printing: Code-V](http://web.archive.org/web/2015id_/http://www.undocprint.org/formats/page_description_languages/code_v), archived: what the language is for
 

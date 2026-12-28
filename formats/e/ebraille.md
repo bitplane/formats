@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # eBraille
@@ -37,8 +37,8 @@ A publication can also be a set of files on the web, without the ZIP.
 | Program | What it does |
 |---|---|
 | [DAISY Pipeline](https://daisy.org/activities/standards/ebraille/) (Windows, Mac) | makes eBraille from Word and DTBook files |
-| eBraille Checker (Java) | checks files |
-| BRF to eBRL Converter by the American Printing House (Windows) | makes eBraille from BRF files |
+| [eBraille Checker](https://github.com/daisy/ebraille-checker/releases/latest) (Java) | checks files |
+| [BRF to eBRL Converter](https://www.aph.org/product/brf-to-ebrl-converter/) by the American Printing House (Windows) | makes eBraille from BRF files |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,7 +49,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Braille Monitor](https://nfb.org/resources/publications-and-media/braille-monitor/early-access-articles/read-braille-monitor), a magazine of the National Federation of the Blind: six issues of 2026, for example [November](https://nfb.org/sites/default/files/2026-11/Nov_2026_Braille_Monitor.ebrl)
+
+None of them was opened for this page.
 
 ## Original software
 

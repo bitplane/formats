@@ -7,8 +7,8 @@ extensions: ["dis"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["GP Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2007"
+date_basis: "sourced limit: a post on the rules for icon sets of 6 June 2007"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -30,7 +30,7 @@ A ZIP file with the ending `.dis`. Inside are an XML file whose outer element is
 
 ## Versions and variants
 
-None recorded.
+Sets with SVG pictures work from Directory Opus 13.23.5 (2026) on.
 
 ## What opens it
 
@@ -47,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Icon sets in the maker's forum](https://resource.dopus.com/c/icons/22), for example [Fluent Style Icon Set](https://resource.dopus.com/t/fluent-style-icon-set/46558) with `FLUENT.dis` and `feather.dis`
+- [Example SVG Icon Set](https://resource.dopus.com/t/example-svg-icon-set/59582), from the makers
+
+None of them was opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [Directory Opus](https://archive.org/details/tucows_209294_Directory_Opus) (the entry at Tucows is of October 2004). It was not opened for this page
 
 ## Related formats
 
@@ -81,7 +84,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Directory Opus Icon Set Specifications](https://resource.dopus.com/t/directory-opus-icon-set-specifications/3983)
 - [Icon Names](https://www.gpsoft.com.au/help/opus12/Documents/Icon%20Sets/Icon_Names.htm)
 - [Icon Sets](https://www.gpsoft.com.au/help/opus12/Documents/Icon%20Sets/Icon_Sets.htm)
 - [definition file](https://www.gpsoft.com.au/help/opus12/Documents/Icon%20Sets/Icon_Set_XML_Definition_File.htm)

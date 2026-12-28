@@ -7,8 +7,8 @@ extensions: ["mga", "wmga"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "2008"
+date_basis: "sourced: Manga Reader 0.8, the first version, is of January 2008 by the maker's site"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "software that opens it", "samples"]
+needs: ["date", "developer", "samples"]
 ---
 
 # Manga Reader document (MGA, WMGA)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Manga Reader and Manga Creator, free for Windows. Versions 0.8 to 1.5.6 (December 2010) are on the [download page](https://mangareader.wordpress.com/downloads/). They were not downloaded for this page
 
 ## Related formats
 
@@ -77,5 +77,5 @@ Pictures can be JPEG, PNG, GIF, BMP, TIFF or WDP (HD Photo).
 
 ## Sources
 
-- Date: no source
+- Date: [January 2008](https://mangareader.wordpress.com/2008/01/) and [downloads](https://mangareader.wordpress.com/downloads/), at the site of the program
 - [File Formats](https://mangareader.wordpress.com/features/file-formats/)

@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["DTW Associates"]
 first_released: "<=2003"
-date_basis: "sourced limit: the date of the program's entry at a download site"
+date_basis: "sourced limit: the date of the program's entry at Tucows, 24 November 2003"
 registry_ids:
   just_solve: ""
   pronom: []

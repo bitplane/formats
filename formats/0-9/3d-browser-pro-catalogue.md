@@ -50,7 +50,10 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [3D Photo Browser Light](https://archive.org/details/tucows_227919_3D_Photo_Browser_Light_for_Digital_Camera_for_3D_Users)
+- [Polygon Cruncher for 3D Browser Pro](https://archive.org/details/tucows_314444_Polygon_Cruncher_for_3D_Browser_Pro) (2003), an addition to the program
+
+The Pro edition itself was not found. Neither copy was opened for this page.
 
 ## Related formats
 

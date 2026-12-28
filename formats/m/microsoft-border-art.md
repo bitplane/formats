@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
 first_released: "<=1996"
-date_basis: "sourced limit: the disc of Publisher 97"
+date_basis: "sourced limit: the disc of Publisher 97, whose DISK1/SETUP.EXE is of 6 August 1996"
 registry_ids:
   just_solve: ""
   pronom: []

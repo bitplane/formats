@@ -5,19 +5,19 @@ also_known_as: ["pix0", "pix1", "pix2", "pix3", "pix4", "pix5", "pix6", "pix7", 
 kinds: ["video", "animation", "game graphics, sprite or bitmap font"]
 extensions: ["mov"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Pixar"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: film files of 19 September 1996 on the disc of the game"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "platform", "software that opens it", "reverse engineering"]
+needs: ["date", "reverse engineering"]
 ---
 
 # Pixar tile codecs (pix0 to pixA)
@@ -51,11 +51,13 @@ Nothing found besides the game itself.
 
 ## Samples
 
-None recorded yet.
+- The disc [Toy Story Activity Center](https://archive.org/details/ToyStoryActivityCenterCDROM) has hundreds of films whose endings match the names of the packings, for example `MEDIA/5INAROW/FRARMYA1.M5`, `FRARMYH1.M7`, `FRBACK.M0`, `FRARYD1.MA` and `MARBLART/MOVIES/MABACK.M4`
+
+None of them was opened for this page.
 
 ## Original software
 
-- Toy Story Activity Center
+- [Toy Story Activity Center](https://archive.org/details/ToyStoryActivityCenterCDROM) (1996), at the Internet Archive. It was not opened for this page
 
 ## Related formats
 
@@ -91,6 +93,6 @@ The background isn't in the file: the game gives it from somewhere else.
 
 ## Sources
 
-- Date: no source
+- Date: [Toy Story Activity Center](https://archive.org/details/ToyStoryActivityCenterCDROM)
 - [Pixar codecs](https://wiki.multimedia.cx/index.php?title=Pixar_codecs)
 - [A quick glance at another bunch of codecs](https://codecs.multimedia.cx/?p=3454)

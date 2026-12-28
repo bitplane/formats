@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["specification", "date", "samples"]
+needs: ["specification", "date"]
 ---
 
 # DevExpress skin

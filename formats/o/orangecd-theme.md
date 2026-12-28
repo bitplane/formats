@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Firetongue Software"]
 first_released: "<=2003"
-date_basis: "sourced limit: the package at the Internet Archive"
+date_basis: "sourced limit: the date of the program's entry at Tucows, 28 August 2003"
 registry_ids:
   just_solve: ""
   pronom: []

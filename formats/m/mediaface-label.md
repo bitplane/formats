@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["Neato", "Fellowes"]
 first_released: "<=1998"
-date_basis: "sourced limit: the CD with version 1.64"
+date_basis: "sourced limit: the CD with version 1.64, whose SETUP.EXE is of 2 July 1998"
 registry_ids:
   just_solve: ""
   pronom: []

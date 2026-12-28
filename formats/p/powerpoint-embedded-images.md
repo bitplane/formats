@@ -57,6 +57,10 @@ None recorded yet.
 ## Original software
 
 - [PowerPoint](https://winworldpc.com/product/powerpoint) at WinWorld: versions 1.0 to 98, for the Macintosh and Windows
+- [PowerPoint Viewer 97](https://archive.org/details/microsoft-powerpoint-viewer-97-version-8.0) (1997)
+- [PowerPoint Viewer 2003](https://archive.org/details/microsoft-office-powerpoint-viewer-2003-english) (2004)
+
+The viewers only show presentations. Neither was opened for this page.
 
 ## Related formats
 

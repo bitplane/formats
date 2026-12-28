@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["DOS"]
 developers: ["Epyx"]
 first_released: "<=1988"
-date_basis: "sourced limit: the program"
+date_basis: "sourced limit: the copyright year in the manual"
 registry_ids:
   just_solve: ""
   pronom: []

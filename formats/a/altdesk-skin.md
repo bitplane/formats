@@ -7,17 +7,17 @@ extensions: ["asz", "ini"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Gladiators Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: the disc of a magazine from June 2004 with the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "date", "specification"]
+needs: ["date", "specification"]
 ---
 
 # AltDesk skin
@@ -49,11 +49,13 @@ The [help of AltDesk 1.8](http://www.astonshell.com/altdesk/doc.htm) explains bo
 
 ## Samples
 
-None recorded yet.
+- [Skins for AltDesk](http://themes.astonshell.com/skins/page1.html) at the site of the makers, for example [Multiplane](http://themes.astonshell.com/skins/1/) and [Cerevisiae](http://themes.astonshell.com/skins/64/)
+
+None of them was opened for this page.
 
 ## Original software
 
-AltDesk, for Windows. The help describes version 1.8.
+AltDesk, for Windows. Version 1.9.1 (April 2010) and a portable 1.8 (August 2007) are on the [download page of the makers](http://www.astonshell.com/downloads.htm). The help describes version 1.8.
 
 ## Related formats
 
@@ -114,5 +116,5 @@ From the top down the layers are: foreground, flanks (borders around the grid), 
 
 ## Sources
 
-- Date: no source
+- Date: [Chip CD 06/2004](https://archive.org/details/chip-cd-2004-06)
 - [AltDesk 1.8 help](http://www.astonshell.com/altdesk/doc.htm)

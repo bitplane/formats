@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["stx"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Acclaim Studios Cheltenham"]
+first_released: "<=2001"
+date_basis: "sourced limit: the game came out on 21 August 2001"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "specification", "developer", "software that opens it"]
+needs: ["date", "samples", "specification", "software that opens it"]
 ---
 
 # STX texture (Extreme G3 Racing)
@@ -46,7 +46,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [XGIII: Extreme G Racing](https://archive.org/details/XGIIIExtremeGRacingJun142001prototype), an early version of 14 June 2001 by its title, at the Internet Archive. It was not opened for this page
 
 ## Related formats
 
@@ -62,5 +62,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [XGIII: Extreme G Racing](https://en.wikipedia.org/wiki/XG3:_Extreme-G_Racing), Wikipedia
 - [Extreme G3 Racing STX](https://rewiki.miraheze.org/wiki/Extreme_G3_Racing_STX)

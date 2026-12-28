@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["PY Software"]
 first_released: "<=2003"
-date_basis: "sourced limit: a copy of August 2003"
+date_basis: "sourced limit: the date of the program's entry at Tucows, August 2003"
 registry_ids:
   just_solve: "Actual Drawing"
   pronom: []

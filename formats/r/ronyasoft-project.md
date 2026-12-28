@@ -7,15 +7,15 @@ extensions: ["rdl", "rpd"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["RonyaSoft"]
-first_released: ""
-date_basis: "no source"
+first_released: ">=2003"
+date_basis: "sourced limit: the maker started in 2003"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples"]
 ---
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- CD DVD Label Maker and Poster Designer, for Windows, at the [site of the maker](https://ronyasoft.com/). They were not downloaded for this page
 
 ## Related formats
 
@@ -68,6 +68,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [press release of May 2010](https://ronyasoft.com/press/releases/poster-printer_3_01.html), RonyaSoft
 - [Questions about CD DVD Label Maker](https://ronyasoft.com/products/cd-dvd-label-maker/help/faq.html)
 - [TrID's list](https://mark0.net/soft-trid-deflist-r.html)

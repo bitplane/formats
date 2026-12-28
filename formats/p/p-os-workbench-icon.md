@@ -7,8 +7,8 @@ extensions: ["info"]
 mime_types: []
 platforms: ["p.OS"]
 developers: ["proDAD"]
-first_released: "~1997"
-date_basis: "estimate, from the date of the pre-release CD"
+first_released: "<=1997"
+date_basis: "sourced limit: icon files on the pre-release CD, 23 July and 8 August 1997"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -43,6 +43,7 @@ None found yet.
 ## Samples
 
 - TrID's definition was made from 75 files
+- The [p.OS pre-release CD](https://archive.org/details/pos-amiga) has 93 `.info` files, for example `pOS/Demos/MESA/MESA_FPU/Sample_font.info`. They were not opened, so it is open which of them are of this kind
 
 ## Original software
 

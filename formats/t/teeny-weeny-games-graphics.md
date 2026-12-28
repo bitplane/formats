@@ -7,8 +7,8 @@ extensions: ["gra"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Teeny Weeny Games"]
-first_released: "~1995"
-date_basis: "unsourced estimate"
+first_released: "<=1996"
+date_basis: "sourced limit: files in a copy of Pocahontas, 24 December 1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["teenyWeenyGamesGraphic"]
 opened_by: "nothing found"
 status: researched
-needs: ["date", "specification", "samples", "reverse engineering", "documentation"]
+needs: ["date", "specification", "reverse engineering", "documentation"]
 ---
 
 # Teeny Weeny Games graphics
@@ -48,7 +48,9 @@ None found.
 
 ## Samples
 
-None recorded yet.
+- [Pocahontas](https://archive.org/details/pocahontas-dos): `Pocahontas.zip` has 59 `.gra` files, for example `banners.gra`, `bear.gra` and `birds.gra`
+
+None of them was opened for this page.
 
 ## Original software
 
@@ -68,7 +70,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Pocahontas](https://archive.org/details/pocahontas-dos)
 - <https://gist.github.com/heisvoid/c179122c0ecc2d30cc54>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Teeny Weeny Games Graphics data)
 - <https://archive.org/details/pocahontas-dos>

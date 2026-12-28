@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["KeeBoo"]
 first_released: "<=2000"
-date_basis: "sourced limit: version 2.0"
+date_basis: "sourced limit: version 2.0, of 7 January 2000 by its text file"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-- [KeeBoo 2.0](https://archive.org/details/keeboo_zip) (2000) at the Internet Archive
+- [KeeBoo 2.0](https://archive.org/details/keeboo_zip) (2000) at the Internet Archive, freeware for Windows 95, 98 and NT
 
 Its text file was opened for this page. The program was not run.
 

@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["MicroLogic Software", "Broderbund Software"]
 first_released: "<=1993"
-date_basis: "sourced limit: the year of version 1.00.04"
+date_basis: "sourced limit: the year given at the Internet Archive for version 1.00.04"
 registry_ids:
   just_solve: "PrintMaster"
   pronom: ["fmt/1300", "fmt/1302"]

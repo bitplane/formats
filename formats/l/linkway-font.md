@@ -7,8 +7,8 @@ extensions: ["fmf", "lfn"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Larry Kheriaty", "IBM"]
-first_released: "<=1993"
-date_basis: "sourced limit: the edition of LinkWay Live whose fonts were opened"
+first_released: "<=1989"
+date_basis: "sourced limit: a magazine of September 1989 that names the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -93,6 +93,7 @@ Then the characters follow, beginning with the space. Each has one byte for its 
 
 ## Sources
 
+- Date: [HyperLink Magazine, September/October 1989](https://archive.org/details/hyperlink_198909)
 - [IBM LinkWay at the Internet Archive](https://archive.org/details/IBM-LinkWay)
 - [TrID's definition of the font](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/fmf-linkway.trid.xml)
 - [of the other files](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/l/lw-linkway.trid.xml)

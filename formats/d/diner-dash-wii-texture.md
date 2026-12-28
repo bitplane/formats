@@ -7,8 +7,8 @@ extensions: ["texture_wii"]
 mime_types: []
 platforms: ["Wii"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2010"
+date_basis: "sourced limit: the year of the Wii version of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -62,5 +62,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Diner Dash](https://en.wikipedia.org/wiki/Diner_Dash), Wikipedia
 - [Diner Dash TEXTURE_WII](https://rewiki.miraheze.org/wiki/Diner_Dash_TEXTURE_WII)

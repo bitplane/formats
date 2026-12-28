@@ -7,17 +7,17 @@ extensions: ["a2theme", "a2menu", "a2panel", "a2desktop"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Gladiators Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2010"
+date_basis: "sourced limit: the date of version 2.0.3 of the program, 12 August 2010"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "date"]
+needs: ["date"]
 ---
 
 # Aston 2 theme
@@ -53,11 +53,14 @@ The makers' [manual](http://www.astonshell.com/aston2/skinningtutorial/) describ
 
 ## Samples
 
-None recorded yet.
+- [Themes for Aston 2](http://themes.astonshell.com/aston2/page1.html) at the site of the makers, for example [CubeArt](http://themes.astonshell.com/aston2/1/) and [Nano Threat](http://themes.astonshell.com/aston2/64/)
+- [Desktops for Aston 2](http://themes.astonshell.com/a2desktop/page1.html), for example [Power Blade](http://themes.astonshell.com/a2desktop/5/)
+
+None of them was opened for this page.
 
 ## Original software
 
-Aston 2, a paid program for Windows. The [site of the makers](http://www.astonshell.com/) is still there.
+Aston 2, a paid program for Windows. Version 2.0.4.1 (August 2012) is on the [download page of the makers](http://www.astonshell.com/downloads.htm).
 
 ## Related formats
 
@@ -128,7 +131,7 @@ The manual shows the meaning of `order` only by examples: 1 comes before 2, and 
 
 ## Sources
 
-- Date: no source
+- Date: [Aston 2](http://www.astonshell.com/aston2/), at the site of the makers
 - [Aston 2 manual, contents](http://www.astonshell.com/aston2/skinningtutorial/)
 - [Theme file](http://www.astonshell.com/aston2/skinningtutorial/theme.htm)
 - [Skin layout files](http://www.astonshell.com/aston2/skinningtutorial/skin_layout.htm)

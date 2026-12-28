@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: []
 first_released: "<=2004"
-date_basis: "sourced limit: a copy of July 2004"
+date_basis: "sourced limit: the date of the program's entry at Tucows, July 2004"
 registry_ids:
   just_solve: ""
   pronom: []
