@@ -48,6 +48,7 @@ Names other tools give it: `FLI :bfli:`.
 | RECOIL | decodes the picture: all three kinds; read only |
 | view64 | decodes the picture |
 | XnView | named in its format list, depth unknown |
+| Konvertor (Windows, closed) | reads `.bml`, by its own list, under the name "Blackmail" |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -55,6 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout and the packing, for version 2.2
 - [GoDot: FLI Graph loader](https://www.godot64.de/german/l_funetfli.htm): the parts of plain and packed files (in German)
+- [Konvertor's list](https://www.logipole.com/formats-g-en.htm), which names `.bml`
 
 ## Samples
 

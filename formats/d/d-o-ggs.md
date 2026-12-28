@@ -81,7 +81,7 @@ LZSS uses a window of 4,096 bytes, filled with zeroes, with writing started at 0
 
 ## Open questions and notes
 
-None recorded yet.
+- [Konvertor's list](https://www.logipole.com/formats-g-en.htm) names "GGA 24 bits" with the ending `.gga`. That is probably this format, as it has 24 bits per pixel too, but the list says no more.
 
 ## Sources
 

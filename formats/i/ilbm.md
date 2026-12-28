@@ -3,7 +3,7 @@ id: ilbm
 name: "ILBM"
 also_known_as: ["IFF-ILBM", "LBM", "Interleaved Bitmap", "HAM", "HAM6", "HAM8", "Hold-And-Modify", "Sliced HAM (SHAM)", "Extra Half-Brite (EHB)", "IFF ILBM multi-palette (PCHG, CTBL, Dynamic HiRes)", "Dynamic HAM", "Planar bitmap BBM (PC)", "Atari ST DEGAS Elite block"]
 kinds: ["raster"]
-extensions: ["iff", "lbm", "bbm", "ilbm", "pic", "ham", "ham6", "ham8", "sham", "dhr", "mp", "beam", "ehb", "bl1", "bl2", "bl3", "dr"]
+extensions: ["iff", "lbm", "bbm", "ilbm", "pic", "ham", "ham6", "ham8", "sham", "dhr", "mp", "beam", "ehb", "bl1", "bl2", "bl3", "dr", "bsh"]
 mime_types: []
 platforms: ["Amiga", "DOS", "Atari ST", "Atari STE"]
 developers: ["Electronic Arts"]
@@ -332,7 +332,7 @@ From Wikipedia and [RECOIL](https://github.com/pfusik/recoil/blob/c2c8f671f227c7
 
 ## Open questions and notes
 
-None recorded yet.
+- `.bsh` is a name for IFF brushes on the Amiga. The clock [CyberClock](https://aminet.net/package/util/time/CyberClock) (2000) has its digits in such files. [Konvertor's list](https://www.logipole.com/formats-g-en.htm) has them as a format of their own, "CyberClock".
 
 ## Sources
 

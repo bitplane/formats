@@ -3,7 +3,7 @@ id: ccitt-group-3
 name: "CCITT Group 3"
 also_known_as: ["T.4", "G3", "Fax3"]
 kinds: ["fax or scanned page"]
-extensions: ["g3"]
+extensions: ["g3", "gp3"]
 mime_types: ["image/g3fax"]
 platforms: []
 developers: ["CCITT", "ITU"]
@@ -50,6 +50,7 @@ There is no signature. Files are often told by the extension `.g3` only.
 | GIMP | separate converter |
 | ImageMagick (via dexvert) | separate converter |
 | XnView | named in its format list, depth unknown |
+| Konvertor (Windows, closed) | reads `.gp3`, by its own list, under the name "Fax Group3" |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -65,6 +66,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 - RFC 1494: Equivalences between 1988 X.400 and RFC-822 Message Bodies
 - RFC 2159: A MIME Body Part for FAX
+- [Konvertor's list](https://www.logipole.com/formats-g-en.htm), which names `.gp3`
 
 ## Samples
 
