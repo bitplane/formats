@@ -61,6 +61,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Import script for Blender](https://github.com/wizardgsz/Imagine-T3D-Importer/blob/35c7917b1603040fb8bc827f8608d8f10ffd17ff/io_import_scene_tddd.py)
 - [RayStorm's reader, by Andreas Heumann and Mike Hesser](https://github.com/privatosan/RayStorm/blob/17e27259a8a1d6b2fcfa16886c6e4cdd81be8cfa/src/modules/tddd/tddd.cpp)
 - [Just Solve the File Format Problem: TDDD](http://fileformats.archiveteam.org/wiki/TDDD) and [Imagine Object File](http://fileformats.archiveteam.org/wiki/Imagine_Object_File)
+- [TDDDB.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTDDD%2FTDDDB.TXT): description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -129,3 +130,4 @@ Points, edges and faces are counted from 0. A triangle names its edges, so a rea
 - [RayStorm's reader, by Andreas Heumann and Mike Hesser](https://github.com/privatosan/RayStorm/blob/17e27259a8a1d6b2fcfa16886c6e4cdd81be8cfa/src/modules/tddd/tddd.cpp)
 - [Just Solve the File Format Problem: TDDD](http://fileformats.archiveteam.org/wiki/TDDD)
 - [Imagine Object File](http://fileformats.archiveteam.org/wiki/Imagine_Object_File)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

@@ -97,12 +97,14 @@ Support for PNG is ubiquitous. Software listed here may have been selected arbit
 - [Getting the Most Out of PNG (Jeff Atwood)](http://blog.codinghorror.com/getting-the-most-out-of-png/)
 - [How PNG Works](https://medium.com/@duhroach/how-png-works-f1174e3cc7b7#.n3l0wota6)
 - [Hello, PNG!](https://www.da.vidbuchanan.co.uk/blog/hello-png.html)
+- [PNG10.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPNG%2FPNG10.TXT): tenth draft, May 1995, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - [PNG Images](http://www.libpng.org/pub/png/png-sitemap.html#images)
 - [pngimg.com](http://pngimg.com/)
 - [dexvert samples: png](https://sembiance.com/fileFormatSamples/image/png/)
+- [BASN2C08.PNG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FPNG%2FBASN2C08.PNG), [BASN3P08.PNG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FPNG%2FBASN3P08.PNG), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -166,3 +168,4 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 358
 - <https://www.w3.org/TR/png-3/>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

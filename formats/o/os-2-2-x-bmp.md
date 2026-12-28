@@ -53,6 +53,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [OS/2 Bitmap](https://www.fileformat.info/format/os2bmp/egff.htm), Encyclopedia of Graphics File Formats
 - [Wikipedia: BMP file format](https://en.wikipedia.org/wiki/BMP_file_format)
+- [PM.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FOS2BMP%2FPM.TXT): IBM's description of bitmaps and metafiles, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [OS2_CODE.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FOS2BMP%2FOS2_CODE.TXT): examples in C that read and write BMP files of Windows and OS/2, by James D. Murray, 1991, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -85,3 +87,4 @@ None recorded yet.
 - [wuimg: `src/lib/dib.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/dib.c)
 - Date: <https://en.wikipedia.org/wiki/BMP_file_format>
 - <https://www.fileformat.info/format/os2bmp/egff.htm>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

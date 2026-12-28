@@ -59,6 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Zoner: ZBR file format](https://web.archive.org/web/19970606135058/http://www.zoner.com:80/us/zbr_ff.htm) (archived); describes the header and the preview, and leaves out the drawing itself
+- [ZBRPREV.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FZBR%2FZBRPREV.C): code in C for the preview (not opened), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -66,6 +67,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [libzmf](https://wiki.documentfoundation.org/DLP/Libraries/libzmf): src/test/data/zebra.zbr
 - [dexvert samples: zbr](https://sembiance.com/fileFormatSamples/image/zbr/)
 - Zoner's [download page](https://web.archive.org/web/19970606134930/http://www.zoner.com/us/download.htm) of June 1997 offered 19 pictures in this form, `nove_zbr.arj` (150 kB). The web archive has the page but not the file
+- [BUTERFLY.ZBR](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FZBR%2FBUTERFLY.ZBR), [HAVEL.ZBR](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FZBR%2FHAVEL.ZBR), [SOCCER.ZBR](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FZBR%2FSOCCER.ZBR), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -107,3 +109,4 @@ None recorded yet.
 - <https://web.archive.org/web/19970606135058/http://www.zoner.com:80/us/zbr_ff.htm>
 - <https://web.archive.org/web/19970606135424/http://www.zoner.com:80/us/Zebrawin.htm>
 - [Zoner: Callisto](https://web.archive.org/web/19970606134822/http://www.zoner.com/us/callisto.htm) and [downloads](https://web.archive.org/web/19970606134930/http://www.zoner.com/us/download.htm), archived copies of June 1997
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

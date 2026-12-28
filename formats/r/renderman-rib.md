@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "documentation"]
+needs: ["samples"]
 ---
 
 # RenderMan Interface Bytestream (RIB)
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [The RenderMan Interface, version 3.2, Pixar, July 2000 (PDF)](https://paulbourke.net/dataformats/rib/RISpec3_2.pdf): appendix C.2 is the syntax and the binary code, appendix D the conventions for files
 - [Page on RIB by Paul Bourke, with a small example](https://paulbourke.net/dataformats/rib/)
 - [Summary in the Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/pixarrib/egff.htm)
+- [RIB.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPIXRIB%2FRIB.TXT): "The RenderMan Interface Bytestream Protocol", Pixar, June 1990, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -104,3 +105,4 @@ The older version 3.1 is said to describe the binary code in its appendix C too;
 - [The RenderMan Interface, version 3.2, Pixar, July 2000 (PDF)](https://paulbourke.net/dataformats/rib/RISpec3_2.pdf)
 - [Page on RIB by Paul Bourke, with a small example](https://paulbourke.net/dataformats/rib/)
 - [Summary in the Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/pixarrib/egff.htm)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

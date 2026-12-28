@@ -48,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Wikipedia: BUFR](https://en.wikipedia.org/wiki/BUFR)
 - [Pillow: `BufrStubImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/BufrStubImagePlugin.py), which only recognises the file
+- [BUFR.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FBUFR%2FBUFR.TXT): a guide by W. Thorpe, Fleet Numerical Oceanography Center, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -73,3 +74,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/BUFR>
 - [pillow: `src/PIL/BufrStubImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/BufrStubImagePlugin.py)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

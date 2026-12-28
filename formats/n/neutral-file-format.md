@@ -52,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [The extended format, ENFF](https://paulbourke.net/dataformats/nff/enff.html)
 - [Assimp: the reader](https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/NFF/NFFLoader.cpp)
 - [`NFF.DOC`](http://cd.textfiles.com/graphics16000/FORMATS/NFF/NFF.DOC): an older text by the same author, version 3.0 of December 1990
+- [NFF.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FNFF%2FNFF.TXT): version 3.1, November 1992, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -108,3 +109,4 @@ Assimp reads the basic shapes; the Bezier and NURBS parts of ENFF weren't found 
 - [The extended format, ENFF](https://paulbourke.net/dataformats/nff/enff.html)
 - [Assimp: the reader](https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/NFF/NFFLoader.cpp)
 - [`NFF.DOC`, version 3.0](http://cd.textfiles.com/graphics16000/FORMATS/NFF/NFF.DOC)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

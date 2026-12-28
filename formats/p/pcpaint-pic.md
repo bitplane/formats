@@ -91,6 +91,7 @@ Not all of these have been checked against the table above.
 
 - [PICtor PIC image format](https://en.wikipedia.org/wiki/PICtor_PIC_image_format)
 - [PCPaint](https://en.wikipedia.org/wiki/PCPaint)
+- [PICTOR.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPICTOR%2FPICTOR.TXT): description by Paul Mace Software, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -170,3 +171,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 316
 - [Format description by Microtex, 9 February 1988](http://netghost.narod.ru/gff/vendspec/pictor/pictor.txt)
 - [Encyclopedia of Graphics File Formats: Pictor](https://www.fileformat.info/format/pictor/egff.htm)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

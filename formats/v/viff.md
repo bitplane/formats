@@ -7,8 +7,8 @@ extensions: ["xv", "viff"]
 mime_types: []
 platforms: ["Unix"]
 developers: ["University of New Mexico", "Khoral"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "1990"
+date_basis: "sourced: the first copyright year in the maker's header file"
 registry_ids:
   just_solve: "VIFF"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["viff"]
 opened_by: "library"
 status: researched
-needs: ["date"]
+needs: []
 ---
 
 # VIFF
@@ -36,7 +36,7 @@ Names other tools give it: `Khoros Visualization Image File Format`, `Khoros Vis
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| VIFF 1.0 | about 1990 | Header of 1,024 bytes; starts with `AB 01` | [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/viff/egff.htm) |
+| VIFF 1.0 | 1990 | Header of 1,024 bytes; starts with `AB 01` | [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/viff/egff.htm) |
 | VIFF 2.0 | not found | Built on the GNU dbm database format, with one byte in front | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VIFF) |
 
 ## What opens it
@@ -56,12 +56,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 
 - [VIFF File Format Summary](https://www.fileformat.info/format/viff/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [VIFF.H](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FVIFF%2FVIFF.H): the header file of Khoros, 1990 to 1992, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [CHAPTER1.PS](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FVIFF%2FCHAPTER1.PS): chapter 1 of the makers' manual, as PostScript, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
-- [input.viff](https://github.com/ImageMagick/ImageMagick6/tree/master/PerlMagick/t/input.viff) (PerlMagick test file)
+- [input.viff](https://github.com/ImageMagick/ImageMagick6/tree/11fe912383454586f4946ab500a0bb1d5126e5e1/PerlMagick/t/input.viff) (PerlMagick test file)
 - [khoros2.0.2+p2DR.tar.gz](http://ftp.funet.fi/index/graphics/packages/khoros/khoros2.0.2+p2DR.tar.gz) → datamanip/data/testdata/
 - [dexvert samples: viff](https://sembiance.com/fileFormatSamples/image/viff/)
+- [KITTEN.XV](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FVIFF%2FKITTEN.XV), [HEAD.XV](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FVIFF%2FHEAD.XV), [BALL.XV](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FVIFF%2FBALL.XV), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -101,14 +104,15 @@ Version 1, from the Encyclopedia of Graphics File Formats.
 
 ## Open questions and notes
 
-- The history above and in the wiki has no source of its own, so the date is an estimate.
+None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/VIFF>
+- Date: [VIFF.H](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FVIFF%2FVIFF.H) and [README.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FVIFF%2FREADME.TXT), copyright 1990 to 1992
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VIFF), CC0
 - [Bio-Formats format table](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
 - [dexvert: `src/format/image/viff.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/viff.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 234
 - [Encyclopedia of Graphics File Formats: VIFF](https://www.fileformat.info/format/viff/egff.htm)
 - [ImageMagick: `coders/viff.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/viff.c)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

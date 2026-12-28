@@ -43,7 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [TIFF_F.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTIFF%2FTIFF_F.TXT): "The Spirit of TIFF Class F", rules for faxes in TIFF. It does not name the ending `.ftf`, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -70,3 +70,4 @@ This may not be a format of its own. No other source for it was found.
 
 - Date: no source
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 152
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

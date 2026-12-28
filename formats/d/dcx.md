@@ -56,6 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [DCA/Intel Communicating Applications Specification 1.2](http://www.martinreddy.net/gfx/2d/DCX.txt) (pages 53 to 55)
 - [PCX File Format Summary](https://www.fileformat.info/format/pcx/egff.htm), from the Encyclopedia of Graphics File Formats (includes information about DCX)
+- [DCXHEAD.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FPCX%2FDCXHEAD.C) and [DCX2PCX.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FPCX%2FDCX2PCX.C) and [PCX2DCX.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FPCX%2FPCX2DCX.C): code in C that reads the header, unpacks and makes DCX files, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -97,3 +98,4 @@ Following that are the individual images, stored as embedded [PCX](../p/pcx.md) 
 - [Pillow: `src/PIL/DcxImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/DcxImagePlugin.py)
 - [ImageMagick: `coders/pcx.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/pcx.c)
 - [deark: `modules/pcx.c` line 773](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/pcx.c#L773)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

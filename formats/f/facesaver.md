@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["faceSaver"]
 opened_by: "library"
 status: researched
-needs: ["specification"]
+needs: []
 ---
 
 # FaceSaver
@@ -58,6 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [1992 discussion about converting this format](https://web.archive.org/web/20151028075124/http://www.graphicsgroups.com/1-graphics-misc/0ef8c095e2f6459a.htm)
 - [Adding your face](https://web.archive.org/web/20050415105324/http://plan9.bell-labs.com/wiki/plan9/Adding_your_face/index.html)
 - [fstopgm man page; Linux/Unix command to convert FaceSaver to PGM](http://netpbm.sourceforge.net/doc/fstopgm.html)
+- [FACE.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FFACE%2FFACE.TXT): the description by Lou Katz, who made the format, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -81,6 +82,17 @@ What the ArchiveTeam wiki says:
 ### Editors' notes
 
 Many image format lists include something called "Usenix FaceServer" format. Is this another name for FaceSaver, or a transcription error, or a different format? Note that XnView claims to support FaceServer format, but is unable to open FaceSaver files.
+### The file
+
+By Lou Katz, who made the format. The file is ASCII text: some lines about the person, an empty line, then the picture.
+
+| Line | Contents |
+|---|---|
+| `FirstName:`, `LastName:`, `E-mail:`, `Telephone:`, `Company:`, `Address1:`, `Address2:`, `CityStateZip:`, `Date:` | about the person; all may be missing |
+| `PicData:` | needed: width, height and bits per pixel of the stored picture |
+| `Image:` | needed: the width, height and bits per pixel it should have with square pixels |
+
+The picture is written in hexadecimal digits, 8 bits per pixel, each row from left to right and the rows from bottom to top. Most pictures have 108 pixels across that are not square, and would have 96 if they were. The brightness was stretched to the full range.
 
 ## Open questions and notes
 
@@ -95,3 +107,4 @@ Netpbm's manual says that FaceSaver is a trademark of Metron Computerware of Oak
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 452
 - [Netpbm: fstopgm](https://netpbm.sourceforge.net/doc/fstopgm.html)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (FaceSaver bitmap)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

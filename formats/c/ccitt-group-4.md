@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # CCITT Group 4
@@ -55,7 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [G4.TIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FTIFF%2FG4.TIF), [CCITT_1.TIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FTIFF%2FCCITT_1.TIF), [MARBLES.G4](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FFAX%2FMARBLES.G4): TIFF files packed this way, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -80,3 +80,4 @@ From Wikipedia. Every line is stored as the difference from the line above, as i
 - Date: [ITU](https://www.itu.int/rec/T-REC-T.6/en) (the text in force is from November 1988)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CCITT_Group_4), CC0
 - [im: `coders/fax.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/fax.c)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

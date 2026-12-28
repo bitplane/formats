@@ -47,6 +47,7 @@ This comes from an independent secondary source. No files have been opened to te
 - [PC Magazine article on OS/2 graphics](https://books.google.com/books?id=LVCsAZClkfUC&pg=PT460&lpg=PT460&dq=Presentation+Manager+Metafile&source=bl&ots=SCbAZHANjj&sig=5case5j3WC8a8Qj-HI_gMefU1p4&hl=en&sa=X&ei=PXCgVKmDEoWcNtTkgpAP&ved=0CDsQ6AEwBg#v=onepage&q=Presentation%20Manager%20Metafile&f=false)
 - [InfoWorld article mentioning OS/2 metafiles](https://books.google.com/books?id=1DsEAAAAMBAJ&pg=PT69&lpg=PT69&dq=Presentation+Manager+Metafile&source=bl&ots=yHjPGfQqMa&sig=S_1W7uggVr7DkQtAGpoZZdENTKI&hl=en&sa=X&ei=uH2gVOjuG4eYNrGBhAg&ved=0CB8Q6AEwATgK#v=onepage&q=Presentation%20Manager%20Metafile&f=false)
 - [Presentation Manager Programming Reference, Appendix G](https://netghost.narod.ru/gff/vendspec/presmeta/pm.txt): the layout
+- [PM.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPRESMETA%2FPM.TXT): IBM's description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -81,3 +82,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Presentation_Manager_Metafile), CC0
 - <https://netghost.narod.ru/gff/vendspec/presmeta/pm.txt>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (OS/2 Metafile)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

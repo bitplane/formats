@@ -70,12 +70,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - Netpbm's specifications: [PBM](https://netpbm.sourceforge.net/doc/pbm.html), [PGM](https://netpbm.sourceforge.net/doc/pgm.html), [PPM](https://netpbm.sourceforge.net/doc/ppm.html)
 - [GDAL: PNM driver](https://gdal.org/drivers/raster/pnm.html)
+- [PBM.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPBM%2FPBM.TXT) and [PGM.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPBM%2FPGM.TXT) and [PPM.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPBM%2FPPM.TXT): manual pages, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - [dexvert samples: pbm](https://sembiance.com/fileFormatSamples/image/pbm/)
 - [dexvert samples: pgm](https://sembiance.com/fileFormatSamples/image/pgm/)
 - [dexvert samples: ppm](https://sembiance.com/fileFormatSamples/image/ppm/)
+- [MARBLES.PBM](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FPBM%2FMARBLES.PBM), [MARBLES.PPM](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FPBM%2FMARBLES.PPM), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -102,3 +104,4 @@ None recorded yet.
 - [dexvert: `src/format/image/pbm.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pbm.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 354
 - [dexvert: `src/format/image/ppm.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/ppm.js)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

@@ -162,6 +162,10 @@ Most multi-format image viewers and editors support TIFF to some extent. Applica
 - [Mr TIFF](https://inventingthefuture.ghost.io/mr-tiff/)
 - [RFC 1314](https://www.rfc-editor.org/rfc/rfc1314): the standard
 - [Header file noting the Island Graphics tag values](http://cran.r-project.org/bin/windows/extsoft/3.2/include/tiff.h)
+- [TIFF_40.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTIFF%2FTIFF_40.TXT): version 4.0, April 1987, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [TIFF_50.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTIFF%2FTIFF_50.TXT): version 5.0, August 1988, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [TIFF6.PS](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTIFF%2FTIFF6.PS): version 6.0, as PostScript, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [NOTE_60.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTIFF%2FNOTE_60.TXT): draft of Technical Note 2 on JPEG, March 1995, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -172,6 +176,7 @@ Most multi-format image viewers and editors support TIFF to some extent. Applica
 - <https://code.google.com/p/imagetestsuite/wiki/TIFFTestSuite>
 - [TIFF with old-style JPEG compression](https://github.com/openpreserve/format-corpus/tree/be8d9e968cf857859ef2da032baaaa37252bd977/tiff-examples/old-style-jpeg-compression)
 - [dexvert samples: tiff](https://sembiance.com/fileFormatSamples/image/tiff/)
+- [MARBLES.TIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FTIFF%2FMARBLES.TIF), [G4.TIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FTIFF%2FG4.TIF), [FLAG_T24.TIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FTIFF%2FFLAG_T24.TIF), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -348,3 +353,4 @@ None recorded yet.
 - Date of Image Exchange Format: [RFC 1314](https://www.rfc-editor.org/rfc/rfc1314) (April 1992)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Image_Exchange_Format), CC0
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Island_Graphics_TIFF), CC0
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

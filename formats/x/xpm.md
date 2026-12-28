@@ -89,6 +89,7 @@ Not all of these have been checked against the table above.
 - [XPM File Format Summary](https://www.fileformat.info/format/xpm/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [The XPM Story](https://web.archive.org/web/20181114053701/http://www.w3.org/People/danield/xpm_story.html)
 - [Wikipedia article](https://en.wikipedia.org/wiki/X_PixMap)
+- [XPMREAD.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FXPM%2FXPMREAD.C) and [XPMWRITE.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FXPM%2FXPMWRITE.C): code in C that reads and writes, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -102,6 +103,7 @@ Not all of these have been checked against the table above.
 - <https://the.earth.li/~sgtatham/putty/0.76/> [putty-0.76.tar.gz](https://web.archive.org/web/20210729093027/https://the.earth.li/~sgtatham/putty/0.76/putty-0.76.tar.gz) (archived copy) →  putty-0.76/unix/ xpmputty.c
 - <https://web.archive.org/web/20170201203639/http://www.libreoffice.org/download/download/> (archived copy) [libreoffice-7.3.2.2.tar.xz](https://download.documentfoundation.org/libreoffice/src/7.3.2/libreoffice-7.3.2.2.tar.xz) → libreoffice-7.3.2.2/onlineupdate/source/update/updater/ progressui_gtk_icon.h
 - [dexvert samples: xpm](https://sembiance.com/fileFormatSamples/image/xpm/)
+- [XPM.XPM](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FXPM%2FXPM.XPM), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -129,3 +131,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 488
 - <https://en.wikipedia.org/wiki/X_PixMap>
 - <https://web.archive.org/web/20181114053701/http://www.w3.org/People/danield/xpm_story.html>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

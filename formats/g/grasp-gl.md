@@ -64,6 +64,7 @@ None recorded yet.
 
 ## Related formats
 
+- [GRASP difference file (DFF)](../g/grasp-dff.md): films made of the differences between pictures
 - [FLI / FLC (Autodesk Animator)](../f/fli-flc.md): used by later versions
 
 ## Technical specification

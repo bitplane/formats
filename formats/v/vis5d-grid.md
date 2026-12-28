@@ -7,8 +7,8 @@ extensions: ["v5d"]
 mime_types: []
 platforms: []
 developers: ["University of Wisconsin-Madison"]
-first_released: "<=1995"
-date_basis: "sourced limit: a comment in the program's own code, signed \"WLH\", bears the date 2 February 1995; the older COMP files must be earlier"
+first_released: "1988"
+date_basis: "sourced: the manual dates version 1.0 of the program December 1988; the form with \"V5D\" at the start is later"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "date"]
+needs: ["samples", "original software"]
 ---
 
 # Vis5D grid file
@@ -30,7 +30,20 @@ Bytes 0 to 3 are `56 35 44 0A`, "V5D" and a newline; the next four bytes are zer
 
 ## Versions and variants
 
-The tagged form with "V5D" is the newer one. Before it there were several "COMP" forms, which the same library still reads. The Encyclopedia of Graphics File Formats describes the still older McIDAS 5D grid file, with a header, one block of facts per grid and then the grids; there the time is written as the number HHMMSS and the date as YYDDD.
+The manual of version 3.3 dates the program as follows:
+
+| Version | Date |
+|---|---|
+| 1.0 | December 1988 |
+| 2.0 | autumn 1991; the packed grid form changed a little |
+| 2.1 | February 1992 |
+| 2.2 | April 1992 |
+| 3.0 | August 1992 |
+| 3.1 | July 1993 |
+| 3.2 | August 1993 |
+| 3.3 | January 1994 |
+
+The tagged form with "V5D" is the newer one. A comment in the program's code is dated 2 February 1995. Before the tagged form there were several "COMP" forms, which the same library still reads. The Encyclopedia of Graphics File Formats describes the still older McIDAS 5D grid file, with a header, one block of facts per grid and then the grids; there the time is written as the number HHMMSS and the date as YYDDD.
 
 ## What opens it
 
@@ -44,6 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Description of the older form in the Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/vis5d/egff.htm)
+- [VIS5D.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FVIS5D%2FVIS5D.TXT) and [SAMPLE.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FVIS5D%2FSAMPLE.C): the manual of version 3.3, and an example in C (not opened), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -96,3 +110,5 @@ Numbers of quantities and times count from 0 in the program. Whether columns or 
 - [GRASS GIS, v5d.c, from Vis5D](https://github.com/OSGeo/grass/blob/e75509e8007f786deb76e6c08a172f6ad78b1414/raster3d/r3.in.v5d/v5d.c)
 - [GRASS GIS, v5d.h, from Vis5D](https://github.com/OSGeo/grass/blob/e75509e8007f786deb76e6c08a172f6ad78b1414/raster3d/r3.in.v5d/v5d.h)
 - [Description of the older form in the Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/vis5d/egff.htm)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996
+- Date: [VIS5D.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FVIS5D%2FVIS5D.TXT)

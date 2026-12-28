@@ -97,12 +97,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Are GIFs fine art? Ello and the Boulder Museum of Contemporary Art think so](http://theknow.denverpost.com/2017/05/11/gif-exhibit-boulder-museum-of-contemporary-art-ello-2017/143862/)
 - [Graphic documenting format](https://github.com/corkami/pics/blob/669facbb0b6a977f959ae6473b8346e98cf23f53/binary/GIF.png)
 - [The Fastest GIF Does Not Exist](https://www.biphelps.com/blog/The-Fastest-GIF-Does-Not-Exist)
+- [GIF87A.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FGIF%2FGIF87A.TXT) and [GIF89A.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FGIF%2FGIF89A.TXT): CompuServe's texts for versions 87a and 89a, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [GIFREAD.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FGIF%2FGIFREAD.C) and [GIFWRITE.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FGIF%2FGIFWRITE.C): code in C that reads and writes, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - [GifCities: GeoCities animated GIF archive](http://gifcities.org/)
 - <http://whatis.rest7.com/how-to-open-gif-file>
 - [dexvert samples: gif](https://sembiance.com/fileFormatSamples/image/gif/)
+- [MARBLES.GIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FGIF%2FMARBLES.GIF), [WFPC01.GIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FGIF%2FWFPC01.GIF), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -277,3 +280,4 @@ None recorded yet.
 - [Wikipedia: GIF](https://en.wikipedia.org/wiki/GIF)
 - [GIF87a specification](http://www.martinreddy.net/gfx/2d/GIF87a.txt)
 - [GIF89a specification](https://www.w3.org/Graphics/GIF/spec-gif89a.txt)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

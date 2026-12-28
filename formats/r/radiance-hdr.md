@@ -63,6 +63,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Radiance website](https://radsite.lbl.gov/radiance/)
 - [Wikipedia: RGBE image format](https://en.wikipedia.org/wiki/RGBE_image_format)
 - [Media type registration](https://www.iana.org/assignments/media-types/image/vnd.radiance), IANA
+- [FORMAT.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FRADNCE%2FFORMAT.TXT): description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [COLOR.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FRADNCE%2FCOLOR.C) and [RA_PPM.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FRADNCE%2FRA_PPM.C): code in C, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -111,3 +113,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 180
 - <https://radsite.lbl.gov/radiance/refer/filefmts.pdf>
 - <https://radsite.lbl.gov/radiance/man_html/ra_rgbe.1.html>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

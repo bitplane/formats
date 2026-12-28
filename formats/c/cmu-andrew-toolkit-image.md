@@ -54,6 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 
 - [CMU Formats File Format Summary](https://www.fileformat.info/format/cmu/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [CMU.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FCMU%2FCMU.TXT): "Data stream formats in the Andrew User Interface System", by W. J. Hansen, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -82,3 +83,4 @@ From the makers' description. The second line has the version (2), settings for 
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CMU_Andrew_Toolkit_image), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 43
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

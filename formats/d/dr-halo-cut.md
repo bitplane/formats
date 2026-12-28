@@ -60,6 +60,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 
 - <https://web.archive.org/web/20191231015527/http://whatis.rest7.com/how-to-open-cut-file>
+- [DR_HALO.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FDRHALO%2FDR_HALO.TXT): description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -67,6 +68,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Game Empire Shareware Demo Disc](https://archive.org/details/GamesEmp) → SOFT/NEW/PRO7/*.CUT
 - <http://cd.textfiles.com/librisbritannia/GRAPHICS/CLIPDRHA/> ...
 - [dexvert samples: drHalo](https://sembiance.com/fileFormatSamples/image/drHalo/)
+- [MARBLES.CUT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FDRHALO%2FMARBLES.CUT), [VENUS.CUT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FDRHALO%2FVENUS.CUT), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -113,3 +115,4 @@ Assuming a PAL file is not present or not supported, it seems that the usual pra
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 126
 - [im: `coders/cut.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/cut.c)
 - [Dr. Halo File Format Summary](https://www.fileformat.info/format/drhalo/egff.htm)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

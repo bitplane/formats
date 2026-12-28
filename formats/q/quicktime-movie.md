@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # QuickTime movie (MOV)
@@ -48,10 +48,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 - MultimediaWiki, [Apple Grandia Data](https://wiki.multimedia.cx/index.php?title=Apple_Grandia_Data): the films of Grandia
 - Apple, [QuickTime File Format](https://developer.apple.com/documentation/quicktime-file-format), with the parts on [atoms](https://developer.apple.com/documentation/quicktime-file-format/atoms), [samples](https://developer.apple.com/documentation/quicktime-file-format/sample_atoms) and [picture data](https://developer.apple.com/documentation/quicktime-file-format/video_sample_data): official description
 - FFmpeg, [`mov.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/mov.c) and [`qtpalette.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/qtpalette.c): reader
+- [QT.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FQUICK%2FQT.TXT): Inside Macintosh: QuickTime, March 1993, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
-None recorded yet.
+- [MARBLES.QT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FQUICK%2FMARBLES.QT), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -114,3 +115,4 @@ The packing `raw ` has rows from the top, each filled to an even number of bytes
 - [picture data](https://developer.apple.com/documentation/quicktime-file-format/video_sample_data)
 - [`mov.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/mov.c)
 - [`qtpalette.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/qtpalette.c)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

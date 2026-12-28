@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # DEC Object File Format (OFF)
@@ -47,6 +47,7 @@ No program that opens these files was found. The document describes DEC's own C 
 ## Documentation
 
 - [Object File Format, by Randi J. Rost, version of October 1989](http://cd.textfiles.com/graphics16000/FORMATS/OFF/OFF.DOC)
+- [OFF.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FOFF%2FOFF.TXT) and [READOBJ.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FOFF%2FREADOBJ.C) and [OFFCONV.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FOFF%2FOFFCONV.C): the same description as text, and the library in C with a converter, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -54,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The maker's library in C, with a converter, on the companion CD of the Encyclopedia of Graphics File Formats, 1996. The files:
+
+- [README.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FOFF%2FREADME.TXT), [OFF.H](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FOFF%2FOFF.H), [READOBJ.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FOFF%2FREADOBJ.C), [WRITEOBJ.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FOFF%2FWRITEOBJ.C), [OFFCONV.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FOFF%2FOFFCONV.C)
 
 ## Related formats
 
@@ -97,3 +100,4 @@ All files of an object lie in one folder. The library looks for them along the p
 ## Sources
 
 - [Object File Format, by Randi J. Rost, version of October 1989](http://cd.textfiles.com/graphics16000/FORMATS/OFF/OFF.DOC)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

@@ -62,6 +62,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wikipedia article](https://en.wikipedia.org/wiki/Encapsulated_PostScript)
 - [FireEye: a flaw in Microsoft's EPS reader, 2015](https://www.fireeye.com/blog/threat-research/2015/12/the_eps_awakens.html) and [part 2](https://www.fireeye.com/blog/threat-research/2015/12/the-eps-awakens-part-two.html)
 - [Apple ending support in macOS Ventura](https://support.apple.com/en-us/HT213250)
+- [EPS.PS](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FEPSF%2FEPS.PS): Adobe's description, as PostScript, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -70,6 +71,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - <https://example-files.online-convert.com/vector%20image/eps/example.eps>
 - <http://file.fyicenter.com/b/sample.eps>
 - [dexvert samples: eps](https://sembiance.com/fileFormatSamples/image/eps/)
+- [VENUS.EPS](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FEPSF%2FVENUS.EPS), [MARBBIN.EPS](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FEPSF%2FMARBBIN.EPS), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -119,3 +121,4 @@ None recorded yet.
 - [dexvert: `src/format/image/eps.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/eps.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 138
 - [Wikipedia: Encapsulated PostScript](https://en.wikipedia.org/wiki/Encapsulated_PostScript)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

@@ -85,6 +85,7 @@ Not all of these have been checked against the table above.
 - <http://cd.textfiles.com/nasavop/> ...
 - [dexvert samples: pds](https://sembiance.com/fileFormatSamples/image/pds/)
 - [dexvert samples: pds3](https://sembiance.com/fileFormatSamples/image/pds3/)
+- [0600R.IMG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FPDS%2F0600R.IMG), [0600R.LBL](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FPDS%2F0600R.LBL), [C1636828.IMG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FPDS%2FC1636828.IMG), [C1640212.IMG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FPDS%2FC1640212.IMG), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -112,3 +113,4 @@ The label is text made of `NAME = VALUE` lines, ending with `END`. It gives the 
 - [dexvert: `src/format/image/pds3.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pds3.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 349
 - [dexvert: `src/format/image/pds.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pds.js)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

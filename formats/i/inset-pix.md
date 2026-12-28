@@ -72,12 +72,14 @@ Not all of these have been checked against the table above.
 
 - [InfoWorld article about Inset](https://books.google.com/books?id=RS8EAAAAMBAJ&lpg=PA1&pg=PA48#v=onepage&q&f=false), 1986-05-26, p. 48
 - [PC Magazine article about Inset](https://books.google.com/books?id=phxlBt4dX3oC&lpg=PP1&pg=PA46#v=onepage&q&f=false), 1987-02-24, p. 46
+- [PIX.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FINSET%2FPIX.TXT): description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - <http://www.fileformat.info/format/inset/sample/>
 - <http://cd.textfiles.com/psl/psl9309/DOS/PCWRITE/PIX/>
 - [dexvert samples: insetPix](https://sembiance.com/fileFormatSamples/image/insetPix/)
+- [VENUS.PIX](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FINSET%2FVENUS.PIX), [VENUS.PAL](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FINSET%2FVENUS.PAL), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -103,3 +105,4 @@ None recorded yet.
 - [deark: `modules/insetpix.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/insetpix.c)
 - [dexvert: `src/format/image/insetPix.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/insetPix.js)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Inset PIX bitmap)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

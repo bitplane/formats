@@ -106,7 +106,7 @@ Not all of these have been checked against the table above.
 - [ImageMagick](https://fileformats.archiveteam.org/wiki/ImageMagick)
 - [abydos](http://snisurset.net/code/abydos/)
 - [iff-convert](http://www.boomerangsworld.de/cms/tools/iff-convert.html)
-- [vibe2png:iffILBM](https://github.com/Sembiance/dexvert/tree/master/bin/vibe2png/iffILBM)
+- [vibe2png:iffILBM](https://github.com/Sembiance/dexvert/tree/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/iffILBM)
 
 ## Documentation
 
@@ -118,7 +118,7 @@ Not all of these have been checked against the table above.
 - [Picture format docs (of a number of formats including DeluxePaint LBM/IFF)](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)
 - [IFF File Format Summary](https://www.fileformat.info/format/iff/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [FORM RGBN and FORM RGB8](http://www.fileformat.info/format/tddd/spec/dcee369361fe4eea875223dd04ab339d/view.htm)
-- [libilbm / doc](https://github.com/svanderburg/libilbm/tree/master/doc)
+- [libilbm / doc](https://github.com/svanderburg/libilbm/tree/fe719677a8267c5ef7a7ff6175219587923ed82c/doc)
 - [ILBM64](http://aminet.net/package/docs/misc/ILBM64) - An extension to support 16 bits/sample
 
 ### More links
@@ -136,6 +136,7 @@ Not all of these have been checked against the table above.
 - [Atari Forum Wiki: DEGAS Elite Block](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Block_file_format)
 - [Ernie Wright's copy of the ILBM description](http://www.etwright.org/lwsdk/docs/filefmts/ilbm.html): the text of Electronic Arts with remarks about later use: all chunks, the packing, Hold-and-Modify, and pictures with 21, 24 and 32 planes
 - [EA IFF 85 Standard for Interchange Format Files](https://wiki.amigaos.net/wiki/EA_IFF_85_Standard_for_Interchange_Format_Files): the container: chunks, padding, byte order, `FORM`, `LIST`, `CAT ` and `PROP`
+- [IFF.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FIFF%2FIFF.TXT): "EA IFF 85", the standard for the outer form, by Jerry Morrison, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -151,6 +152,7 @@ Not all of these have been checked against the table above.
 - [neworld.iff](http://cd.textfiles.com/crawlycrypt1/tt/iffloadr/neworld.iff) (VDAT)
 - <http://cd.textfiles.com/fishandmore/More/Graphics/Pictures/Sham/> (SHAM)
 - [dexvert samples: iffILBM](https://sembiance.com/fileFormatSamples/image/iffILBM/)
+- [VENUS.IFF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FIFF%2FVENUS.IFF), [MARBLES.IFF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FIFF%2FMARBLES.IFF), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -362,7 +364,7 @@ None recorded yet.
 - [IFF File Format Summary](https://www.fileformat.info/format/iff/egff.htm)
 - [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [FORM RGBN and FORM RGB8](http://www.fileformat.info/format/tddd/spec/dcee369361fe4eea875223dd04ab339d/view.htm)
-- [libilbm / doc](https://github.com/svanderburg/libilbm/tree/master/doc)
+- [libilbm / doc](https://github.com/svanderburg/libilbm/tree/fe719677a8267c5ef7a7ff6175219587923ed82c/doc)
 - [ILBM64](http://aminet.net/package/docs/misc/ILBM64)
 - [ILBM](https://en.wikipedia.org/wiki/ILBM)
 - [Intro to Amiga IFF ILBM Files and Amiga Viewmodes](http://www.textfiles.com/programming/AMIGA/iff.txt)
@@ -370,3 +372,4 @@ None recorded yet.
 - [Detailed report on the Warhol graphic recovery (PDF)](http://studioforcreativeinquiry.org/public/warhol_amiga_report_v10.pdf)
 - [RECOIL: list of formats](https://recoil.sourceforge.net/formats.html)
 - [ModdingWiki, Dynablaster](https://moddingwiki.shikadi.net/wiki/Dynablaster)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

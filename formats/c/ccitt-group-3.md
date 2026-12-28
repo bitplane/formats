@@ -69,6 +69,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: faxGroup3](https://sembiance.com/fileFormatSamples/image/faxGroup3/)
+- [G31D.TIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FTIFF%2FG31D.TIF), [G32D.TIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FTIFF%2FG32D.TIF): TIFF files packed this way, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -96,3 +97,4 @@ None recorded yet.
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/faxGroup3.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/faxGroup3.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 149
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

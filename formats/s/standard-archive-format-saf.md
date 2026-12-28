@@ -54,6 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - Encyclopedia of Graphics File Formats, [SAF](https://www.fileformat.info/format/saf/egff.htm), with the list of all fields
 - Advanced Missile Signature Center, [Standard File Format, version 2.0](https://web.archive.org/web/2020/https://www.fileformat.info/format/saf/spec/584cd4cf7f13463f9fe2ebf40e8ee10d/text.txt) (1995), the full specification, as archived
 - OEDGE, [`saf_files.f90`](https://github.com/ORNL-Fusion/OEDGE/blob/e9259a2c57595fa4fbb8e50f9e0f8c451c715900/support/code/irtv/saf_files.f90): reader
+- [SAF.HTM](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSAF%2FSAF.HTM): the specification of version 2.0, amended in November 1995, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -117,3 +118,4 @@ If `KeyWrd` is missing, it is `IMG`.
 - [Standard File Format, version 2.0](https://web.archive.org/web/2020/https://www.fileformat.info/format/saf/spec/584cd4cf7f13463f9fe2ebf40e8ee10d/text.txt)
 - [`saf_files.f90`](https://github.com/ORNL-Fusion/OEDGE/blob/e9259a2c57595fa4fbb8e50f9e0f8c451c715900/support/code/irtv/saf_files.f90)
 - [SAF](https://www.fileformat.info/format/saf/egff.htm)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Adobe: Glyph Bitmap Distribution Format, version 2.2](https://adobe-type-tools.github.io/font-tech-notes/pdfs/5005.BDF_Spec.pdf), 22 March 1993
 - [FontForge: extensions for grey fonts](https://fontforge.org/docs/techref/BDFGrey.html)
 - monobit, [`bdf.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/unix/bdf.py)
+- [BDF.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FBDF%2FBDF.TXT): version 2.1, as distributed by the X Consortium, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -115,3 +116,4 @@ None recorded yet.
 - [Adobe: Glyph Bitmap Distribution Format, version 2.2](https://adobe-type-tools.github.io/font-tech-notes/pdfs/5005.BDF_Spec.pdf)
 - [FontForge: extensions for grey fonts](https://fontforge.org/docs/techref/BDFGrey.html)
 - [`bdf.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/unix/bdf.py)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

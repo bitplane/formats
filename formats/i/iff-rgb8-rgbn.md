@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [AmigaOS wiki: RGBN and RGB8](https://wiki.amigaos.net/wiki/RGBN_and_RGB8_IFF_Image_Data)
 - [FORM RGBN and FORM RGB8](http://cd.textfiles.com/graphics16000/FORMATS/TURBOSLR/TRBSLVRR.FRM): the description for Turbo Silver, posted by Helge Egelund Rasmussen on 18 July 1990, with a piece of C code that reads the pixels
+- [TDDDR.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTDDD%2FTDDDR.TXT): description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -77,3 +78,4 @@ None recorded yet.
 - [recoil: `recoil.fu` line 15935](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L15935)
 - [AmigaOS wiki: RGBN and RGB8](https://wiki.amigaos.net/wiki/RGBN_and_RGB8_IFF_Image_Data)
 - [FORM RGBN and FORM RGB8](http://cd.textfiles.com/graphics16000/FORMATS/TURBOSLR/TRBSLVRR.FRM)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

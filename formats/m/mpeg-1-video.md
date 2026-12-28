@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["documentation", "samples"]
+needs: ["documentation"]
 ---
 
 # MPEG-1 video
@@ -58,10 +58,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [mpeg12dec.c](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/mpeg12dec.c) and [mpegvideodec.c](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/mpegvideodec.c) of FFmpeg
 
 The standard of its own, ISO/IEC 11172-2, is sold. It was not opened for this page.
+- [MPEG_FAQ.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FMPEG%2FMPEG_FAQ.TXT): questions and answers on MPEG, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
-None recorded yet.
+- [DELTA.MPG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMPEG%2FDELTA.MPG), [FORM.MPG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMPEG%2FFORM.MPG), [MELT.MPG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMPEG%2FMELT.MPG), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -153,3 +154,4 @@ In a whole block the first value is a difference to the last block of the same p
 - [pl_mpeg.h](https://github.com/phoboslab/pl_mpeg/blob/c871f2be022ece7ef4f64230b4fb8e1fb9eb6023/pl_mpeg.h)
 - [mpeg12dec.c](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/mpeg12dec.c)
 - [mpegvideodec.c](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/mpegvideodec.c)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

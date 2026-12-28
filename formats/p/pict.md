@@ -96,6 +96,7 @@ Not all of these have been checked against the table above.
 - [Macintosh PICT File Format Summary](https://www.fileformat.info/format/macpict/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [ExifTool: PICT Tags](https://exiftool.org/TagNames/PICT.html)
 - [Wikipedia article](https://en.wikipedia.org/wiki/PICT)
+- [PICT.ZIP](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FMACPIC%2FPICT.ZIP): Apple's technical notes about PICT, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -105,6 +106,7 @@ Not all of these have been checked against the table above.
 - <http://www.ngdc.noaa.gov/mgg/geology/lazarus/ch7/pict_plots/> - Vector-only PICTs
 - [Photo Pics PICT format for Macintosh](https://archive.org/details/parsons-photo-pics-on-cd-rom-macintosh)
 - [dexvert samples: pict](https://sembiance.com/fileFormatSamples/image/pict/)
+- [VENUS.PCT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMACPIC%2FVENUS.PCT), [MARBLES.PCT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMACPIC%2FMARBLES.PCT), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -192,3 +194,4 @@ Once converted, the image can then be added to a HFS disk image using [hfsutils]
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 263
 - [im: `coders/pict.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/pict.c)
 - <https://www.fileformat.info/format/macpict/egff.htm>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

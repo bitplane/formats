@@ -1,14 +1,14 @@
 ---
 id: rtrace-sff
 name: "RTrace SFF"
-also_known_as: ["Simple File Format", "RTrace scene file", "SCN"]
+also_known_as: ["Simple File Format", "RTrace scene file"]
 kinds: ["3D model or scene"]
 extensions: ["sff"]
 mime_types: []
 platforms: []
 developers: ["António Costa"]
-first_released: ">=1988"
-date_basis: "sourced limit: the description says that work on the program began in 1988"
+first_released: "1988"
+date_basis: "sourced: the author writes that the first version was defined in late 1988"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "date"]
+needs: ["samples", "original software"]
 ---
 
 # RTrace SFF
@@ -40,6 +40,7 @@ No program that opens these files today was found.
 
 - [The author's own text, "The SFF ray-tracing format, Version 8", 1993](http://web.archive.org/web/2015id_/http://www.fileformat.info/format/rtrace/spec/ab5e40bcbf8c4be992f00d957cff9f13/text.txt), an archive copy
 - [Description in the Encyclopedia of Graphics File Formats, after the author's text "The SFF Ray-Tracing Format, Version 8"](https://www.fileformat.info/format/rtrace/egff.htm)
+- [SFF.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FRTRACE%2FSFF.TXT): the author's text, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -51,7 +52,7 @@ None recorded yet.
 
 ## Related formats
 
-[Neutral File Format (NFF)](../n/neutral-file-format.md) is the model it wanted to improve on. The page [SCENE (Paul Bourke)](../s/scene-paul-bourke.md) is about another format with the ending `scn`.
+[Neutral File Format (NFF)](../n/neutral-file-format.md) is the model it wanted to improve on. [SCN](../r/rtrace-scn.md) is the form that the author made later for writing by hand. The page [SCENE (Paul Bourke)](../s/scene-paul-bourke.md) is about another format with the ending `scn`.
 
 ## Technical specification
 
@@ -91,9 +92,11 @@ The fonts for code 7 are text files too (PPF). A line `/name` begins a character
 
 ## Open questions and notes
 
-- By the author, SFF is awkward to write by hand. He made the format SCN to replace it, and a converter SCN2SFF.
+- By the author, SFF is awkward to write by hand. He made the format [SCN](../r/rtrace-scn.md) to replace it, and a converter SCN2SFF.
 - The program itself was not looked at. A search in December 2026 found no copy of its source at a place that could be opened.
 
 ## Sources
 
 - [Description in the Encyclopedia of Graphics File Formats, after the author's text "The SFF Ray-Tracing Format, Version 8"](https://www.fileformat.info/format/rtrace/egff.htm)
+- Date: [SFF.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FRTRACE%2FSFF.TXT)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

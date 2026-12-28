@@ -66,6 +66,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
 - [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=Degas)
 - [Atari-Forum Wiki: DEGAS Elite Compressed](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Compressed_file_format): the packing and the 32 bytes at the end
+- [ATARI.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FATARI%2FATARI.TXT): "ST Picture Formats", edited by David Baggett, with other picture forms of the Atari ST, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -157,3 +158,4 @@ None recorded yet.
 - [ST Picture Formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats)
 - [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=Degas)
 - [Atari-Forum Wiki: DEGAS Elite Compressed](https://temlib.org/AtariForumWiki/index.php/DEGAS_Elite_Compressed_file_format)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

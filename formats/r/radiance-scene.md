@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Radiance scene description
@@ -43,14 +43,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Manual of Radiance 3.1, on Paul Bourke's site](https://paulbourke.net/dataformats/rad/rad31.html)
+- [SCENE.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FRADNCE%2FSCENE.TXT) and [MATERIAL.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FRADNCE%2FMATERIAL.TXT) and [TUTORIAL.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FRADNCE%2FTUTORIAL.TXT): the scene language, the materials and a tutorial, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
-None recorded yet.
+- [Folders `MODELS` and `OBJECTS`](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/RADIANCE/RADIANCE/PUB/) of an old Radiance collection. The files were not opened
 
 ## Original software
 
-None recorded yet.
+Old copies on a CD of graphics files. They were not opened:
+
+- [NEXTRAD.LHA](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/RADIANCE/NEXTRAD.LHA)
+- [RAD386.ZIP](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/RADIANCE/RAD386.ZIP)
 
 ## Related formats
 
@@ -104,3 +108,4 @@ There are more materials, and patterns, textures and mixtures, which can use for
 
 - Date: <https://en.wikipedia.org/wiki/Radiance_(software)>
 - [Manual of Radiance 3.1, on Paul Bourke's site](https://paulbourke.net/dataformats/rad/rad31.html)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

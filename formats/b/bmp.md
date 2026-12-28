@@ -117,6 +117,9 @@ BMP is widely supported by graphics software, including web browsers. Software l
 - [Microsoft Windows Bitmap File Format Summary](https://www.fileformat.info/format/bmp/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [OS/2 Bitmap File Format Summary](https://www.fileformat.info/format/os2bmp/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Bad Peggy: scans images for problems](http://coptr.digipres.org/Bad_Peggy) (the site did not answer; not checked)
+- [BMP.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FMICBMP%2FBMP.TXT): Microsoft's description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [BMPDIB.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FMICBMP%2FBMPDIB.TXT): BMP with JPEG inside, Microsoft, 26 May 1993, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [READBMP.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FMICBMP%2FREADBMP.C): code in C that reads the files, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -137,6 +140,7 @@ This format is fairly common, but examples of it can be hard to spot amidst all 
 - [OS/2 BBS Files Archive](https://archive.org/details/OS2BBS) → 13-Bitmap.zip - Lots of OS/2 BMP 1.0 & 2.0 files
 - [BMP Suite Image List](https://entropymine.com/jason/bmpsuite/bmpsuite/html/bmpsuite.html)
 - [dexvert samples: bmp](https://sembiance.com/fileFormatSamples/image/bmp/)
+- [MARBLES.BMP](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMICBMP%2FMARBLES.BMP), [VENUS.BMP](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMICBMP%2FVENUS.BMP), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -333,3 +337,4 @@ None recorded yet.
 - [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [OS/2 Bitmap File Format Summary](https://www.fileformat.info/format/os2bmp/egff.htm)
 - [Bad Peggy: scans images for problems](http://coptr.digipres.org/Bad_Peggy)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

@@ -7,8 +7,8 @@ extensions: ["sgo"]
 mime_types: []
 platforms: ["IRIX"]
 developers: ["Silicon Graphics"]
-first_released: ""
-date_basis: ""
+first_released: "<=1993"
+date_basis: "sourced limit: the copyright year of Silicon Graphics' description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date"]
+needs: ["samples"]
 ---
 
 # Showcase 3D object (SGO)
@@ -40,6 +40,7 @@ No program that opens these files today was found.
 
 - [Description in the Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/sgo/egff.htm)
 - [Silicon Graphics' own description, 1993](http://web.archive.org/web/2015id_/http://www.fileformat.info/format/sgo/spec/9063472f54e9479289184c8f356785c7/text.txt), an archive copy; it ends with a small program in C that writes a file. By the encyclopedia the text is also appendix C of the "IRIS Showcase User's Guide"
+- [SGO.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSGO%2FSGO.TXT): Silicon Graphics' own description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -86,3 +87,5 @@ The instruction 4 has no count after it in the examples of the description.
 ## Sources
 
 - [Description in the Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/sgo/egff.htm)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996
+- Date: [SGO.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSGO%2FSGO.TXT)

@@ -5,10 +5,10 @@ also_known_as: ["Rayshade input file"]
 kinds: ["3D model or scene"]
 extensions: ["ray"]
 mime_types: []
-platforms: ["Unix"]
+platforms: ["Unix", "Amiga"]
 developers: ["Craig Kolb"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: the readme of an Amiga version of Rayshade 4.0 is dated 19 February 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # Rayshade scene
@@ -43,14 +43,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Rayshade's input language, by Craig Kolb, edited by Paul Bourke](https://paulbourke.net/dataformats/rayshade)
+- [RAYSHADE.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FRAYSHADE%2FRAYSHADE.TXT): "Rayshade 4.0 Quick Reference", on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
-None recorded yet.
+None on their own. By its readme, the package of [Rayshade 4.0 for the Amiga](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/RAYSHADE/RYSHD40N.LHA) has a folder with examples.
 
 ## Original software
 
-None recorded yet.
+- [Rayshade 4.0 for the Amiga](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/RAYSHADE/RYSHD40N.LHA), February 1992. The archive was not opened
+- [RAYSHADE.ZIP](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/RAYSHADE/RAYSHADE.ZIP), in the same folder; its version is not known, and it was not opened
 
 ## Related formats
 
@@ -120,5 +122,6 @@ Cylinders and cones are open at their ends.
 
 ## Sources
 
-- Date: no source
+- Date: [README.AMI](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/RAYSHADE/README.AMI)
 - [Rayshade's input language, by Craig Kolb, edited by Paul Bourke](https://paulbourke.net/dataformats/rayshade)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

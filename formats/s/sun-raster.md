@@ -86,11 +86,13 @@ Not all of these have been checked against the table above.
 - [Sun Raster File Format Summary](https://www.fileformat.info/format/sunraster/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [MultimediaWiki article](https://wiki.multimedia.cx/index.php/Sun_rasterfile): the header and the packing; it also names a depth of 4 bits with a palette
 - [Sun Raster](https://en.wikipedia.org/wiki/Sun_Raster)
+- [RASTFILE.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSUNRAS%2FRASTFILE.TXT) and [SUN_RAS.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSUNRAS%2FSUN_RAS.TXT): the header file `rasterfile.h`, and a description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - <https://web.archive.org/web/20150523181231/http://samples.libav.org/image-samples/sunrast/> (archived copy) (Caution: 32bpp.ras dated 2012 has color channels in the wrong order.)
 - [dexvert samples: sunRaster](https://sembiance.com/fileFormatSamples/image/sunRaster/)
+- [MARBLES.SUN](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FSUNRAS%2FMARBLES.SUN), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -131,3 +133,4 @@ None recorded yet.
 - [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [MultimediaWiki article](https://wiki.multimedia.cx/index.php/Sun_rasterfile)
 - [Sun Raster](https://en.wikipedia.org/wiki/Sun_Raster)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

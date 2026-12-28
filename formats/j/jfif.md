@@ -76,10 +76,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wikipedia article](https://en.wikipedia.org/wiki/JPEG_File_Interchange_Format)
 - [JPEG File Interchange Format File Format Summary](https://www.fileformat.info/format/jpeg/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [JFIF poster](https://github.com/corkami/pics/blob/669facbb0b6a977f959ae6473b8346e98cf23f53/binary/JPG.png)
+- [JFIF.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FJFIF%2FJFIF.TXT): version 1.02, September 1992, by Eric Hamilton, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 See [JPEG](../j/jpeg.md).
+- [MARBLES.JPG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FJFIF%2FMARBLES.JPG), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -119,3 +121,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 222
 - [JFIF 1.02 specification](http://www.textfiles.com/programming/FORMATS/jpegjfif), 1 September 1992
 - [Library of Congress: fdd000018](https://www.loc.gov/preservation/digital/formats/fdd/fdd000018.shtml)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

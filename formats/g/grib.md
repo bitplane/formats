@@ -57,6 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Wikipedia article](https://en.wikipedia.org/wiki/GRIB)
 - [GRIB File Format Summary](https://www.fileformat.info/format/grib/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [GRIB.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FGRIB%2FGRIB.TXT): Office Note 388 of the National Meteorological Center: edition 1 of GRIB, 1993, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -87,3 +88,4 @@ None recorded yet.
 - [pillow: `src/PIL/GribStubImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/GribStubImagePlugin.py)
 - [Wikipedia: GRIB](https://en.wikipedia.org/wiki/GRIB)
 - [GRIB File Format Summary](https://www.fileformat.info/format/grib/egff.htm)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

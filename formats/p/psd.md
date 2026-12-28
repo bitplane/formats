@@ -91,6 +91,8 @@ See also [Photoshop](https://fileformats.archiveteam.org/wiki/Photoshop).
 
 - [Rant about PSD format in comments of a program's source code](https://github.com/gco/xee/blob/7aec0d65f776fa59c58eb6cf163b59dd4f1de3bd/XeePhotoshopLoader.m#L108)
 - [Some thoughts about the PSD format](https://jnack.com/blog/2009/05/04/some_thoughts_about_the_psd_format/), in response to above's comments
+- [PHOTOSHP.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FADOBEPHO%2FPHOTOSHP.TXT): the format of Photoshop 2.5, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [ADOBE.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FADOBEPHO%2FADOBE.TXT): part of the software development kit of Photoshop 3.0.4, July 1995, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -100,6 +102,7 @@ See also [Photoshop](https://fileformats.archiveteam.org/wiki/Photoshop).
   - [Freepik → PSD](http://www.freepik.com/free-psd)
 - [tombexcavator samples](https://github.com/devbrain/tombexcavator/tree/243a63a918283b781e5cf03893d4582259a6013f/data/PSD) (dead link, no archived copy found)
 - [dexvert samples: psd](https://sembiance.com/fileFormatSamples/image/psd/)
+- [MARBLES.PTS](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FADOBEPHO%2FMARBLES.PTS), [MARBLES.PHO](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FADOBEPHO%2FMARBLES.PHO), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -161,3 +164,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 32
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 651
 - <https://www.adobe.com/devnet-apps/photoshop/fileformatashtml/>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

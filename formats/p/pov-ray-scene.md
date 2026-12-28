@@ -50,6 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - POV-Ray 3.7: [the language](https://www.povray.org/documentation/3.7.0/r3_3.html)
 - POV-Ray 3.7: [all parts of a scene](https://www.povray.org/documentation/3.7.0/r3_4.html)
 - POV-Ray: [the part of the program that reads the words](https://github.com/POV-Ray/povray/blob/bc2ce61dcae41e78db5d8e0acc8d75229ec8babd/source/parser/scanner.cpp), and [the directives](https://github.com/POV-Ray/povray/blob/bc2ce61dcae41e78db5d8e0acc8d75229ec8babd/source/parser/parser_tokenizer.cpp) (free, open source)
+- [POVLANG.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPOV%2FPOVLANG.TXT) and [QUICKREF.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPOV%2FQUICKREF.TXT): the language of version 1.0, and a short reference, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -96,3 +97,4 @@ A place or direction is written `<x, y, z>`. By default x points right, y up and
 - [all parts of a scene](https://www.povray.org/documentation/3.7.0/r3_4.html)
 - [the part of the program that reads the words](https://github.com/POV-Ray/povray/blob/bc2ce61dcae41e78db5d8e0acc8d75229ec8babd/source/parser/scanner.cpp)
 - [the directives](https://github.com/POV-Ray/povray/blob/bc2ce61dcae41e78db5d8e0acc8d75229ec8babd/source/parser/parser_tokenizer.cpp)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

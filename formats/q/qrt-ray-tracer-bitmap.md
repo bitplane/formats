@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["raw", "qrt", "dis"]
 mime_types: []
 platforms: ["Amiga", "DOS", "Unix"]
-developers: ["David Buck", "Aaron Collins"]
+developers: ["Steve Koren", "David Buck", "Aaron Collins"]
 first_released: "1989"
 date_basis: "sourced"
 registry_ids:
@@ -22,7 +22,7 @@ needs: ["documentation"]
 
 # QRT Ray Tracer bitmap
 
-Pictures from QRT (Quick Ray Tracer), a program that computes pictures of three-dimensional scenes. DKBTrace, another ray tracer, uses the same format.
+Pictures from QRT (Quick Ray Tracer) by Steve Koren, a program that computes pictures of three-dimensional scenes. DKBTrace, another ray tracer, uses the same format.
 
 ## How to recognise it
 
@@ -51,8 +51,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 None found from the maker.
 
 - [qrttoppm](https://netpbm.sourceforge.net/doc/qrttoppm.html), Netpbm: only how to run it
-- [DKBTrace 2.12 manual](https://github.com/OS2World/APP-GRAPHICS-Dkbtrace/blob/master/dkb212dc/dkb212.doc) (text): `+fd` writes the "dump format (QRT-style)"
-- [TGA2Dump](https://github.com/OS2World/APP-GRAPHICS-Dkbtrace/blob/master/dkb212dc/tga2dump.doc), a converter that came with it
+- [DKBTrace 2.12 manual](https://github.com/OS2World/APP-GRAPHICS-Dkbtrace/blob/d0a8cda6d1f10882c0660dc16b53422d38891d46/dkb212dc/dkb212.doc) (text): `+fd` writes the "dump format (QRT-style)"
+- [TGA2Dump](https://github.com/OS2World/APP-GRAPHICS-Dkbtrace/blob/d0a8cda6d1f10882c0660dc16b53422d38891d46/dkb212dc/tga2dump.doc), a converter that came with it
+- [SPECIFIC.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FQRT%2FSPECIFIC.TXT): names `.RAW` as the ending of the pictures; the layout is not in it, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -67,7 +68,7 @@ None found from the maker.
 
 ## Related formats
 
-- QRT and DKBTrace scene descriptions: text files from which the pictures are made
+- [QRT scene](../q/qrt-scene.md) and [DKBTrace scene](../d/dkbtrace-scene.md): text files from which the pictures are made
 
 ## Technical specification
 
@@ -86,6 +87,7 @@ From Netpbm's source. The width and the height come first, 2 bytes each and litt
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 379
 - [Netpbm: `qrttoppm.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/ppm/qrttoppm.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 110
-- [DKBTrace manual](https://github.com/OS2World/APP-GRAPHICS-Dkbtrace/blob/master/dkb212dc/dkb212.doc)
+- [DKBTrace manual](https://github.com/OS2World/APP-GRAPHICS-Dkbtrace/blob/d0a8cda6d1f10882c0660dc16b53422d38891d46/dkb212dc/dkb212.doc)
 - [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/QRT_Ray_Tracer_bitmap)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Vivid/VividFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Vivid/VividFile.cs)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

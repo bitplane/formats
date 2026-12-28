@@ -102,6 +102,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 
 - [EGA Paint ad in PC Magazine, Mar 10, 1987, p. 287](https://books.google.com/books?id=Y01EX9nPrTwC&lpg=PA3&pg=PA287#v=onepage&q&f=false)
+- [RIX.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FRIX%2FRIX.TXT): description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -181,3 +182,4 @@ None recorded yet.
 - [ColoRIX compressed image format](https://entropymine.wordpress.com/2023/04/12/colorix-compressed-image-format/)
 - [rix-magic](https://github.com/eloj/rix-magic/blob/6e6cea18a13247064d1b8b9748346f2ff8171e89/rix.magic)
 - [EGA Paint ad in PC Magazine, Mar 10, 1987, p. 287](https://books.google.com/books?id=Y01EX9nPrTwC&lpg=PA3&pg=PA287#v=onepage&q&f=false)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

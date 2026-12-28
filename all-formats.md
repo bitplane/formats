@@ -1,6 +1,6 @@
 # All formats
 
-5906 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5909 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -473,6 +473,7 @@
 | <=1988 | [CHEMVIEW molecule animation](formats/c/chemview-animation.md) | d | animation, 3D model or scene | original software |
 | <=1988 | [Complete PC / Complete Fax](formats/c/complete-pc-complete-fax.md) | 001 cpf cfp | fax or scanned page | open tool |
 | <=1988 | [CUT (Amstrad)](formats/c/cut-amstrad.md) | cut | raster | unproven decoder only |
+| <=1988 | [DBW_uRay scene](formats/d/dbw-uray-scene.md) | dat | 3D model or scene | open tool |
 | ~1988 | [EasyPlot save file](formats/e/easyplot.md) | ep epw ezp txt | vector, scientific or geospatial | open tool |
 | 1988 | [EVAfont driver](formats/e/evafont-driver.md) | com | game graphics, sprite or bitmap font | open tool |
 | ~1988 | [Face Painter](formats/f/face-painter.md) | fpt fcp | raster | open tool |
@@ -543,7 +544,7 @@
 | <=1988 | [QL Professional Publisher page](formats/q/ql-professional-publisher.md) | _hdf |  | nothing found |
 | <=1988 | [RenderMan Interface Bytestream (RIB)](formats/r/renderman-rib.md) | rib | 3D model or scene | open tool |
 | ~1988 | [RLA](formats/r/rla.md) | rla rlb | raster | library |
-| >=1988 | [RTrace SFF](formats/r/rtrace-sff.md) | sff | 3D model or scene | open tool |
+| 1988 | [RTrace SFF](formats/r/rtrace-sff.md) | sff | 3D model or scene | open tool |
 | <=1988 | [SCODL](formats/s/scodl.md) | scodl scd | vector, raster | closed program only |
 | <=1988 | [Sierra SCI cursor](formats/s/sierra-sci-cursor.md) | cur | icon or cursor | open tool |
 | <=1988 | [Sierra SCI font](formats/s/sci-font.md) | fon | game graphics, sprite or bitmap font | open tool |
@@ -569,6 +570,7 @@
 | ~1988 | [VariCAD drawing](formats/v/varicad-drawing.md) | dwb bkb | vector | closed program only |
 | >=1988 | [Verity Image](formats/v/verity-image.md) | vif | raster | closed program only |
 | 1988 | [VideoScape 3D object (GEO)](formats/v/videoscape-3d-geo.md) | geo obj | 3D model or scene | open tool |
+| 1988 | [Vis5D grid file](formats/v/vis5d-grid.md) | v5d | scientific or geospatial | open tool |
 | <=1988 | [Wasteland graphics](formats/w/wasteland-graphics.md) | pic cpa wlf fnt | raster, game graphics, sprite or bitmap font, icon or cursor, animation | open tool |
 | <=1988 | [Watford Video Digitiser picture](formats/w/watford-digitiser.md) |  | raster | open tool |
 | <=1988 | [X-CAD (Amiga)](formats/x/x-cad.md) | xdr sym sft ptf | vector | closed program only |
@@ -649,6 +651,7 @@
 | 1989 | [Oberon Graphics drawing](formats/o/oberon-graphics.md) | graph lib | vector | open tool |
 | ~1989 | [Omicron STMPRG](formats/o/omicron-stmprg.md) |  | scientific or geospatial | open tool |
 | 1989 | [P-Screen COM Screen](formats/p/p-screen-com-screen.md) | com | text or character art | open tool |
+| <=1989 | [P3D (Pittsburgh Supercomputing Center)](formats/p/psc-p3d.md) | p3d | 3D model or scene | open tool |
 | ~1989 | [P4I](formats/p/p4i.md) | p4i | raster | open tool |
 | <=1989 | [Page-Maker page (Nemesis)](formats/p/page-maker-nemesis.md) |  | raster | open tool |
 | <=1989 | [PageFlipper Plus F/X](formats/p/pageflipper-plus-fx.md) | pfx | animation | original software |
@@ -659,6 +662,7 @@
 | ?1989 | [Plan 9 Image](formats/p/plan-9-image.md) |  | raster | open tool |
 | ~1989 | [PM (XV image)](formats/p/pm-xv-image.md) | pm | raster | open tool |
 | 1989 | [QRT Ray Tracer bitmap](formats/q/qrt-ray-tracer-bitmap.md) | raw qrt dis | raster | library |
+| <=1989 | [QRT scene](formats/q/qrt-scene.md) | qrt | 3D model or scene | original software |
 | ~1989 | [QuantumPaint](formats/q/quantumpaint.md) | pbx | raster | open tool |
 | ~1989 | [Radiance HDR](formats/r/radiance-hdr.md) | hdr rgbe xyze pic rad | raster | library |
 | ~1989 | [Rayshade image (pic)](formats/r/rayshade-image.md) | pic | raster | closed program only |
@@ -748,7 +752,6 @@
 | ?1990 | [D-GRAPH](formats/d/d-graph.md) | p3c | raster | open tool |
 | 1990 | [Daisy-Dot III font](formats/d/daisy-dot-iii-font.md) | nlq nl2 nl3 nl4 | game graphics, sprite or bitmap font | open tool |
 | ~1990 | [Dangerous Dave tileset](formats/d/dangerous-dave-tileset.md) | dav | game graphics, sprite or bitmap font | open tool |
-| <=1990 | [DBW_uRay scene](formats/d/dbw-uray-scene.md) |  | 3D model or scene | open tool |
 | ~1990 | [DCTV (Digital Creations)](formats/d/dctv-digital-creations.md) | dct dctv | raster | open tool |
 | <=1990 | [DCX](formats/d/dcx.md) | dcx | raster | library |
 | ~1990 | [DESI-III drawing](formats/d/desi-iii-drawing.md) | din bin asc | vector | nothing found |
@@ -888,7 +891,7 @@
 | <=1990 | [Ultima VI graphics](formats/u/ultima-6-graphics.md) | vga shp bmp ch ptr lzc | raster, animation, game graphics, sprite or bitmap font | open tool |
 | <=1990 | [UltraDesign font](formats/u/ultradesign-font.md) | ufnt | font, vector | original software |
 | 1990 | [VEGX](formats/v/vegx.md) | vgx egx | raster | original software |
-| ~1990 | [VIFF](formats/v/viff.md) | xv viff | raster | library |
+| 1990 | [VIFF](formats/v/viff.md) | xv viff | raster | library |
 | ~1990 | [VORT file](formats/v/vort-file.md) | pix | raster | library |
 | ~1990 | [Wavefront OBJ model and MTL material](formats/w/wavefront-obj.md) | obj mtl mod | 3D model or scene | open tool |
 | ~1990 | [Windows clipboard](formats/w/windows-clipboard.md) | clp | document, catalogue or container | open tool |
@@ -1161,6 +1164,7 @@
 | <=1992 | [Nippon Safes Inc. graphics (Parallaction)](formats/n/nippon-safes-graphics.md) | cnv dyn slide msk talk | raster, game graphics, sprite or bitmap font, animation, document, catalogue or container | open tool |
 | ?1992 | [Nova AEX](formats/n/nova-aex.md) | aex | raster | original software |
 | ~1992 | [Olicom Fax](formats/o/olicom-fax.md) | ofx | fax or scanned page | closed program only |
+| <=1992 | [Open Inventor scene](formats/o/open-inventor.md) | iv | 3D model or scene | open tool |
 | 1992 | [OS/2 2.x BMP (Huffman 1D, RLE24)](formats/o/os-2-2-x-bmp.md) | bmp | raster | open tool |
 | ~1992 | [PabloPaint](formats/p/pablopaint.md) | pa3 ppp | raster | open tool |
 | 1992 | [PC Animate Plus](formats/p/pc-animate-plus.md) | ani ffx | animation | open tool |
@@ -1184,6 +1188,7 @@
 | <=1992 | [Pushover graphics](formats/p/pushover-graphics.md) | plx bcx pix dlx spx anx flx | raster, game graphics, sprite or bitmap font, animation | unproven decoder only |
 | ~1992 | [Quattro Pro clip art](formats/q/quattro-pro-clip-art.md) | clp | vector | original software |
 | <=1992 | [R&R font information file](formats/r/r-and-r-font-information.md) | fif | document, catalogue or container | original software |
+| <=1992 | [Rayshade scene](formats/r/rayshade-scene.md) | ray | 3D model or scene | open tool |
 | ~1992 | [RHK Technology SPM](formats/r/rhk-technology-spm.md) | sm2 sm3 sm4 | scientific or geospatial | open tool |
 | <=1992 | [Ricoh Fax](formats/r/ricoh-fax.md) | 001 ric | fax or scanned page | unproven decoder only |
 | <=1992 | [SciFax](formats/s/scifax.md) | sci | fax or scanned page | closed program only |
@@ -1382,9 +1387,11 @@
 | ~1993 | [RenderWare script (RWX)](formats/r/renderware-script-rwx.md) | rwx | 3D model or scene | open tool |
 | 1993 | [RIPscrip](formats/r/ripscrip.md) | rip | vector | open tool |
 | 1993 | [RIPscrip Icon](formats/r/ripscrip-icon.md) | icn msk hot bmm bmh | icon or cursor | open tool |
+| <=1993 | [RTrace SCN](formats/r/rtrace-scn.md) | scn | 3D model or scene | original software |
 | <=1993 | [Screen Machine FLM](formats/s/screen-machine-flm.md) | flm | raster | original software |
 | <=1993 | [SDTS (Spatial Data Transfer Standard)](formats/s/sdts-spatial-data-transfer-standard.md) | ddf | vector, raster | open tool |
 | <=1993 | [Second Nature Screensaver Graphic](formats/s/second-nature-screensaver-graphic.md) | snx cat | raster | closed program only |
+| <=1993 | [Showcase 3D object (SGO)](formats/s/showcase-sgo.md) | sgo | 3D model or scene | open tool |
 | <=1993 | [SICAD SQD](formats/s/sicad-sqd.md) | sqd sqd001 sqd002 | vector, scientific or geospatial | closed program only |
 | ~1993 | [Signum! CDI image](formats/s/signum-cdi-image.md) | cdi c01 | raster | nothing found |
 | <=1993 | [SimCity 2000 sprites](formats/s/simcity-2000-sprites.md) | dat hed mif | game graphics, sprite or bitmap font | open tool |
@@ -1497,6 +1504,7 @@
 | 1994 | [GeoTIFF](formats/g/geotiff.md) | tiff tif | scientific or geospatial | library |
 | 1994 | [Gifpress](formats/g/gifpress.md) | gps | raster | closed program only |
 | <=1994 | [God of Thunder tiles](formats/g/god-of-thunder-tiles.md) |  | raster, game graphics, sprite or bitmap font | open tool |
+| <=1994 | [GRASP difference file (DFF)](formats/g/grasp-dff.md) | dff | animation | original software |
 | <=1994 | [Gunpaint](formats/g/gunpaint.md) | gun ifl | raster | open tool |
 | 1994 | [Harvard Spotlight presentation](formats/h/harvard-spotlight.md) | ply dtp | document, catalogue or container | original software |
 | 1994 | [Hires Interlace](formats/h/hires-interlace.md) | hlf | raster | open tool |
@@ -1668,7 +1676,6 @@
 | <=1995 | [DreamForge film (DFA)](formats/d/dreamforge-dfa.md) | dfa | video | open tool |
 | <=1995 | [DRL film (Thunder in Paradise)](formats/t/thunder-in-paradise-drl.md) | drl | animation | open tool |
 | 1995 | [DV](formats/d/dv-video.md) | dv dif | video | open tool |
-| ?1995 | [DVM movie still](formats/d/dvm-movie-still.md) | dvm | raster | open tool |
 | ~1995 | [DWF](formats/d/dwf.md) | dwf dwfx | vector | open tool |
 | <=1995 | [Dynaware picture (PIF, PIF/II)](formats/d/dynaware-pif.md) | pif | raster | original software |
 | ~1995 | [ECAT7 PET volume](formats/e/ecat7-pet-volume.md) | v | raster | open tool |
@@ -1837,7 +1844,6 @@
 | <=1995 | [Virtua Fighter CG Portrait Collection picture](formats/v/virtua-fighter-portrait-collection.md) |  | raster, game graphics, sprite or bitmap font | closed program only |
 | <=1995 | [Virtual Boy tile](formats/v/virtual-boy-tile.md) |  | game graphics, sprite or bitmap font | open tool |
 | <=1995 | [Virtual Stupidity sprite module](formats/v/virtual-stupidity-sprites.md) | vnm 000 | raster, game graphics, sprite or bitmap font | open tool |
-| <=1995 | [Vis5D grid file](formats/v/vis5d-grid.md) | v5d | scientific or geospatial | open tool |
 | <=1995 | [Warcraft II archive (WAR)](formats/w/warcraft-2-war.md) | war | document, catalogue or container, game graphics, sprite or bitmap font | open tool |
 | 1995 | [Windows Fax cover page (CPE)](formats/w/windows-fax-cover-page.md) | cpe cov | fax or scanned page | unproven decoder only |
 | <=1995 | [Windows scrap file](formats/w/windows-scrap.md) | shs | document, catalogue or container | original software |
@@ -1898,6 +1904,7 @@
 | <=1996 | [Diablo TRN](formats/d/diablo-trn.md) | trn | game graphics, sprite or bitmap font | open tool |
 | 1996 | [Discworld film (BMV)](formats/d/discworld-2-bmv.md) | bmv | video | open tool |
 | 1996 | [DrawStudio](formats/d/drawstudio.md) | dsdr | vector | library |
+| <=1996 | [DVM movie still](formats/d/dvm-movie-still.md) | dvm | raster | open tool |
 | ~1996 | [EA Seattle picture (UNCP)](formats/e/ea-seattle-picture.md) | pic | game graphics, sprite or bitmap font | nothing found |
 | <=1996 | [EDGE Diagrammer](formats/e/edge-diagrammer.md) | edg | vector | original software |
 | ~1996 | [EFax](formats/e/efax.md) | efx | fax or scanned page | original software |
@@ -5330,7 +5337,6 @@
 |  | [OOB MV film (Silicon Graphics)](formats/s/sgi-oob-mv.md) | mv mov | video | open tool |
 |  | [OOMMF vector field](formats/o/oommf-ovf.md) | ovf svf | scientific or geospatial | open tool |
 |  | [Open Cross Stitch pattern (OXS)](formats/o/open-cross-stitch.md) | oxs | vector | open tool |
-|  | [Open Inventor scene](formats/o/open-inventor.md) | iv | 3D model or scene | open tool |
 |  | [Open SLA binary file (OSLA)](formats/o/open-sla-osla.md) | osla | raster | open tool |
 |  | [Open-Shell start menu skin](formats/o/open-shell-skin.md) | skin skin7 | raster, document, catalogue or container | open tool |
 |  | [OpenBVE B3D object](formats/o/openbve-b3d-object.md) | b3d | 3D model or scene | open tool |
@@ -5350,7 +5356,6 @@
 |  | [OSB texture (Inti Creates)](formats/i/inti-creates-osb.md) | osb osbctr | texture | open tool |
 |  | [osu! skin](formats/o/osu-skin.md) | osk ini | document, catalogue or container, game graphics, sprite or bitmap font | open tool |
 |  | [Overlay font (OLF)](formats/o/overlay-olf-font.md) | olf | font | original software |
-|  | [P3D (Pittsburgh Supercomputing Center)](formats/p/psc-p3d.md) | p3d | 3D model or scene | open tool |
 |  | [Pacific Warriors Q textures](formats/p/pacific-warriors-q.md) | q | texture | open tool |
 |  | [Paintworks animation](formats/p/paintworks-animation.md) |  | animation | open tool |
 |  | [Pajamas EPA picture](formats/p/pajamas-epa.md) | epa | raster | open tool |
@@ -5499,7 +5504,6 @@
 |  | [Raster3D scene](formats/r/raster3d-scene.md) | r3d | 3D model or scene | open tool |
 |  | [Rave RCG picture](formats/r/rave-rcg.md) | rcg | raster | open tool |
 |  | [Raw Bitmap Font (RBF)](formats/r/raw-bitmap-font.md) | rbf | game graphics, sprite or bitmap font | open tool |
-|  | [Rayshade scene](formats/r/rayshade-scene.md) | ray | 3D model or scene | open tool |
 |  | [Real-DRAW project](formats/r/real-draw-project.md) | rdw jpg | vector, raster | closed program only |
 |  | [Real-Time 3D scene and object (Amiga)](formats/r/real-time-3d-amiga.md) | mov obj | 3D model or scene | original software |
 |  | [RealMedia and RealVideo](formats/r/realmedia.md) | rm rmvb rv ivr rmf | video | open tool |
@@ -5571,7 +5575,6 @@
 |  | [Shima Knit Program (SKNP)](formats/s/shima-knit-program-sknp.md) | sknp | vector | nothing found |
 |  | [Shima Seiki knitting program (DAT)](formats/s/shima-seiki-dat.md) | dat | raster | open tool |
 |  | [Shimadzu MR image](formats/s/shimadzu-mri.md) |  | scientific or geospatial | library |
-|  | [Showcase 3D object (SGO)](formats/s/showcase-sgo.md) | sgo | 3D model or scene | open tool |
 |  | [Showdown: Legends of Wrestling 8IMAGE and 16IMAGE](formats/s/showdown-wrestling-image.md) | 8image 16image | raster, texture | open tool |
 |  | [SHTX texture (Shade, Danganronpa)](formats/s/shade-shtx.md) | shtx btx | texture | open tool |
 |  | [Siemens Magnetom GBS MR image](formats/s/siemens-magnetom-gbs.md) |  | scientific or geospatial | nothing found |
@@ -7371,6 +7374,7 @@
 - DET bitmap: see [μ-GameOperationSystem picture](formats/u/ugos-fe.md)
 - DFAX: see [Digifax G3 page](formats/d/digifax-g3.md)
 - DFB: see [Dagor Engine font](formats/d/dagor-engine-font.md)
+- DFF: see [GRASP difference file (DFF)](formats/g/grasp-dff.md)
 - DFF file: see [RenderWare model (DFF)](formats/r/renderware-dff.md)
 - DFONT: see [Macintosh font suitcase](formats/m/mac-font-suitcase.md)
 - DFS: see [BrainSuite surface (DFS)](formats/b/brainsuite-dfs.md)
@@ -7499,6 +7503,7 @@
 - DVI: see [Linar thumbnail file (DVI)](formats/l/linar-thumbnails.md)
 - DVI movie: see [Intel DVI AVSS](formats/i/intel-avss-dvi.md)
 - DVItoMP output: see [MetaPost mpx](formats/m/metapost-mpx.md)
+- DVM Movie: see [DVM movie still](formats/d/dvm-movie-still.md)
 - DVR-MS: see [Windows Media Video (ASF)](formats/a/advanced-systems-format.md)
 - DW2: see [DesignCAD](formats/d/designcad.md)
 - DW3: see [DesignCAD](formats/d/designcad.md)
@@ -8287,6 +8292,7 @@
 - GRA: see [Virgin Snow GRA picture](formats/v/virgin-snow-gra.md)
 - GRA/KURUMI: see [Kurumi GRA picture](formats/k/kurumi-gra.md)
 - GRA/VS: see [Virgin Snow GRA picture](formats/v/virgin-snow-gra.md)
+- GRASP DFF: see [GRASP difference file (DFF)](formats/g/grasp-dff.md)
 - GRB: see [CrossNet GRB picture](formats/c/crossnet-grb.md)
 - GRD: see [Fractal Design Painter frisket and other libraries](formats/p/painter-frisket.md)
 - GRD: see [HTEX texture (Sakura Wars: So Long, My Love)](formats/s/sega-htex.md)
@@ -9617,6 +9623,7 @@
 - Maelstrom ANM: see [ANM animation (Maelstrom)](formats/m/maelstrom-1992-anm.md)
 - Magic Draw UML model: see [MagicDraw UML diagram](formats/m/magicdraw-uml.md)
 - Magic Pockets PAK: see [Magic Pockets graphics](formats/m/magic-pockets-graphics.md)
+- Magic Software DVM: see [DVM movie still](formats/d/dvm-movie-still.md)
 - Magic Tales graphics: see [Magic Composer pictures and animation (RSC)](formats/c/composer-engine-graphics.md)
 - Magick Image File Format: see [MIFF](formats/m/miff.md)
 - Magick Vector Graphics: see [MVG](formats/m/mvg.md)
@@ -10741,6 +10748,7 @@
 - QuarkXPress project: see [QuarkXPress (QXD, QXP)](formats/q/quarkxpress.md)
 - Quarter.fnt: see [Dokapon font (FNT)](formats/d/dokapon-fnt.md)
 - Quick Page Description Language: see [QPDL and SPL (Samsung)](formats/q/qpdl-samsung.md)
+- Quick Ray Tracer scene: see [QRT scene](formats/q/qrt-scene.md)
 - QuickCAD / SKETCH thumbnail: see [AutoSketch](formats/a/autosketch.md)
 - QuickCAD drawing: see [AutoSketch](formats/a/autosketch.md)
 - QuickDraw 3D object: see [QuickDraw 3D Metafile (3DMF)](formats/q/quickdraw-3d-3dmf.md)
@@ -11042,13 +11050,13 @@
 - SCMOV: see [Lotus ScreenCam](formats/l/lotus-screencam.md)
 - SCN: see [Caligari trueSpace object and scene (COB, SCN)](formats/c/caligari-truespace.md)
 - SCN: see [Microsoft Test screen file](formats/m/microsoft-test-screen.md)
-- SCN: see [RTrace SFF](formats/r/rtrace-sff.md)
 - SCN: see [pcAnywhere saved screen](formats/p/pcanywhere-saved-screen.md)
 - SCNX: see [Cyber Technologies SCAN and SCNX](formats/c/cyber-technologies-scan.md)
 - SCPz: see [Scoop SCP picture](formats/s/scoop-scp.md)
 - SCR: see [Amstrad CPC screen dump](formats/a/amstrad-cpc-screen-dump.md)
 - SCRL: see [KKnD map (MAPD)](formats/k/kknd-mapd.md)
 - SCURK: see [SimCity 2000 sprites](formats/s/simcity-2000-sprites.md)
+- SCeNe format: see [RTrace SCN](formats/r/rtrace-scn.md)
 - SCoA: see [Canon CAPT printer data](formats/c/canon-capt.md)
 - SD font: see [Xerox PrePress font](formats/x/xerox-prepress-font.md)
 - SDD: see [StarDraw 1.0 drawing](formats/s/stardraw-1-drawing.md)

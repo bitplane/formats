@@ -80,6 +80,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [GEM Raster File Format Summary](https://www.fileformat.info/format/gemraster/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Atari-Forum Wiki: GEM Bit Image](https://temlib.org/AtariForumWiki/index.php/GEM_Bit_Image_file_format): the header and the packing
 - [The Atari Compendium, appendix C](http://cd.textfiles.com/ataricompendium/BOOK/HTML/APPENDC.HTM): the header, the packing, and the colours of XIMG files.
+- [GEMRAS.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FGEMRAS%2FGEMRAS.TXT): description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -90,6 +91,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - <http://cd.textfiles.com/crawlycrypt2/crm_demo/images16/> (XIMG)
 - <http://sylvana.net/1stguide/snaps/> (Version 3 files)
 - [dexvert samples: gem](https://sembiance.com/fileFormatSamples/image/gem/)
+- [VENUS.IMG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FGEMRAS%2FVENUS.IMG), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -177,3 +179,4 @@ In the true colour files of Ventura Publisher every group of pixels begins with 
 - [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Atari-Forum Wiki: GEM Bit Image](https://temlib.org/AtariForumWiki/index.php/GEM_Bit_Image_file_format)
 - [The Atari Compendium, appendix C](http://cd.textfiles.com/ataricompendium/BOOK/HTML/APPENDC.HTM)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

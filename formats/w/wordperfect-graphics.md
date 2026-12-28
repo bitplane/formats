@@ -78,6 +78,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [GCATWP32.ZIP](http://cd.textfiles.com/simtel/simtel9703/disk1/DISC1/WORDPERF/GCATWP32.ZIP), [WCLIP11.ZIP](http://cd.textfiles.com/simtel/simtel9703/disk1/DISC1/WORDPERF/WCLIP11.ZIP)
 - [WordPerfect Clip Art Samples](https://archive.org/download/word-perfect-clip-art-premium-mac-win-1994/WordPerfect_ClipArt_Premium_MacWin_1994.iso/)
 - [dexvert samples: wpg](https://sembiance.com/fileFormatSamples/image/wpg/)
+- [VENUS.WPG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FWPG%2FVENUS.WPG), [TRU256.WPG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FWPG%2FTRU256.WPG), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -129,3 +130,4 @@ A run can go on into the next row. In version 2 the bitmaps are packed in anothe
 - [im: `coders/wpg.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/wpg.c)
 - [Encyclopedia of Graphics File Formats: WPG](https://www.fileformat.info/format/wpg/egff.htm)
 - [Corel: Presentations Graphics File Format (archived)](https://web.archive.org/web/20010405103731/http://www.corel.com/partners_developers/ds/CO32SDK/docs/ff/B_1GRAPH.HTM)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

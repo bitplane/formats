@@ -56,11 +56,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [The VICAR Image Processing System](https://nasa-ammos.github.io/VICAR-DOCS/)
 - [VICAR2 File Format Summary](https://www.fileformat.info/format/vicar2/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [VICAR.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FVICAR2%2FVICAR.TXT): the format for VICAR 8.0 or later, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - <http://atmos.nmsu.edu/PDS/review/Jupiter/Cassini_Maps/> → *.map
 - [dexvert samples: vicar](https://sembiance.com/fileFormatSamples/image/vicar/)
+- [SPLIT.IMG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FVICAR2%2FSPLIT.IMG), [GULAMONS.IMG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FVICAR2%2FGULAMONS.IMG), [VOLCTAIL.IMG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FVICAR2%2FVOLCTAIL.IMG), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -99,3 +101,4 @@ From the description by Robert Deen of JPL.
 - [NASA-AMMOS: VICAR](https://github.com/NASA-AMMOS/VICAR)
 - [Robert Deen: the VICAR file format](https://web.archive.org/web/20161224091939/http://www-mipl.jpl.nasa.gov/external/VICAR_file_fmt.pdf), archived; the original site does not answer
 - [Encyclopedia of Graphics File Formats: VICAR2](https://www.fileformat.info/format/vicar2/egff.htm)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

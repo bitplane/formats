@@ -50,6 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [MTV File Format Summary](https://www.fileformat.info/format/mtv/egff.htm), from the Encyclopedia of Graphics File Formats. It quotes the author's own description
+- [MTV.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FMTV%2FMTV.TXT): the author's description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -79,3 +80,4 @@ None recorded yet.
 - [dexvert: `src/format/image/mtv.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/mtv.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 260
 - <https://www.fileformat.info/format/mtv/egff.htm>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

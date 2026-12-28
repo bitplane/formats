@@ -58,6 +58,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: bobRayTracerBitmap](https://sembiance.com/fileFormatSamples/image/bobRayTracerBitmap/)
+- [MARBLES.BOB](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FVIVIDBOB%2FMARBLES.BOB), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -85,3 +86,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 73
 - [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
 - [Vivid and Bob File Format Summary](https://www.fileformat.info/format/vividbob/egff.htm)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

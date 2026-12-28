@@ -96,6 +96,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Illustrator 9 PDF Compatibility](https://web.archive.org/web/20000815075652/http://www.adobe.com/products/illustrator/keyfeature12.html)
 - [Difference between an AI file and PDF](https://community.adobe.com/t5/illustrator-discussions/pdf-vs-ai/td-p/9710786)
 - [Support for Type 1 fonts dropped in 2023](https://helpx.adobe.com/fonts/kb/postscript-type-1-fonts-end-of-support.html)
+- [AI.PS](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FADOBEILL%2FAI.PS): Adobe's description, as PostScript, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -135,3 +136,4 @@ None recorded yet.
 - [Wikipedia: Adobe Illustrator Artwork](https://en.wikipedia.org/wiki/Adobe_Illustrator_Artwork)
 - [Adobe community: how an AI file is stored](https://community.adobe.com/questions-652/where-is-a-rectangle-path-with-stroke-fill-none-stored-in-ai-file-s-internal-structure-816566)
 - [TrID definitions](https://mark0.net/soft-trid-e.html)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

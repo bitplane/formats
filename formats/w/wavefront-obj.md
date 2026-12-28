@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Irrlicht: another reader](https://github.com/zaki/irrlicht/blob/97472da9c22ae4a49dfcefb9da5156601fa6a82a/source/Irrlicht/COBJMeshFileLoader.cpp)
 - [Wikipedia: Wavefront .obj file](https://en.wikipedia.org/wiki/Wavefront_.obj_file)
 - [Just Solve the File Format Problem: Wavefront OBJ](http://fileformats.archiveteam.org/wiki/Wavefront_OBJ)
+- [OBJ_SPEC.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FWAVEOBJ%2FOBJ_SPEC.TXT): description by the maker, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -126,3 +127,4 @@ A texture may have options before its file name, for example `-s` for scale, `-o
 - [Irrlicht: another reader](https://github.com/zaki/irrlicht/blob/97472da9c22ae4a49dfcefb9da5156601fa6a82a/source/Irrlicht/COBJMeshFileLoader.cpp)
 - [Wikipedia: Wavefront .obj file](https://en.wikipedia.org/wiki/Wavefront_.obj_file)
 - [Just Solve the File Format Problem: Wavefront OBJ](http://fileformats.archiveteam.org/wiki/Wavefront_OBJ)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

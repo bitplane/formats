@@ -78,12 +78,14 @@ Not all of these have been checked against the table above.
 - [XWD File Format Summary](https://www.fileformat.info/format/xwd/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=XWD)
 - [xwd](https://en.wikipedia.org/wiki/xwd)
+- [XWDFILE.H](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FXWD%2FXWDFILE.H): the header file `XWDFile.h`, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - <https://web.archive.org/web/20120323105509/http://www.fileformat.info/format/xwd/sample/index.htm> (archived copy)
 - <https://web.archive.org/web/20151028055102/https://stuff.mit.edu/afs/athena/contrib/graphics/images/xpix/> (archived copy)
 - [dexvert samples: xwd](https://sembiance.com/fileFormatSamples/image/xwd/)
+- [MARBLES.XWD](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FXWD%2FMARBLES.XWD), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -111,3 +113,4 @@ None recorded yet.
 - [dexvert: `src/format/image/xwd.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/xwd.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 486
 - <https://www.fileformat.info/format/xwd/egff.htm>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

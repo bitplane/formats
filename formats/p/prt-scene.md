@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Archive of release 1.01 (LHA)](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/PRT/PRT.LHA): the description is the file `FORMAT`, the reader is `input.c`
 - [The author's introduction to release 1.01](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/PRT/PRT.TXT)
 - [The description on Paul Bourke's site](https://paulbourke.net/dataformats/prt/), which lacks everything after the polygons
+- [PRT.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPRT%2FPRT.TXT): the author's description of version 1.0, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -109,3 +110,4 @@ The description doesn't say what a to j mean. The program calculates a x² + 2b 
 - [Archive of release 1.01 (LHA)](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/PRT/PRT.LHA)
 - [The author's introduction to release 1.01](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/PRT/PRT.TXT)
 - [The description on Paul Bourke's site](https://paulbourke.net/dataformats/prt/)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

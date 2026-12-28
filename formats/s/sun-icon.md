@@ -58,12 +58,14 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [Sun Icon File Format Summary](http://www.fileformat.info/format/sunicon/egff.htm)
+- [ICON.H](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSUNICON%2FICON.H) and [ICONLOAD.H](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSUNICON%2FICONLOAD.H): header files of SunView, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - <https://web.archive.org/web/20140314104953/http://www.fileformat.info/format/sunicon/sample/index.htm> (archived copy)
 - <https://github.com/bitplane/sunos-icon-test-data>
 - [dexvert samples: sunIcon](https://sembiance.com/fileFormatSamples/image/sunIcon/)
+- [COLOR.ICO](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FSUNICON%2FCOLOR.ICO), [MONO.ICO](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FSUNICON%2FMONO.ICO), [SUN.ICO](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FSUNICON%2FSUN.ICO), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -96,3 +98,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 431
 - <https://www.fileformat.info/format/sunicon/egff.htm>
 - <https://netpbm.sourceforge.net/doc/sunicontopnm.html>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

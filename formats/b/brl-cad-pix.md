@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [BRL-CAD manual: pix](http://cd.textfiles.com/graphics16000/FORMATS/BRL/BRL_CDPX.5): the colour kind
 - [BRL-CAD manual: bw](http://cd.textfiles.com/graphics16000/FORMATS/BRL/BRL_CDBW.5): the grey kind
+- [PIX.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FBRL%2FPIX.TXT) and [BW.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FBRL%2FBW.TXT): manual pages of the colour form and the grey form, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -78,3 +79,4 @@ None recorded yet.
 - [BRL-CAD manual: pix](http://cd.textfiles.com/graphics16000/FORMATS/BRL/BRL_CDPX.5)
 - [Wikipedia: BRL-CAD](https://en.wikipedia.org/wiki/BRL-CAD) (maker)
 - [BRL-CAD](https://brlcad.org/) (systems, year of the open release)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 - Glenn M. Lewis: [Textual TDDD](https://web.archive.org/web/20151028121843/http://www.memphisamigagroup.net/diskmags/199101/TTDDD/TTDDD.doc), the author's own description, in a disk magazine of the Memphis Amiga Group, at the Wayback Machine
 - [Encyclopedia of Graphics File Formats: TTDDD](https://www.fileformat.info/format/ttddd/egff.htm)
 - [Just Solve the File Format Problem: TTDDD](http://fileformats.archiveteam.org/wiki/TTDDD)
+- [T3D_DOC.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTTDDD%2FT3D_DOC.TXT): description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - [Example.ttddd](https://web.archive.org/web/2021/http://memphisamigagroup.net/diskmags/199101/TTDDD/Examples/Example.ttddd) at the Wayback Machine: an example by the author, with remarks that explain the format
 - [More examples](https://web.archive.org/web/20210120024450/http://memphisamigagroup.net/diskmags/199101/TTDDD/Examples/) of the first package. `chain.ttddd` and `chain.tddd` are the same chain as text and in the binary form
+- [EXAMPLE.TTD](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTTDDD%2FT3D_DOC%2FEXAMPLE.TTD), [CHAIN.TTD](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTTDDD%2FT3D_DOC%2FCHAIN.TTD), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -95,3 +97,4 @@ Two things differ from the binary file: fractions are written as normal decimal 
 - Readmes of T3DLIB at Aminet: [programs](https://aminet.net/package/gfx/3d/T3DLIB_EXE_R43), [source code](https://aminet.net/package/gfx/3d/T3DLIB_Src_R43)
 - [Encyclopedia of Graphics File Formats: TTDDD](https://www.fileformat.info/format/ttddd/egff.htm)
 - [Just Solve the File Format Problem: TTDDD](http://fileformats.archiveteam.org/wiki/TTDDD)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

@@ -52,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [plot(VI)](http://man.cat-v.org/unix-6th/6/plot), manual of Version 6 Unix
 - [Using plot](https://www.gnu.org/software/plotutils/manual/en/html_node/plot-Invocation.html), GNU plotutils
 - [The GNU Graphics Utilities](http://www.math.utah.edu/docs/info/graphics_1.html)
+- [PLOT3.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FBRL%2FPLOT3.TXT): manual page of BRL-CAD's variant with three dimensions, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -97,3 +98,4 @@ None recorded yet.
 - <https://www.gnu.org/software/plotutils/manual/en/html_node/plot-Invocation.html>
 - <https://www.gnu.org/software/plotutils/manual/en/html_node/Metafiles.html>
 - <http://man.cat-v.org/plan_9/6/plot>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

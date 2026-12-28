@@ -54,10 +54,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [MIFF](https://imagemagick.org/miff/), ImageMagick's own description
 - [MIFF File Format Summary](https://www.fileformat.info/format/miff/egff.htm), from the Encyclopedia of Graphics File Formats
+- [MIFF.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FMIFF%2FMIFF.TXT): description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - [dexvert samples: miff](https://sembiance.com/fileFormatSamples/image/miff/)
+- [SWAN.MIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMIFF%2FSWAN.MIF), [DNA.MIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMIFF%2FDNA.MIF), [AQUARIUM.MIF](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMIFF%2FAQUARIUM.MIF), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -93,3 +95,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 203
 - [MIFF](https://imagemagick.org/miff/)
 - <https://www.fileformat.info/format/miff/egff.htm>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

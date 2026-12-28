@@ -83,11 +83,13 @@ Not all of these have been checked against the table above.
 
 - [Wikipedia article](https://en.wikipedia.org/wiki/Silicon_Graphics_Image)
 - [SGI Image File Format File Format Summary](https://www.fileformat.info/format/sgiimage/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [SGIIMAGE.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSGIIMAGE%2FSGIIMAGE.TXT): description by Silicon Graphics, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - [RGB.tar.Z](http://ftp.funet.fi/index/graphics/packages/volvis/RGB.tar.Z)
 - [dexvert samples: sgi](https://sembiance.com/fileFormatSamples/image/sgi/)
+- [MARBLES.SGI](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FSGIIMAGE%2FMARBLES.SGI), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -156,3 +158,4 @@ The following image types are supported:
 - [pillow: `src/PIL/SgiImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/SgiImagePlugin.py)
 - <https://en.wikipedia.org/wiki/Silicon_Graphics_Image>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

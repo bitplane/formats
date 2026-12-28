@@ -55,6 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [rle(5)](https://www2.cs.utah.edu/gdc/projects/urt/help/man5/RLE.html), University of Utah: a short description of the bytes
 - [Utah Raster Toolkit](https://www2.cs.utah.edu/gdc/projects/urt/), University of Utah
 - [Utah RLE](https://www.fileformat.info/format/utah/egff.htm), Encyclopedia of Graphics File Formats
+- [RLE.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FUTAH%2FRLE.TXT): "Design of the Utah RLE Format", by Spencer W. Thomas, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -116,3 +117,4 @@ None recorded yet.
 - [Design of the Utah RLE format, copy by Paul Bourke](https://paulbourke.net/dataformats/urt/index.html)
 - [Design of the Utah RLE format, copy on trap.mtview.ca.us](https://trap.mtview.ca.us/~tom/tech/file-formats/Utah-Rasterfile.html)
 - [Design of the Utah RLE format, PDF](https://sarnold.github.io/urt/docs/rle.pdf)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

@@ -81,6 +81,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - <https://web.archive.org/web/20150518113241/http://www.fileformat.info/format/photocd/sample/index.htm> (archived copy) (file uses a [PICT](../p/pict.md) wrapper)
 - [Kodak PhotoCD Sampler Disc Image](https://archive.org/details/Kodak_PhotoCD_Photo_Sampler_Eastman_Kodak_Company_1991)
 - [dexvert samples: pcd](https://sembiance.com/fileFormatSamples/image/pcd/)
+- [IMAGE.PH](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FKODAKPH%2FIMAGE.PH), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -177,3 +178,4 @@ The [pcd2html](https://web.archive.org/web/20121130071319/http://fam-tille.de/de
 - [ImageMagick: `coders/pcd.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/pcd.c)
 - <https://www.fileformat.info/format/photocd/egff.htm>
 - <https://pcdtojpeg.sourceforge.io/Home.html>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

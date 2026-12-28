@@ -100,6 +100,7 @@ TGA is widely supported. Software listed here has been semi-arbitrarily selected
 - [TGA File Format Summary](https://www.fileformat.info/format/tga/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Creating TGA Image files](http://www.paulbourke.net/dataformats/tga/) By Paul Bourke, 1996.
 - [TGA format chart](https://twitter.com/angealbertini/status/535565222652948480/photo/1)
+- [TGA.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTGA%2FTGA.TXT) and [TGAFILE.PS](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FTGA%2FTGAFILE.PS): Truevision's description, as text and as PostScript, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -109,6 +110,7 @@ TGA is widely supported. Software listed here has been semi-arbitrarily selected
 - <http://downloads.oldschoolbg.com/cstrike/gfx/env/> (dead link, no archived copy found)
 - <https://github.com/timfel/tombexcavator/tree/00fef5ed73a33009e497adfb85c271ac385676a4/data/TGA>
 - [dexvert samples: tga](https://sembiance.com/fileFormatSamples/image/tga/)
+- [UTC24.TGA](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FTGA%2FUTC24.TGA), [CTC24.TGA](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FTGA%2FCTC24.TGA), [UCM8.TGA](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FTGA%2FUCM8.TGA), [MARBLES.TGA](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FTGA%2FMARBLES.TGA), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -203,3 +205,4 @@ None recorded yet.
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)
 - [dexvert: `src/format/image/tga.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/tga.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 448
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

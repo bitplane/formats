@@ -7,8 +7,8 @@ extensions: ["iv"]
 mime_types: []
 platforms: ["IRIX", "Unix", "Windows"]
 developers: ["Silicon Graphics"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: the text on release 1.0 bears the date November 1992 at the foot of its pages"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples", "original software"]
 ---
 
 # Open Inventor scene
@@ -54,6 +54,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Coin's reader for nodes](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/misc/SoBase.cpp) and [its helper](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/misc/SoBaseP.cpp)
 - [Coin's reader for fields](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/fields/SoFieldData.cpp), [single fields](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/fields/SoField.cpp) and [lists](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/fields/SoMField.cpp)
 - [Coin's reader for numbers and strings](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/io/SoInput.cpp)
+- [TRANS2_0.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSGIINV%2FTRANS2_0.TXT): "How to Write an Open Inventor File Translator", release 2.0, February 1994, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [TRANS1_0.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSGIINV%2FTRANS1_0.TXT): the text for release 1.0, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -104,11 +106,10 @@ The value of a list starts with the number of its items.
 
 - The binary form comes from Coin's source code alone. The document of Silicon Graphics that we read describes the text form.
 - A comment in Coin says that some binary files of version 1.0 end with `FFFFFFFF`.
-- Year of the first release: not known to us from a source we opened.
 
 ## Sources
 
-- Date: no source
+- Date: [TRANS1_0.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSGIINV%2FTRANS1_0.TXT)
 - [Safe Software: VOIV (VoxelGeo OpenInventor) writer](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/voiv/voiv.htm)
 - [How to write an IRIS Inventor file translator, release 1.0, by Silicon Graphics](https://paulbourke.net/dataformats/inventor/)
 - [Coin's list of headers](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/misc/SoDB.cpp)
@@ -118,3 +119,4 @@ The value of a list starts with the number of its items.
 - [single fields](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/fields/SoField.cpp)
 - [lists](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/fields/SoMField.cpp)
 - [Coin's reader for numbers and strings](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/io/SoInput.cpp)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

@@ -60,6 +60,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: cals](https://sembiance.com/fileFormatSamples/image/cals/)
+- [CALSS1.RAS](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FCALS%2FCALSS1.RAS), [CALSS2.RAS](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FCALS%2FCALSS2.RAS), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -122,3 +123,4 @@ Refer to [JEDMICS C4](../j/jedmics-c4.md).
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 78
 - [CALS Raster File Format Summary](https://www.fileformat.info/format/cals/egff.htm)
 - [ImageMagick: `cals.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/cals.c)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

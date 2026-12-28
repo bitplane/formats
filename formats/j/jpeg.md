@@ -152,6 +152,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [dexvert samples: jpg](https://sembiance.com/fileFormatSamples/image/jpg/)
 - `.mph`: many files come with the MonkeyPhoto trial, below
+- [MARBLES.JPG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FJFIF%2FMARBLES.JPG), [GLOBE.JPG](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FJFIF%2FGLOBE.JPG), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -334,3 +335,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MPH_(MonkeyPhoto)), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 284
 - <https://monkeymen.com/photo-greeting-cards.htm>
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

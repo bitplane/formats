@@ -7,8 +7,8 @@ extensions: ["p3d"]
 mime_types: []
 platforms: ["Unix"]
 developers: ["Pittsburgh Supercomputing Center"]
-first_released: ""
-date_basis: ""
+first_released: "<=1989"
+date_basis: "sourced limit: the description speaks of \"current implementations of P3D (as of May 1989)\""
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date"]
+needs: []
 ---
 
 # P3D (Pittsburgh Supercomputing Center)
@@ -40,6 +40,7 @@ The package P3D of the center has programs that draw these files, among them one
 
 - "The Pittsburgh Supercomputing Center 3D Metafile" by Joel Welling, January 1993: the file `doc/p3d_descr.doc` in the [package P3D 2.2](https://ftp.funet.fi/pub/graphics/packages/PSC/p3d/p3d_2_2.tar.Z)
 - [Description in the Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/p3d/egff.htm)
+- [P3D_DESC.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FP3D%2FP3D_DESC.TXT) and [P3D_GEN.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FP3D%2FP3D_GEN.TXT): Joel Welling's description of January 1993, and an overview, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -86,3 +87,5 @@ The axes form a right-handed system. A matrix has the shift in its last column. 
 ## Sources
 
 - [Description in the Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/p3d/egff.htm)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996
+- Date: [P3D_DESC.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FP3D%2FP3D_DESC.TXT)

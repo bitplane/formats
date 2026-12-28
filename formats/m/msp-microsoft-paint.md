@@ -60,6 +60,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - <http://www.fileformat.info/format/mspaint/sample/index.htm> ([archived copy](https://web.archive.org/web/20071026141014/http://www.fileformat.info:80/format/mspaint/sample/index.htm))
 - [MSP1.ZIP](http://cd.textfiles.com/carousel344/024/MSP1.ZIP)
 - [dexvert samples: msp](https://sembiance.com/fileFormatSamples/image/msp/)
+- [VENUS.MSP](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMICPAINT%2FVENUS.MSP), [MARBLES.MSP](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMICPAINT%2FMARBLES.MSP), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -102,3 +103,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 278
 - [dexvert: `src/format/image/msp.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/msp.js)
 - [Microsoft Paint File Format Summary](https://www.fileformat.info/format/mspaint/egff.htm)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

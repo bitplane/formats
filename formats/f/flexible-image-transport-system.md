@@ -68,12 +68,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [FITS Standard](https://fits.gsfc.nasa.gov/fits_standard.html), NASA: version 4.0 and older ones
 - [FITS File Format Summary](https://www.fileformat.info/format/fits/egff.htm), Encyclopedia of Graphics File Formats
 - [Library of Congress: FITS](https://www.loc.gov/preservation/digital/formats/fdd/fdd000317.shtml)
+- [FORMAT.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FFITS%2FFORMAT.TXT): draft of the NOST standard, November 1991, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [FITS_BAS.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FFITS%2FFITS_BAS.TXT): basics of the format, updated February 1996, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
 - See the [FITS support office](http://fits.gsfc.nasa.gov).
 - There are some more samples [here](http://chandra.harvard.edu/photo/openFITS/), along with a nice tutorial on how to process the FITS images.
 - [dexvert samples: fits](https://sembiance.com/fileFormatSamples/image/fits/)
+- [SWP05569.FIT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FFITS%2FSWP05569.FIT), [SPLIT.FIT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FFITS%2FSPLIT.FIT), [MARBLES.FIT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FFITS%2FMARBLES.FIT), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -135,3 +138,4 @@ None recorded yet.
 - [pillow: `src/PIL/FitsImagePlugin.py`](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/FitsImagePlugin.py)
 - [NASA: FITS Standard](https://fits.gsfc.nasa.gov/fits_standard.html)
 - [Wikipedia: FITS](https://en.wikipedia.org/wiki/FITS)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

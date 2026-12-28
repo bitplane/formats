@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # FLI / FLC (Autodesk Animator)
@@ -58,10 +58,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 - FFmpeg: [`flicvideo.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/flicvideo.c) and [`flic.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/flic.c): a reader
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2), file `src/input/decoders/fli.rs`: a reader
 - ScummVM, [`cel_decoder.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/pink/cel_decoder.cpp): the `.cel` files of the Pink Panther games
+- [FLI.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FFLI%2FFLI.TXT): file formats of Animator Pro, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
-None recorded yet.
+- [EMCONJ1.FLI](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FFLI%2FEMCONJ1.FLI), [GASPRA.FLI](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FFLI%2FGASPRA.FLI), [EMCONJ.FLC](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FFLI%2FEMCONJ.FLC), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -206,3 +207,4 @@ A piece of type 3 has 64 bytes. After size and type come x and y of the origin o
 - [Wikipedia: FLIC (file format)](https://en.wikipedia.org/wiki/FLIC_%28file_format%29)
 - [The Flic File Format](https://jacobfilipp.com/DrDobbs/articles/DDJ/1993/9303/9303a/9303a.htm)
 - [FLI files](https://steve.hollasch.net/cgindex/formats/fli.html)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

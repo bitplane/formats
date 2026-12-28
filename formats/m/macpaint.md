@@ -65,6 +65,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Macintosh Paint](https://www.fileformat.info/format/macpaint/egff.htm) in the Encyclopedia of Graphics File Formats
 - [Picture format notes](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt), for several formats
 - [Technical Note TN1023: Understanding PackBits](http://web.archive.org/web/20080705155158/http://developer.apple.com/technotes/tn/tn1023.html) (archived copy), Apple, 1 February 1996: the packing used for each row
+- [MACPAINT.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FMACPAINT%2FMACPAINT.TXT): description, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -74,6 +75,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - <http://cd.textfiles.com/clipart1996/GRAPHICS/OTHER/>
 - [CHRISTIE.MAC](https://www.dan.info/sampledata/CHRISTIE.MAC)
 - [dexvert samples: macPaint](https://sembiance.com/fileFormatSamples/image/macPaint/)
+- [VENUS.MAC](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMACPAINT%2FVENUS.MAC), [MARBLES.MAC](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FMACPAINT%2FMARBLES.MAC), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -133,3 +135,4 @@ The two copies of Technical Note PT24 have different dates: one says 1983, revis
 - [Macintosh Paint](https://www.fileformat.info/format/macpaint/egff.htm)
 - [Picture format notes](http://www.textfiles.com/programming/FORMATS/pix_fmt.txt)
 - [Technical Note TN1023: Understanding PackBits](http://web.archive.org/web/20080705155158/http://developer.apple.com/technotes/tn/tn1023.html)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

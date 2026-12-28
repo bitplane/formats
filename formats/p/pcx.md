@@ -99,6 +99,8 @@ Not all of these have been checked against the table above.
 - [BetaArchive forum post about PC Paintbrush and PCX](https://www.betaarchive.com/forum/viewtopic.php?t=29671)
 - [PC Paintbrush manual](https://archive.org/details/bitsavers_mindsetPCP_4931746)
 - [The PCX File Format: Very Old and Somewhat Gray](https://web.archive.org/web/20160829155245/http://theohupkens.nl/English/PCX.htm) (archived copy)
+- [PCX.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPCX%2FPCX.TXT): ZSoft's Technical Reference Manual, 1991, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [PCXDECOD.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FPCX%2FPCXDECOD.C) and [PCXENCOD.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FPCX%2FPCXENCOD.C): code in C, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -109,6 +111,7 @@ Not all of these have been checked against the table above.
 - <http://cd.textfiles.com/hof91/icondemo/shuttle1.pcx> - Example of (bits=1, planes=4, version=3)
 - <https://archive.org/details/IM_5_96> (dead link, no archived copy found) → WIN/HOME/ITDEMO.ZIP (most .PCX files) - Example of (bits=4, planes=1)
 - [dexvert samples: pcx](https://sembiance.com/fileFormatSamples/image/pcx/)
+- [MARBLES.PCX](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FPCX%2FMARBLES.PCX), [GMARBLES.PCX](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FPCX%2FGMARBLES.PCX), on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -207,3 +210,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 507
 - <https://www.martinreddy.net/gfx/2d/PCX.txt>
 - [Secret Agent](https://moddingwiki.shikadi.net/wiki/Secret_Agent) and [Crystal Caves](https://moddingwiki.shikadi.net/wiki/Crystal_Caves), ModdingWiki.
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996

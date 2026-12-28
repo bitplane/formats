@@ -67,6 +67,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wikipedia: AutoCAD DXF](https://en.wikipedia.org/wiki/AutoCAD_DXF), with links to Autodesk's reference for each version
 - [AutoCAD DXF File Format Summary](https://www.fileformat.info/format/dxf/egff.htm), Encyclopedia of Graphics File Formats
 - What old programs did with it: the manuals or notes of [CADKEY](https://discmaster.textfiles.com/view/30131/13.iso/p/p069/4.img/DXF.LIF/ALCADMY.DOC) (1992), [DynaCADD](https://archive.org/details/DynaCADD_1992_Ditek_International) (1992) and [GFA Draft](https://archive.org/details/gfa-draft-plus-manual-3.13-1990) (1990) say which objects they kept, changed or dropped
+- [DXF.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FAUTODXF%2FDXF.TXT): chapter 11 of the manual of AutoCAD Release 12, 1992, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 
@@ -109,3 +110,4 @@ The same document warns that most programs of the time stop at a third coordinat
 - [ezdxf](https://ezdxf.readthedocs.io/en/stable/introduction.html)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (AutoCAD Drawing eXchange Format)
 - [IANA: image/vnd.dxf](https://www.iana.org/assignments/media-types/image/vnd.dxf)
+- [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996
