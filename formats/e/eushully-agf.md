@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Eushully AGF picture
@@ -56,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Himegari Dungeon Meister](https://archive.org/details/20231212_20231212_1839), Eushully, April 2009, the disc for Windows
+- [Kamidori Alchemy Meister](https://archive.org/details/KAMIDORI), Eushully, April 2011, the disc for Windows, with an English translation in a folder of its own
+- [The maker's page on Himegari Dungeon Meister](https://www.eukleia.co.jp/eushully/eu010.html), in Japanese
 
 ## Related formats
 

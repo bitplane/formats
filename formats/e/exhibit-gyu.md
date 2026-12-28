@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # ExHIBIT GYU picture
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [EVE: New Generation X](https://archive.org/details/eve-new-generation-x), first edition, the disc for Windows
 
 ## Related formats
 

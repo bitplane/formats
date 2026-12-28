@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Eugen Systems texture (.tgv)
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Wargame: Red Dragon at Steam](https://store.steampowered.com/app/251060/Wargame_Red_Dragon/), Eugen Systems, for Windows, for sale
 
 ## Related formats
 

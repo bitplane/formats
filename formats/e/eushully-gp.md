@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["Windows"]
 developers: ["Eushully"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2001"
+date_basis: "sourced limit: the game Genrin no Kishougun, which the [list of GARbro](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/docs/supported.html) names, came out in April 2001, [Wikipedia](https://en.wikipedia.org/wiki/Eushully)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Genrin no Kishougun, the game that the [list of GARbro](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/docs/supported.html) names for this format, and one web search was made. The [maker's list of games](https://www.eukleia.co.jp/eushully/eugame_eu.html) was looked at and shows no download of it.
 
 ## Related formats
 
@@ -86,5 +86,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: the game Genrin no Kishougun, which the [list of GARbro](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/docs/supported.html) names, came out in April 2001, [Wikipedia](https://en.wikipedia.org/wiki/Eushully)
 - [GARbro, `ImageGP.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Eushully/ImageGP.cs)

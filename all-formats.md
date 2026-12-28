@@ -2952,6 +2952,7 @@
 | <=2001 | [EPL (Eltron Programming Language)](formats/e/epl-eltron-programming-language.md) |  | document, catalogue or container | original software |
 | <=2001 | [ERocket Skin](formats/e/erocket-skin.md) | skn | raster | open tool |
 | <=2001 | [Europe Racer IMG picture](formats/e/europe-racer-img.md) | img ind | texture | open tool |
+| <=2001 | [Eushully GP picture](formats/e/eushully-gp.md) |  | raster | open tool |
 | <=2001 | [FazeX FGP picture](formats/f/fazex-fgp.md) | fgp | raster | open tool |
 | <=2001 | [FloorPlan 3D plan](formats/f/floorplan-3d-plan.md) | bmf | vector, 3D model or scene | original software |
 | <=2001 | [Fly3D model (F3D)](formats/f/fly3d-f3d.md) | f3d | 3D model or scene | closed program only |
@@ -5517,7 +5518,6 @@
 |  | [Ethornell BGI raw picture](formats/e/ethornell-bgi.md) | bgi bg _bg | raster | open tool |
 |  | [ETILABEL label (ETT)](formats/e/etilabel-label.md) | ett | vector, document, catalogue or container | original software |
 |  | [Eurotherm Review QuickChart (URQ)](formats/e/eurotherm-review-quickchart.md) | urq | document, catalogue or container | original software |
-|  | [Eushully GP picture](formats/e/eushully-gp.md) |  | raster | open tool |
 |  | [Event Horizons MOV film](formats/e/event-horizons-mov.md) | mov | animation | open tool |
 |  | [Evil Dead mesh (PC_MESH)](formats/e/evil-dead-pc-mesh.md) | pc_mesh | 3D model or scene | open tool |
 |  | [Experience Engine font](formats/e/experience-engine-font.md) | fnt | font, game graphics, sprite or bitmap font | original software |
