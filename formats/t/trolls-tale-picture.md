@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Troll's Tale picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Troll's Tale](https://archive.org/details/000398-TrollsTale), Sierra On-Line, 1984, DOS, image of the floppy disk. Changed copy: the page says that the copy protection was taken out; no unchanged copy was found
 
 ## Related formats
 

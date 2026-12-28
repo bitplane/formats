@@ -52,11 +52,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`P0030020012.7z`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/4523_P0030020012.7z) (34,019 bytes), attached to the [forum topic about the format](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/TwelveSky%202%20Model%20Format_6965.md). The post speaks of taking the textures out of such a file, but doesn't say what the archive holds
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for both games. The Web Archive has copies of the pages of [Aeria Games](https://web.archive.org/web/20100118155357/http://www.12sky2.aeriagames.com/), which ran Twelve Sky 2 in the West, but no saved installer was found.
 
 ## Related formats
 

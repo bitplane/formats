@@ -328,6 +328,7 @@
 | >=1986 | [TheDraw Pascal screen image](formats/t/thedraw-pascal-screen-image.md) | pas imm | text or character art | nothing found |
 | 1986 | [TIFF](formats/t/tiff.md) | tif tiff | raster | library |
 | 1986 | [Tiny Stuff](formats/t/tiny-stuff.md) | tny tn1 tn2 tn3 tn4 | raster | open tool |
+| <=1986 | [Transylvania font](formats/t/transylvania-font.md) | gda | game graphics, sprite or bitmap font | open tool |
 | <=1986 | [VDA-FS](formats/v/vda-fs.md) | vda | 3D model or scene | closed program only |
 | 1986 | [Ventura Publisher document (CHP, VP)](formats/v/ventura-publisher.md) | chp pub sty vp | document, catalogue or container | original software |
 | 1986 | [Ventura Publisher GEM / VGR](formats/v/ventura-publisher-gem-vgr.md) | img vgr | vector | original software |
@@ -1861,6 +1862,7 @@
 | <=1995 | [The Big Red Adventure graphics (Parallaction)](formats/b/big-red-adventure-graphics.md) | bmp ras bkg ani tal win msk pth fnt | raster, game graphics, sprite or bitmap font, animation | open tool |
 | <=1995 | [The Civil War sprite library](formats/t/the-civil-war-sprite-library.md) | spr | game graphics, sprite or bitmap font | original software |
 | <=1995 | [Tiare GRA](formats/t/tiare-gra.md) | gra | raster | open tool |
+| <=1995 | [TMS textures (Twisted Metal)](formats/t/twisted-metal-tms.md) | tms | texture | open tool |
 | <=1995 | [Tokimeki Mahjong Paradise picture (BIN)](formats/t/tokimeki-mahjong-paradise-picture.md) | bin | raster, game graphics, sprite or bitmap font | closed program only |
 | <=1995 | [Tokimeki Memorial pictures](formats/t/tokimeki-memorial-picture.md) |  | raster, game graphics, sprite or bitmap font | closed program only |
 | ?1995 | [Tricolor RGB](formats/t/tricolor-rgb.md) | 3 rgb | raster | open tool |
@@ -2482,6 +2484,7 @@
 | <=1998 | [Twinkle Star Sprites picture (2D)](formats/t/twinkle-star-sprites-2d.md) | 2d | raster, game graphics, sprite or bitmap font | closed program only |
 | <=1998 | [Type 42 font](formats/t/type-42-font.md) | t42 | vector | library |
 | 1998 | [UHIC](formats/u/uhic.md) | uhi | raster | original software |
+| <=1998 | [Ultimate Race Pro picture (BANKFILE)](formats/u/ultimate-race-pro-image.md) | bf | raster, game graphics, sprite or bitmap font | open tool |
 | 1998 | [Unifont HEX font](formats/u/unifont-hex.md) | hex | game graphics, sprite or bitmap font | open tool |
 | 1998 | [Unreal texture (UTX)](formats/u/unreal-texture.md) | utx | texture | open tool |
 | <=1998 | [Unreal vertex mesh (_d.3d, _a.3d)](formats/u/unreal-vertex-mesh.md) | 3d uc | 3D model or scene, animation | open tool |
@@ -3602,8 +3605,10 @@
 | <=2005 | [Traktor model (TMX)](formats/t/traktor-tmx.md) | tmx | 3D model or scene | closed program only |
 | <=2005 | [UC Gundam Online model (DET)](formats/u/uc-gundam-online-det.md) | det | 3D model or scene | open tool |
 | <=2005 | [UFR II (Canon)](formats/c/canon-ufr.md) |  | document, catalogue or container | original software |
+| <=2005 | [Unity mesh](formats/u/unity-mesh.md) | assets unity3d | 3D model or scene | open tool |
 | <=2005 | [Unity Texture2D](formats/u/unity-texture2d.md) | assets resS bundle | texture | open tool |
 | 2005 | [Universal 3D (U3D)](formats/u/universal-3d-u3d.md) | u3d | 3D model or scene, animation | open tool |
+| <=2005 | [Unreal Engine static mesh](formats/u/unreal-static-mesh.md) | usx upk uasset | 3D model or scene | open tool |
 | 2005 | [USGS ISIS3 cube](formats/u/usgs-isis3-cube.md) | cub | scientific or geospatial | open tool |
 | <=2005 | [VDrift car model (JOE)](formats/v/vdrift-joe.md) | joe | 3D model or scene | open tool |
 | 2005 | [Visual Studio class diagram](formats/v/visual-studio-class-diagram.md) | cd | vector | original software |
@@ -3707,6 +3712,7 @@
 | <=2006 | [Titan Quest model (MSH, ANM)](formats/t/titan-quest-msh.md) | msh anm | 3D model or scene, animation | open tool |
 | <=2006 | [Titan Quest TEX texture](formats/t/titan-quest-tex.md) | tex | texture, animation | open tool |
 | <=2006 | [Title Bar skin for foobar2000](formats/f/foobar2000-title-bar-skin.md) | xml | document, catalogue or container | open tool |
+| <=2006 | [Trickster Online sprite (NORI)](formats/t/trickster-online-nori.md) | nri bac | game graphics, sprite or bitmap font | open tool |
 | <=2006 | [TUNDRA](formats/t/tundra.md) | tnd | text or character art | open tool |
 | ~2006 | [Unreal Engine Texture2D](formats/u/unreal-engine-texture2d.md) | uasset texture2d tfc | texture | open tool |
 | >=2006 | [V-Ray material (VISMAT)](formats/v/v-ray-vismat.md) | vismat vrmat vismatzip | texture | original software |
@@ -6438,7 +6444,6 @@
 |  | [TMM screen (SCR)](formats/t/tmm-screen.md) | scr | raster | original software |
 |  | [TMM-Frac video (Total Multimedia)](formats/t/tmm-fractal-video.md) | xxx | video | open tool |
 |  | [Tmr-Hiro GRD picture](formats/t/tmr-hiro-grd.md) | grd | raster | open tool |
-|  | [TMS textures (Twisted Metal)](formats/t/twisted-metal-tms.md) | tms | texture | open tool |
 |  | [TMX texture (Atlus)](formats/a/atlus-tmx.md) | tmx | texture | open tool |
 |  | [To Heart TPP (PlayStation 2)](formats/t/to-heart-tpp.md) | tpp | game graphics, sprite or bitmap font | open tool |
 |  | [To Love-Ru texture (tex)](formats/t/to-love-ru-tex.md) |  | texture | open tool |
@@ -6452,11 +6457,9 @@
 |  | [TotalImage skin (CSK)](formats/t/totalimage-skin.md) | csk | document, catalogue or container | closed program only |
 |  | [TOTX texture (Dragon Ball Heroes)](formats/d/dragon-ball-heroes-totx.md) | ttx | texture | open tool |
 |  | [Toyota 100 embroidery](formats/t/toyota-100-embroidery.md) | 100 101 | vector | open tool |
-|  | [Transylvania font](formats/t/transylvania-font.md) | gda | game graphics, sprite or bitmap font | open tool |
 |  | [Trezor Optimized Image Format](formats/t/trezor-toif.md) | toif | raster, icon or cursor | open tool |
 |  | [Triangle IAF picture](formats/t/triangle-iaf.md) | iaf | raster | open tool |
 |  | [Triangle TRI packed bitmap](formats/t/triangle-tri.md) | tri | raster | open tool |
-|  | [Trickster Online sprite (NORI)](formats/t/trickster-online-nori.md) | nri bac | game graphics, sprite or bitmap font | open tool |
 |  | [TrueMap TMD](formats/t/truemap-tmd.md) | tmd | scientific or geospatial | open tool |
 |  | [Truevision X-File bitmap font (XBF)](formats/t/truevision-xfbf.md) | xbf | font | nothing found |
 |  | [TSB picture and text screen](formats/t/tsb-picture.md) | tim scr | raster, text or character art | open tool |
@@ -6471,17 +6474,14 @@
 |  | [UHO Software picture (UHU)](formats/u/uho-software-picture.md) | uhu | raster | original software |
 |  | [Ultima II graphics](formats/u/ultima-2-graphics.md) | ega idx | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Ultima Online: Outlands animation (.uoo)](formats/u/uo-outlands-animation.md) | uoo | raster, animation, game graphics, sprite or bitmap font | open tool |
-|  | [Ultimate Race Pro picture (BANKFILE)](formats/u/ultimate-race-pro-image.md) | bf | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Ultimate Stunts model (GLB, GL)](formats/u/ultimate-stunts-model.md) | glb gl glt dat track | 3D model or scene, texture | open tool |
 |  | [UM video (Dark Moon)](formats/d/dark-moon-um.md) | um | animation | open tool |
 |  | [UML Sequence Diagram (USD)](formats/u/uml-sequence-diagram-usd.md) | usd | vector | nothing found |
 |  | [UMLet diagram](formats/u/umlet-uxf.md) | uxf | vector | open tool |
 |  | [UniFormation GKone sliced model (JXS)](formats/u/uniformation-jxs.md) | jxs | raster | open tool |
 |  | [UniPlot page (IPW, IPZ)](formats/u/uniplot-page.md) | ipw ipz | vector, scientific or geospatial | original software |
-|  | [Unity mesh](formats/u/unity-mesh.md) | assets unity3d | 3D model or scene | open tool |
 |  | [Universal Bitmap Format (UBF)](formats/u/universal-bitmap-format-ubf.md) | ubf | game graphics, sprite or bitmap font | open tool |
 |  | [UnizMaker sliced model (ZCode)](formats/u/uniz-zcode.md) | zcode | raster | open tool |
-|  | [Unreal Engine static mesh](formats/u/unreal-static-mesh.md) | usx upk uasset | 3D model or scene | open tool |
 |  | [Ursa thread palette (THREADS)](formats/u/ursa-thread-palette.md) | threads | document, catalogue or container | open tool |
 |  | [Utage encrypted image](formats/u/utage-encrypted-image.md) |  | raster | open tool |
 |  | [UVJ (vendor-neutral resin printer file)](formats/u/uvj-uv-resin-printer.md) | uvj | raster | library |

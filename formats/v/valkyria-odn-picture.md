@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the name Valkyria. A web search found no site of the maker; valkyria.jp belongs to a game series of Sega.
 
 ## Related formats
 

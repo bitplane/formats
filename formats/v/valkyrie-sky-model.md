@@ -47,11 +47,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`Valkyrie Sky.rar`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/4527_Valkyrie%20Sky.rar) (197,169 bytes), attached to the [post that describes the format](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Valkyrie%20Sky_7038.md). The post doesn't say what the archive holds
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the game. The Web Archive gave no copy of valkyriesky.co.kr or valkyriesky.jp. The game closed before July 2011.
 
 ## Related formats
 

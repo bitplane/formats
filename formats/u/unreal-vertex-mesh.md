@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Unreal vertex mesh (_d.3d, _a.3d)
@@ -48,11 +48,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of Assimp: [`box_a.3d`](https://github.com/assimp/assimp/blob/443680bc3b414fe2044114676067eeb1ee177d17/test/models/3D/box_a.3d) (964 bytes), [`box_d.3d`](https://github.com/assimp/assimp/blob/443680bc3b414fe2044114676067eeb1ee177d17/test/models/3D/box_d.3d) (240) and [`box.uc`](https://github.com/assimp/assimp/blob/443680bc3b414fe2044114676067eeb1ee177d17/test/models/3D/box.uc) (634)
+- Assimp, files that aren't under its free licence: [`mar_rifle_a.3d`](https://github.com/assimp/assimp/blob/443680bc3b414fe2044114676067eeb1ee177d17/test/models-nonbsd/3D/mar_rifle_a.3d) (50,524 bytes) and [`mar_rifle_d.3d`](https://github.com/assimp/assimp/blob/443680bc3b414fe2044114676067eeb1ee177d17/test/models-nonbsd/3D/mar_rifle_d.3d) (9,200)
 
 ## Original software
 
-None recorded yet.
+- [Unreal](https://archive.org/details/Epic_Megagames_Unreal_Win95_1998_Eng), Epic MegaGames, 1998, Windows, disc image: with the editor (`UnrealEd.exe`)
 
 ## Related formats
 

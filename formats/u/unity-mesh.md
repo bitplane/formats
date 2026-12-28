@@ -5,10 +5,10 @@ also_known_as: ["Mesh asset"]
 kinds: ["3D model or scene"]
 extensions: ["assets", "unity3d"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
 developers: ["Unity Technologies"]
-first_released: ""
-date_basis: ""
+first_released: "<=2005"
+date_basis: "sourced limit: the first version of Unity"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "platform"]
+needs: ["date", "samples"]
 ---
 
 # Unity mesh
@@ -50,11 +50,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of UnityPy: [`xinzexi_2_n_tex`](https://github.com/K0lb3/UnityPy/blob/5ede011be3a9e2613085690995ff529ff2a96e9f/tests/samples/xinzexi_2_n_tex) is a Unity file with a mesh, and [`xinzexi_2_n_tex_mesh`](https://github.com/K0lb3/UnityPy/blob/5ede011be3a9e2613085690995ff529ff2a96e9f/tests/samples/xinzexi_2_n_tex_mesh) is that mesh as the program should write it out
 
 ## Original software
 
-None recorded yet.
+- [Unity engine collection](https://archive.org/details/unity-engine-collection): installers of the Unity editor
+- [Unity 2019.4.1f1](https://archive.org/details/unity-setup-64), Windows, the installer of the editor (1,569,790,152 bytes)
 
 ## Related formats
 
@@ -97,3 +98,4 @@ The kinds of number are floating point, half precision, and whole numbers of 1, 
 - [PackedBitVector.py](https://github.com/K0lb3/UnityPy/blob/5ede011be3a9e2613085690995ff529ff2a96e9f/UnityPy/helpers/PackedBitVector.py)
 - [MeshExporter.py](https://github.com/K0lb3/UnityPy/blob/5ede011be3a9e2613085690995ff529ff2a96e9f/UnityPy/export/MeshExporter.py)
 - [Viewer_Unity3D_MESH.java](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_Unity3D_MESH.java)
+- Date: <https://en.wikipedia.org/wiki/Unity_%28game_engine%29>

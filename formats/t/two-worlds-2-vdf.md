@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Two Worlds and Two Worlds II model (VDF)
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Two Worlds, demo](https://archive.org/details/2w-demo-multiligual), Reality Pump, Windows, several languages (1,385,762,431 bytes)
+- [Two Worlds: Epic Edition](https://archive.org/details/two-worlds-epic-edition-usa), 2008, Windows, disc image
+- [Two Worlds SDK](https://archive.org/details/two-worlds-sdk), Windows: the tools for making additions to the game, with documents and source models
 
 ## Related formats
 

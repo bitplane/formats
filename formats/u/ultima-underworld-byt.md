@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Ultima Underworld BYT picture
@@ -51,11 +51,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Ultima Underworld, demo](https://archive.org/details/msdos_UWDEMO_shareware): three `.BYT` files of 64,000 bytes each: [`BLNKMAP.BYT`](https://archive.org/download/msdos_UWDEMO_shareware/UWDEMO.zip/DATA%2FBLNKMAP.BYT), [`DMAIN.BYT`](https://archive.org/download/msdos_UWDEMO_shareware/UWDEMO.zip/DATA%2FDMAIN.BYT) and [`PRESD.BYT`](https://archive.org/download/msdos_UWDEMO_shareware/UWDEMO.zip/DATA%2FPRESD.BYT)
 
 ## Original software
 
-None recorded yet.
+- [Ultima Underworld, demo](https://archive.org/details/msdos_UWDEMO_shareware), DOS
+- [Ultima Underworld: The Stygian Abyss](https://archive.org/details/003525-UltimaUnderworldTheStygianAbyss), 1992, DOS, images of the 5 floppy disks
+- [Ultima Underworld 1 and 2](https://archive.org/details/UltimaUnderworld12USA), 1993, DOS
 
 ## Related formats
 

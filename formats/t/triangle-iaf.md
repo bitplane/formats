@@ -55,7 +55,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Two games of the maker. The lists of their files don't show this format, so other games of the maker may have it.
+
+- [Yume Tenshi](https://archive.org/details/yume-tenshi), 1999, Windows, for adults. Changed copy: patched for newer Windows and made to run without installing; no unchanged copy was found
+- [Yume Tenshi Returns](https://archive.org/details/yume-tenshi-returns), 2000, Windows, for adults. Changed copy: patched in the same way; no unchanged copy was found
 
 ## Related formats
 

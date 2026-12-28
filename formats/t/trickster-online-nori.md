@@ -7,8 +7,8 @@ extensions: ["nri", "bac"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Ntreev Soft"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2006"
+date_basis: "sourced limit: the date of a forum topic about the files"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Trickster Online sprite (NORI)
@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Trickster Online Installer CD](https://archive.org/details/tocd-2007), Ntreev, 2007, Windows: the installer of the game (`FullPakTrickster.exe`, 485,809,561 bytes, dated 24 July 2007)
 
 ## Related formats
 
@@ -127,7 +127,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [XeNTaX forum, Tricksteronline Image Files](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Tricksteronline%20Image%20Files%20%5E%5E_2053.md), 21 August 2006
 - [NORI_format.md](https://github.com/TricksterOnline/TNT/blob/b4ab8b3592b8c26514b923eacc6aa44f17371ac8/docs/NORI_format.md)
 - [Extract.java](https://github.com/TricksterOnline/TNT/blob/b4ab8b3592b8c26514b923eacc6aa44f17371ac8/src/Extract.java)
 - [NORI.java](https://github.com/TricksterOnline/TNT/blob/b4ab8b3592b8c26514b923eacc6aa44f17371ac8/src/NORI.java)

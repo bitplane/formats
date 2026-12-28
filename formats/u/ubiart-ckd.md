@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # UbiArt CKD texture
@@ -58,11 +58,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Attachments of a [forum topic about `.tga.ckd` files](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Ubisoft%20.tga.ckd%20.png.ckd%20-%20any%20help_11797.md): [`tga-png-x360-ckd.zip`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/7668_tga-png-x360-ckd.zip) (192,368 bytes) and [`jd5-tga-ckd.zip`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/7693_jd5-tga-ckd.zip) (176,985), the second from Just Dance 2014, both for the Xbox 360
 
 ## Original software
 
-None recorded yet.
+- [Rayman Legends](https://archive.org/details/redump_disc_91900), Ubisoft, 2013, PlayStation 3, disc image
+- [Rayman Origins, demo](https://archive.org/details/rayman-origins-demo_202107), Windows (808,258,048 bytes)
+- [UbiArt editor](https://archive.org/details/jd21-prototype-ubiart-editor): the tools themselves, with a prototype of Just Dance 2021
 
 ## Related formats
 

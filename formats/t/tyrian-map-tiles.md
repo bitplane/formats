@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Tyrian map tiles (shapes*.dat)
@@ -48,11 +48,13 @@ No second reader was searched for.
 
 ## Samples
 
-None recorded yet.
+- [Tyrian 2.1](https://archive.org/details/TyrianV2.1SW1996EpicMegaGamesInc.Action): [`SHAPESY.DAT`](https://archive.org/download/TyrianV2.1SW1996EpicMegaGamesInc.Action/TYRIANv2.1.ZIP/SHAPESY.DAT) (152,992 bytes) and [`SHAPESZ.DAT`](https://archive.org/download/TyrianV2.1SW1996EpicMegaGamesInc.Action/TYRIANv2.1.ZIP/SHAPESZ.DAT) (243,712)
+- [Tyrian 2000](https://archive.org/details/msdos_Tyrian_2000_1999): five files in the folder `Tyrian20`, such as [`SHAPESW.DAT`](https://archive.org/download/msdos_Tyrian_2000_1999/Tyrian_2000_1999.zip/Tyrian20%2FSHAPESW.DAT) (172,480 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Tyrian 2.1](https://archive.org/details/TyrianV2.1SW1996EpicMegaGamesInc.Action), Epic MegaGames, 1996, DOS, shareware
+- [Tyrian 2000](https://archive.org/details/msdos_Tyrian_2000_1999), 1999, DOS, freeware
 
 ## Related formats
 

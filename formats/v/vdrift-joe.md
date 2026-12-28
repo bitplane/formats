@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # VDrift car model (JOE)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [VDrift](https://vdrift.net/), free, with [source](https://github.com/VDrift/vdrift/tree/bc6d27931ec38acfc476c072802813b48c739d85). The last release is that of [20 October 2014](https://sourceforge.net/projects/vdrift/files/vdrift/vdrift-2014-10-20/), for Windows, macOS and as source
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["gda"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Penguin Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1986"
+date_basis: "sourced limit: the year of the games in this version"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Transylvania font
@@ -47,11 +47,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Transylvania](https://archive.org/details/msdos_Transylvania_1986): [`CHARSET.GDA`](https://archive.org/download/msdos_Transylvania_1986/Transylvania_1986.zip/transyl1%2FCHARSET.GDA) (1,024 bytes)
+- [Transylvania II: The Crimson Crown](https://archive.org/details/msdos_Transylvania_2_-_The_Crimson_Crown_1986): `charset.gda` (1,024 bytes) in the folder `transyl2`
 
 ## Original software
 
-None recorded yet.
+- [Transylvania](https://archive.org/details/msdos_Transylvania_1986), 1986, DOS
+- [Transylvania II: The Crimson Crown](https://archive.org/details/msdos_Transylvania_2_-_The_Crimson_Crown_1986), 1986, DOS
 
 ## Related formats
 
@@ -74,6 +76,6 @@ Each byte is a row, the top row first. **The lowest bit is on the left**, the ot
 
 ## Sources
 
-- Date: no source
+- Date: [Transylvania](https://archive.org/details/msdos_Transylvania_1986), 1986, on archive.org
 - [ModdingWiki, Transylvania Font](https://moddingwiki.shikadi.net/wiki/Transylvania_Font)
 - [Westwood Font Editor, `FontFileTran.cs`](https://github.com/Nyerguds/WWFontEditor/blob/ecfe3095662a346cb4875922b214d76ccb541291/WWFontEditor/Domain/FontTypes/FontFileTran.cs)

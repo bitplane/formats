@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # USGS Digital Line Graph
@@ -58,10 +58,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 Appendixes F and G of the users guide print the start of a file in each form.
+- [`florida.dlg`](https://github.com/avs/express-community/blob/c699a68330d3b678b7e6bcea823e0891b874049c/xp_comm_proj/dlgtools/data/florida.dlg) (222,400 bytes): Florida at 1:2,000,000, in the free tools for AVS/Express
 
 ## Original software
 
-None recorded yet.
+- dlgv32, the free viewer of the Geological Survey for its maps, Windows: [version 5.10](https://oe.oregonexplorer.info/craterlake/products/viewer/dlgv32_v510.exe) and [version 4.44](https://oe.oregonexplorer.info/craterlake/products/viewer/dlgv32_v444.exe), from the [Crater Lake pages of Oregon Explorer](https://oe.oregonexplorer.info/craterlake/dlgv32.html). It shows the optional form and the later SDTS form
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["cpr"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Trzmiel
@@ -50,7 +50,7 @@ The layout comes from RECOIL.
 
 ## Original software
 
-None recorded yet.
+- [Trzmiel 1.0](https://archive.org/details/a8b_Trzmiel_v1.0_1993_Mirage_pl), Mirage Software, 1993, Atari 8-bit, Polish, image of the floppy disk (133,136 bytes)
 
 ## Related formats
 

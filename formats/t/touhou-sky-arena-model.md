@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Touhou Sky Arena model (MDL)
@@ -51,7 +51,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Touhou Sky Arena](https://archive.org/details/area-zero-touhou-sky-arena-classic-r-8-2011-standalone-installer), Area-Zero, Windows: installers of the first game (Classic R8, 2011) and of the later Hayate (2011), Kurenai (2012) and Matsuri (2013)
+- [Touhou Sky Arena: Kurenai](https://archive.org/details/touhou-sky-arena-kurenai-japan), Windows, disc image
 
 ## Related formats
 

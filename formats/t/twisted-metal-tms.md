@@ -7,8 +7,8 @@ extensions: ["tms"]
 mime_types: []
 platforms: ["PlayStation", "Windows"]
 developers: ["SingleTrac"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the dates of the .TMS files of the game for Windows"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # TMS textures (Twisted Metal)
@@ -49,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Twisted Metal PC](https://archive.org/details/twisted-metal-pc): `.TMS` files in the folder `Metal/game/UADASH` of the second archive, such as `HARLEY_D.TMS` (46,496 bytes) and `CAB_DASH.TMS` (111,224)
 
 ## Original software
 
-None recorded yet.
+- [Twisted Metal PC](https://archive.org/details/twisted-metal-pc), SingleTrac, Windows, sold only in Japan: an image of the disc, and a second archive changed for newer Windows
 
 ## Related formats
 
@@ -80,7 +80,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Twisted Metal PC](https://archive.org/details/twisted-metal-pc): `UADASH/CAB_DASH.TMS` is dated 26 July 1995
 - [`Tms.cs`](https://github.com/aybe/Twisted/blob/d91f0e4cb8fbf89734c8e6ee5007ee531f9c84a8/Assets/Scripts/Twisted/Formats/Graphics2D/Tms.cs)
 - [`Tim.cs`](https://github.com/aybe/Twisted/blob/d91f0e4cb8fbf89734c8e6ee5007ee531f9c84a8/Assets/Scripts/Twisted/Formats/Graphics2D/Tim.cs)
 - [`tms.py`](https://github.com/kirbycope/gta/blob/1c54c789721eae31c3b875be45033628c82707f4/tools/tm2/tms.py)

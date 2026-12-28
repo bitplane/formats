@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # U-Me Soft ike bitmap
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Echeross](https://archive.org/details/20220616_202206), U-Me Soft (label Petit Ume), 10 September 2004, Windows, for adults, disc image. Not checked that it has this format
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["extension", "samples", "original software"]
+needs: ["extension", "samples"]
 ---
 
 # FLI films of Ultima VII
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Complete Ultima VII](https://archive.org/details/Complete_Ultima_VII_The_1995_Electronic_Arts), Origin Systems, 1995, DOS, disc image: both parts of the game, packed in `ULTIMA7.ZIP` and `SERPENT.ZIP`
 
 ## Related formats
 

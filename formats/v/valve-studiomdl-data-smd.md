@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Valve studiomdl data (SMD, VTA)
@@ -52,11 +52,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Half-Life SDK 1.0](https://archive.org/details/goldsrc_hlsdk): the folder `Monster Models` in `HLPROSDK.rar`, such as `Aflock_reference.smd` (11,700 bytes, a shape) and `Aflock_fly1.smd` (39,639, a movement)
+- Test files of Assimp: [`triangle.smd`](https://github.com/assimp/assimp/blob/443680bc3b414fe2044114676067eeb1ee177d17/test/models/SMD/triangle.smd) (221 bytes), [`holy_grailref.smd`](https://github.com/assimp/assimp/blob/443680bc3b414fe2044114676067eeb1ee177d17/test/models/SMD/holy_grailref.smd) (262,575) and [`WusonSMD.smd`](https://github.com/assimp/assimp/blob/443680bc3b414fe2044114676067eeb1ee177d17/test/models/SMD/WusonSMD.smd) (921,770)
 
 ## Original software
 
-None recorded yet.
+- [Half-Life SDK](https://archive.org/details/goldsrc_hlsdk), Valve, versions 1.0 to 2.1, Windows. `HLPROSDK.rar` of version 1.0 has `studiomdl.exe` of 6 April 1999
 
 ## Related formats
 
@@ -87,6 +88,6 @@ The version for the Source engine was read from Assimp only, as Valve's page on 
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/'Half-Life_(video_game)'>
+- Date: <https://en.wikipedia.org/wiki/Half-Life_%28video_game%29>
 - [studiomdl.c, Half-Life SDK](https://github.com/ValveSoftware/halflife/blob/b1b5cf5892918535619b2937bb927e46cb097ba1/utils/studiomdl/studiomdl.c)
 - [SMDLoader.cpp of Assimp](https://github.com/assimp/assimp/blob/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/code/AssetLib/SMD/SMDLoader.cpp)

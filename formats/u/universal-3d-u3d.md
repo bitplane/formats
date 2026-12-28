@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Universal 3D (U3D)
@@ -56,11 +56,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test scenes of the Universal 3D Sample Software: [`box.u3d`](https://github.com/ClinicalGraphics/u3d/blob/4d75fccf839d1aa180ec53e519e307272957b625/Samples/TestScenes/box.u3d) (1,276 bytes), [`ColorChannels.u3d`](https://github.com/ClinicalGraphics/u3d/blob/4d75fccf839d1aa180ec53e519e307272957b625/Samples/TestScenes/ColorChannels.u3d) (38,384), [`shading.u3d`](https://github.com/ClinicalGraphics/u3d/blob/4d75fccf839d1aa180ec53e519e307272957b625/Samples/TestScenes/shading.u3d) (58,088) and more in the same folder
 
 ## Original software
 
-None recorded yet.
+- [Universal 3D Sample Software](https://sourceforge.net/projects/u3d/), free, with source: the reader and writer made by the group behind the format
 
 ## Related formats
 

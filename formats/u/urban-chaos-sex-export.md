@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Urban Chaos model text (SEX)
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Urban Chaos](https://archive.org/details/urban-chaos), Mucky Foot Productions, 1999, Windows, disc image
+- [Urban Chaos, Beta 2](https://archive.org/details/redump-id-99177), Windows, European, disc image
+- [Source of the game](https://github.com/dizzy2003/MuckyFoot-UrbanChaos/tree/81aa5cfe18ef7fe2d1b1f9911bd33a47c22d5390), published later, with the editor
 
 ## Related formats
 

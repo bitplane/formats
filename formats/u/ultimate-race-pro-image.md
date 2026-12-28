@@ -7,8 +7,8 @@ extensions: ["bf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Kalisto Entertainment"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the dates of the .bf files of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Ultimate Race Pro picture (BANKFILE)
@@ -47,11 +47,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Ultimate Race Pro](https://archive.org/details/UltimateRacePro): `.BF` archives in the folder `BNK`, such as [`CAREDI.BF`](https://archive.org/download/UltimateRacePro/Ultimate%20Race.zip/Ultimate%20Race%2FULTIM%40TE%20RACE%20PRO%2FBNK%2FCAREDI.BF) (1,019,531 bytes) and `TRCK001.BF` (1,349,170)
 
 ## Original software
 
-None recorded yet.
+- [Ultimate Race Pro](https://archive.org/details/UltimateRacePro), Kalisto Entertainment, Windows
+- [Ultimate Race Pro](https://archive.org/details/ultimateracepro.7z), MicroProse, 1998, Windows, version in several languages
 
 ## Related formats
 
@@ -80,7 +81,7 @@ A pixel is a 16-bit number: red in the highest 5 bits, green in 6, blue in the l
 
 ## Sources
 
-- Date: no source
+- Date: [Ultimate Race Pro](https://archive.org/details/UltimateRacePro): `CAREDI1.BF` is dated 12 January 1998
 - <https://en.wikipedia.org/wiki/Ultimate_Race_Pro>
 - [Game Extractor, `Viewer_BF_BANKFILEV113_IMAGE.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BF_BANKFILEV113_IMAGE.java)
 - [Game Extractor, `Plugin_BF_BANKFILEV113.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_BF_BANKFILEV113.java)

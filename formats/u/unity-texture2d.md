@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Unity Texture2D
@@ -50,11 +50,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of UnityPy: [`atlas_test`](https://github.com/K0lb3/UnityPy/blob/5ede011be3a9e2613085690995ff529ff2a96e9f/tests/samples/atlas_test), [`banner_1`](https://github.com/K0lb3/UnityPy/blob/5ede011be3a9e2613085690995ff529ff2a96e9f/tests/samples/banner_1) and [`xinzexi_2_n_tex`](https://github.com/K0lb3/UnityPy/blob/5ede011be3a9e2613085690995ff529ff2a96e9f/tests/samples/xinzexi_2_n_tex)
 
 ## Original software
 
-None recorded yet.
+- [Unity engine collection](https://archive.org/details/unity-engine-collection): installers of the Unity editor
+- [Unity 2019.4.1f1](https://archive.org/details/unity-setup-64), Windows, the installer of the editor (1,569,790,152 bytes)
 
 ## Related formats
 

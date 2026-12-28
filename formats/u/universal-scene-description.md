@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Universal Scene Description (USD)
@@ -58,11 +58,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of the USD working group: [`McUsd.usda`](https://github.com/usd-wg/assets/blob/091bb5c6f8eb665ad4cf9d6c10025cecc07eda88/full_assets/McUsd/McUsd.usda) (116,893 bytes), [`McUsd.usdz`](https://github.com/usd-wg/assets/blob/091bb5c6f8eb665ad4cf9d6c10025cecc07eda88/full_assets/McUsd/McUsd.usdz) (4,722,810) and [`SoC-ElephantWithMonochord.usdc`](https://github.com/usd-wg/assets/blob/091bb5c6f8eb665ad4cf9d6c10025cecc07eda88/full_assets/ElephantWithMonochord/SoC-ElephantWithMonochord.usdc) (851,298)
+- [`basisCurves.usda`](https://github.com/PixarAnimationStudios/OpenUSD/blob/c90657089762f2031ee24a0f253b545c18c53840/extras/usd/examples/usdGeomExamples/basisCurves.usda) (6,250 bytes), an example of Pixar
+- [Models of Apple products](https://archive.org/details/apple_usdz_early_2022): `.usdz` files of early 2022, such as `airtag_ios14.usdz` (580,752 bytes)
 
 ## Original software
 
-None recorded yet.
+- [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD/releases), Pixar, free, with source: the oldest release there is [0.7.0](https://github.com/PixarAnimationStudios/OpenUSD/releases/tag/v0.7.0) of 8 August 2016
 
 ## Related formats
 

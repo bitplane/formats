@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Ultimate Mortal Kombat 3 model (MESHSET)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ultimate Mortal Kombat 3 for iPad 1.2.56](https://archive.org/details/Ultimate_Mortal_Kombat__3_for_iPad_1.2.56_ios_3.2), Electronic Arts, iOS 3.2 or later. Its files were not looked through
 
 ## Related formats
 

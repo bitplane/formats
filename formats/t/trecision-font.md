@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Trecision font (nlfont.fnt)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Nightlong: Union City Conspiracy](https://archive.org/details/nightlong_ITA), Trecision, 1998, Windows, Italian, images of the 3 CDs
+- [Nightlong: Union City Conspiracy](https://archive.org/details/nightlong-union-city-conspiracy-german-pc), 1998, Windows, German
 
 ## Related formats
 

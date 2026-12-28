@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The [download page of the game](https://web.archive.org/web/20110830020417/http://www.travia2.co.kr:80/pds/client_01.asp) of August 2011 (archived copy) names the installer `Travia2_KOR_Live_20110823.exe`, but no saved copy of the file was found. archive.org was searched for the game and for its later western name, Erebus.
 
 ## Related formats
 

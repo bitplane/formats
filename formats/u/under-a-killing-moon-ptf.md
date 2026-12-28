@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # PTF film (Under a Killing Moon)
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Under a Killing Moon, demo](https://archive.org/details/UnderKillingMoon): `.AP` files in the folder `MOONDEMO`, such as `HELP.AP` (32,851 bytes) and `GRAPHICS.AP` (420,560). Which of them hold films was not checked
+- [Under a Killing Moon](https://archive.org/details/Under_a_Killing_Moon_1994_U.S._Gold), disc 1: `C18VID.AP` (68,419,062 bytes) in the folder `MASTERTX/CHAP01`
 
 ## Original software
 
-None recorded yet.
+- [Under a Killing Moon, demo](https://archive.org/details/UnderKillingMoon), Access Software, 1994, DOS
+- [Under a Killing Moon](https://archive.org/details/Under_a_Killing_Moon_1994_U.S._Gold), Access Software, 1994, DOS, images of the 4 CDs
 
 ## Related formats
 

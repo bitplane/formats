@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["threads"]
 mime_types: []
-platforms: []
+platforms: ["Macintosh", "Windows"]
 developers: ["Ursa Software"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Ursa thread palette (THREADS)
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MacStitch](https://archive.org/details/tucows_204746_MacStitch), Ursa Software, Macintosh, from the Tucows collection (1,576,449 bytes). Its files were not looked through
 
 ## Related formats
 

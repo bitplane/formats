@@ -60,7 +60,7 @@ None found. The source of [libembroidery](https://github.com/Embroidermodder/lib
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for Toyota: it has only manuals of the machines. A web search found no download of a Toyota program, and no address of a Toyota site for embroidery that answers.
 
 ## Related formats
 

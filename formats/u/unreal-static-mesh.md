@@ -7,8 +7,8 @@ extensions: ["usx", "upk", "uasset"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Epic Games"]
-first_released: ""
-date_basis: ""
+first_released: "<=2005"
+date_basis: "sourced limit: the date of a forum topic with such a package"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Unreal Engine static mesh
@@ -55,11 +55,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`R6AlpineStaticMeshes.rar`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/308_R6AlpineStaticMeshes.rar) (231,795 bytes), attached to a [forum topic about Rainbow Six 3](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Rainbow%20Six%203_1343.md). The name speaks of static meshes; the post calls the packages texture packages
 
 ## Original software
 
-None recorded yet.
+- [Unreal Development Kit, beta of 2009](https://archive.org/details/beta-2009), Epic Games, Windows, disc image: the third engine with its editor
+- [Unreal Development Kit, July 2012 beta 2](https://archive.org/details/udkinstall-2012-07-beta-2), Epic Games, 19 July 2012, Windows (1,941,086,000 bytes)
 
 ## Related formats
 
@@ -104,3 +105,4 @@ A section names its material, the first index, the number of triangles, and the 
 - [Viewer_U_StaticMesh_Generic.java](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_U_StaticMesh_Generic.java)
 - [Viewer_UE2_StaticMesh_Generic.java](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_UE2_StaticMesh_Generic.java)
 - [Viewer_UE3_StaticMesh.java](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_UE3_StaticMesh.java)
+- Date: [XeNTaX forum, Rainbow Six 3](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Rainbow%20Six%203_1343.md), 22 June 2005

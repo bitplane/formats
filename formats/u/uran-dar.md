@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Uran DAR picture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [College Terra Story](https://archive.org/details/college-terra-story-1998-pc_202205), Uran, published by KID, 28 August 1998, Windows, disc image. Not checked that it has this format
+- [College Terra Story](https://archive.org/details/college_terra_story), the same game, another copy of the disc
 
 ## Related formats
 

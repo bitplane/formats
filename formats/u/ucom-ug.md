@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Ucom UG picture
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Games of the maker. Which of them have this format was not checked.
+
+- [Green Oasis](https://archive.org/details/green-oasis), 20 January 1992, NEC PC-98, floppy disk images
+- [Jinsei Quiz Game da!](https://archive.org/details/jinsei-quiz-game-da), 6 March 1992, NEC PC-98, floppy disk images
+- [Cross Changer](https://archive.org/details/cross-changer), 14 July 1994, NEC PC-98, floppy disk images
 
 ## Related formats
 

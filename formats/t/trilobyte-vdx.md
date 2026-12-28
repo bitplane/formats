@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # VDX video (The 7th Guest)
@@ -54,11 +54,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [The 7th Guest](https://archive.org/details/The_7th_Guest_-_MSDOS_Eng), CD 1: 18 `.GJD` files in the folder `T7G`, such as [`P.GJD`](https://archive.org/download/The_7th_Guest_-_MSDOS_Eng/The_7Th_Guest_Cd1.iso/T7G%2FP.GJD) (11,897,552 bytes) and `INTRO.GJD` (30,611,047)
 
 ## Original software
 
-None recorded yet.
+- [The 7th Guest](https://archive.org/details/The_7th_Guest_-_MSDOS_Eng), Trilobyte, 1993, DOS, images of the 2 CDs
+- [The 7th Guest 1.2](https://archive.org/details/7-th-guest-1), 1993, DOS, British release, images of the 2 CDs
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Tyrian picture file
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Tyrian 2.1](https://archive.org/details/TyrianV2.1SW1996EpicMegaGamesInc.Action): [`TYRIAN.PIC`](https://archive.org/download/TyrianV2.1SW1996EpicMegaGamesInc.Action/TYRIANv2.1.ZIP/TYRIAN.PIC) (365,969 bytes)
+- [Tyrian 2000](https://archive.org/details/msdos_Tyrian_2000_1999): [`TYRIAN.PIC`](https://archive.org/download/msdos_Tyrian_2000_1999/Tyrian_2000_1999.zip/Tyrian20%2FTYRIAN.PIC) (367,161 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Tyrian 2.1](https://archive.org/details/TyrianV2.1SW1996EpicMegaGamesInc.Action), Epic MegaGames, 1996, DOS, shareware
+- [Tyrian 2000](https://archive.org/details/msdos_Tyrian_2000_1999), 1999, DOS, freeware
 
 ## Related formats
 

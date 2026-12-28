@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Ultima VII shape
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Complete Ultima VII](https://archive.org/details/Complete_Ultima_VII_The_1995_Electronic_Arts), Origin Systems, 1995, DOS, disc image: both parts of the game, packed in `ULTIMA7.ZIP` and `SERPENT.ZIP`
 
 ## Related formats
 

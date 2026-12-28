@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the game. The [site of the game](https://web.archive.org/web/20061231194252/http://www.universalcentury.net:80/) is in the Web Archive, but no download of the program was found in the pages that were opened. The game closed in 2007.
 
 ## Related formats
 

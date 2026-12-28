@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Ultima Underworld GR picture file
@@ -49,11 +49,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Ultima Underworld, demo](https://archive.org/details/msdos_UWDEMO_shareware): 31 `.GR` files, such as [`COMPASS.GR`](https://archive.org/download/msdos_UWDEMO_shareware/UWDEMO.zip/DATA%2FCOMPASS.GR) (5,846 bytes), [`OBJECTS.GR`](https://archive.org/download/msdos_UWDEMO_shareware/UWDEMO.zip/DATA%2FOBJECTS.GR) (29,452) and [`DOORS.GR`](https://archive.org/download/msdos_UWDEMO_shareware/UWDEMO.zip/DATA%2FDOORS.GR) (26,748)
 
 ## Original software
 
-None recorded yet.
+- [Ultima Underworld, demo](https://archive.org/details/msdos_UWDEMO_shareware), DOS
+- [Ultima Underworld: The Stygian Abyss](https://archive.org/details/003525-UltimaUnderworldTheStygianAbyss), 1992, DOS, images of the 5 floppy disks
+- [Ultima Underworld 1 and 2](https://archive.org/details/UltimaUnderworld12USA), 1993, DOS
 
 ## Related formats
 
