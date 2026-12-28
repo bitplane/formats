@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-Not found. The titles and texts on archive.org were searched for the name on 28 December 2026.
+Not found. The titles and texts on archive.org were searched for the name on 28 December 2026. They have only [the Michelin Red Guide for Europe, 2001](https://archive.org/details/tucows_181203_Michelin_Red_Guide_-_Europe_2001), a guide to hotels; nothing ties it to the ending `.big`.
 
 ## Related formats
 

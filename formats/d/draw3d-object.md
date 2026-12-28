@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The titles on archive.org and the repositories on GitHub were searched for the name on 28 December 2026. The program is named in the [Guide to Graphics Software Tools](https://archive.org/details/guidetographicss0000chen) of 2003, as a program for Windows that makes models.
 
 ## Related formats
 

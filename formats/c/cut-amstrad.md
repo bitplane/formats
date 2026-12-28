@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["cut"]
 mime_types: []
 platforms: ["Amstrad CPC", "Amstrad PCW"]
-developers: []
-first_released: "<=1988"
-date_basis: "sourced limit: Stop Press in a magazine"
+developers: ["Advanced Memory Systems"]
+first_released: "1987"
+date_basis: "sourced: the year of Stop Press at CPC-Power"
 registry_ids:
   just_solve: "CUT (Amstrad)"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # CUT (Amstrad)
@@ -54,7 +54,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Stop Press by Advanced Memory Systems (AMS), written by Gary Allen, 1987, for the Amstrad CPC:
+
+- [TOSEC collection for the Amstrad](https://archive.org/details/TOSEC-Amstrad), folder `CPC/Applications/[DSK]`: `Stop Press (19xx)(AMX Systems)(Disk 1 of 2).zip` and the disk of fonts, `(Disk 2 of 2)(Fonts Disk).zip`
+- [AMX Stop Press at CPC-Power](https://www.cpc-power.com/index.php?page=detail&num=4657), a page on the program
+
+None of the disks was opened for this page. The version for the PCW was not found.
 
 ## Related formats
 
@@ -70,7 +75,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: [8000 Plus 19, April 1988](https://archive.org/details/8000-plus-magazine-19), which calls Stop Press for the PCW new
+- Date, maker: [AMX Stop Press at CPC-Power](https://www.cpc-power.com/index.php?page=detail&num=4657)
+- [8000 Plus 19, April 1988](https://archive.org/details/8000-plus-magazine-19), which calls Stop Press for the PCW new
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CUT_(Amstrad)), CC0
 - <https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/MicroDesignCut>
 - <http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html>

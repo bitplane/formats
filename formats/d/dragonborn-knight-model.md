@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["mesh", "skin", "skel"]
 mime_types: []
 platforms: ["Android"]
-developers: []
-first_released: "<=2023"
-date_basis: "sourced limit: version 10.40 of 3D Object Converter, June 2023"
+developers: ["Perfect World Games"]
+first_released: "<=2021"
+date_basis: "sourced limit: version 1.4.1 of the game is dated 16 April 2021"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # Dragonborn Knight model (MESH, SKIN, SKEL)
 
-The 3D models of Dragonborn Knight, a game for Android. Standing things are `.mesh` files; figures are a `.skin` with the shape and a `.skel` with the bones. All lie packed in a `.pak` file.
+The 3D models of Dragonborn Knight, a game for Android by Perfect World Games. Standing things are `.mesh` files; figures are a `.skin` with the shape and a `.skel` with the bones. All lie packed in a `.pak` file.
 
 ## How to recognise it
 
@@ -56,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [Dragonborn Knight 1.4.1](https://apkpure.com/dragonborn-knight/com.pwrd.lodk), 16 April 2021, 661 MB, for Android 4.2 and newer, at APKPure
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -74,6 +76,7 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 
 ## Sources
 
+- Date, maker: [the game at APKPure](https://apkpure.com/dragonborn-knight/com.pwrd.lodk)
 - [.skin/.skel/.anim formats](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/.skin.skel.anim%20formats_26533.md)
 - [decrypt pak file](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/decrypt%20pak%20file_26527.md)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)

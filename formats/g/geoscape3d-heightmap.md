@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["raw"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
-first_released: "<=2004"
-date_basis: "sourced limit: version 2.40 of 3D Object Converter, January 2004"
+first_released: "<=2003"
+date_basis: "sourced limit: the program's site was saved on 15 December 2003"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # Geoscape3D height map (RAW)
 
-A square of heights from Geoscape3D, without a header. No other source on the file was found, so this page rests on the list of 3D Object Converter, a closed Windows program that opens it.
+A square of heights from Geoscape3D, a Windows program for making landscapes, sold by The Game Creators. The file has no header. No description of the file was found, so this page rests on the list of 3D Object Converter, a closed Windows program that opens it.
 
 ## How to recognise it
 
@@ -52,7 +52,13 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+In the web archive, by The Game Creators:
+
+- [Geoscape3D 1.2.0.10, trial version](http://web.archive.org/web/20060206063731/http://files2.thegamecreators.com:80/geoscape/trial/Geo3d12010Setup.exe), 7 July 2004, 6.8 MB. What it exports has the word "Geoscape3d" written across it
+- [Kit for plug-ins](http://web.archive.org/web/20060206051237/http://files2.thegamecreators.com:80/geoscape/PluginSDK.zip): for reading, writing and changing landscapes. Plug-ins run only in the paid version
+- [Map tester](http://web.archive.org/web/20060206063737/http://files2.thegamecreators.com:80/geoscape/tester.zip)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -64,9 +70,10 @@ The list describes it as "XxX Short": as many rows as columns, each height a 16-
 
 ## Open questions and notes
 
-The name was searched for by itself on archive.org, the repositories of GitHub and the web on 28 December 2026, without finding anything on the file.
+No description of the file was found on archive.org, GitHub or the web on 28 December 2026. The kit for plug-ins below has functions for heightmaps and may describe them; it was not opened.
 
 ## Sources
 
+- Date, seller: [Geoscape3D, trial version](http://web.archive.org/web/20070103211258/http://geoscape.thegamecreators.com:80/?f=trial); its site was first saved on 15 December 2003
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)

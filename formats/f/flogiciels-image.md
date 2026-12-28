@@ -52,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+Not found. The titles on archive.org and the repositories on GitHub were searched for the name on 28 December 2026. The site flogiciels.com, as saved in 2013, is about something else.
 
 ## Related formats
 

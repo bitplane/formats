@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-Not found. The titles and texts on archive.org were searched for the name on 28 December 2026.
+Not found. The titles and texts on archive.org were searched for the name on 28 December 2026. The site believe3d.com is about something else.
 
 ## Related formats
 

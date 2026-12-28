@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-Not found. The titles on archive.org were searched for the name on 28 December 2026.
+Not found. The titles on archive.org were searched for the name on 28 December 2026. By the name it could belong to [CableMod](https://cablemod.com/), a maker of cables for computers; its site was looked at and offers no program to download.
 
 ## Related formats
 

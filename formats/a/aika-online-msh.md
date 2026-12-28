@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-Not found. The titles on archive.org were searched for the name on 28 December 2026.
+Not found. The titles on archive.org were searched for the name on 28 December 2026. The web archive has [the site of the game at gPotato](http://web.archive.org/web/20130207233621/http://aika.gpotato.com/) from 2013, but its pages could not be opened that day.
 
 ## Related formats
 

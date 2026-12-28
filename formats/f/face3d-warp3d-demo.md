@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The titles on archive.org and the repositories on GitHub were searched for the name on 28 December 2026. So were the files of Aminet. [A collection of files for Warp3D](https://archive.org/details/3-dworld) has packed demos, but none is called Face3d.
 
 ## Related formats
 
