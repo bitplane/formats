@@ -32,7 +32,7 @@ There is no fixed mark. The data are ASN.1 elements, and the first one, the docu
 
 | Version | Date |
 |---|---|
-| 1.0, document TTG/87-42 | 30 September 1987 |
+| 1.0, document TTG/87-42, revision 1.2 | 30 September 1987 |
 | 2.0, document TTG/88-14, proposed as an addition to ISO 8613-7 | February 1988 |
 
 The group later made its format a profile of the Office Document Architecture (ODA, ISO 8613). The American military standard MIL-R-28002A names this work as its raster file type II.
@@ -68,7 +68,8 @@ None recorded yet.
 - The numbers and lists are coded as ASN.1 (ISO 8824 and 8825).
 - One page is one picture with one bit for each point.
 - Tiles are 512 by 512 points. Up to 980 tiles must be possible for a page.
-- Each tile is packed as CCITT Group 4 (T.6) or is a plain bitmap. In T.6 data the first bit of each eight is the lowest bit of the byte.
+- Each tile is packed as CCITT Group 4 (T.6) or is a plain bitmap. In T.6 data the first bit of each eight is the lowest bit of the byte. In a plain bitmap it can be the highest or the lowest; the file says which.
+- In version 2.0 a tile can be missing, or be marked as all black or all white.
 - 200 points to the inch is the basic resolution; others can be agreed on.
 - Places and sizes are counted in units of 1/1200 inch.
 

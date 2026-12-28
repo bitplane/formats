@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Amiga"]
 developers: []
 first_released: "<=1990"
-date_basis: "sourced limit: Amiga Byte 24, August 1990"
+date_basis: "sourced limit: Amiga Byte 24, August/September 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -40,7 +40,7 @@ None recorded.
 
 ## Documentation
 
-- [Amiga Byte 24, August 1990](https://archive.org/details/AmigaByte24): article on the program, in Italian
+- [Amiga Byte 24, August/September 1990](https://archive.org/details/AmigaByte24): article on the program, in Italian
 - [TrID: UltraDesign font](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/u/ufnt-ud.trid.xml): the first bytes
 
 ## Samples
@@ -65,5 +65,5 @@ The drawings of the program have the ending `.uvw`. No copy of the program was f
 
 ## Sources
 
-- [Amiga Byte 24, August 1990](https://archive.org/details/AmigaByte24)
+- [Amiga Byte 24, August/September 1990](https://archive.org/details/AmigaByte24)
 - [TrID: UltraDesign font](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/u/ufnt-ud.trid.xml)
