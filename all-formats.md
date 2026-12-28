@@ -3772,6 +3772,7 @@
 | ~2006 | [Hasselblad 3FR](formats/h/hasselblad-3fr.md) | 3fr | camera raw | library |
 | <=2006 | [Hiper-C (Oki)](formats/h/hiper-c.md) |  | raster | open tool |
 | <=2006 | [INTERLIS 2 transfer file](formats/i/interlis-2-xtf.md) | xtf xml | vector, scientific or geospatial | library |
+| <=2006 | [iPod game pictures (PIX, LCD5)](formats/i/ipod-game-pix.md) | pix lcd5 | texture, raster | closed program only |
 | 2006 | [Irrlicht scene (IRR)](formats/i/irrlicht-scene.md) | irr | 3D model or scene | open tool |
 | <=2006 | [Ivy Arts IVI](formats/i/ivy-arts-ivi.md) | ivi ipk | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | >=2006 | [iWeb site file (SITES2)](formats/i/iweb-domain.md) | sites2 webtheme webtemplate | document, catalogue or container | original software |
@@ -5782,7 +5783,6 @@
 |  | [IPAC IES picture](formats/i/ipac-ies.md) | ies | raster | open tool |
 |  | [IPAnalyzer IPA](formats/i/ipanalyzer-ipa.md) | ipa | raster, scientific or geospatial | open tool |
 |  | [IPIX spherical panorama](formats/i/ipix.md) | ipx ips | raster | original software |
-|  | [iPod game pictures (PIX, LCD5)](formats/i/ipod-game-pix.md) | pix lcd5 | texture, raster | closed program only |
 |  | [iPod Photo Database](formats/i/ipod-photo-database.md) |  | raster | library |
 |  | [IRIS Showcase presentation](formats/i/iris-showcase.md) | showcase sc | vector, document, catalogue or container | original software |
 |  | [ISCE raster](formats/i/isce-raster.md) | xml | scientific or geospatial | library |

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "versions"]
+needs: ["date", "specification", "versions"]
 ---
 
 # iMindMap map (IMX)
@@ -49,13 +49,11 @@ A ZIP file (`PK 03 04`). The eleven files that TrID was made from hold `data.xml
 
 ## Samples
 
-None recorded yet.
+- Templates of the program, by the list of the item [iMindMap Ultimate 10.1.1](https://archive.org/details/iMindMap_Ultimate_10.1.1_Multilingual), which is linked below as a changed copy: `Decision Making.imx` (78,521 bytes), `Creating a Handout.imx` (107,233 bytes) and `Sales Strategy.imx` (133,013 bytes)
 
 ## Original software
 
 - [iMindMap Ultimate 10.1.1](https://archive.org/details/iMindMap_Ultimate_10.1.1_Multilingual), for Windows. Changed copy: beside the installer of 2018 the archive has a folder `Crack`; no unchanged copy was found
-
-It was not opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples"]
+needs: ["date", "specification"]
 ---
 
 # IPIX spherical panorama
@@ -38,8 +38,6 @@ None recorded.
 |---|---|
 | [IPIX Interactive Studio](https://archive.org/details/interactive-studio-full-win-1-1) | the maker's program. It can also save as JPEG and QuickTime VR |
 
-The program was not opened for this page.
-
 ## Documentation
 
 - [Wikipedia: IPIX](https://en.wikipedia.org/wiki/IPIX): the company, the keys and what the programs could save
@@ -48,15 +46,13 @@ The program was not opened for this page.
 
 ## Samples
 
-None recorded yet.
+- In the collection [pronom-research](https://github.com/glepore70/pronom-research/tree/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/ipx): [`bckrm_03_lores.ipx`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/ipx/bckrm_03_lores.ipx) (64,220 bytes), [`front_01_java.ipx`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/ipx/front_01_java.ipx) (67,020 bytes), [`front_03_lores.ipx`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/ipx/front_03_lores.ipx) (72,844 bytes)
 
 ## Original software
 
 - [IPIX Interactive Studio 1.1](https://archive.org/details/interactive-studio-full-win-1-1) for Windows
 - Perhaps a changed copy: [iPIX Real Estate Wizard 3.5.0](https://archive.org/details/real-estate-wizard_3_5_0) (2004). Its description suggests that the program no longer asks for its key
 - Changed copy: [iPIX Wizard 2.0, Nikon edition](https://archive.org/details/ipxwiznk) (2000) for Windows. The item holds a crack beside the installer. No unchanged copy of this edition was found
-
-None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["inAVisionDrawing"]
 opened_by: "original software"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # In-A-Vision
@@ -63,6 +63,7 @@ None found yet.
 
 - [dexvert samples: inAVisionDrawing](https://sembiance.com/fileFormatSamples/image/inAVisionDrawing/)
 - [In-A-Vision 1.23](https://archive.org/details/invision): `ENGINE.PIC`, `F-18.PIC`, `GRFXDSGN.PIC` and `HOUSE.PIC`
+- Direct links to some of these: [`F-18.PIC`](https://archive.org/download/invision/invision.zip/INVISION/F-18.PIC) (39,264 bytes), [`GRFXDSGN.PIC`](https://archive.org/download/invision/invision.zip/INVISION/GRFXDSGN.PIC) (52,097 bytes)
 
 ## Original software
 

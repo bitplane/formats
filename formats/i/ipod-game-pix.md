@@ -7,8 +7,8 @@ extensions: ["pix", "lcd5"]
 mime_types: []
 platforms: ["iPod"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2006"
+date_basis: "sourced limit: the date of the file Vortex.raw.lcd5 in the archive of iPod games"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "developer"]
+needs: ["specification", "developer"]
 ---
 
 # iPod game pictures (PIX, LCD5)
@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- By the ending, in [release 16 of the preservation project](https://archive.org/details/icgpp), one 7z archive of 14 GB. In the folder of the game with the number 66686, of November 2007: `battery_5551.pix` (1,672 bytes), `scroll_a8.pix` (1,800 bytes) and `eaLogo_5551.pix` (5,072 bytes). In other games: `11800/reversilaunchn58.raw.lcd5` (5,016 bytes, 2008) and `12345/Vortex.raw.lcd5` (138,256 bytes, September 2006)
 
 ## Original software
 
@@ -54,8 +54,6 @@ Apple sold games for iPods with a click wheel in its iTunes Store from 2006 to 2
 
 - [iPod Click Wheel Games Archive](https://archive.org/details/ipod-click-wheel-games-archive): games as `.ipg` files, such as Bejeweled and Brain Challenge
 - [iPod Clickwheel Games Preservation Project](https://github.com/Olsro/ipodclickwheelgamespreservationproject): how to get such games onto an iPod again, and [its release 16](https://archive.org/details/icgpp)
-
-None of them was opened for this page. Which of the games have PIX or LCD5 files is not known.
 
 ## Related formats
 
@@ -71,6 +69,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: the date of the file Vortex.raw.lcd5 in the archive of iPod games
 - [Import and export formats](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/)
 - <https://en.wikipedia.org/wiki/IPod_game>: years and number of games

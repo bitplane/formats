@@ -57,7 +57,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-None recorded yet.
+- In the collection [pronom-research](https://github.com/glepore70/pronom-research/tree/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/im): [`sls.im`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/im/sls.im) (7,130 bytes), [`sl4s.im`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/im/sl4s.im) (13,740 bytes), [`KanTri.im`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/im/KanTri.im) (15,220 bytes). The collection calls them HSI JPEG and gives `hsi` and a line feed (hex `68 73 69 0A`) as their first bytes, not `hsi1`. So they are perhaps another form
 
 ## Original software
 
@@ -65,7 +65,7 @@ None recorded yet.
 - [Image Alchemy 1.6](https://archive.org/details/msdos_shareware_fb_ALCH16) (May 1992), DOS, with its manual and an addendum as text files
 - [Image Alchemy 1.10](https://archive.org/details/alchemy.1.10.tar) (1997), Linux; its page says that it works on a modern Linux once the old library `libc.so.5` is installed
 
-None of them was opened for this page. The option `--j` writes the format. The file `SAMPLE.JPG` in the DOS packages is an ordinary JPEG.
+The option `--j` writes the format. The file `SAMPLE.JPG` in the DOS packages is an ordinary JPEG.
 
 ## Related formats
 

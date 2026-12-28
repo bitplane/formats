@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # IDW (IntelliDraw)
@@ -61,7 +61,8 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-- On the disks of [IntelliDraw 2.0](https://archive.org/details/disk-2_202104), packed by the installer: files with the ending `.ID_`, such as `BASICDRW.ID_` in `DISK1.zip`. No unpacked file was found
+- On the disks of [IntelliDraw 2.0](https://archive.org/details/disk-2_202104), packed by the installer: files with the ending `.ID_`, such as `BASICDRW.ID_` in `DISK1.zip`
+- In the collection [pronom-research](https://github.com/glepore70/pronom-research/tree/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/idw): [`PASTELS.IDW`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/idw/PASTELS.IDW) (16,838 bytes), [`PICTFRM2.IDW`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/idw/PICTFRM2.IDW) (19,308 bytes), [`FOLDEDCO.IDW`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/idw/FOLDEDCO.IDW) (19,854 bytes), [`WALLTPLT.IDW`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/i/idw/WALLTPLT.IDW) (21,481 bytes)
 
 ## Original software
 

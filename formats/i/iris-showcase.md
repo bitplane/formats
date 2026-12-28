@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "documentation", "reverse engineering"]
+needs: ["date", "documentation", "reverse engineering"]
 ---
 
 # IRIS Showcase presentation
@@ -51,14 +51,14 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: irisShowcase](https://sembiance.com/fileFormatSamples/document/irisShowcase/), such as `Laguna_flybox_template.sc` (24,960 bytes), `misc3` (42,900 bytes) and `blix.showcase` (639,427 bytes)
 
 ## Original software
 
 - [Desktop Special Edition 1.0 for Support Customers](https://archive.org/details/desktop-special-edition-1.0-for-support-customers) (September 1995, IRIX 5.3 or 6.1): the item names Showcase 3.3.2
 - [Desktop Special Edition 1.1](https://archive.org/details/SGIDesktopSpecialEdition11) (1995); whether it has Showcase was not checked
 
-By the university's guide the program came with every Silicon Graphics workstation, at the time of IRIX 5.2. None of them was opened for this page.
+By the university's guide the program came with every Silicon Graphics workstation, at the time of IRIX 5.2.
 
 ## Related formats
 
