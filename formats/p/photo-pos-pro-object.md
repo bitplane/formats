@@ -56,7 +56,7 @@ None known.
 
 ## Technical specification
 
-Not described. The objects of the program are lines, shapes, texts and pictures.
+Not described. The objects of the program are, among others, lines, arrows, shapes and texts. Whole pictures with layers are saved as `.fpos`.
 
 ## Open questions and notes
 

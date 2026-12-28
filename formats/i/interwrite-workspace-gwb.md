@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["gwb"]
 mime_types: []
 platforms: ["Windows", "macOS", "Linux"]
-developers: ["eInstruction"]
+developers: ["Interwrite Learning", "eInstruction"]
 first_released: "<=2008"
 date_basis: "sourced limit: [a school handout](http://edtech-training.weebly.com/uploads/1/1/2/7/11275296/interwriteworkspacehandout.pdf) last changed on 2 January 2008"
 registry_ids:
@@ -63,8 +63,10 @@ Not described.
 ## Open questions and notes
 
 - Genstat has another file with the ending `.gwb`. It starts with `GWB`, the byte 01 and `DBB`.
+- eInstruction bought Interwrite Learning in 2008, says [Wikipedia](https://en.wikipedia.org/wiki/EInstruction).
 
 ## Sources
 
 - [Interwrite Workspace handout](http://edtech-training.weebly.com/uploads/1/1/2/7/11275296/interwriteworkspacehandout.pdf)
 - [TrID list](https://mark0.net/soft-trid-deflist-g.html)
+- <https://en.wikipedia.org/wiki/EInstruction>

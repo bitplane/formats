@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| [LDView](https://github.com/tcobbs/ldview/tree/796cd4d9affd13855320680dbd749d17fd2be92d) | open viewer for LDraw models; a magazine says that it can use L3B files |
+| [LDView](https://github.com/tcobbs/ldview/tree/796cd4d9affd13855320680dbd749d17fd2be92d) | open viewer for LDraw models; a magazine says that it can use L3B files. Its code does not name the ending, but its window for opening files can also show all files |
 | SR 3D Builder | the original program |
 
 ## Documentation

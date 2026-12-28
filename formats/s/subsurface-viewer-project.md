@@ -58,7 +58,19 @@ None known.
 
 ## Technical specification
 
-The files inside are not described.
+The Flemish manual lists what is in the file of its model G3Dv2:
+
+| File | Content |
+|---|---|
+| `.asc` | ArcASCII grids: the base of each layer, and the height of the ground |
+| `.blg` | descriptions of the boreholes, with the columns ID and Depth; text |
+| `.gleg` | legend: code, description and RGB colour of each layer; text |
+| `.gvs` | the layers and their order from top to bottom; text |
+| `.shp`, `.shx`, `.dbf` | maps of the faults |
+| `.jpg`, `.gif` | pictures that explain the layers |
+| `TheModel.esv` | encrypted; the viewer needs it to open the model |
+
+Some maps in it are encrypted too. Their names end in `GSI3DEncrypt`.
 
 ## Open questions and notes
 

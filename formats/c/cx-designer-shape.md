@@ -22,7 +22,7 @@ needs: ["date", "samples", "specification", "original software"]
 
 # CX-Designer shape (VEC)
 
-Pictures of buttons for CX-Designer, a program that makes the screens of Omron operator panels.
+Pictures of switches for CX-Designer, a program that makes the screens of Omron operator panels.
 
 ## How to recognise it
 
