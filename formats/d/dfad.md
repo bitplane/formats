@@ -3,7 +3,7 @@ id: dfad
 name: "DFAD"
 also_known_as: ["Digital Feature Analysis Data", "DLMS culture data"]
 kinds: ["vector", "scientific or geospatial"]
-extensions: []
+extensions: ["lvc"]
 mime_types: []
 platforms: []
 developers: ["U.S. Defense Mapping Agency"]
@@ -171,6 +171,7 @@ A value can be `NA`. A part has: 4 characters absolute and 4 relative accuracy, 
 - The layout comes from Laser-Scan's programs alone. The specification of the Defense Mapping Agency wasn't seen
 - The lists of codes for surface materials (1 to 13) and features aren't in these sources. Neither is the exact meaning of the directions
 - Laser-Scan's comment calls bit 1 the "rightmost", but its code takes the highest bit
+- A [list of formats](http://www.leestudio.net/Network/format.htm) gives the ending `.lvc` for DFAD. Where that comes from was not found.
 
 ## Sources
 

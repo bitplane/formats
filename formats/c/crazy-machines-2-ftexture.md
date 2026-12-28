@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Crazy Machines archive (FST)](../c/crazy-machines-fst.md), from the same series of games
 
 ## Technical specification
 

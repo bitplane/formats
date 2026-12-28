@@ -3,7 +3,7 @@ id: lotus-freelance-presentation
 name: "Lotus Freelance presentation"
 also_known_as: ["Freelance SmartMaster"]
 kinds: ["document, catalogue or container"]
-extensions: ["prz", "mas", "pre"]
+extensions: ["prz", "mas", "pre", "dgm", "sym"]
 mime_types: ["application/vnd.lotus-freelance"]
 platforms: ["Windows", "OS/2"]
 developers: ["Lotus Development"]
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["lotusFreelancePresentation", "freelanceGraphicsSmartmaster"]
-opened_by: "original software"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "documentation", "specification", "reverse engineering"]
 ---
@@ -35,7 +35,7 @@ PRONOM has almost the same beginning for the SmartMaster, with the text `Bullete
 
 ## Versions and variants
 
-No versions were found.
+Freelance keeps two libraries beside its SmartMasters: `.dgm` for diagrams and `.sym` for clip art, according to a [Japanese list of endings](http://web.archive.org/web/20001026183921id_/http://www.jisyo.com:80/viewer/list/T_presentation.shtml). How these files start was not found.
 
 ## What opens it
 
@@ -87,3 +87,4 @@ Not known.
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Lotus Freelance Graphics Presentation; Freelance Graphics Smartmaster)
 - [dexvert's list of formats it cannot open](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/UNSUPPORTED.md)
 - File list of the [CD of PC Plus, December 1998](https://archive.org/details/lotus-freelance-97-for-windows-pc-plus-super-cd-edition-december-1998-issue-146-1998-12-english-cd)
+- `.dgm` and `.sym`: [list of endings on jisyo.com](http://web.archive.org/web/20001026183921id_/http://www.jisyo.com:80/viewer/list/T_presentation.shtml), in Japanese

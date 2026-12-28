@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # SCS texture object (TOBJ)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Demo of Euro Truck Simulator 2](https://eurotrucksimulator2.com/demo.php), from the maker by way of Steam
 
 ## Related formats
 

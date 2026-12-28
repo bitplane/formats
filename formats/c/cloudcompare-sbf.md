@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [CloudCompare 2.14.0](https://github.com/CloudCompare/CloudCompare/releases/tag/v2.14.0), a release on GitHub
 
 ## Related formats
 

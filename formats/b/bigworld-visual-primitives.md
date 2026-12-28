@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # BigWorld model in World of Tanks (VISUAL, PRIMITIVES)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [World of Tanks](https://worldoftanks.eu/en/game/download/), the game itself, free from the maker; and [copies from 2017 and 2018](https://archive.org/details/Ephemeral_Software_Collection_World_of_Tanks_2017-2018) at the Internet Archive (33 GB). Neither was opened for this page
 
 ## Related formats
 

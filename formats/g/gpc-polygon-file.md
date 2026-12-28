@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Generic Polygon Clipper](https://github.com/LuaDist/gpc/tree/93cd87c6932386c40ec6aa024b44df43930cc8ba), a copy of the source on GitHub
 
 ## Related formats
 

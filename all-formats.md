@@ -1,6 +1,6 @@
 # All formats
 
-6428 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+6457 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -82,7 +82,7 @@
 | <=1983 | [BBN BitGraph graphics](formats/b/bbn-bitgraph-graphics.md) | bg | raster | original software |
 | ~1983 | [Commodore VIC-20 Picasso](formats/c/commodore-vic-20-picasso.md) | pic0 pic1 | raster | open tool |
 | 1983 | [DEC soft font (DRCS)](formats/d/dec-drcs-font.md) |  | game graphics, sprite or bitmap font | open tool |
-| <=1983 | [DFAD](formats/d/dfad.md) |  | vector, scientific or geospatial | open tool |
+| <=1983 | [DFAD](formats/d/dfad.md) | lvc | vector, scientific or geospatial | open tool |
 | 1983 | [Doodle! (C64)](formats/d/doodle-c64.md) | dd ddl jj | raster | open tool |
 | 1983 | [DR Draw drawing](formats/d/dr-draw-drawing.md) | pix | vector | original software |
 | ~1983 | [ERDAS LAN/GIS](formats/e/erdas-lan-gis.md) | gis lan | scientific or geospatial | open tool |
@@ -639,7 +639,7 @@
 | ~1989 | [P4I](formats/p/p4i.md) | p4i | raster | open tool |
 | <=1989 | [Page-Maker page (Nemesis)](formats/p/page-maker-nemesis.md) |  | raster | open tool |
 | <=1989 | [PageFlipper Plus F/X](formats/p/pageflipper-plus-fx.md) | pfx | animation | original software |
-| <=1989 | [PageRender 3D object](formats/p/pagerender-3d-object.md) | facet | 3D model or scene | original software |
+| <=1989 | [PageRender 3D object](formats/p/pagerender-3d-object.md) | facet fac | 3D model or scene | closed program only |
 | <=1989 | [Painter's Apprentice](formats/p/painter-s-apprentice.md) | ipa scr | raster | original software |
 | <=1989 | [PAMAP GIS map](formats/p/pamap-gis-map.md) | hdr rfl vfl dfl | raster, vector | closed program only |
 | ~1989 | [PC Screen Font (PSF)](formats/p/pc-screen-font.md) | psf psfu | game graphics, sprite or bitmap font | library |
@@ -954,7 +954,7 @@
 | <=1991 | [Lemmings graphics set (VGAGR and GROUND)](formats/l/lemmings-graphics-set.md) | dat | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | <=1991 | [Lemmings special picture (VGASPEC)](formats/l/lemmings-special-picture.md) | dat | game graphics, sprite or bitmap font, raster | open tool |
 | 1991 | [LEONARD's Sketch](formats/l/leonard-s-sketch.md) | ogf | vector | nothing found |
-| ~1991 | [Lotus Freelance presentation](formats/l/lotus-freelance-presentation.md) | prz mas pre | document, catalogue or container | original software |
+| ~1991 | [Lotus Freelance presentation](formats/l/lotus-freelance-presentation.md) | prz mas pre dgm sym | document, catalogue or container | closed program only |
 | 1991 | [Macromedia Action! presentation](formats/m/macromedia-action.md) | acp act sta tpl | document, catalogue or container, animation | original software |
 | <=1991 | [MAKIchan Graphics](formats/m/makichan-graphics.md) | mag max mki | raster | open tool |
 | ~1991 | [Mapletown Network](formats/m/mapletown-network.md) | ml1 mx1 nl3 | raster | open tool |
@@ -1021,6 +1021,7 @@
 | <=1991 | [Zeiss BIVAS](formats/z/zeiss-bivas.md) | dta | scientific or geospatial | open tool |
 | <=1991 | [Zeiss confocal microscope image (old)](formats/z/zeiss-cslm.md) |  | raster, scientific or geospatial | open tool |
 | ~1991 | [Zyxel](formats/z/zyxel.md) | fax | fax or scanned page | open tool |
+| <=1992 | [3D Environment Program (3DS, 3D2)](formats/0-9/3d-environment-program.md) | 3ds 3d2 | 3D model or scene | closed program only |
 | <=1992 | [Access Software game font](formats/a/access-software-font.md) |  | game graphics, sprite or bitmap font | open tool |
 | <=1992 | [Adobe Dimensions document](formats/a/adobe-dimensions-dim.md) | dim | 3D model or scene | original software |
 | <=1992 | [Aladdin 4D font](formats/a/aladdin-4d-font.md) | 4dff 4df | vector | original software |
@@ -1215,6 +1216,7 @@
 | 1993 | [Asymetrix Compel presentation](formats/a/asymetrix-compel.md) | cpl tpl art | document, catalogue or container | original software |
 | <=1993 | [AT&T Group 4](formats/a/at-t-group-4.md) | att | fax or scanned page | closed program only |
 | <=1993 | [Atari Jaguar JPEG (JagPEG, BPEG)](formats/a/atari-jaguar-jagpeg.md) | jag bpg | raster, game graphics, sprite or bitmap font | documentation only |
+| <=1993 | [ATK data flow diagram (DFD)](formats/a/atk-data-flow-diagram.md) | dfd | vector | original software |
 | <=1993 | [Aufschwung Ost graphics](formats/a/aufschwung-ost-graphics.md) | bpl | game graphics, sprite or bitmap font | original software |
 | 1993 | [AWD (At Work Document)](formats/a/awd-at-work-document.md) | awd | fax or scanned page | open tool |
 | 1993 | [bCAD drawing (version 1)](formats/b/bcad-drawing.md) | bdf mcr | vector | original software |
@@ -1409,6 +1411,7 @@
 | <=1993 | [Zone 66 graphics](formats/z/zone-66-graphics.md) | z66 | raster, game graphics, sprite or bitmap font | open tool |
 | <=1993 | [Zork PMV film](formats/z/zork-pmv.md) | pmv | video | open tool |
 | <=1994 | [3D Home Architect plan](formats/0-9/3d-home-architect-plan.md) | pl0 pl1 pl2 pl3 pl4 pb1 pb2 pb3 pb4 | vector, 3D model or scene | original software |
+| 1994 | [3D Landscape plan (LND)](formats/0-9/3d-landscape-plan.md) | lnd | vector, 3D model or scene | original software |
 | ~1994 | [3D Systems SLC](formats/0-9/3d-systems-slc.md) | slc | vector | closed program only |
 | <=1994 | [3DO cel and image files](formats/0-9/3do-cel.md) | cel anim imag img | raster, animation, game graphics, sprite or bitmap font | open tool |
 | <=1994 | [A/X-101 film](formats/a/ax-101-film.md) | bin | animation | open tool |
@@ -2238,6 +2241,7 @@
 | <=1998 | [CAR model (Carnivores)](formats/c/carnivores-car-model.md) | car | 3D model or scene, animation, texture | open tool |
 | <=1998 | [cdrLabel label](formats/c/cdrlabel-label.md) | clb | document, catalogue or container | original software |
 | ~1998 | [Champions' Interlace](formats/c/champions-interlace.md) | cci cin | raster | open tool |
+| <=1998 | [Charisma 3D Animation System files (CHA, CHO)](formats/c/charisma-3d-animation.md) | cha cho | 3D model or scene, animation | nothing found |
 | <=1998 | [City-building games graphics (SG2, SG3 and 555)](formats/c/city-building-sg.md) | sg2 sg3 555 | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | <=1998 | [CNM and CI2 film (Arxel Tribe)](formats/a/arxel-tribe-cnm.md) | cnm ci2 | video | open tool |
 | <=1998 | [Crystallographic Binary File (CBF) and imgCIF](formats/c/crystallographic-binary-file.md) | cbf cif | scientific or geospatial | open tool |
@@ -2682,6 +2686,7 @@
 | ~2000 | [RealLive PDT / G00](formats/r/reallive-pdt-g00.md) | pdt g00 | raster | open tool |
 | <=2000 | [RealPix presentation](formats/r/realpix.md) | rp | animation, document, catalogue or container | original software |
 | 2000 | [Ritual Entertainment texture (FTX)](formats/r/ritual-ftx.md) | ftx | texture | open tool |
+| 2000 | [Rune model package (UMS)](formats/r/rune-ums.md) | ums | 3D model or scene, animation, game graphics, sprite or bitmap font | closed program only |
 | <=2000 | [SBIG CCDOPS image](formats/s/sbig-ccdops-image.md) | sbig | scientific or geospatial | library |
 | ~2000 | [ScreenShot Hack](formats/s/screenshot-hack.md) | pdb | raster | original software |
 | 2000 | [SketchUp model (SKP)](formats/s/sketchup.md) | skp | 3D model or scene | open tool |
@@ -2832,6 +2837,7 @@
 | 2001 | [Stronghold GM1](formats/s/stronghold-gm1.md) | gm1 | game graphics, sprite or bitmap font | open tool |
 | <=2001 | [STX texture (Extreme G3 Racing)](formats/e/extreme-g3-stx.md) | stx | texture | nothing found |
 | <=2001 | [Superficie surface (SUP)](formats/s/superficie-sup.md) | sup | 3D model or scene | original software |
+| <=2001 | [Techland 3D model (3DA)](formats/t/techland-3da.md) | 3da | 3D model or scene | original software |
 | <=2001 | [TeeChart chart](formats/t/teechart-tee.md) | tee | vector | original software |
 | 2001 | [TerraScan binary points](formats/t/terrascan-binary.md) | bin | 3D model or scene, scientific or geospatial | open tool |
 | <=2001 | [Tetra Jig-Saw picture (TJS)](formats/t/tetra-jig-saw.md) | tjs | game graphics, sprite or bitmap font | closed program only |
@@ -2946,6 +2952,7 @@
 | <=2002 | [Maw-Ware textures](formats/m/maw-ware-textures.md) | mtx | texture | unproven decoder only |
 | <=2002 | [Megalux Frame](formats/m/megalux-frame.md) | frm | raster | open tool |
 | 2002 | [Metroid Prime font (FONT)](formats/m/metroid-prime-font.md) | font | game graphics, sprite or bitmap font | open tool |
+| >=2002 | [Monarch Graphic File (MGF)](formats/m/monarch-graphic-file.md) | mgf | vector | nothing found |
 | <=2002 | [Moray user defined object (UDO)](formats/m/moray-udo.md) | udo | 3D model or scene | open tool |
 | <=2002 | [MotoGP: Ultimate Racing Technology TEX texture](formats/m/motogp-urt-tex.md) | tex | texture | open tool |
 | <=2002 | [MyHarvest UNH picture](formats/m/myharvest-unh.md) | unh | raster | open tool |
@@ -3454,7 +3461,7 @@
 | ~2006 | [C64 MUFLI Editor](formats/c/c64-mufli-editor.md) | muf mup | raster | open tool |
 | <=2006 | [Cars DXT texture](formats/c/cars-dxt.md) | dxt | texture | open tool |
 | <=2006 | [Condemned and Shadow of Mordor TEXR texture](formats/c/condemned-texr.md) | dds | texture | open tool |
-| <=2006 | [Corel Snapfire slide show (SNAPFIRESHOW)](formats/c/corel-snapfire-slideshow.md) | snapfireshow | animation, document, catalogue or container | original software |
+| <=2006 | [Corel Snapfire slide show (SNAPFIRESHOW)](formats/c/corel-snapfire-slideshow.md) | snapfireshow corelshow | animation, document, catalogue or container | original software |
 | <=2006 | [Crowd CWP picture](formats/c/crowd-cwp.md) | cwp amp | raster | open tool |
 | ~2006 | [Cumulate Draw drawing (FMD, MMD)](formats/c/cumulate-draw.md) | fmd mmd | vector | original software |
 | <=2006 | [Dataton WATCHOUT show](formats/d/dataton-watchout-show.md) | watch | document, catalogue or container, animation | original software |
@@ -3562,6 +3569,7 @@
 | <=2007 | [DeltaSphere scan (RTPI)](formats/d/deltasphere-rtpi.md) | rtpi | 3D model or scene, scientific or geospatial | original software |
 | <=2007 | [Directory Opus icon set](formats/d/directory-opus-icon-set.md) | dis | icon or cursor, document, catalogue or container | original software |
 | <=2007 | [DrawIt](formats/d/drawit.md) | drawit | vector | original software |
+| <=2007 | [eCopy document (CPY)](formats/e/ecopy-document.md) | cpy | document, catalogue or container, fax or scanned page | original software |
 | <=2007 | [Fractal Mapper map (FMP, FMZ)](formats/f/fractal-mapper-map.md) | fmp fmz | vector | original software |
 | <=2007 | [GE amorphous silicon detector image](formats/g/ge-amorphous-silicon-detector.md) |  | scientific or geospatial | open tool |
 | <=2007 | [Generations GEN embroidery](formats/g/generations-gen-embroidery.md) | gen | vector | original software |
@@ -3665,14 +3673,17 @@
 | <=2008 | [Cross Stitch Professional pattern (XSP, XSM)](formats/c/cross-stitch-professional.md) | xsp xsm | vector | closed program only |
 | <=2008 | [Cvns engine mask (MSK0)](formats/c/cvns-msk0.md) | msk | raster | open tool |
 | <=2008 | [Dagor Engine font](formats/d/dagor-engine-font.md) | bin | game graphics, sprite or bitmap font | open tool |
+| <=2008 | [Database diagram (XMLDiagram)](formats/e/ems-database-diagram.md) | dbd | vector | original software |
 | <=2008 | [Deep Zoom Image](formats/d/deep-zoom-image.md) | dzi dzc xml | raster | open tool |
 | <=2008 | [Dekaron model (MESH, TPACK)](formats/d/dekaron-mesh.md) | mesh tpack | 3D model or scene | open tool |
 | <=2008 | [elf AI6WIN RMT](formats/e/elf-rmt.md) | rmt | raster | open tool |
 | <=2008 | [Embedded OpenType (EOT)](formats/e/embedded-opentype.md) | eot fntdata | vector, document, catalogue or container | open tool |
 | <=2008 | [EMotion FX model, older form (LMA)](formats/e/emotion-fx-lma.md) | lma | 3D model or scene | open tool |
+| 2008 | [FCB knot cypher (CYP)](formats/f/fcb-knot-cypher.md) | cyp | vector, text or character art | original software |
 | 2008 | [Flipnote Studio PPM](formats/f/flipnote-studio-ppm.md) | ppm | animation | open tool |
 | <=2008 | [Furcadia art (FSH, FS2, FOX)](formats/f/furcadia-fox.md) | fox fsh fs2 | game graphics, sprite or bitmap font, animation | open tool |
 | <=2008 | [FXG](formats/f/fxg.md) | fxg | vector | open tool |
+| <=2008 | [GEM engine model (PLY)](formats/g/gem-engine-ply.md) | ply | 3D model or scene, game graphics, sprite or bitmap font | open tool |
 | 2008 | [GeoJSON](formats/g/geojson.md) | geojson json | vector, scientific or geospatial | library |
 | <=2008 | [gfxboot font](formats/g/gfxboot-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | <=2008 | [GoDot sprite set (SPS)](formats/g/godot-sprite-set.md) |  | raster, game graphics, sprite or bitmap font, animation | open tool |
@@ -3708,6 +3719,7 @@
 | <=2008 | [Panasonic RAW/RW2](formats/p/panasonic-raw-rw2.md) | raw rw2 rwl | camera raw | library |
 | <=2008 | [PCIF](formats/p/pcif.md) | pcf | raster | open tool |
 | ~2008 | [PCORAW (PCO recorder)](formats/p/pcoraw.md) | pcoraw rec | scientific or geospatial | library |
+| <=2008 | [Photo! 3D Album gallery (PGAL)](formats/p/photo-3d-album-gallery.md) | pgal | 3D model or scene, document, catalogue or container | original software |
 | ~2008 | [PHOTOMOD Raster File](formats/p/photomod-raster-file.md) | prf x-dem | scientific or geospatial | open tool |
 | 2008 | [Pixlr document](formats/p/pixlr-document.md) | pxd | raster | closed program only |
 | 2008 | [Plasma style](formats/p/plasma-style.md) |  | document, catalogue or container, vector | open tool |
@@ -3859,6 +3871,7 @@
 | <=2010 | [Canon Easy-PhotoPrint EX files](formats/c/canon-easy-photoprint-ex.md) | el1 el2 el4 el5 el6 | document, catalogue or container | original software |
 | <=2010 | [CHNK texture (Metal Max 3)](formats/m/metal-max-chnk.md) | tex | texture | open tool |
 | <=2010 | [CImage DSI](formats/c/cimage-dsi.md) | dsi | raster | unproven decoder only |
+| <=2010 | [Compact Shared Document (CSD)](formats/c/compact-shared-document.md) | csd | document, catalogue or container | original software |
 | <=2010 | [CompeGPS raster map (RMAP)](formats/c/compegps-rmap.md) | rmap rtmap cdem | scientific or geospatial, document, catalogue or container | open tool |
 | <=2010 | [Diner Dash texture (Wii)](formats/d/diner-dash-wii-texture.md) | texture_wii | texture | nothing found |
 | <=2010 | [DME GDEF](formats/d/dme-gdef.md) | gdf | scientific or geospatial | open tool |
@@ -4163,6 +4176,7 @@
 | <=2013 | [Kolor Raw](formats/k/kolor-raw.md) | kro | raster | open tool |
 | <=2013 | [LRIT and HRIT weather satellite files](formats/l/lrit-hrit.md) | lrit hrit | scientific or geospatial | open tool |
 | >=2013 | [Marq's PETSCII editor picture](formats/m/marq-petscii-editor.md) | c | text or character art, animation | open tool |
+| <=2013 | [MegaDraw drawing (XGL, XGZ)](formats/m/megadraw-drawing.md) | xgz | vector | library |
 | <=2013 | [mySewnet Digitizing EDO design](formats/m/mysewnet-edo-embroidery.md) | edo | vector, raster | original software |
 | <=2013 | [NanoMagnetics NMI](formats/n/nanomagnetics-nmi.md) | nmi | scientific or geospatial | open tool |
 | ~2013 | [Nitrogen Fingers Text](formats/n/nitrogen-fingers-text.md) | nft | text or character art | open tool |
@@ -4572,6 +4586,7 @@
 | <=2022 | [NTSP and NTSI textures (Hedgehog Engine 2)](formats/h/hedgehog-ntsp.md) | ntsp dds | texture, document, catalogue or container | library |
 | ~2022 | [PIF (Portable Image Format)](formats/p/pif-portable-image-format.md) | pif | raster | open tool |
 | >=2022 | [Playdate compiled image](formats/p/playdate-compiled-image.md) | pdi pdt | raster, game graphics, sprite or bitmap font, animation | open tool |
+| <=2022 | [Protobot robot (PBB)](formats/p/protobot-robot.md) | pbb | 3D model or scene | original software |
 | 2022 | [QOIR](formats/q/qoir.md) | qoir | raster | open tool |
 | <=2022 | [Snagit capture (SNAGX, SNAG)](formats/s/snagit-capture.md) | snagx snag snagproj | raster, document, catalogue or container | original software |
 | <=2022 | [SQRAY slide scan (SDPC)](formats/s/sqray-sdpc.md) | sdpc | scientific or geospatial | open tool |
@@ -4863,6 +4878,7 @@
 |  | [Belltech greeting card (BGCF)](formats/b/belltech-greeting-card.md) | bgcf | document, catalogue or container | original software |
 |  | [BERNINA Q-matic quilting path (BQM)](formats/b/bernina-q-matic-bqm.md) | bqm | vector | closed program only |
 |  | [Bernina WCN thumbnail](formats/b/bernina-wcn-thumbnail.md) | wcn | raster | closed program only |
+|  | [bestIMAGE design (LYR)](formats/b/bestimage-design.md) | lyr lyc | raster, vector | original software |
 |  | [Bethesda Softworks film (VID)](formats/b/bethesda-vid.md) | vid | video, animation | open tool |
 |  | [BF_Movie frame sequence](formats/e/ethornell-bf-movie.md) | bm | animation | open tool |
 |  | [BFRES textures (FTEX)](formats/n/nintendo-bfres.md) | bfres | texture, 3D model or scene, document, catalogue or container | open tool |
@@ -4930,6 +4946,7 @@
 |  | [C64 Flinterlacer](formats/c/c64-flinterlacer.md) | fin | raster | nothing found |
 |  | [C64 IFLI raw screen](formats/c/c64-ifli-raw-screen.md) | raw | raster | nothing found |
 |  | [CA2 animation (Microcosm)](formats/m/microcosm-ca2.md) | ca2 | animation | open tool |
+|  | [CableMod (XML)](formats/c/cablemod-xml.md) | xml | 3D model or scene | closed program only |
 |  | [Cadath CGF](formats/c/cadath-cgf.md) | cgf | raster | open tool |
 |  | [Cadath KGF](formats/c/cadath-kgf.md) | kgf | raster | open tool |
 |  | [CADintosh drawing](formats/c/cadintosh-drawing.md) |  | vector | original software |
@@ -4953,6 +4970,7 @@
 |  | [CatSystem2 HG-2](formats/c/catsystem-hg2.md) | hg2 | raster | open tool |
 |  | [CCTV DAT by LUO](formats/l/luo-cctv-dat.md) | dat | video | open tool |
 |  | [CD Label Pro project (CDL)](formats/c/cd-label-pro-project.md) | cdl | document, catalogue or container | nothing found |
+|  | [CD-LabelPrint label (CLD)](formats/c/cd-labelprint-label.md) | cld | document, catalogue or container | original software |
 |  | [CDA film (Pray for Death)](formats/p/pray-for-death-cda.md) | cda | animation | open tool |
 |  | [CDToons video](formats/c/cdtoons.md) | mov | video, animation | open tool |
 |  | [CEL picture (Ready for Math with Pooh)](formats/p/pooh-cel.md) | cel pal | raster, game graphics, sprite or bitmap font | open tool |
@@ -4963,7 +4981,6 @@
 |  | [Chaoxing PDG page](formats/c/chaoxing-pdg.md) | pdg | raster, fax or scanned page | unproven decoder only |
 |  | [Character Studio marker file (CSM)](formats/c/character-studio-marker.md) | csm | animation | open tool |
 |  | [Charamin OMP skin](formats/o/omp-skin.md) | cos | document, catalogue or container | original software |
-|  | [Charisma 3D Animation System files (CHA, CHO)](formats/c/charisma-3d-animation.md) | cha cho | 3D model or scene, animation | nothing found |
 |  | [Chart & Fly flight plan (FPF)](formats/c/chart-and-fly-flight-plan.md) | fpf | scientific or geospatial | original software |
 |  | [Chasm: The Rift sprites and floor tiles](formats/c/chasm-the-rift.md) | obj | game graphics, sprite or bitmap font, texture | open tool |
 |  | [ChemDraw drawing (CDX and CDXML)](formats/c/chemdraw-cdx-cdxml.md) | cdx cdxml ctr chm cds | vector | open tool |
@@ -5016,6 +5033,7 @@
 |  | [CPix photo formats (EJPG, DualPhoto, PL, EPL, EMPO)](formats/c/cpix-photolist-encrypted-jpeg.md) | ejpg empo epl pl | raster, document, catalogue or container | original software |
 |  | [Crash Bandicoot: The Wrath of Cortex texture](formats/w/wrath-of-cortex-txm0.md) | hgo gsc nus | raster, texture | open tool |
 |  | [Crash Time 2 PTX texture](formats/c/crash-time-2-ptx.md) | ptx | raster, texture | open tool |
+|  | [Crazy Machines archive (FST)](formats/c/crazy-machines-fst.md) | fst | document, catalogue or container, 3D model or scene, texture, game graphics, sprite or bitmap font | open tool |
 |  | [Creality CXDLP sliced model](formats/c/creality-cxdlp.md) | cxdlp | raster | open tool |
 |  | [Creality CXDLPv4 sliced model](formats/c/creality-cxdlpv4.md) | cxdlpv4 | raster | open tool |
 |  | [Creation Workshop and NovaMaker sliced model (CWS)](formats/c/creation-workshop-cws.md) | cws | raster | library |
@@ -5074,6 +5092,7 @@
 |  | [Datam Polystar [image2]](formats/d/datam-polystar-image2.md) | ps2 psi p16 | raster | open tool |
 |  | [Daytona USA BIN texture](formats/d/daytona-usa-bin-texture.md) | bin | texture | open tool |
 |  | [DAZ High Definition Morph (DHDM)](formats/d/daz-hd-morph-dhdm.md) | dhdm | 3D model or scene | open tool |
+|  | [dbForge database diagram (DBD)](formats/d/dbforge-diagram.md) | dbd | vector | original software |
 |  | [DC2 texture (Paris Chase)](formats/p/paris-chase-dc2.md) | dct | raster, texture | open tool |
 |  | [DDSx (Dagor Engine)](formats/d/dagor-ddsx.md) | ddsx | texture | open tool |
 |  | [Deadly Premonition XPC textures](formats/d/deadly-premonition-xpc.md) | xpc | raster, texture, document, catalogue or container | open tool |
@@ -5102,6 +5121,7 @@
 |  | [Digifax G3 page](formats/d/digifax-g3.md) | fax | fax or scanned page | open tool |
 |  | [Digimix CPX](formats/d/digimix-cpx.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Digistar II VLA](formats/d/digistar-vla.md) | vla | 3D model or scene, vector | open tool |
+|  | [Digital Animations model (MDO)](formats/d/digital-animations-mdo.md) | mdo | 3D model or scene, game graphics, sprite or bitmap font | nothing found |
 |  | [Digital Pictures film (SGA)](formats/d/digital-pictures-sga.md) | sga | video, game graphics, sprite or bitmap font | open tool |
 |  | [Digital Works TX texture](formats/d/digital-works-tx.md) | tx tmx | raster, texture | open tool |
 |  | [Dino Crisis 2 DAT and DBS graphics](formats/d/dino-crisis-2-dat.md) | dat dbs tex | raster, game graphics, sprite or bitmap font, texture, document, catalogue or container | open tool |
@@ -5188,6 +5208,7 @@
 |  | [Engauge Digitizer document](formats/e/engauge-digitizer-document.md) | dig | raster, vector, document, catalogue or container | open tool |
 |  | [EnSight Gold and EnSight6 data](formats/e/ensight-gold.md) | case geo vec scl | scientific or geospatial, 3D model or scene | open tool |
 |  | [ENTERPRISE map data (Aircom)](formats/a/aircom-enterprise-map-data.md) |  | raster, vector | closed program only |
+|  | [Entity relation diagram (ERD, XML)](formats/e/entity-relation-diagram-xml.md) | erd | vector | nothing found |
 |  | [ENVI annotation (ANN, ANZ)](formats/e/envi-annotation.md) | ann anz | vector, scientific or geospatial | original software |
 |  | [ENVI ASCII plot file](formats/e/envi-ascii-plot.md) | txt asc | scientific or geospatial | open tool |
 |  | [EPCL (Eltron card printer language)](formats/e/epcl-card-printer-language.md) |  | document, catalogue or container | original software |
@@ -5295,6 +5316,7 @@
 |  | [G1T texture (Koei Tecmo)](formats/k/koei-tecmo-g1t.md) | g1t gt1 | texture | open tool |
 |  | [G2 BGRA picture](formats/g/g2-bgra.md) | argb arg | raster | open tool |
 |  | [Gaia hidden JPEG](formats/g/gaia-hidden-jpeg.md) | jpg | raster | open tool |
+|  | [GAMBIT database (DBS)](formats/g/gambit-database.md) | dbs | 3D model or scene, scientific or geospatial | original software |
 |  | [Game Boy Camera save memory](formats/g/game-boy-camera-save.md) | sav srm | raster | open tool |
 |  | [Game System pictures](formats/g/game-system-pictures.md) | alp bgd cgd crgb chr texb | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Gamebryo keyframe manager (KFM)](formats/g/gamebryo-kfm.md) | kfm | animation | open tool |
@@ -5436,6 +5458,7 @@
 |  | [Ikusabune T32 picture](formats/i/ikusabune-t32.md) | t32 | raster | open tool |
 |  | [Ikusabune TBM picture](formats/i/ikusabune-tbm.md) | tbm | raster | open tool |
 |  | [Illusion model (XX)](formats/i/illusion-xx.md) | xx | 3D model or scene | open tool |
+|  | [ILWIS vector map (MPS, MPA, MPP)](formats/i/ilwis-vector-map.md) | mps mpa mpp grf | scientific or geospatial, vector | closed program only |
 |  | [ImageDesk catalog](formats/i/imagedesk-catalog.md) | cat | document, catalogue or container | original software |
 |  | [ImageLab pixel attributes map (PCMP)](formats/i/imagelab-pcmp.md) | pcmp | scientific or geospatial | original software |
 |  | [Imagination Pilots Matte Animation](formats/i/imagination-pilots-matte.md) | avi | video, game graphics, sprite or bitmap font | open tool |
@@ -5804,6 +5827,7 @@
 |  | [OGC Web Map Context (CML)](formats/o/ogc-web-map-context.md) | cml xml | scientific or geospatial, document, catalogue or container | documentation only |
 |  | [Ogg video](formats/o/ogg-video.md) | ogv ogg ogm ogx | video | open tool |
 |  | [OHRRPGCE font (FNT, OHF)](formats/o/ohrrpgce-font.md) | fnt ohf | game graphics, sprite or bitmap font | open tool |
+|  | [Oleg's B3D](formats/o/olegs-b3d.md) | b3d | 3D model or scene | closed program only |
 |  | [Olitext font](formats/o/olitext-font.md) | fnt | font | original software |
 |  | [On-Screen Takeoff bid package](formats/o/on-screen-takeoff-bid.md) | osp ost | document, catalogue or container, vector | original software |
 |  | [On2 VP3](formats/v/vp3-video.md) |  | video | open tool |
@@ -5880,6 +5904,7 @@
 |  | [Photron MRAW high-speed video](formats/p/photron-mraw.md) | mraw cih cihx raww | video, camera raw | open tool |
 |  | [PhoXo picture (oXo)](formats/p/phoxo-oxo.md) | oxo | raster | open tool |
 |  | [PhyreEngine texture (.phyre, .ryhp)](formats/p/phyreengine-texture.md) | phyre ryhp | raster, texture | open tool |
+|  | [PI Image patterns (MOTIVI)](formats/p/pi-image-patterns.md) | motivi | raster | nothing found |
 |  | [picaRg texture (Jake Hunter)](formats/a/arc-system-works-picarg.md) | lzb | texture | open tool |
 |  | [Picasa database and thumbnails](formats/p/picasa-database.md) | pmp db | raster, document, catalogue or container | open tool |
 |  | [Picker PQ CT image](formats/p/picker-pq-ct.md) |  | scientific or geospatial | library |
@@ -5919,6 +5944,7 @@
 |  | [PolyPrint font](formats/p/polyprint-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 |  | [Polytoria model (PTMD)](formats/p/polytoria-model.md) | ptmd | 3D model or scene | open tool |
 |  | [PopCap PTX texture](formats/p/popcap-ptx.md) | ptx | raster, texture | open tool |
+|  | [Portable Exhibit (PEX)](formats/p/portable-exhibit.md) | pex | document, catalogue or container, fax or scanned page | original software |
 |  | [Postal font](formats/p/postal-font.md) | fnt | font, game graphics, sprite or bitmap font | open tool |
 |  | [PotPlayer Skin](formats/p/potplayer-skin.md) | dsf | raster, document, catalogue or container | open tool |
 |  | [POV-Ray DF3 density file](formats/p/pov-ray-df3.md) | df3 | texture, scientific or geospatial | open tool |
@@ -6134,6 +6160,7 @@
 |  | [Spine skeleton](formats/s/spine-skeleton.md) | json skel | animation | open tool |
 |  | [Spine texture atlas](formats/s/spine-atlas.md) | atlas | texture, document, catalogue or container | open tool |
 |  | [Spline Font Database (SFD)](formats/s/spline-font-database.md) | sfd | vector, raster, game graphics, sprite or bitmap font | open tool |
+|  | [Spline scene (SPLINE)](formats/s/spline-scene.md) | spline splinecode | 3D model or scene, animation | original software |
 |  | [SPRANM sprite animation (Dokapon! Sword of Fury)](formats/d/dokapon-spranm.md) | spranm | animation | open tool |
 |  | [Spring 3D object (S3O)](formats/s/spring-s3o.md) | s3o | 3D model or scene | open tool |
 |  | [Sprint-Layout circuit board](formats/s/sprint-layout.md) | lay lay6 lmk | vector | open tool |
@@ -6154,6 +6181,7 @@
 |  | [Stick Nodes files (STKNDS, NODES, NODEMC)](formats/s/stick-nodes.md) | stknds nodes nodemc | animation, vector | library |
 |  | [Stimulate SDT and SPR](formats/s/stimulate-sdt-spr.md) | sdt spr | scientific or geospatial | library |
 |  | [Stitch mesh (SMOBJ)](formats/s/smobj-stitch-mesh.md) | smobj sf | 3D model or scene | open tool |
+|  | [StockChartX chart (STX)](formats/s/stockchartx-chart.md) | stx | vector | original software |
 |  | [STOIK Stitch Creator pattern (CSE)](formats/s/stoik-stitch-creator.md) | cse | vector | original software |
 |  | [Storm engine TX texture](formats/s/storm-engine-tx.md) | tx | raster, texture | open tool |
 |  | [STR video (Sesame Street game)](formats/s/sesame-street-str.md) | str | animation | open tool |
@@ -6206,7 +6234,6 @@
 |  | [TamTam packed bitmap](formats/t/tamtam-packed-bmp.md) | bmp | game graphics, sprite or bitmap font | open tool |
 |  | [TanukiSoft AMAP mask](formats/t/tanukisoft-amap.md) | af | raster | open tool |
 |  | [TatukGIS project (TTKGP, TTKPROJECT)](formats/t/tatukgis-project.md) | ttkgp ttkproject | scientific or geospatial | original software |
-|  | [Techland 3D model (3DA)](formats/t/techland-3da.md) | 3da | 3D model or scene | nothing found |
 |  | [TechnoBrain IPH picture](formats/t/technobrain-iph.md) | iph | raster | open tool |
 |  | [TechnoTrend PVA](formats/t/technotrend-pva.md) | pva | video | open tool |
 |  | [TechSmith Screen Capture Codec](formats/t/techsmith-screen-codec.md) |  | video | open tool |
@@ -6253,6 +6280,7 @@
 |  | [TomTom points of interest (OV2)](formats/t/tomtom-ov2.md) | ov2 | scientific or geospatial | open tool |
 |  | [Tonkin House PFW character picture](formats/t/tonkin-house-pfw.md) | pfw | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [Tools Media texture (GIL)](formats/t/tools-media-gil-texture.md) | mcgil tcgil | texture | nothing found |
+|  | [TOPO topographic data](formats/t/topo-data.md) | dat | scientific or geospatial, 3D model or scene | original software |
 |  | [TopoJSON](formats/t/topojson.md) | topojson json | vector, scientific or geospatial | library |
 |  | [Tose graphics for the Nintendo DS (NCG, NCL, NSC)](formats/t/tose-nintendo-ds-graphics.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Total Annihilation font (FNT)](formats/t/total-annihilation-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
@@ -6323,6 +6351,7 @@
 |  | [Vitamin SBI picture](formats/v/vitamin-sbi.md) | cmp | raster | open tool |
 |  | [VivaDesigner colours](formats/v/vivadesigner-colors.md) | xml | vector | open tool |
 |  | [Vividas VIV](formats/v/vividas-viv.md) | viv | video | open tool |
+|  | [Vivien drawing (VVN)](formats/v/vivien-drawing.md) | vvn | 3D model or scene, vector | original software |
 |  | [VivoActive video (VIV)](formats/v/vivo-active-viv.md) | viv | video | open tool |
 |  | [Vlare OSF and VLR sliced model](formats/v/vlare-osf-vlr.md) | osf vlr | raster | open tool |
 |  | [VnMaker encrypted PNG](formats/v/vnmaker-encrypted-png.md) | png | raster | open tool |
@@ -8324,6 +8353,7 @@
 - EPJPGBYR: see [AJPG camera video](formats/a/ajpg-camera-video.md)
 - EPL1: see [EPL (Eltron Programming Language)](formats/e/epl-eltron-programming-language.md)
 - EPL2: see [EPL (Eltron Programming Language)](formats/e/epl-eltron-programming-language.md)
+- EPLYBNDS: see [GEM engine model (PLY)](formats/g/gem-engine-ply.md)
 - EPML: see [EPC Markup Language (EPML)](formats/e/epml.md)
 - EPOC font store file: see [Symbian bitmap font (GDR)](formats/s/symbian-gdr-font.md)
 - EPS native: see [Metop EPS native format](formats/m/metop-eps-native.md)
@@ -9452,6 +9482,7 @@
 - Idrisi Vector A.1: see [Idrisi vector map](formats/i/idrisi-vector.md)
 - Ikarion Movie: see [MVI1 and MVI2 (Ikarion)](formats/i/ikarion-mvi.md)
 - Illusion XM: see [Requiem Hurts model (XM)](formats/r/requiem-hurts-xm.md)
+- Ilwis 2.x Vectors: see [ILWIS vector map (MPS, MPA, MPP)](formats/i/ilwis-vector-map.md)
 - ImProcess picture: see [TimeStep satellite picture](formats/t/timestep-satellite.md)
 - ImShrinker IMS: see [SPIHT coded images](formats/s/spiht.md)
 - Imag: see [MECC Imag picture sets](formats/m/mecc-imag.md)

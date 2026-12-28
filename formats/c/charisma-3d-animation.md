@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["3D model or scene", "animation"]
 extensions: ["cha", "cho"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Blue Byte"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the files in the [demo of Game, Net & Match!](https://archive.org/details/gnmdemo_zip) are dated 1998"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "platform", "samples", "specification", "documentation", "software that opens it"]
+needs: ["date", "specification", "documentation", "software that opens it"]
 ---
 
 # Charisma 3D Animation System files (CHA, CHO)
 
-Moving figures with a skeleton for games on Blue Byte's Extreme Vision engine, according to TrID. `.cho` holds the model and `.cha` its movement.
+Moving figures with a skeleton for games on Blue Byte's Extreme Vision engine, according to TrID. The tennis game Game, Net & Match! of 1998 uses them. `.cho` holds the model and `.cha` its movement.
 
 ## How to recognise it
 
@@ -47,11 +47,14 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- 95 files in `GNM/OBJECTS` of the [demo of Game, Net & Match!](https://archive.org/details/gnmdemo_zip), for example `ANGER.cha` and `referee.cho`
 
 ## Original software
 
-None recorded yet.
+- [Game, Net & Match!, demo](https://archive.org/details/gnmdemo_zip) (1998)
+- [Game, Net & Match!](https://archive.org/details/tennis-game-net-match), image of the disc
+
+Both are games that use the files. The animation program itself was not found.
 
 ## Related formats
 
@@ -67,4 +70,4 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- [Game, Net & Match! demo](https://archive.org/details/gnmdemo_zip): list of files

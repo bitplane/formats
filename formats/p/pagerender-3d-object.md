@@ -3,7 +3,7 @@ id: pagerender-3d-object
 name: "PageRender 3D object"
 also_known_as: ["Page Render 3D object"]
 kinds: ["3D model or scene"]
-extensions: ["facet"]
+extensions: ["facet", "fac"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Mindware International"]
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "closed program only"
 status: researched
 needs: ["documentation", "specification", "samples", "reverse engineering"]
 ---
@@ -37,6 +37,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | PageRender 3D (Amiga, closed), by Michael Abrams | the program itself |
+| [3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html) (Windows, closed) | reads and writes the files, with the ending `.fac` |
 | VS2PR 1.0 (Amiga, closed), by Syd Bolton | turns objects of VideoScape 3D into PageRender 3D and back, with their colours. It can also change their size, and work on many files at once |
 
 ## Documentation
@@ -79,3 +80,4 @@ The layout isn't described anywhere that was found. By TrID's definition the fil
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PageRender3D facet/object)
 - [Readme of VS2PR](https://aminet.net/gfx/conv/vs2pr.readme)
 - [Amiga World, March 1991](https://archive.org/details/amiga-world-1991-03)
+- `.fac`: [formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)

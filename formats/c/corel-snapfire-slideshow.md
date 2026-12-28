@@ -3,7 +3,7 @@ id: corel-snapfire-slideshow
 name: "Corel Snapfire slide show (SNAPFIRESHOW)"
 also_known_as: ["Corel Enhanced Slideshow", "SNAPFIRESHOW"]
 kinds: ["animation", "document, catalogue or container"]
-extensions: ["snapfireshow"]
+extensions: ["snapfireshow", "corelshow"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Corel"]
@@ -31,13 +31,14 @@ The ending comes from lists of file endings, not from the maker.
 
 ## Versions and variants
 
-None recorded.
+Corel MediaOne, the [later name of Snapfire](https://en.wikipedia.org/wiki/Corel), uses the ending `.corelshow`.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Corel Snapfire (Windows) | the program itself |
+| Corel MediaOne (Windows) | opens `.corelshow` files, by a [list made from Windows computers](https://extension.nirsoft.net/corelshow) |
 
 The program was not run for this page.
 
@@ -56,6 +57,7 @@ None recorded yet.
 - [Corel Snapfire 1.2](https://archive.org/details/snapfire-120-en-corel), a small installer
 
 None of them was opened for this page.
+- [Corel MediaOne Standard 2.0](https://archive.org/details/corel-media-one-standard-2.0-2007-09-english-cd-oem) (September 2007) and [Corel MediaOne Standard](https://archive.org/details/corel-mediaone-std-2008-980386) (2008), for `.corelshow`
 
 ## Related formats
 
@@ -72,3 +74,5 @@ The bytes aren't described anywhere that was found.
 ## Sources
 
 - The date: [Corel Snapfire Plus](https://archive.org/details/corel-snapfire-plus-2006-corel-cd)
+- `.corelshow`: [NirSoft](https://extension.nirsoft.net/corelshow)
+- The change of name: [Wikipedia on Corel](https://en.wikipedia.org/wiki/Corel)
