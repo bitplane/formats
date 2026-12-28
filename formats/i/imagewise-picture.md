@@ -46,6 +46,7 @@ No open reader was found.
 - [BYTE, June 1987](https://archive.org/details/byte-magazine-1987-06): the digitizer, with a flowchart of the data that it sends
 - [BYTE, May 1987](https://archive.org/details/byte-magazine-1987-05): the board that shows the pictures
 - [BYTE, August 1987](https://archive.org/details/byte-magazine-1987-08): Part 2, on colouring
+- [Micromint catalogue, 1988](https://archive.org/details/micromint-1988-catalog): the kit as it was sold, with 244 lines of 256 pixels in 64 greys, sent over RS-232 at 300 to 57,600 bits per second, with compression
 
 ## Samples
 

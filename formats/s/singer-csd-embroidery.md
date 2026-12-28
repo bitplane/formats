@@ -7,8 +7,8 @@ extensions: ["csd"]
 mime_types: []
 platforms: []
 developers: ["Singer"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -106,7 +106,7 @@ For a byte at place p in the file:
 
 ## Sources
 
-- Date: no source
+- Date: <http://web.archive.org/web/20070622143700/http://www.achatina.de:80/sewing/help/exxxhelp/EXXXHELP.HTM> (help of the converter eXXXterminator 2.5, February 1999, names CSD among the formats that it can't read)
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Wilcom EmbroideryStudio: supported machine file formats](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-7.htm)
 - [libembroidery: `format-csd.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-csd.c)

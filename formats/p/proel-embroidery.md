@@ -7,8 +7,8 @@ extensions: ["pum", "pmu", "arc"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Proel"]
-first_released: "<=2009"
-date_basis: "sourced limit: the date of the oldest program that has it"
+first_released: "<=2002"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -158,9 +158,10 @@ All five files of each were compared with the DST and EXP files that Wilcom wrot
 
 ## Sources
 
-- Date: <http://web.archive.org/web/20091215120803/http://www.embird.net:80/sw/embird/formats.htm> (copy of 15 December 2009, names PUM; no date was found for the other two)
+- Date: <http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179> (Wilcom, 23 October 2002: the formats of TrueSizer 7.1, with ".PMU (Proel)" and ".PUM (Proel DOS)")
 - The ten sample files, for the layouts
 - [Wilcom EmbroideryStudio: supported machine file formats](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm)
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Spanish table of embroidery formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html)
 - [Proel TSI: story](https://www.proeltsi.com/en/story), [embroidery software](https://www.proelembroiderysoftware.com/en) and [customers' words](https://www.proeltsi.com/en/proelembroiderysoftwareen)
+- [Embird: file formats, copy of 15 December 2009](http://web.archive.org/web/20091215120803/http://www.embird.net:80/sw/embird/formats.htm)

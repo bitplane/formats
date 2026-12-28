@@ -7,8 +7,8 @@ extensions: ["exp"]
 mime_types: []
 platforms: []
 developers: ["Melco"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -115,7 +115,7 @@ The sources don't agree on `80 02`: pystitch and libembroidery read it as an ord
 
 ## Sources
 
-- Date: not found
+- Date: <http://web.archive.org/web/20070622143700/http://www.achatina.de:80/sewing/help/exxxhelp/EXXXHELP.HTM> (help of the converter eXXXterminator 2.5, February 1999, has "EXP - Dos Expanded (Melco)")
 - [Melco DesignShop 9: working with files](https://www.melco-service.com/docs/DS_V9_090309/Working_with_Files_in_DesignShop.htm): "Melco Expanded Files (*.exp)"
 - [Notes on EXP by Rudolf of achatina.de](https://web.archive.org/web/20130830195235id_/http://www.achatina.de:80/sewing/main/Exp.htm)
 - [EduTechWiki: Embroidery format EXP](https://web.archive.org/web/20250608035515/https://edutechwiki.unige.ch/en/Embroidery_format_EXP)

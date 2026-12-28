@@ -7,8 +7,8 @@ extensions: ["sew"]
 mime_types: []
 platforms: []
 developers: ["Janome"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -98,7 +98,7 @@ KDE's notes take the numbers to be those of JEF. pystitch has [a list of its own
 
 ## Sources
 
-- Date: not found; [Janome Customizer 2000](https://archive.org/details/c-2-k-11) is of 1999
+- Date: <http://web.archive.org/web/20070622143700/http://www.achatina.de:80/sewing/help/exxxhelp/EXXXHELP.HTM> (help of the converter eXXXterminator 2.5, February 1999, has "SEW - Janome"); [Janome Customizer 2000](https://archive.org/details/c-2-k-11) is of 1999
 - [KDE: SEW format](https://community.kde.org/index.php?title=Projects/Liberty/File_Formats/Janome_Embroidery_Format&oldid=108225)
 - [embroidery-ksy: `janome_sew`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/janome_sew/README.md)
 - [pystitch: `SewReader.py`](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/SewReader.py), [`SewWriter.py`](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/SewWriter.py) and [`EmbThreadSew.py`](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/EmbThreadSew.py)

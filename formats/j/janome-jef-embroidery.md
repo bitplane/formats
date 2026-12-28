@@ -7,8 +7,8 @@ extensions: ["jef", "jef+"]
 mime_types: []
 platforms: []
 developers: ["Janome"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -224,7 +224,7 @@ The number in the file stands for one of Janome's threads. The two lists that we
 
 ## Sources
 
-- Date: not found
+- Date: <http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179> (Wilcom, 23 October 2002: the formats of TrueSizer 7.1, with ".JEF (Janome/Elna/Kenmore)")
 - [KDE: Janome Embroidery Format](https://community.kde.org/index.php?title=Projects/Liberty/File_Formats/Janome_Embroidery_Format&oldid=108225)
 - [EduTechWiki: Embroidery format JEF](https://web.archive.org/web/20250608035515/https://edutechwiki.unige.ch/en/Embroidery_format_JEF)
 - [embroidery-ksy: `janome_jef`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/janome_jef/README.md)

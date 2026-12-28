@@ -7,8 +7,8 @@ extensions: ["ebd"]
 mime_types: []
 platforms: []
 developers: ["SWF"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2022"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wilcom on SWF machines](https://wilcom.com/swf)
 
 One search found no layout and no open reader.
+- [Wilcom EmbroideryStudio e4 release notes](https://docs.wilcom.com/embroiderystudio/e4/en/downloads/releasenotes.pdf), November 2022: there is more than one version of EBD. The newest one is for machines with twin sequins, and in it a thread cut can be written as a code
 
 ## Samples
 
@@ -68,11 +69,11 @@ No description of the layout was found.
 
 ## Open questions and notes
 
-None recorded yet.
+- Who changed the format for the version that Wilcom took up by 2022, and how, isn't said.
 
 ## Sources
 
-- Date: no source
+- Date: [Wilcom EmbroideryStudio e4 release notes](https://docs.wilcom.com/embroiderystudio/e4/en/downloads/releasenotes.pdf), November 2022
 - [Wilcom: supported machine files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm)
 - [Wilcom on SWF machines](https://wilcom.com/swf)
 - [Wilcom: downloads](https://wilcom.com/embroiderystudio/download) and [trial](https://wilcom.com/embroiderystudio/trial)

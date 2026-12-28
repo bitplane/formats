@@ -55,7 +55,7 @@ None recorded yet.
 
 - PageStream 2 by Soft-Logik, 1991, for the Atari ST: only its manual was found, see above
 - BitMaker 1.1 by MegaType Software, 1992, for the Atari ST: only its announcement was found
-- FontConv 1.2 by Gary Knight, for the Amiga: on disc 528 of the Fred Fish library of free programs
+- FontConv 1.2 by Gary Knight, 1991, for the Amiga: on [Fish disk 528 at Aminet](https://aminet.net/package/misc/fish/fish-0528), with its readme. Not opened for this page
 
 ## Related formats
 
@@ -101,3 +101,4 @@ The widths for the printer that a BDF file has are left out.
 - [PageStream 2 user manual](https://archive.org/details/atari-page-stream-2-user-manual-1st-ed-june-1991)
 - [ST Report 8.20](https://archive.org/details/st-report-820)
 - [AC's Guide to the Commodore Amiga](https://archive.org/details/ACs_Guide_To_The_Commodore_Amiga_Summer_92_1992_PiM_Publications_US)
+- [Aminet: Fish disk 528](https://aminet.net/package/misc/fish/fish-0528), description and list of contents

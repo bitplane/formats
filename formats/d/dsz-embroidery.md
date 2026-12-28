@@ -7,8 +7,8 @@ extensions: ["dsz"]
 mime_types: []
 platforms: []
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -91,7 +91,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179> (Wilcom, 23 October 2002: the formats of TrueSizer 7.1, with ".DSZ (ZSK)")
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [pyembroidery: `DszReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/DszReader.py)
 - [`DstReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/DstReader.py)

@@ -7,8 +7,8 @@ extensions: ["ksm"]
 mime_types: []
 platforms: []
 developers: ["Pfaff"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -93,7 +93,7 @@ libembroidery reads the control byte in another way: bit 3 set in two records in
 
 ## Sources
 
-- Date: no source
+- Date: <http://web.archive.org/web/20070622143700/http://www.achatina.de:80/sewing/help/exxxhelp/EXXXHELP.HTM> (help of the converter eXXXterminator 2.5, February 1999, has "KSM - Pfaff professional")
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Wilcom EmbroideryStudio: supported machine file formats](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-7.htm)
 - [Wilcom EmbroideryStudio: Wilcom file formats](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-5.htm)

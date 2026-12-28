@@ -7,8 +7,8 @@ extensions: ["dsn"]
 mime_types: []
 platforms: []
 developers: ["Nova"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2012"
+date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wilcom: supported machine files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm): the name only
 
 One search found no layout and no open reader.
+- [Wilcom release notes](https://archive.org/details/manualzilla-id-5638306), 2012: from this version on the program reads the format. Nothing is said about its maker
 
 ## Samples
 
@@ -70,6 +71,6 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: no source
+- Date: [Wilcom release notes](https://archive.org/details/manualzilla-id-5638306), file made on 16 July 2012: "The reading of Nova (*.DSN) files is now supported"
 - [Wilcom: supported machine files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm)
 - [Wilcom: downloads](https://wilcom.com/embroiderystudio/download) and [trial](https://wilcom.com/embroiderystudio/trial)

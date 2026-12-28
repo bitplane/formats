@@ -7,8 +7,8 @@ extensions: ["pch"]
 mime_types: []
 platforms: []
 developers: ["Gunold"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wilcom: Gunold PCH format](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-13.htm): what each feature becomes in EMB
 
 Two searches found no layout and no open reader.
+- [Wilcom: the formats of TrueSizer 7.1](http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179), 23 October 2002: `.pch` and [`.stc`](../g/gunold-stc-embroidery.md), both "Gunold APS"
 
 ## Samples
 
@@ -80,7 +81,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: not found
+- Date: <http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179> (Wilcom, 23 October 2002: the formats of TrueSizer 7.1, with ".PCH (Gunold APS)")
 - [Wilcom: Gunold PCH format](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-13.htm) and [design files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-6.htm)
 - [Mi Bordadora: table of formats](https://mibordadora.blogspot.com/2021/04/formatos-de-archivo-para-maquinas-de.html) (Spanish)
 - [Wilcom: downloads](https://wilcom.com/embroiderystudio/download) and [trial](https://wilcom.com/embroiderystudio/trial)

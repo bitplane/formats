@@ -7,8 +7,8 @@ extensions: ["bro"]
 mime_types: []
 platforms: []
 developers: ["Bits & Volts"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -97,7 +97,7 @@ libembroidery looks for the thread colours in a separate file next to the patter
 
 ## Sources
 
-- Date: no source
+- Date: <http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179> (Wilcom, 23 October 2002: the formats of TrueSizer 7.1, with ".BRO (Bits & Volts)")
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Wilcom EmbroideryStudio: supported machine file formats](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-7.htm)
 - [pyembroidery: `BroReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/BroReader.py)

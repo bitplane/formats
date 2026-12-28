@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "documentation", "samples", "original software", "reverse engineering"]
 ---
@@ -56,7 +56,8 @@ None recorded yet.
 - A [copy of the site of December 2018](http://web.archive.org/web/20181227231151/http://www.aps-ethos.com:80/) announces version 18.
 - No copy of the whole program was found. The web archive has a [patch for Windows 10](http://web.archive.org/web/20150813062638/http://aps-ethos.com/Aps-Ethos%20Windows%2010%20compatibily%20Patch.exe) (18.5 MB).
 
-The maker's present site could not be read, because its certificate has run out. None of the files was opened for this page.
+None of the files was opened for this page.
+- [The maker's present site](https://www.aps-ethos.com/) names 19.0.3.119 as the current version. Its page of downloads has only drivers and patches
 
 ## Related formats
 
@@ -70,6 +71,7 @@ No description of the layout was found.
 
 - A [user of pyembroidery](https://github.com/EmbroidePy/pyembroidery/issues/187) puts ISI down to Wilcom. Wilcom's own lists don't have it.
 - The same table says that APS-Ethos reads two more working files: `.stn` of Microstitch and `.gtm` of Singer. Nothing else was found about either.
+- Wilcom calls [`.pch` and `.stc`](http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179) "Gunold APS" in 2002. Whether that APS is an older APS-Ethos isn't known. If it is, this `.stc` is the [Gunold STC](../g/gunold-stc-embroidery.md)
 
 ## Sources
 
@@ -79,3 +81,4 @@ No description of the layout was found.
 - [pyembroidery, issue 187](https://github.com/EmbroidePy/pyembroidery/issues/187)
 - [The maker's site in December 2018](http://web.archive.org/web/20181227231151/http://www.aps-ethos.com:80/)
 - [APS-Ethos newsletter](http://web.archive.org/web/20040910171549/http://aps-ethos.com:80/TNewsletter.pdf) (March 2004): version 6.00
+- [The maker's present site](https://www.aps-ethos.com/)

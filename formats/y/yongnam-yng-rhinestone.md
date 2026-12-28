@@ -48,6 +48,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Proel TSI: StonesCAD](https://www.proeltsi.com/en/stonescaden): that GemMaster takes `.yng` files and is often used to send them to CAMS machines
 
 One search found no layout and no open reader.
+- [Wilcom: supplement on rhinestones](https://docs.wilcom.com/embroiderystudio/28/en/downloads/BlingSupplement.pdf) (PDF), page 30: how to write a YNG file for a machine that isn't connected
+- [ColDesi: GemMaster user manual](https://help.coldesi.com/portal/en/kb/articles/gemmaster-user-manual), by a seller of CAMS machines. The page needs a browser with scripts and was not read
 
 ## Samples
 
@@ -80,3 +82,4 @@ None recorded yet.
 - [Wilcom: sending rhinestone designs](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Production/export/export-18.htm)
 - [Proel TSI: StonesCAD](https://www.proeltsi.com/en/stonescaden)
 - [Wilcom: downloads](https://wilcom.com/embroiderystudio/download) and [trial](https://wilcom.com/embroiderystudio/trial)
+- [Wilcom: supplement on rhinestones](https://docs.wilcom.com/embroiderystudio/28/en/downloads/BlingSupplement.pdf)

@@ -7,8 +7,8 @@ extensions: ["pcd", "pcq", "pcs", "pcm"]
 mime_types: []
 platforms: []
 developers: ["Pfaff"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -145,7 +145,7 @@ The commands are 0 for a stitch, 3 for a change of thread and 4 for a move witho
 
 ## Sources
 
-- Date: no source
+- Date: <http://web.archive.org/web/20070622143700/http://www.achatina.de:80/sewing/help/exxxhelp/EXXXHELP.HTM> (help of the converter eXXXterminator 2.5, February 1999, has "PCS - Pfaff home")
 - [Kenneth Porter: Pfaff PCD2 file format](http://web.archive.org/web/20061105111135/http://www.sewingwitch.com/sewing/bin/pcd2fmt.html)
 - [Kenneth Porter: PCD2TEXT](http://web.archive.org/web/20061105111119/http://www.sewingwitch.com/sewing/bin/pcd2text.html)
 - [Kenneth Porter: links about Pfaff](http://web.archive.org/web/20061105110740/http://www.sewingwitch.com/sewing/sewpfaff.html): "the older PCD text format"

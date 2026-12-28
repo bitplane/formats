@@ -49,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 Two searches found no layout and no open reader.
+- [Manual of the Amazing Box II](https://archive.org/details/manualzilla-id-7427101) (listed there under White W3300) and [of the Mini Amazing Box II](https://archive.org/details/manualzilla-id-7436140): GNC is "a scalable format used with Amazing Designs software". The program Smart Sizer Gold makes such a design larger or smaller and works out the stitches again
 
 ## Samples
 

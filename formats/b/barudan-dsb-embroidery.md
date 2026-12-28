@@ -7,8 +7,8 @@ extensions: ["dsb", "t03"]
 mime_types: []
 platforms: []
 developers: ["Barudan"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -92,7 +92,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: <http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179> (Wilcom, 23 October 2002: the formats of TrueSizer 7.1, with ".DSB (Barudan)")
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [pyembroidery: `DsbReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/DsbReader.py)
 - [libembroidery: `format-dsb.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-dsb.c)

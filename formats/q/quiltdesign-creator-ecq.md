@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "original software", "reverse engineering"]
 ---
@@ -64,7 +64,7 @@ No description of the layout was found.
 
 ## Open questions and notes
 
-None recorded yet.
+- A French [Pfaff catalogue](https://archive.org/details/manualzilla-id-6446068) without a date sells an earlier "PFAFF QuiltDesign Creator" as new software. Whether that one already wrote `.ecq` isn't said
 
 ## Sources
 

@@ -7,8 +7,8 @@ extensions: ["stc"]
 mime_types: []
 platforms: []
 developers: ["Gunold"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -78,7 +78,7 @@ The first 40 bytes are skipped. Then come records of 3 bytes: the step across, t
 
 ## Sources
 
-- Date: not found
+- Date: <http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179> (Wilcom, 23 October 2002: the formats of TrueSizer 7.1, with ".STC (Gunold APS)")
 - [pystitch: `StcReader.py`](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/StcReader.py)
 - [embroidery-ksy: `gunold_stc`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/gunold_stc/README.md)
 - [Wilcom EmbroideryStudio: supported machine file formats](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-7.htm)

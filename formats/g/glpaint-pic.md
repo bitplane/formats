@@ -52,7 +52,14 @@ None found yet.
 
 ## Original software
 
-No copy of GLPaint or GLPro was found. [Graphic Workshop Professional](http://www.mindworkshop.com/gwspro.html) can only be used as a viewer.
+No copy of GLPaint by itself was found. GLPro, which it came with, is on these discs. Whether GLPaint is in the packages is not known, and none of them was opened for this page.
+
+- [Unnamed disc of 23 July 1996](https://archive.org/details/1996_07_23_UNKNOWN_1746130579): `download/glpro/setup.exe`, 768 KB
+- [Spel 5](https://archive.org/details/spel-5), May 1997: `CSERVE/PROGRAMS/GLPRO/SETUP.EXE`, 1.2 MB, of 10 October 1996
+- [CD-ROM Aktief 3](https://archive.org/details/aktief3), 1997: GLPro for Windows 6.262
+- [PCW, April 1998](https://archive.org/details/1998_01_22_PCWAPR98): a folder of 28 MB with GLPro of January 1998, demos and screen savers
+
+[Graphic Workshop Professional](http://www.mindworkshop.com/gwspro.html) can only be used as a viewer.
 
 ## Related formats
 

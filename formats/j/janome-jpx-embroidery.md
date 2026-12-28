@@ -7,8 +7,8 @@ extensions: ["jpx"]
 mime_types: []
 platforms: []
 developers: ["Janome"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2013"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -79,7 +79,7 @@ The rest of the first 60 bytes is skipped.
 
 ## Sources
 
-- Date: not found
+- Date: [Embird's list of formats, copy of 6 June 2013](http://web.archive.org/web/20130606152700/http://www.embird.net/sw/embird/formats.htm), has "JPX Janome"; [the copy of 2 March 2012](http://web.archive.org/web/20120302104622/http://www.embird.net/sw/embird/formats.htm) doesn't have it yet
 - [Janome Australia: saving files for Janome machines](https://janome.com.au/saving-files-for-janome-embroidery-machines/)
 - [pystitch: `JpxReader.py`](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/JpxReader.py)
 - [embroidery-ksy: `janome_jpx`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/janome_jpx/README.md)

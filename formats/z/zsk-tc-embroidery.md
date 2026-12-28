@@ -7,8 +7,8 @@ extensions: ["zxy", "z00", "z01", "z02", "z03", "z36"]
 mime_types: []
 platforms: []
 developers: ["ZSK"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2003"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -95,7 +95,7 @@ With none of the other six bits set the record is a stitch. pyembroidery looks a
 
 ## Sources
 
-- Date: no source
+- Date: <http://web.archive.org/web/20060820055629/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=219> (Wilcom, 14 April 2003: the formats of TrueSizer 8.0, with ".Z?? (ZSK TC)")
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Wilcom EmbroideryStudio: supported machine file formats](https://docs.wilcom.com/embroiderystudio/27/en/OnlineHelp/Management/formats/formats-7.htm)
 - [pyembroidery: `ZxyReader.py`](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/ZxyReader.py)

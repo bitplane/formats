@@ -7,8 +7,8 @@ extensions: ["sss"]
 mime_types: []
 platforms: []
 developers: ["Smarteer"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2013"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-Smarteer Sew Style itself was not found. [Embird 2026](https://www.embird.net/sw/embird/download.htm) (Windows 11 and older) has it in its list of formats. The free demo runs for 30 days, and no account is needed to download it. It isn't the program that the format was made for.
+Smarteer Sew Style itself was not found. [Embird 2026](https://www.embird.net/sw/embird/download.htm) (Windows 11 and older) has it in its list of formats. The free demo runs for 30 days, and no account is needed to download it. It isn't the program that the format was made for. Older versions, from 2017 on, are in the maker's [archive of old setup files](https://www.embird.net/sw/embird/oldfiles.htm).
 
 Embird was not downloaded for this page.
 
@@ -66,10 +66,11 @@ Not known.
 
 ## Open questions and notes
 
-None recorded yet.
+- Embird took the format up between March 2012 and June 2013, as old copies of its list show
 
 ## Sources
 
-- Date: not found
+- Date: [Embird's list of formats, copy of 6 June 2013](http://web.archive.org/web/20130606152700/http://www.embird.net/sw/embird/formats.htm), has "SSS Smarteer Sew Style"; [the copy of 2 March 2012](http://web.archive.org/web/20120302104622/http://www.embird.net/sw/embird/formats.htm) doesn't have it yet
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [Embird: download page](https://www.embird.net/sw/embird/download.htm)
+- [Embird: old setup files](https://www.embird.net/sw/embird/oldfiles.htm)

@@ -49,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 One search found no layout and no open reader. PRONOM, which knows SHV and VP4, has no entry for it.
 - [Designer SE Limited Edition, manual](https://archive.org/details/manualzilla-id-6737280), 2007, in German: the name in a list of stitch files
 - [Designer Topaz 50, manual](https://www.thesewingstudio.co.uk/cdn/shop/files/husqvarna-topaz-50-user-manual.pdf): the name in a list, page 9:2
+- [A second German manual](https://archive.org/details/manualzilla-id-6730998) of the Husqvarna Viking Designer Topaz: the name in a list
 
 ## Samples
 

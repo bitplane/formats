@@ -7,8 +7,8 @@ extensions: ["xxx"]
 mime_types: []
 platforms: []
 developers: ["Singer", "Compucon"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the oldest list found that names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -117,7 +117,7 @@ They follow the 4 bytes of the end record: 2 zero bytes, 22 entries of 4 bytes (
 
 ## Sources
 
-- Date: not found
+- Date: <http://web.archive.org/web/20070622143700/http://www.achatina.de:80/sewing/help/exxxhelp/EXXXHELP.HTM> (help of the converter eXXXterminator 2.5, February 1999, has "XXX - Singer")
 - [embroidery-ksy: `singer_xxx`](https://github.com/broideryfab/embroidery-ksy/blob/6e7c33ec64c71575284d012bc65e203f6a67ff7e/formats/singer_xxx/README.md)
 - [pystitch: `XxxReader.py`](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/XxxReader.py) and [`XxxWriter.py`](https://github.com/inkstitch/pystitch/blob/0593ccd8271fa565548ed38774ea9a27d598b9f3/src/pystitch/XxxWriter.py)
 - [libembroidery: `format-xxx.c`](https://github.com/Embroidermodder/libembroidery/blob/b6ce12cbd199f71fe0b5c6e2645a6e2b9901acc8/format-xxx.c)
