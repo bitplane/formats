@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification", "samples", "reverse engineering"]
+needs: ["platform", "original software", "versions", "specification", "samples", "reverse engineering"]
 ---
 
 # ADEX IMG
@@ -49,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ### From the ArchiveTeam wiki
 
-- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy) (read/write)
+- [Image Alchemy](https://fileformats.archiveteam.org/wiki/Image_Alchemy) (read/write). Its manual says 4 and 8 bits per pixel, with or without run-length packing
 
 ## Documentation
 
-None found yet.
+- [Image Alchemy manual](https://archive.org/details/manualzilla-id-5894277), page 95: what the program reads and writes. No layout
 
 ## Samples
 
@@ -81,6 +81,8 @@ It's difficult to find any information about ADEX ChromaGraph. We can confirm th
 
 - PNGCrushCS has an entry for ADEX with a different signature (`ADEX`) that matches neither the wiki nor TrID, and names no source. It is not used here.
 - A 1992 product list gives Adex Corp of San Jose, California, as a maker of graphics boards and monitors.
+- The Image Alchemy manual says that some files have no palette. A second ADEX file with the palette usually comes with them.
+- An advertisement of October 1987 has the ADEX Chromagraph boards: up to 1280 × 1024 pixels, 16 or 256 colours. The maker was then in Los Gatos, California.
 
 ## Sources
 
@@ -89,3 +91,5 @@ It's difficult to find any information about ADEX ChromaGraph. We can confirm th
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 19
 - [TrID definitions](https://mark0.net/soft-trid-e.html): from 46 plain files and 2 RLE files
 - [EMS product database, 1992](http://cd.textfiles.com/ems/emspro20/disk4/PRODUCTS/TEXT/DATABASE.TXT)
+- [Image Alchemy manual](https://archive.org/details/manualzilla-id-5894277), page 95
+- [Computer Graphics World, October 1987](https://archive.org/details/computer-graphics-world-october-1987): the advertisement

@@ -7,8 +7,8 @@ extensions: ["pak", "pip", "huf"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["The Bitmap Brothers"]
-first_released: "<=1994"
-date_basis: "sourced limit: the year of the game"
+first_released: "<=1992"
+date_basis: "sourced limit: the files of the demonstration"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Magic Pockets graphics
@@ -58,11 +58,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- 7 `.PAK` files and 1 `.PIP` in the folder `DATA` of `mpdemo.zip`, the [demonstration for DOS](https://archive.org/details/MagicPocketsDemo)
 
 ## Original software
 
 Magic Pockets by The Bitmap Brothers.
+- [Demonstration for DOS](https://archive.org/details/MagicPocketsDemo) (1992)
+- [Image of the floppy disk](https://archive.org/details/magic-pockets-mindscape-inc.-kfx-720k), published by Mindscape
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -85,7 +89,7 @@ Magic Pockets by The Bitmap Brothers.
 ## Open questions and notes
 
 - The wiki pages and the remake are by the same person, and no other reader was found. The note on `.pip` first took the file for something else; only its last part, from 2026, says that it is a DEGAS picture.
-- The game came out for other computers in 1991. The date here is that of the DOS version, as the remake gives it.
+- The game came out for other computers in 1991. The remake gives 1994 for the DOS version, but the demonstration for DOS has files of April and May 1992.
 
 ## Sources
 
@@ -99,3 +103,4 @@ Magic Pockets by The Bitmap Brothers.
 - [RNC packing](https://github.com/VorticonCmdr/re-magicpockets/blob/0b5a354923114df37cfe1bab1696cd5b528df5f0/docs/formats/rnc.md)
 - [`pak.js`](https://github.com/VorticonCmdr/re-magicpockets/blob/0b5a354923114df37cfe1bab1696cd5b528df5f0/web/core/pak.js)
 - [`palette.js`](https://github.com/VorticonCmdr/re-magicpockets/blob/0b5a354923114df37cfe1bab1696cd5b528df5f0/web/core/palette.js)
+- [Demonstration for DOS](https://archive.org/details/MagicPocketsDemo): the dates of its files

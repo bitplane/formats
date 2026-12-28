@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Cryo sprite bank
@@ -55,7 +55,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Atlantis II, French version](https://archive.org/details/Cryo_Atlantis_II_French_Version_Win95_1999) (1999), four discs
+- [Beyond Atlantis](https://archive.org/details/beyond-atlantis-your-journey-awaits-v1.1-2000-cryo-dreamcatcher-4-cd-set) (2000), the same game in English
+- [Atlantis I and II, German](https://archive.org/details/die-legende-atlantis-1-und-2-cryo-2000) (2000)
+
+None of them was opened for this page.
 
 ## Related formats
 

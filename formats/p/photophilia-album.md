@@ -55,6 +55,7 @@ None recorded yet.
 ## Original software
 
 - [PhotoPhilia 1.90](https://archive.org/details/tucows_335425_PhotoPhilia) (2004) for Windows. The package was not unpacked for this page.
+- Older: [1.10](https://archive.org/details/pholi110_zip) (1999) and [1.40](https://archive.org/details/pholi140_zip) (October 2000). They were not opened
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Solar Winds sprites
@@ -42,11 +42,15 @@ ModdingWiki has a short program in FreeBASIC that shows the frames. No ready too
 
 ## Samples
 
-None recorded yet.
+- `BH_EXPL.DAT` (12,339 bytes) in the folders `solar1` and `solar2` of [both games](https://archive.org/details/msdos_Solar_Winds_-_Galaxy_1993)
 
 ## Original software
 
 Solar Winds: The Escape and Solar Winds: Galaxy, published by Epic MegaGames. RGB Classic Games has a [page about the first](https://www.classicdosgames.com/game/Solar_Winds.html).
+- [Both games](https://archive.org/details/msdos_Solar_Winds_-_Galaxy_1993)
+- [The Escape, shareware](https://archive.org/details/SolarWindsTheEscape), files of 1 March 1993
+
+None of them was opened for this page.
 
 ## Related formats
 

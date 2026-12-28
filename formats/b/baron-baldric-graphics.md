@@ -7,8 +7,8 @@ extensions: ["spr", "chr", "int", "opr", "key", "ico", "fnt"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Manaccom"]
-first_released: "<=1993"
-date_basis: "sourced limit: the year of the game"
+first_released: "<=1992"
+date_basis: "sourced limit: the first files of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Baron Baldric graphics
@@ -52,11 +52,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Inside the `.BNK` archives of the game and of its demonstration, below. They aren't there as single files
 
 ## Original software
 
-None recorded yet.
+- [Baron Baldric: A Grave Adventure](https://archive.org/details/msdos_Baron_Baldric_-_A_Grave_Adventure_1993) (1993), with three `.BNK` files
+- [Baron Baldric: A Grave Overture, demonstration](https://archive.org/details/BaronBaldricAGraveOvertureDemo), with two
+
+None of them was opened for this page.
 
 ## Related formats
 

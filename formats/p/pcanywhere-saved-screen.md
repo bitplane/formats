@@ -56,7 +56,11 @@ None recorded yet.
 - [Norton pcAnywhere 4.5](https://archive.org/details/AWREMOTE) (1990) at the Internet Archive
 - [pcAnywhere 32 8.0](https://archive.org/details/symantec-pcanywhere-32-8.0) at the Internet Archive. The list of files on its disc shows no `.scn`
 
-They were not opened for this page.
+- [pcANYWHERE 1.0 for Windows](https://archive.org/details/PCANYWHR) (1993)
+- [Norton pcANYWHERE 2.0 for Windows](https://archive.org/details/disk-1_20230706)
+- [pcAnywhere 10](https://archive.org/details/symantec_202404)
+
+None of them was opened for this page. The lists of files that could be read show no `.scn`.
 
 ## Related formats
 

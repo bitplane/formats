@@ -32,9 +32,15 @@ The file starts `81 8A`, says the wiki.
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| 1 | 1998 | First version, says the wiki | [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/BMF_(Dmitry_Shkarin)) |
-| 1.1 | not found | The version that the free viewer reads | [compression.ru](http://compression.ru/ds/) |
+| 0.1 | 28 March 1998 | not found | [compression.ru](http://compression.ru/ds/) |
+| 0.21 | 24 June 1998 | not found | [compression.ru](http://compression.ru/ds/) |
+| 0.3 | 7 September 1998 | not found | [compression.ru](http://compression.ru/ds/) |
+| 0.4 | 26 December 1998 | not found | [compression.ru](http://compression.ru/ds/) |
+| 0.5 | 10 April 1999 | not found | [compression.ru](http://compression.ru/ds/) |
+| 1.0 | 28 May 1999 | not found | [compression.ru](http://compression.ru/ds/) |
+| 1.1 | 26 September 1999 | The version that the free viewer reads | [compression.ru](http://compression.ru/ds/) |
 | 2.0 | 29 April 2009 | not found | [encode.ru, archived](https://web.archive.org/web/2012/http://encode.ru/threads/351-BMF-2-0-(Apr-29-2009)) |
+| 2.01 | 24 May 2010 | not found | [compression.ru](http://compression.ru/ds/) |
 
 ## What opens it
 
@@ -60,7 +66,9 @@ None recorded yet.
 
 ## Original software
 
-- BMF, several versions; DOS or Windows console, not stated which; full program
+- [BMF, versions 0.1 to 2.01](http://compression.ru/ds/), full programs, on the page of the maker. `BMF_read` for 1.1 and `bmf201read.rar` for 2.01 are libraries that unpack the files
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -74,6 +82,7 @@ Not written yet.
 
 - PNGCrushCS has a request for this format: [issue 541](https://github.com/Hawkynt/PNGCrushCS/issues/541)
 - The page lists `BMFView/DOS` for version 1.1 and `BMF_read`, which reads the same versions. Whether source code comes with them was not found.
+- The page says that the program reads GIF, TGA, BMP, PNM, RAS and RAW and writes TGA, BMP, PNM and RAW.
 
 ## Sources
 

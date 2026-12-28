@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["samples"]
 ---
 
 # PIC Editor (Andrei Romanov)
@@ -36,7 +36,7 @@ Only version 1.4 is known.
 
 ## What opens it
 
-No open reader for the full picture was found.
+PIC Editor itself (DOS). No other program was found.
 
 ### Software listed by the ArchiveTeam wiki
 
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-- PIC Editor 1.4; DOS; shareware
+- [PIC Editor 1.4](https://www.sac.sk/download/graph/pic14.zip) (July 1996); DOS; shareware. The unpaid copy can't work with `.pcx` files. It was not run for this page
 - No copy was found on archive.org
 
 ## Related formats
@@ -63,14 +63,29 @@ None recorded yet.
 
 ## Technical specification
 
-The layout is published in PIC.DOC, which was not opened here. Going by the wiki, a file holds one or more pictures and ends with a 10-byte trailer.
+From section 8 of PIC.DOC, for version 1.4. A file has three parts:
+
+1. The pictures, one after the other. A pixel is one byte, and nothing is packed. The pixel at *x*, *y* is at *y* × width + *x*.
+2. A list with 20 bytes for each picture:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 12 | name |
+| 12 | 2 | width |
+| 14 | 2 | height |
+| 16 | 4 | place of the picture in the file |
+
+3. The last 10 bytes, with the text `pic v1.4`.
+
+The palette isn't in the file. The program can save it in a file of its own; the usual name is `PIC.PAL`.
 
 ## Open questions and notes
 
-- a published layout exists, so this is a reader to write and not a puzzle
+- PIC.DOC describes the first two of the last 10 bytes only through its formula for the size of the list, pictures × 20 + 10. They may hold the number of pictures
 - PNGCrushCS has a request for this format: [issue 853](https://github.com/Hawkynt/PNGCrushCS/issues/853)
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/PIC_Editor_(Andrei_Romanov)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PIC_Editor_(Andrei_Romanov)), CC0
+- PIC.DOC (28 July 1996), inside [pic14.zip](https://www.sac.sk/download/graph/pic14.zip)

@@ -7,8 +7,8 @@ extensions: ["wlt"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Elecard"]
-first_released: "2000"
-date_basis: "sourced"
+first_released: "<=1999"
+date_basis: "sourced limit: version 1.1 of the program"
 registry_ids:
   just_solve: "Elecard Wavelet Image"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Elecard Wavelet Image
@@ -47,11 +47,12 @@ No open reader for the full picture was found.
 
 ## Samples
 
-None recorded yet.
+- `HTTPdemo/example.wlt` (8,198 bytes, 17 August 1999) in the archive of [version 1.1](https://archive.org/details/wlt11_zip)
 
 ## Original software
 
 - Elecard Wavelet Image Compressor 2.0: [wlt20.zip](https://www.sac.sk/download/graph/wlt20.zip) and [on archive.org](https://archive.org/details/wlt20_zip); 32-bit Windows, shareware; writes the format
+- Version 1.1 (1999): [on archive.org](https://archive.org/details/wlt11_zip)
 
 ## Related formats
 
@@ -64,10 +65,11 @@ Not written yet.
 ## Open questions and notes
 
 - PNGCrushCS has a request for this format: [issue 566](https://github.com/Hawkynt/PNGCrushCS/issues/566)
+- The ArchiveTeam wiki gives 2000 as the year. The files of version 2.0 are already dated September 1999.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Elecard_Wavelet_Image> <https://archive.org/details/wlt20_zip>
+- Date: [version 1.1](https://archive.org/details/wlt11_zip), whose sample is of 17 August 1999
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Elecard_Wavelet_Image), CC0
 - <https://archive.org/details/wlt20_zip>
 - [Elecard: Wavelet Image Compressor, 2001](https://web.archive.org/web/20010617193348/http://www.elecard.com/products/wavelet.shtml)

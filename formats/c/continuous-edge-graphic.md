@@ -52,7 +52,7 @@ This comes from the source, the documentation or the format list of each tool. N
 ## Documentation
 
 - Michael Abrash, ["The Virtues of Inexpensive Approximation"](https://jacobfilipp.com/DrDobbs/articles/DDJ/1991/9104/9104l/9104l.htm), Dr. Dobb's Journal, April 1991: how the chip reads the pixels
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/SUPPORTED.md>
 - "CEG Level 3 Specification" by Edsun: named in the article, not found
 
 ## Samples
@@ -65,6 +65,7 @@ This comes from the source, the documentation or the format list of each tool. N
 - [Tempra 1.4](https://winworldpc.com/product/tempra) by Mathematica, Inc. (1990) at WinWorld, from the same series of programs. It isn't known whether this version can use CEG
 
 The programs were not run, and no `.ceg` file was found on the CD.
+- [Tempra Pro 3](https://archive.org/details/temppro-1), [Tempra Special Edition](https://archive.org/details/tempra-se) (1992), [Tempra Access](https://archive.org/details/tempra-access) (1992) and [Tempra Vision](https://archive.org/details/tempra-vision) (1993), from the same maker. No `.ceg` is in the lists of files
 
 ## Related formats
 

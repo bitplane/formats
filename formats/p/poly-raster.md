@@ -7,8 +7,8 @@ extensions: ["pri"]
 mime_types: []
 platforms: ["Windows", "Linux", "microcontrollers"]
 developers: ["CompuPhase"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2019"
+date_basis: "sourced limit: version 1.0 of the description"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -51,6 +51,9 @@ None recorded yet.
 ## Original software
 
 - [Converter and viewer](https://www.compuphase.com/graphic/polyraster.htm), from the maker. The converter reads PBM, PGM, PPM and BMP pictures.
+- Version 0.4 (3 April 2020): [programs](https://www.compuphase.com/software/polyraster-0.4.exe), [source of the converter](https://www.compuphase.com/software/mkpri_source.zip), loaders [for any system](https://www.compuphase.com/software/pri_loaders_portable.zip) and [for Windows](https://www.compuphase.com/software/pri_loaders_windows.zip)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -101,5 +104,5 @@ The page gives examples: a BMP picture has the layout 10h, a printer with the co
 
 ## Sources
 
-- Date: no source
+- Date: [Poly-Raster image format](https://www.compuphase.com/graphic/polyraster.htm), May 2019
 - [Poly-Raster image format](https://www.compuphase.com/graphic/polyraster.htm)

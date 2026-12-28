@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Realms of Chaos graphics
@@ -53,11 +53,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Inside `ROCSW.DAT` (2,202,068 bytes) of the shareware version, below. They aren't there as single files
 
 ## Original software
 
 Realms of Chaos, developed and published by Apogee Software. RGB Classic Games has a [page about it](https://www.classicdosgames.com/game/Realms_of_Chaos.html).
+- Shareware: [1roc.zip](https://www.classicdosgames.com/files/games/apogee/1roc.zip), or [on archive.org](https://archive.org/details/ayers-software-repair-realms-of-chaos)
+- [Full game](https://archive.org/details/msdos_Realms_of_Chaos_1995) (1995), with `ROC.DAT`
+
+None of them was opened for this page.
 
 ## Related formats
 

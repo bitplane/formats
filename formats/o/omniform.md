@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
@@ -34,7 +34,7 @@ None recorded yet.
 
 ## What opens it
 
-No program that opens it was found, besides OmniForm.
+OmniForm itself (Windows, closed). No other program was found.
 
 ## Documentation
 
@@ -49,6 +49,7 @@ None recorded yet.
 ## Original software
 
 - [ScanSoft OmniForm 5.0](https://archive.org/details/scan-soft-omni-form-5.0-2003), on archive.org: Windows, 2003, the full program; it writes this format
+- [OmniForm 2.01 and 3.0](https://archive.org/details/omniform), Caere, 1998: one disc with 2.01 for Windows 3.1 and 3.0 for Windows 95 and later. Its list of files shows no `.ofm`
 
 ## Related formats
 
@@ -69,3 +70,4 @@ Not known, except for the container of version 5.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/OmniForm), CC0
 - <https://archive.org/details/scan-soft-omni-form-5.0-2003>
 - [TrID's definitions](https://mark0.net/soft-trid-deflist.html)
+- [OmniForm 2.01 and 3.0](https://archive.org/details/omniform): the list of its files

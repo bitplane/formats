@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification", "samples", "reverse engineering"]
+needs: ["versions", "specification", "reverse engineering"]
 ---
 
 # Manga Studio
@@ -53,11 +53,15 @@ None found for the file format.
 
 ## Samples
 
-None recorded yet.
+- [Manga Studio EX 4 demo](https://archive.org/details/manga-studio-ex-demo-4-e) → `MangaStudio EX Demo 4E.rar`, under `Settings/Page` and `Settings/Material/Panel Material`: many small `.cpg` files of about 1 KB, dated February 2009. They came with the program. No `.cst` was found
 
 ## Original software
 
 - [Manga Studio 3.0 Debut](https://archive.org/details/ms-debut), for Windows
+- [Manga Studio EX 4 demo](https://archive.org/details/manga-studio-ex-demo-4-e) (2009), for Windows
+- [Manga Studio EX 4.0](https://archive.org/details/msex-405), for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -76,3 +80,4 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Manga_Studio), CC0
 - <https://archive.org/details/ms-debut>
 - Date: <https://en.wikipedia.org/wiki/Clip_Studio_Paint>
+- [Manga Studio EX 4 demo](https://archive.org/details/manga-studio-ex-demo-4-e): the list of its files

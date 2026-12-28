@@ -55,7 +55,9 @@ None recorded yet.
 - [Ami Pro 1.2B](https://winworldpc.com/product/amipro) (1991) at WinWorld
 - [Ami Pro 1.2B](https://archive.org/details/lotus-ami-pro-1.2b) and [3.1](https://archive.org/details/lotus-ami-pro-3.1) (1994) at the Internet Archive
 
-They were not opened for this page.
+- [Ami Pro 1.0, working model](https://archive.org/details/lotus-ami-pro-working-model) (1991), three floppy disks
+
+None of them was opened for this page.
 
 ## Related formats
 

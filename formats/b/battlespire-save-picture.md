@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Battlespire save picture (IMAGE.RAW)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The game](https://archive.org/details/msdos_Elder_Scrolls_Legend_An_-_Battlespire_1997). No saved picture is in its list of files
+- [Patch 1.5](https://archive.org/details/batpat15) (1999)
+
+None of them was opened for this page.
 
 ## Related formats
 

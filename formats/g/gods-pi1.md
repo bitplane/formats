@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Gods pictures (packed PI1)
@@ -55,11 +55,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- 15 `.PI1` and 13 `.DAT` files in the folder `Gods` of `Gods_1991.zip`, a [copy of the game](https://archive.org/details/msdos_Gods_1991)
 
 ## Original software
 
 Gods by The Bitmap Brothers, published by Renegade.
+- [The game](https://archive.org/details/msdos_Gods_1991) and an [image of its floppy disk](https://archive.org/details/000060-Gods)
+
+None of them was opened for this page.
 
 ## Related formats
 

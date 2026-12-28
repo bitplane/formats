@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Swords of Glass shapes
@@ -47,11 +47,14 @@ ModdingWiki names a Windows program, Swords of Glass Utilities, for looking at t
 
 ## Samples
 
-None recorded yet.
+- `SHAPES.DAT`, `SHAPES1.DAT`, `CSHAPES.DAT` and `CSHAPES1.DAT` in the archive of [the game](https://archive.org/details/msdos_Swords_of_Glass_1986)
 
 ## Original software
 
 Swords of Glass, published by Keypunch Software.
+- [The game](https://archive.org/details/msdos_Swords_of_Glass_1986)
+
+It was not opened for this page.
 
 ## Related formats
 

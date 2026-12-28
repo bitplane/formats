@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "unproven decoder only"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "versions", "samples", "original software"]
 ---
@@ -36,6 +36,7 @@ None recorded yet.
 
 | Program | What it does |
 |---|---|
+| Image Alchemy (closed) | reads and writes graphics modes 2 (black and white) and 4 (grey), going by its manual |
 | PNGCrushCS (C#, LGPL-3.0, 2025-26) | decodes the picture: the inline HSI form, layout taken from XnView's converter; own claims: written files checked with XnView |
 | XnView | named in its format list, depth unknown |
 
@@ -46,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [PNGCrushCS: Autologic](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Autologic/AutologicFile.cs), notes on the layout
+- [Image Alchemy manual](https://archive.org/details/manualzilla-id-5894277), page 104: which kinds the program takes. It knows only the inline form for the High Speed Interface, and a Graphics Parameter Block must come before the picture
 
 ## Samples
 
@@ -74,3 +76,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 60
 - [PNGCrushCS: Autologic](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Autologic/AutologicFile.cs)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Autologic bitmap`, from 12 files
+- [Image Alchemy manual](https://archive.org/details/manualzilla-id-5894277), page 104

@@ -57,7 +57,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Driver disk of the HL-1020](https://archive.org/details/hl-1020_disk1_kryoflux) (June 1998), for Windows 3.1 and 95
+
+It was not opened for this page.
 
 ## Related formats
 

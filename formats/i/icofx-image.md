@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [IcoFX 1.6.4](https://archive.org/details/icofxsetup_1.6.4), the last version that was free; for Windows. Whether it already has `.ifx` isn't known
+
+It was not opened for this page.
 
 ## Related formats
 

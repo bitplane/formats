@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dymo Label Software 4.2.1](https://archive.org/details/dymo-label-software-v4.2.1-win-95-nt) (2001), for Windows 95 and NT
+- [Drivers for the LabelWriter 300 and 400 series](https://archive.org/details/dymo-label-writer-300-and-400-series-win-98-me-2000-xp) (2002), for Windows 98 to XP
+
+None of them was opened for this page.
 
 ## Related formats
 

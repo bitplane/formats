@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
@@ -36,13 +36,13 @@ Only the files of DCT Coder 1.2 are known.
 
 ## What opens it
 
-No open reader for the full picture was found.
+`DDCT.EXE` of the DCT software (DOS) shows a file on a VGA screen. No other program was found.
 
 The program's own decoder shows a picture on screen but cannot convert it (ArchiveTeam wiki).
 
 ## Documentation
 
-None found yet.
+- `REL1.TXT` (6 May 1991), inside [DCT1_2.ZIP](http://cd.textfiles.com/640swstudio/COMPRESS/DCT1_2.ZIP): what the programs do, with a table of file sizes. It doesn't give the layout
 
 ## Samples
 
@@ -52,6 +52,7 @@ None recorded yet.
 
 - [DCT software v1.2](http://cd.textfiles.com/640swstudio/COMPRESS/DCT1_2.ZIP); DOS; shareware; writes the format
 - The ArchiveTeam wiki notes that the program is fussy about its input, and suggests trying a GIF87 picture of at most 320 by 200 pixels with a light background
+- `EDCT.EXE` makes a `.dct` file from a GIF, and `DDCT.EXE` shows it. Colours become greys. The maker writes that the coding is his own
 
 ## Related formats
 
@@ -70,3 +71,4 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/DCT_(Crash_Barrier)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DCT_(Crash_Barrier)), CC0
+- `REL1.TXT`, inside [DCT1_2.ZIP](http://cd.textfiles.com/640swstudio/COMPRESS/DCT1_2.ZIP)

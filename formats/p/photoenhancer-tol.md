@@ -52,6 +52,7 @@ None recorded yet.
 ## Original software
 
 - [PictureWorks PhotoEnhancer](https://archive.org/details/PICTUREWORKS_201807) (1997), version 3.2 for Windows. The package was not unpacked for this page. Only the readme was read
+- Older: [PhotoEnhancer 2.1](https://archive.org/details/photoen21) (1996). Its list of files shows no `.tol`. It was not opened
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Alien Breed pictures for DOS (256, VHF, EHF)
@@ -62,11 +62,14 @@ Nothing from the makers was found, and one search found no other reader. The des
 
 ## Samples
 
-None recorded yet.
+- `ALIENDEM.zip`, the [demonstration](https://archive.org/details/ALIENDEM_zip): 8 `.EHF`, 12 `.VHF` and, in the folder `LBMS`, 3 `.256` files
 
 ## Original software
 
-None recorded yet.
+- [Demonstration](https://archive.org/details/ALIENDEM_zip) (October 1993)
+- [Image of the floppy disk](https://archive.org/details/000708-AlienBreed) of the game
+
+None of them was opened for this page.
 
 ## Related formats
 

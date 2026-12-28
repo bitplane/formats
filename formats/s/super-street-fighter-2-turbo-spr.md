@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Super Street Fighter II Turbo SPR
@@ -42,11 +42,14 @@ ModdingWiki has the source of a reader in C#. No ready tool was found.
 
 ## Samples
 
-None recorded yet.
+- Hundreds of `.SPR` files in `DOSBOX_SSF2T.ZIP` of [this copy of the game](https://archive.org/details/dosbox-ssf-2-t_202302), for example in the folders `CONTINUE`, `INTRO`, `MISC`, `PLAYSELE` and `VS`. They are dated January to April 1995
 
 ## Original software
 
 Super Street Fighter II Turbo for DOS, published by GameTek.
+- [The game](https://archive.org/details/dosbox-ssf-2-t_202302), set up for DOSBox
+
+It was not opened for this page.
 
 ## Related formats
 

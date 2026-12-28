@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "date", "software that opens it"]
+needs: ["date", "software that opens it"]
 ---
 
 # Quintessential Player skin
@@ -52,11 +52,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Skins for Quintessential Media Player](https://archive.org/details/stargate-sg-1with-media-library) → `QCDSkins.zip`: 239 `.qsf` files, for example `4Corners.qsf`
 
 ## Original software
 
 Quintessential Media Player by Quinnware, no longer offered by its maker according to the wiki.
+- [Quintessential Player](https://archive.org/details/tucows_334069_Quintessential_Player) (2004)
+
+It was not opened for this page.
 
 ## Related formats
 

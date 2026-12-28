@@ -7,8 +7,8 @@ extensions: ["cmt"]
 mime_types: []
 platforms: []
 developers: ["Chinon"]
-first_released: "~1996"
-date_basis: "unsourced estimate"
+first_released: "<=1996"
+date_basis: "sourced limit: a magazine of April 1996 shows the camera"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Kodak DC20 and DC25](../k/kodak-dc25.md): the DC20 is the same camera under another name
 
 ## Technical specification
 
@@ -66,9 +66,12 @@ From PNGCrushCS, which follows `cmttoppm.c` by YOSHIDA Hideki. That program was 
 ## Open questions and notes
 
 - The layout has one source only, and that is a port of a program that could not be found.
+- A Linux guide says that the camera has the same hardware, protocol and picture format as the Kodak DC20.
+- The program JCAM could read the camera, says the same guide.
 
 ## Sources
 
-- Date: no source
+- Date: [Popular Science, index for 1996](https://archive.org/details/sim_popular-science_1996_248-249_index), which names the camera for the issue of April
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/ChinonEs1000`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ChinonEs1000)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 90
+- [Linux Hardware Compatibility HOWTO](https://archive.org/details/manualzz-id-770425)

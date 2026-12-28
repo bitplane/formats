@@ -54,6 +54,7 @@ None recorded yet.
 - [3D-FTP 7.0](https://archive.org/details/tucows_195140_3D-FTP) (2004) at the Internet Archive
 
 Its text file was opened for this page; it only says that the look with skins can be switched on. The program was not run.
+- Older: [3D-FTP 2.00](https://archive.org/details/3dftp200_zip) (1999). Whether it has skins isn't known. It was not opened
 
 ## Related formats
 

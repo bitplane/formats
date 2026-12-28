@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Mystic Towers sprites
 
-The figures, objects and one of the fonts of Mystic Towers (1994), a DOS game about a wizard. A file holds a set of pictures with 256 colours, for example all the pictures of one kind of monster. The files are inside the game's archive, `RGMYSTUS.DAT` in the shareware version.
+The figures, objects and one of the fonts of Mystic Towers (1994), a DOS game about a wizard. A file holds a set of pictures with 256 colours, for example all the pictures of one kind of monster. The files are inside the game's archive, `RGMYSTUS.DAT` in the full game and `SWMYSTUS.DAT` in the shareware version.
 
 ## How to recognise it
 
@@ -47,11 +47,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Inside `SWMYSTUS.DAT` (2,281,633 bytes, July 1994) of the shareware version, below. The sprites aren't there as single files
 
 ## Original software
 
 Mystic Towers, published by Apogee Software. RGB Classic Games has a [page about it](https://www.classicdosgames.com/game/Mystic_Towers.html).
+- Shareware: [1mystic.zip](https://www.classicdosgames.com/files/games/animationfx/1mystic.zip), or [version 1.1](https://archive.org/details/ayers-software-repair-mystic-towers) on archive.org
+- [Full game](https://archive.org/details/msdos_Mystic_Towers_1994) (1994)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -85,6 +89,7 @@ For each row there is one byte with the number of clear pixels on the left, one 
 ## Open questions and notes
 
 - The two descriptions were made apart from each other and agree on the layout. The notes of pc-mystictowers-doc report that all 2,002 pictures of the shareware version fit it.
+- pc-mystictowers-doc calls the game it measured shareware. Its `RGMYSTUS.DAT` has 3,415,552 bytes, the same as in the full game on archive.org.
 
 ## Sources
 

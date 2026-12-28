@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Micro Machines graphics
@@ -56,11 +56,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- All kinds of files, in the folder `MicroMac` of `Micro_Machines_1994.zip`, a [copy of the game](https://archive.org/details/msdos_Micro_Machines_1994)
 
 ## Original software
 
 Micro Machines for DOS by Big Red Software, published by Codemasters.
+- [The game](https://archive.org/details/msdos_Micro_Machines_1994) and an [image of its floppy disk](https://archive.org/details/micro-machines)
+
+None of them was opened for this page.
 
 ## Related formats
 

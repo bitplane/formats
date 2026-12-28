@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [RealJukebox Plus](https://archive.org/details/realnetworks-realjukebox-plus) (1999)
+- [RealJukebox 2](https://archive.org/details/RealJukebox2) (2000)
+
+None of them was opened for this page. No `.rjs` was seen in the lists of files.
 
 ## Related formats
 

@@ -76,6 +76,7 @@ From PNGCrushCS, which worked it out from XnView's behaviour; there is no other 
 ## Open questions and notes
 
 - PNGCrushCS writes that the maker's manual calls the format multi-page, but only one picture can be reached this way. Where notes and further pages are stored is not known.
+- The page of 20/20 says that BIF is for saving notes together with pictures. It lists BIF with TIFF and DCX where it speaks of files with several pages.
 
 ## Sources
 

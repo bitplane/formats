@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["versions", "specification", "samples", "reverse engineering"]
+needs: ["versions", "specification", "reverse engineering"]
 ---
 
 # Painter's Apprentice
@@ -52,12 +52,12 @@ None found yet.
 
 ## Samples
 
-None recorded yet.
+- `POOH.IPA` (5,399 bytes, 28 January 1988) and, in the folder `SCRAPS`, three `.SCR` files such as `ABOUT.SCR` (24,964 bytes, 18 January 1989), in `PA.zip` of the [shareware copy](https://archive.org/details/msdos_PA_shareware)
 
 ## Original software
 
 - Painter's Apprentice; DOS; shareware
-- Shareware copy on archive.org
+- [Shareware copy](https://archive.org/details/msdos_PA_shareware) on archive.org. It was not run for this page
 
 ## Related formats
 
@@ -77,5 +77,5 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/Painter's_Apprentice>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Painter%27s_Apprentice), CC0
-- <https://archive.org/details/msdos_PA_shareware>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Painter's Apprentice Printer Information)
+- [Shareware copy](https://archive.org/details/msdos_PA_shareware): the list of its files

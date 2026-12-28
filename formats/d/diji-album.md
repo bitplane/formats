@@ -54,6 +54,10 @@ None recorded yet.
 ## Original software
 
 - [Diji Album Editor](https://archive.org/details/tucows_195011_Diji_Album_Editor) (2004) for Windows. The package was not unpacked for this page.
+- Older: [1.01](https://archive.org/details/djedt101_zip) (1999), [2.01](https://archive.org/details/djedt201_zip) (February 2000) and [2.4](https://archive.org/details/djedit24_zip) (October 2000)
+- [Diji Album Viewer 2.4](https://archive.org/details/djview24_zip) (2000), a free program that only shows albums
+
+None of the older ones was opened for this page.
 
 ## Related formats
 

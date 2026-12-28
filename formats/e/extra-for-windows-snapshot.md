@@ -7,8 +7,8 @@ extensions: ["pss", "psa"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Attachmate"]
-first_released: "<=1990"
-date_basis: "sourced limit: the year of the demonstration disk"
+first_released: ""
+date_basis: "no source"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # Extra! for Windows snapshot
@@ -47,6 +47,7 @@ No description was found.
 
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/pss-extra.trid.xml) of the pictures, made from 11 files
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/psa-extra.trid.xml) of the albums, made from 3 files
+- [Extra! for Windows, user's manual](https://archive.org/details/Attachmate_821-01582_ExtraWindows3.1UsersManual), release 3.1, November 1990. It says nothing about snapshots or albums
 
 ## Samples
 
@@ -54,7 +55,11 @@ None recorded yet.
 
 ## Original software
 
-- [Demonstration disk of Extra!](https://archive.org/details/EXTRADEM) (1990). Whether it can take such pictures isn't known. It was not unpacked for this page
+- [Extra! for Windows](https://archive.org/details/extra-mainframe-for-windows) (1994), six floppy disks
+- [Extra! for Windows 95](https://archive.org/details/extra-mainframe-for-windows-95) (1996)
+- The [demonstration disk](https://archive.org/details/EXTRADEM) (1990) holds only a moving picture show about the program, not the program
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -79,9 +84,12 @@ After `FILE1=` comes the name of the first picture. The words `HOSTSESSION`, `HO
 ## Open questions and notes
 
 - See whether a picture holds dots or the letters of the screen
+- The manual of release 3.1 doesn't have the format, so it is probably from a later release
 
 ## Sources
 
-- The date: [demonstration disk](https://archive.org/details/EXTRADEM)
+- Date: no source
+- [Demonstration disk](https://archive.org/details/EXTRADEM): the list of its files
+- [Extra! for Windows, user's manual, November 1990](https://archive.org/details/Attachmate_821-01582_ExtraWindows3.1UsersManual)
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/pss-extra.trid.xml)
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/psa-extra.trid.xml)

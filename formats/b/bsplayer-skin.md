@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-- BSPlayer
+- [BSPlayer 0.85](https://archive.org/details/bplay085)
+
+It was not opened for this page.
 
 ## Related formats
 

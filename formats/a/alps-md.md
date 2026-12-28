@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Alps"]
-first_released: "<=1999"
-date_basis: "sourced limit: version 0.1 of a driver for these printers is dated 3 February 1999"
+first_released: "<=1998"
+date_basis: "sourced limit: the maker's driver disc of 1998"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -57,7 +57,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Installation disc for the MD-5000, version 2.0](https://archive.org/details/alps-installation-disc-md-5000-ver-2.0) (1998), Windows and Mac
+- [USB setup disc for the MD-1000, MD-1300 and MD-5000](https://archive.org/details/alps-usb-setup-disc-md-1000md-1300md-5000) (1998)
+- [Demonstration disc of the MD-1000](https://archive.org/details/ALPSMicroMD1000Demonstration) (1997)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -95,6 +99,7 @@ A row has one bit for each dot. The highest bit is the left dot, and 1 is a dot 
 
 ## Sources
 
-- Date: [gdevalps.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/gdevalps.c)
+- Date: [driver disc for the MD-5000, 1998](https://archive.org/details/alps-installation-disc-md-5000-ver-2.0)
+- [gdevalps.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/gdevalps.c)
 - [gdevmd2k.c](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/gdevmd2k.c)
 - [gdevmd2k.txt](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/contrib/japanese/doc/gdevmd2k.txt)

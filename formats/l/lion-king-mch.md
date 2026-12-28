@@ -54,6 +54,10 @@ None recorded yet.
 ## Original software
 
 The Lion King for DOS, published by Virgin Interactive.
+- [The game](https://archive.org/details/msdos_Lion_King_The_1994)
+- [Demonstration](https://archive.org/details/floppy-lion-king-playable-demo) that can be played. Its list of files shows no `.mch`; they may be in an archive
+
+None of them was opened for this page.
 
 ## Related formats
 

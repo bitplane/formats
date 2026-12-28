@@ -53,7 +53,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [VentaFax 5.1, in Russian](https://archive.org/details/3-w-122002050-a) (2002), for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

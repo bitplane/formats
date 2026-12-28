@@ -64,6 +64,9 @@ None found.
 ## Original software
 
 - [Bryce 3D CD-ROM](https://archive.org/details/Bryce3DCD), archive.org
+- [Bryce 3D, demonstration](https://archive.org/details/Bryce3D_demo) (1997), for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ability Office 2002](https://archive.org/details/pc-treasures-pc-works-deluxe-featuring-ability-office-2002-2003-02-english-cd), on a disc by PC Treasures
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -77,7 +79,7 @@ What the unknown words mean, and where the separate layers are kept, was not fou
 
 ## Open questions and notes
 
-None recorded yet.
+- A German magazine of 2005 says that Photopaint in Ability Office Essentials 2002 has a lossless format of its own.
 
 ## Sources
 
@@ -85,3 +87,4 @@ None recorded yet.
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Apx`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Apx)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 25
 - [ArchiveTeam wiki: Ability Office PhotoPaint](https://fileformats.archiveteam.org/wiki/Ability_Office_PhotoPaint)
+- [PC Games Hardware, April 2005](https://archive.org/details/pcgh-2005-04)

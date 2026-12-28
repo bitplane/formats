@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "unproven decoder only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "documentation", "specification"]
 ---
@@ -37,6 +37,7 @@ The file starts with `ACSJ`. A picture inside starts with `ACLIMG32`.
 
 | Program | What it does |
 |---|---|
+| AIMP Skin Editor (Windows, closed) | makes and opens them |
 | [aimp-skin-builder](https://github.com/kongrolo/aimp-skin-builder/blob/3334726439e95b716e87833f391884b06b845e62/engine/acsj.py) (Python, made for use with AI helpers and probably mostly AI-written) | reads and writes projects |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -47,11 +48,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- No project was found. Finished skins, the kind made from projects, are in the [maker's catalogue](https://www.aimp.ru/?do=catalog&os=desktop&id=0)
 
 ## Original software
 
-- AIMP Skin Editor
+- [AIMP Skin Editor](https://www.aimp.ru/?do=download&os=desktop&cat=se) at the maker's site: 5.40.1435 of 14 November 2026, for Windows 7 and later
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -104,3 +107,4 @@ An entry is its name (text), the length of its data (4 bytes), its kind (1 byte)
 - [aimp-skin-builder, crc32.py](https://github.com/kongrolo/aimp-skin-builder/blob/3334726439e95b716e87833f391884b06b845e62/engine/crc32.py)
 - [aimp-skin-builder, aclimg.py](https://github.com/kongrolo/aimp-skin-builder/blob/3334726439e95b716e87833f391884b06b845e62/engine/aclimg.py)
 - [reference](https://github.com/kongrolo/aimp-skin-builder/blob/3334726439e95b716e87833f391884b06b845e62/docs/reference.md)
+- [AIMP: Skin Editor](https://www.aimp.ru/?do=download&os=desktop&cat=se)

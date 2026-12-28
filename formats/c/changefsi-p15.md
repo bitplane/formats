@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["RISC OS"]
 developers: ["Acorn Computers"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1994"
+date_basis: "sourced limit: ChangeFSI 1.01 of September 1994 has it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- ChangeFSI by Acorn: 1.01 (27 September 1994) came with RISC OS 3.5, and 1.12 (13 March 1995) with 3.6. The [archive at 4corn](https://4corn.co.uk/archive/acornftp/) has these and 1.15 (21 February 1996, `riscos/releases/changefsi.arc`)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -68,5 +70,5 @@ The header is text like that of the other portable formats: the mark, the width,
 
 ## Sources
 
-- Date: no source
+- Date: the help text of ChangeFSI 1.01 on the RISC OS 3.5 disc, 27 September 1994, in the [Acorn archive at 4corn](https://4corn.co.uk/archive/acornftp/)
 - [ChangeFSI formats](https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/Documents/Formats)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Rainlendar 2 Skin
@@ -47,11 +47,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Skins for Rainlendar](https://archive.org/details/customization-museum-wincustomize-rainlendar), saved from WinCustomize by the Customization Museum: more than 400 packed skins with a small picture of each. `wincustomize-rainlendar-1511.zip` holds `ChromophoreLou.r2skin`. Others may be skins of the first Rainlendar
 
 ## Original software
 
-None recorded yet.
+- Rainlendar 2, at [the maker's site](https://www.rainlendar.net/)
 
 ## Related formats
 

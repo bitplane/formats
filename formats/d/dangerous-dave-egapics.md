@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # EGAPICS and CGAPICS graphics (Catacomb II, Dangerous Dave)
@@ -53,11 +53,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `EGAPICS.DD2` (73,232 bytes, 20 September 1990) in `ddici.zip`, [Dangerous Dave in Copyright Infringement](https://archive.org/details/DangerousDaveInCopyrightInfringement)
 
 ## Original software
 
-None recorded yet.
+- [Dangerous Dave in Copyright Infringement](https://archive.org/details/DangerousDaveInCopyrightInfringement) (1990)
+
+It was not opened for this page.
 
 ## Related formats
 
