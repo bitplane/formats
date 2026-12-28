@@ -2268,6 +2268,7 @@
 | <=1997 | [Lucasfilm picture](formats/l/lucasfilm-picture.md) | lff | raster | open tool |
 | <=1997 | [LuraWave](formats/l/lurawave.md) | lwf | raster | closed program only |
 | <=1997 | [LZANIM animation](formats/l/lzanim-lza.md) | lza | animation | unproven decoder only |
+| <=1997 | [MapGuide Map Window File](formats/m/mapguide-map-window-file.md) | mwf mwx | vector | original software |
 | ~1997 | [Mappy tile map (FMP)](formats/m/mappy-fmp.md) | fmp | game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Maya IFF](formats/m/maya-iff.md) | iff tdi | raster | open tool |
 | <=1997 | [MD2 model (Quake II)](formats/q/quake-2-md2.md) | md2 | 3D model or scene, animation | open tool |
@@ -2457,6 +2458,7 @@
 | <=1998 | [KeyCAD Deluxe](formats/k/keycad-deluxe.md) | kcw mdl | vector, 3D model or scene | original software |
 | <=1998 | [Killer Tank BMP texture](formats/k/killer-tank-bmp.md) | bmp | raster, texture | open tool |
 | <=1998 | [Kyle's Quest level](formats/k/kyles-quest-level.md) | kql kq2 | game graphics, sprite or bitmap font, document, catalogue or container | original software |
+| <=1998 | [Leveller reference shapes (LSL)](formats/l/leveller-reference-shapes.md) | lsl | 3D model or scene | original software |
 | <=1998 | [Lim Slide Show (FGA)](formats/l/lim-slide-show.md) | fga | raster | closed program only |
 | <=1998 | [Liquid Track (LQT)](formats/l/liquid-track.md) | lqt | document, catalogue or container | closed program only |
 | <=1998 | [LithTech DTX texture](formats/l/lithtech-dtx.md) | dtx | raster, texture | open tool |
@@ -3373,7 +3375,6 @@
 | <=2003 | [Logitech io document (PEN)](formats/l/logitech-io-pen.md) | pen | vector | original software |
 | <=2003 | [LSM](formats/l/lsm.md) | lsm | scientific or geospatial | library |
 | ~2003 | [Malie GF bitmap](formats/m/malie-gf-bitmap.md) | mgf | raster | open tool |
-| <=2003 | [MapGuide Map Window File](formats/m/mapguide-map-window-file.md) | mwf mwx | vector | original software |
 | <=2003 | [Master Album Maker album (MMA)](formats/m/master-album-maker.md) | mma | document, catalogue or container | closed program only |
 | <=2003 | [Matrix Orbital LCD bitmap](formats/m/matrix-orbital-lcd-bitmap.md) |  | raster | nothing found |
 | <=2003 | [MDI](formats/m/mdi.md) | mdi | document, catalogue or container | original software |
@@ -3538,7 +3539,6 @@
 | 2004 | [Krita](formats/k/krita.md) | kra krz | raster | open tool |
 | 2004 | [Lagarith Lossless Codec](formats/l/lagarith.md) |  | video | open tool |
 | <=2004 | [Leica LEI](formats/l/leica-lei.md) | lei | scientific or geospatial | open tool |
-| <=2004 | [Leveller reference shapes (LSL)](formats/l/leveller-reference-shapes.md) | lsl | 3D model or scene | original software |
 | <=2004 | [Light Map Maker scene and mesh (TXT, TSE, TRI)](formats/l/light-map-maker.md) | txt tse tri | 3D model or scene | closed program only |
 | 2004 | [Live for Speed model (CMX)](formats/l/live-for-speed-cmx.md) | cmx | 3D model or scene | open tool |
 | <=2004 | [LogoMotion graphic](formats/l/logomotion-lgf.md) | lgf | raster, animation | open tool |

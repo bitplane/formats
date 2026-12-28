@@ -7,8 +7,8 @@ extensions: ["mwf", "mwx"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Autodesk"]
-first_released: "<=2003"
-date_basis: "sourced limit: the help file of the viewer"
+first_released: "<=1997"
+date_basis: "sourced limit: the date of TUTORIAL.MWF, 5 September 1997, on the CD of AutoCAD Map Release 3"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # MapGuide Map Window File
@@ -52,11 +52,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- On the [CD of AutoCAD Map Release 3](https://archive.org/details/Autodesk_AutoCAD_Map_Release_3_Autodesk_1999_12903-014808-0010), with MapGuide Author, from September and October 1997: [`NEWMAP.MWF`](https://archive.org/download/Autodesk_AutoCAD_Map_Release_3_Autodesk_1999_12903-014808-0010/Autodesk%20AutoCAD%20Map%20Release%203%20%28Autodesk%29%281999%29%2812903-014808-0010%29.iso/AUTHOR/NEWMAP.MWF) (138,751 bytes), [`TUTORIAL.MWF`](https://archive.org/download/Autodesk_AutoCAD_Map_Release_3_Autodesk_1999_12903-014808-0010/Autodesk%20AutoCAD%20Map%20Release%203%20%28Autodesk%29%281999%29%2812903-014808-0010%29.iso/AUTHOR/MWF/TUTORIAL.MWF) (143,598 bytes)
 
 ## Original software
 
-None recorded yet.
+- [CD of AutoCAD Map Release 3](https://archive.org/details/Autodesk_AutoCAD_Map_Release_3_Autodesk_1999_12903-014808-0010), 1999: its folder `AUTHOR` holds the installer of MapGuide Author, of February 1998, for Windows
 
 ## Related formats
 
@@ -72,7 +72,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: [Autodesk MapGuide Viewer help, 2003](https://archive.org/details/manualzilla-id-6802908)
+- Date: the file `TUTORIAL.MWF`, 5 September 1997, on the [CD of AutoCAD Map Release 3](https://archive.org/details/Autodesk_AutoCAD_Map_Release_3_Autodesk_1999_12903-014808-0010)
 - [Autodesk: migrating from MapGuide 6.5](http://images.autodesk.com/apac_sapac_main/files/migrating_from_autodesk_mapguide_60.5_to_the_new_mapguide_technology.pdf)
 - [Autodesk MapGuide: What's New in Release 6.5](https://archive.org/details/manualsbase-id-67914)
 - [Autodesk MapGuide Viewer help, 2003 (in German)](https://archive.org/details/manualzilla-id-6802908)

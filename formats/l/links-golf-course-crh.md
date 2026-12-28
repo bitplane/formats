@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "software that opens it"]
+needs: ["date", "specification", "software that opens it"]
 ---
 
 # Links 386 Pro golf course (CRH)
@@ -47,7 +47,8 @@ The file begins with the text `MDmd`. At byte 6 stands `7A 00 00 00`, and at byt
 
 ## Samples
 
-None recorded yet.
+- On the CD of [Microsoft Golf 2.0](https://archive.org/details/golf-2): [`FIRESTON.CRH`](https://archive.org/download/golf-2/GOLF2.ISO/COURSES/FIRESTON/FIRESTON.CRH) (1,406,720 bytes), [`TORREY_P.CRH`](https://archive.org/download/golf-2/GOLF2.ISO/COURSES/TORREY_P/TORREY_P.CRH) (1,733,389 bytes)
+- With [Links for OS/2](https://archive.org/details/Links2ForOS2NativeGame): [`BANFF_SP.CRH`](https://archive.org/download/Links2ForOS2NativeGame/LINKS.ISO/BANFF_SP/BANFF_SP.CRH) (2,433,616 bytes), a file of March 1993
 
 ## Original software
 
@@ -58,8 +59,6 @@ None recorded yet.
 - [Demo of Microsoft Golf 2.0](https://archive.org/details/MicrosoftGolf2.0_1020) (1995)
 - [Links for OS/2](https://archive.org/details/Links2ForOS2NativeGame) (1997)
 - [Bountiful Golf Club](https://archive.org/details/002997-LinksChampionshipCourseBountifulGolfClub) (1990), an add-on course for Links; the notes there name Links 386 Pro and Microsoft Golf too
-
-None of them was opened for this page.
 
 ## Related formats
 

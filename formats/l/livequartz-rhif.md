@@ -50,6 +50,7 @@ None recorded yet.
 ## Original software
 
 - [LiveQuartz](https://apps.apple.com/us/app/livequartz/id402387626?mt=12) in the App Store
+- LiveQuartz 1.9: `livequartz_19.dmg` (8,076,437 bytes) in the folder `software` of the disc [c't Software Kollektion 6/2010](https://archive.org/details/ctsw1006)
 
 ## Related formats
 

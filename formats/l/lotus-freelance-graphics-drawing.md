@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification", "samples", "reverse engineering"]
+needs: ["versions", "specification", "reverse engineering"]
 ---
 
 # Lotus Freelance Graphics drawing
@@ -51,7 +51,8 @@ None found about `.drw`. IBM's [Freelance support files](https://public.dhe.ibm.
 
 ## Samples
 
-None found.
+- In the collection [pronom-research](https://github.com/glepore70/pronom-research/tree/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/d/drw2): [`TEST3.DRW`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/d/drw2/TEST3.DRW) (2,653 bytes), [`TEST2.DRW`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/d/drw2/TEST2.DRW) (4,087 bytes), [`TEST1.DRW`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/d/drw2/TEST1.DRW) (5,391 bytes)
+- On the disks of Freelance 2.0 for DOS, October 1986, in [the set of copies](https://archive.org/details/LotusFreelanceGraphics): [`GRIDTEMP.DRW`](https://archive.org/download/LotusFreelanceGraphics/Lotus%20Freelance%202-0%20-%20English%20-%20DOS.zip/Disk8/GRIDTEMP.DRW) (3,078 bytes), [`STYLE.DRW`](https://archive.org/download/LotusFreelanceGraphics/Lotus%20Freelance%202-0%20-%20English%20-%20DOS.zip/Disk8/STYLE.DRW) (3,304 bytes), [`ALPHA2.DRW`](https://archive.org/download/LotusFreelanceGraphics/Lotus%20Freelance%202-0%20-%20English%20-%20DOS.zip/Disk9/ALPHA2.DRW) (3,973 bytes). By the name; whether they begin like the later files is not known
 
 ## Original software
 

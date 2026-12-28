@@ -60,6 +60,7 @@ None recorded yet.
 
 - Autodesk MapGuide, AutoCAD Map 3D.
 - [Autodesk MapGuide SDF Loader](https://web.archive.org/web/19990429053052/http://www.mapguide.com:80/docs/sdf_load.htm) for Windows 95 and NT, 1999: it made the SDF files for MapGuide Release 4. The saved page describes it. Whether its download was saved was not checked
+- [CD of AutoCAD Map Release 3](https://archive.org/details/Autodesk_AutoCAD_Map_Release_3_Autodesk_1999_12903-014808-0010), 1999: its folder `SDFLOADR` holds an SDF Loader of early 1998, with [`SDFLOAD.DOC`](https://archive.org/download/Autodesk_AutoCAD_Map_Release_3_Autodesk_1999_12903-014808-0010/Autodesk%20AutoCAD%20Map%20Release%203%20%28Autodesk%29%281999%29%2812903-014808-0010%29.iso/SDFLOADR/SDFLOAD.DOC) (366,080 bytes), by its name the manual
 
 ## Related formats
 

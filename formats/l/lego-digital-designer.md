@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "software that opens it"]
+needs: ["date", "specification", "software that opens it"]
 ---
 
 # LEGO Digital Designer model (LXF, LXFML)
@@ -51,15 +51,13 @@ From the lists of TrID, made from 19, 14 and 5 files.
 
 ## Samples
 
-None recorded yet.
+- Models of the author of converters for the program: [`min.lxfml`](https://github.com/sttng/LDD/blob/6c88270fb8a583d44a381d784730c86ccca4472e/min.lxfml) (3,579 bytes), [`49311_test.lxf`](https://github.com/sttng/LDD/blob/6c88270fb8a583d44a381d784730c86ccca4472e/assets/49311_test.lxf) (6,001 bytes), [`TNG_Replicator03.lxf`](https://github.com/sttng/LDD/blob/6c88270fb8a583d44a381d784730c86ccca4472e/assets/TNG_Replicator03.lxf) (14,791 bytes), [`Aliens_Alien03.lxf`](https://github.com/sttng/LDD/blob/6c88270fb8a583d44a381d784730c86ccca4472e/assets/Aliens_Alien03.lxf) (17,246 bytes)
 
 ## Original software
 
 - [LEGO Digital Designer 1.6](https://archive.org/details/lego-digital-designer-1.6), for Windows
 - [2.2.6](https://archive.org/details/setup-lego-digital-designer-2.2.6) and [3.1.3](https://archive.org/details/setupldd-pc-3_1_3), for Windows. Each holds the original installer, and beside it a copy without its certificate
 - [4.2.5 to 4.3.12](https://archive.org/details/ldd_complete), with a custom version beside them
-
-None of them was opened for this page.
 
 ## Related formats
 

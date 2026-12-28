@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [FME, MapGuide SDL reader and writer](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/sdl/sdl.htm): what a file can hold.
 - [FME, how SDL objects are represented](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/sdl/Feature_Representation.htm): the three kinds of object and the values that go with them.
+- [`SDFLOAD.DOC`](https://archive.org/download/Autodesk_AutoCAD_Map_Release_3_Autodesk_1999_12903-014808-0010/Autodesk%20AutoCAD%20Map%20Release%203%20%28Autodesk%29%281999%29%2812903-014808-0010%29.iso/SDFLOADR/SDFLOAD.DOC) (366,080 bytes) on the CD of AutoCAD Map Release 3, by its name the manual of the SDF Loader. It was not read
 
 ## Samples
 
@@ -55,6 +56,7 @@ None recorded yet.
 The SDF Loader of Autodesk MapGuide, a free program for Windows. "This utility is freely distributable and will not time out", says the [maker's page of 1999](https://web.archive.org/web/19990429053052/http://www.mapguide.com:80/docs/sdf_load.htm).
 
 - [SDF Loader, release 6](https://web.archive.org/web/20011206075607/http://www.mapguide.com:80/Downloads/MG_R6/En/SDFLoader/MGSDFLoader60.exe) (13.5 MB), archived in December 2001. It was not run
+- [CD of AutoCAD Map Release 3](https://archive.org/details/Autodesk_AutoCAD_Map_Release_3_Autodesk_1999_12903-014808-0010), 1999: its folder `SDFLOADR` holds an SDF Loader of early 1998
 
 ## Related formats
 
