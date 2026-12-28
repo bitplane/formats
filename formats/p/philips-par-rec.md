@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation", "original software"]
 ---
 
 # Philips PAR/REC
@@ -56,10 +56,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [Test files of NiBabel](https://github.com/nipy/nibabel/tree/069730f16edc2f77331bb759983d34ae5a253002/nibabel/tests/data): small `.PAR` files.
+- Pairs with pixels from the same project: [phantom_EPI_asc_CLEAR_2_1.REC](https://github.com/nipy/nibabel/blob/9e67220d3bbd5f63edd84d24423a2154708f8fbb/nibabel/tests/data/phantom_EPI_asc_CLEAR_2_1.REC) and [phantom_varscale.REC](https://github.com/nipy/nibabel/blob/9e67220d3bbd5f63edd84d24423a2154708f8fbb/nibabel/tests/data/phantom_varscale.REC) (221,184 bytes each), with their `.PAR` files beside them
 
 ## Original software
 
-None recorded yet.
+Not found. The scanner's own program writes the files. The titles of archive.org were searched for "Philips" together with the names of its scanners Achieva, Intera and Gyroscan.
 
 ## Related formats
 

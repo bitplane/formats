@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The titles of archive.org were searched for "HIPS" together with "image processing". The web archive's index did not answer for the author's pages at cns.nyu.edu.
 
 ## Related formats
 

@@ -50,7 +50,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+The textures belong to games for the console. That these items hold any was not checked:
+
+- [LeapFrog Didj file collection](https://archive.org/details/didj-roms): most of the games, a copy of the console's system, and papers of LeapFrog's own that it did not publish
+- [LeapFrog Didj Base source code](https://archive.org/details/lightningcore): part of the source of the console's system, from late 2007, with several of its libraries. LeapFrog did not publish it
+- [LeapFrog Connect](https://archive.org/details/leap-frog-connect-didj-installer) (5,813,576 bytes): the program that puts games on the console
 
 ## Related formats
 

@@ -53,7 +53,9 @@ No Kodak document was found. [LibRaw's source](https://github.com/LibRaw/LibRaw/
 
 ## Original software
 
-None recorded yet.
+The cameras write the files themselves. This may be the program for the computer that belongs to them, but the item has no description and no list of files:
+
+- [Kodak EasyShare](https://archive.org/details/kodak-easy-share_202603): disc image (578,622,576 bytes)
 
 ## Related formats
 

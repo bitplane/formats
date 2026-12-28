@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # BAG 2.0 extract (Dutch addresses and buildings)
@@ -53,10 +53,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - The full set is free from the [Kadaster](https://www.kadaster.nl/zakelijk/producten/adressen-en-gebouwen/bag-2.0-extract). It is large.
+- [Test files of GDAL](https://github.com/OSGeo/gdal/tree/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/lvbag), for example `pnd.xml` (24,348 bytes) and `archive_single.zip` (29,323 bytes)
 
 ## Original software
 
-None recorded yet.
+There is no original program: the files are how the land registry gives out its data.
 
 ## Related formats
 

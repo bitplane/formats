@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # NUTEXB texture
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Super Smash Bros. Ultimate](https://archive.org/details/super-smash-bros.-ultimate_202606): the game for the Nintendo Switch
+
+No demo was found.
 
 ## Related formats
 

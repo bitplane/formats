@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation", "original software"]
 ---
 
 # GSC Geogrid
@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of GDAL: [fakegsc.gsc](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/gdrivers/data/gsc/fakegsc.gsc) (56 bytes). It was made for the test and is no real map
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for the Geological Survey of Canada and for Geosoft, for programs only. The web archive's index did not answer for the maker's site, gsc.nrcan.gc.ca.
 
 ## Related formats
 

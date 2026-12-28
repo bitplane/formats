@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Macintosh Type 1 font (LWFN)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fontographer 2.4.1](https://archive.org/details/moofaday_Fontographer_241): 1987, by Altsys, for the Macintosh; a program for drawing fonts
+- [Adobe Type On Call 4.0](https://archive.org/details/adobe-type-on-call-4.0-4.0-1994-04-english-cd): April 1994, disc image; the fonts of Adobe
+- [Adobe Type Manager 3.0](https://archive.org/details/adobe-type-manager-3.0x): 1994, shows the fonts on the screen
+- [Adobe Type Manager Deluxe 4.6](https://archive.org/details/Adobe_Type_Manager_Deluxe_4.6_for_Macintosh_Adobe_Systems_2000): 2000, for the Macintosh
 
 ## Related formats
 

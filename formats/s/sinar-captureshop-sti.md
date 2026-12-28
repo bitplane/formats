@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Sinar" and "CaptureShop", which gave only [the read-me of CaptureShop 5.6.3](https://archive.org/details/manualzilla-id-7348662). The maker's [page for downloads](https://www.sinar.swiss/support/downloads/) offers a newer program, CaptureFlow. The web archive's index has no saved program from sinar.ch.
 
 ## Related formats
 

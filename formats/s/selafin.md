@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Selafin / Serafin mesh results (TELEMAC)
@@ -55,11 +55,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of Selafin.jl: [t2d_malpasset.slf](https://github.com/hpsone/Selafin.jl/blob/4b8d0d54114c4a6d8c15ddfd2a0a29b0d5d4bbd0/data/t2d_malpasset.slf) (745,804 bytes), [t2d_mersey.slf](https://github.com/hpsone/Selafin.jl/blob/4b8d0d54114c4a6d8c15ddfd2a0a29b0d5d4bbd0/data/t2d_mersey.slf) (1,056,096 bytes), [t3d_piledepon.slf](https://github.com/hpsone/Selafin.jl/blob/4b8d0d54114c4a6d8c15ddfd2a0a29b0d5d4bbd0/data/t3d_piledepon.slf) (2,651,325 bytes). The last one is three-dimensional
 
 ## Original software
 
-None recorded yet.
+- [openTELEMAC](https://www.opentelemac.org/): the makers' site; the program is open source
 
 ## Related formats
 

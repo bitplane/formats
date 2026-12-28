@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The machine writes the files. The titles of archive.org were searched for the maker's name. The web archive's index has no saved program from optovue.com.
 
 ## Related formats
 

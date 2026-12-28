@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No program by the maker was found: its [repository](https://github.com/revolsys/sigdem/tree/b9c5c59467ef3354120ecd3f8f9325d9f5706d97) holds only the description and the licence.
 
 ## Related formats
 

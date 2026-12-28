@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "original software"]
+needs: ["original software"]
 ---
 
 # imzML
@@ -48,11 +48,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+Test files of pyimzML:
+
+- [Example_Continuous.imzML](https://github.com/alexandrovteam/pyimzML/blob/d84f61ee5a3242d72c594f5210c611383bd9764a/tests/data/Example_Continuous.imzML) (23,898 bytes) with [Example_Continuous.ibd](https://github.com/alexandrovteam/pyimzML/blob/d84f61ee5a3242d72c594f5210c611383bd9764a/tests/data/Example_Continuous.ibd) (335,976 bytes)
+- [Example_Processed.imzML](https://github.com/alexandrovteam/pyimzML/blob/d84f61ee5a3242d72c594f5210c611383bd9764a/tests/data/Example_Processed.imzML) (23,929 bytes) with [Example_Processed.ibd](https://github.com/alexandrovteam/pyimzML/blob/d84f61ee5a3242d72c594f5210c611383bd9764a/tests/data/Example_Processed.ibd) (604,744 bytes)
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "imzML", "MSiReader" and "BioMap". The format's own site, ms-imaging.org, could be opened but showed no text.
 
 ## Related formats
 

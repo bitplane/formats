@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program itself is sold by the maker and was not found as a download. The maker has a free viewer:
+
+- [myVGL](https://volumegraphics.hexagon.com/en/products/myvgl.html): the maker's page; the link for the download has to be asked for
+
+The titles of archive.org were searched for "VGStudio", which has none.
 
 ## Related formats
 

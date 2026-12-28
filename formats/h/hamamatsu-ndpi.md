@@ -52,7 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+The scanner's own program writes the files; it was not found. Hamamatsu has a viewer for them:
+
+- [NDP.view2](https://nanozoomer.hamamatsu.com/jp/en/why-nanozoomer/view.html): the maker's page on its viewer and the larger NDP.view2 Plus
+
+The titles of archive.org were searched for the maker's name and for the viewer, and have neither.
 
 ## Related formats
 

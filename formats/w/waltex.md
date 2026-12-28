@@ -5,7 +5,7 @@ also_known_as: ["Walaber texture"]
 kinds: ["texture"]
 extensions: ["waltex"]
 mime_types: []
-platforms: []
+platforms: ["iOS", "Android", "Windows", "Windows Phone", "macOS"]
 developers: ["Walaber"]
 first_released: "<=2011"
 date_basis: "sourced limit: the year of the game"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "platform", "original software"]
+needs: ["date", "samples"]
 ---
 
 # WALTEX (Where's My Water?)
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Where's My Water?](https://archive.org/details/com.disney.SwampyGame_Wheres_My_Water): September 2011, versions 1.0.0 and 1.0.2 for iOS
+- [Archive of the series](https://archive.org/details/wmw-archive): many versions, for example `wmw/full/android/wmw-1.2.0.apk` (24,448,822 bytes) and `wmw/full/mac/wmw-1.13.10.zip`, and Where's My Perry? as `wmp/full/ios/wmp-1.0.1.ipa` and `wmp/free/android/wmpf-1.0.5.apk`
+
+The pictures are not visible in the file lists.
 
 ## Related formats
 
@@ -95,3 +98,4 @@ wmwpy's authors had no files of formats 1 and 2 to test.
 - [`waltex.py`](https://github.com/wmw-modding/wmwpy/blob/8488c73f89fdf6e1b7c39d31d2485bc17c9ea476/src/wmwpy/utils/waltex.py)
 - [`main.py`](https://github.com/E12Dragon/Waltex-Extractor/blob/1a746836e39c6cc25d1450a87074f55f2aa076e3/main.py)
 - [TrID's list](https://mark0.net/soft-trid-deflist-w.html)
+- Platforms: the file list of the [archive of the series](https://archive.org/details/wmw-archive)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # IPTC / NAA newsphoto image
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+There is no original program: the format was agreed between news organisations for sending photos.
 
 ## Related formats
 

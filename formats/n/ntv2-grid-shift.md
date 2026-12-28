@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # NTv2 grid shift file (GSB)
@@ -57,11 +57,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Esri's samples: [mne.gsb](https://github.com/Esri/ntv2-file-routines/blob/df26081e0048807bba1d07ea75cd53cebc3186ed/samples/mne.gsb) (22,208 bytes) and the same as text, [mne.gsa](https://github.com/Esri/ntv2-file-routines/blob/df26081e0048807bba1d07ea75cd53cebc3186ed/samples/mne.gsa) (71,351 bytes)
+- Test files of GDAL: [test_ntv2_be.gsb](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/gdrivers/data/ntv2/test_ntv2_be.gsb) (432 bytes), [test_ntv2_le.gsb](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/gdrivers/data/ntv2/test_ntv2_le.gsb) (432 bytes)
 
 ## Original software
 
-None recorded yet.
+- [NTv2 on the web](https://webapp.csrs-scrs.nrcan-rncan.gc.ca/geod/tools-outils/ntv2.php): the maker's own program, used in the browser
+
+No copy of the older program for the PC was found among the titles of archive.org.
 
 ## Related formats
 

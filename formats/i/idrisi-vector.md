@@ -5,7 +5,7 @@ also_known_as: ["Idrisi Vector A.1", "VCT", "DVC"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["vct", "vdc", "vec", "dvc"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Clark Labs"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Idrisi vector map
@@ -57,11 +57,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of GDAL: [lines.vct](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/idrisi/lines.vct) (309 bytes), [points.vct](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/idrisi/points.vct) (413 bytes), [polygons.vct](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/idrisi/polygons.vct) (609 bytes). Beside each lies its `.vdc` file
 
 ## Original software
 
-None recorded yet.
+- [TerrSet, all versions offered](https://github.com/ClarkCGA/terrset/releases): the maker's installers for Windows: 18.31, 19.08 and TerrSet liberaGIS from 20.00 (2 December 2024) to 20.06 (21 August 2026), which is free
+- [TerrSet](https://www.clarku.edu/geospatial-analytics/terrset/): the maker's page
+
+No copy of the older Idrisi was found among the titles of archive.org.
 
 ## Related formats
 
@@ -104,3 +107,4 @@ The `.vdc` file is text with one `name : value` on each line: `file format`, `re
 - [IDRISI WWW Tutorial, "Vector File Structure"](https://pirun.ku.ac.th/~fengesk/gis/idrtut/vector.htm)
 - [FME, IDRISI vector format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/idrisi/idrisi.htm)
 - [Surfer help, Idrisi binary vector](https://surferhelp.goldensoftware.com/subsys/VCT_Idrisi_Binary_Vector_Format_File_Description.htm)
+- Platform and versions of TerrSet: [the maker's repository](https://github.com/ClarkCGA/terrset/tree/76ef04607791eb963fa4b8c8088f945569a34966)

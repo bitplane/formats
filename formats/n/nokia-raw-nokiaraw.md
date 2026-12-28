@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "second reader", "original software", "platform"]
+needs: ["date", "samples", "second reader", "platform"]
 ---
 
 # Nokia raw (NOKIARAW)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+There is no original program: the phone writes the data itself.
 
 ## Related formats
 

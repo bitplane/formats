@@ -58,7 +58,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+The first copy of Vista, vista-2.0.tar.gz, is the package under Samples; whether its FTP address still answers was not checked. Vista's [home page](https://www.cs.ubc.ca/labs/lci/vista/vista.html) is still there, but a page for downloads that it leads to is gone.
+
+- [vistaio](https://github.com/gerddie/vistaio/tree/f1d3f364e823c0cfaab0fad0796a51c6af0aa002): a later library by somebody else that reads and writes the files
+
+The titles of archive.org were searched for "Vista" together with "computer vision", which have none.
 
 ## Related formats
 

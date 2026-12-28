@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Longer3D", "Longer Orange" and "LongerWare". The maker's [page for downloads](https://www.longer.net/pages/download) was opened and has nothing for the Orange printers.
 
 ## Related formats
 

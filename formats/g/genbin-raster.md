@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation", "original software"]
 ---
 
 # Generic binary with HDR (GenBin)
@@ -47,11 +47,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of GDAL: [tm4628_96.bil](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/gdrivers/data/genbin/tm4628_96.bil) (16,864 bytes), [tm4628_96.hdr](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/gdrivers/data/genbin/tm4628_96.hdr) (1,457 bytes)
 
 ## Original software
 
-None recorded yet.
+The program that made these files is not known, and nothing more was searched: its name would be needed first.
 
 ## Related formats
 

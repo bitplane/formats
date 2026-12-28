@@ -5,7 +5,7 @@ also_known_as: ["CIFTI", "Connectivity Informatics Technology Initiative format"
 kinds: ["scientific or geospatial"]
 extensions: ["dconn.nii", "dtseries.nii", "dscalar.nii", "dlabel.nii", "pconn.nii", "ptseries.nii"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Linux", "macOS"]
 developers: []
 first_released: ""
 date_basis: "the reader gives no date"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # CIFTI-2 connectivity file
@@ -63,11 +63,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files used by NiBabel: [Conte69.MyelinAndCorrThickness.32k_fs_LR.dscalar.nii](https://github.com/demianw/nibabel-nitest-cifti2/blob/26b7cb95d76066b93fd2ee65121b9bdb7e034713/Conte69.MyelinAndCorrThickness.32k_fs_LR.dscalar.nii) (840,936 bytes), [Conte69.MyelinAndCorrThickness.32k_fs_LR.dtseries.nii](https://github.com/demianw/nibabel-nitest-cifti2/blob/26b7cb95d76066b93fd2ee65121b9bdb7e034713/Conte69.MyelinAndCorrThickness.32k_fs_LR.dtseries.nii) (837,864 bytes), [Conte69.MyelinAndCorrThickness.32k_fs_LR.ptseries.nii](https://github.com/demianw/nibabel-nitest-cifti2/blob/26b7cb95d76066b93fd2ee65121b9bdb7e034713/Conte69.MyelinAndCorrThickness.32k_fs_LR.ptseries.nii) (139,264 bytes), [Conte69.parcellations_VGD11b.32k_fs_LR.dlabel.nii](https://github.com/demianw/nibabel-nitest-cifti2/blob/26b7cb95d76066b93fd2ee65121b9bdb7e034713/Conte69.parcellations_VGD11b.32k_fs_LR.dlabel.nii) (1,178,640 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Connectome Workbench 2.2.1](https://www.humanconnectome.org/software/get-connectome-workbench): 14 July 2026, for Windows, Linux and Mac; its program wb_command has many [commands for CIFTI files](https://www.humanconnectome.org/software/workbench-command)
+
+That it was the first program for the format is likely, but not proven.
 
 ## Related formats
 
@@ -101,3 +103,4 @@ A `BrainModel` covers one part of the brain. `IndexOffset` is its first index, c
 - [parse_cifti2.py](https://github.com/nipy/nibabel/blob/069730f16edc2f77331bb759983d34ae5a253002/nibabel/cifti2/parse_cifti2.py)
 - [cifti2.py](https://github.com/nipy/nibabel/blob/069730f16edc2f77331bb759983d34ae5a253002/nibabel/cifti2/cifti2.py)
 - [cifti2_axes.py](https://github.com/nipy/nibabel/blob/069730f16edc2f77331bb759983d34ae5a253002/nibabel/cifti2/cifti2_axes.py)
+- Platforms: [Connectome Workbench](https://www.humanconnectome.org/software/connectome-workbench)

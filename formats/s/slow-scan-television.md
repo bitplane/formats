@@ -59,7 +59,7 @@ None found. The layout comes from ImageMagick.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "slow scan" and "SSTV", for programs only. The file lists of the largest find show no HRZ picture and no program that names one. No site of the maker is known.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "specification", "original software", "MIME type"]
+needs: ["date", "samples", "specification", "MIME type"]
 ---
 
 # Motion Graphics template
@@ -58,7 +58,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Adobe Premiere Pro, trial](https://archive.org/details/adobe-premiere-pro-12-all-trial): version 12, files of October 2017
+- [Adobe After Effects, trial](https://archive.org/details/adobe-after-effects-15-all-trial): version 15, files of October 2017
 
 ## Related formats
 

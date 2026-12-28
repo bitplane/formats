@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The titles of archive.org were searched for "Gould" together with "scanner". The web archive's index did not answer for the maker's site, gould.com.
 
 ## Related formats
 

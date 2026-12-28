@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["specification", "original software"]
+needs: ["specification"]
 ---
 
 # Visio
@@ -69,11 +69,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Sample VDX file (2007)](https://www.dan.info/sampledata/visio/VisioTest.vdx)
 - [Sample VDX file (2007)](https://www.dan.info/sampledata/visio/VisioTest.vsx)
 - [Sample VTX file (2007)](https://www.dan.info/sampledata/visio/VisioTest.vtx)
-- [Older Visio Samples](https://github.com/thorsted/pronom-research-week/tree/master/Microsoft%20Visio/Samples)
+- [Older Visio Samples](https://github.com/thorsted/pronom-research-week/tree/fe8c1b4d785744833ed45f98ef28ffd7c3d66957/Microsoft%20Visio/Samples)
+- Visio Technical 4.0, linked below, has in its folder `SAMPLES` for example `3DBLOCK.VSD` (72,704 bytes), `486DX.VSD` (60,416 bytes), `BASIC35.VSD` (108,544 bytes) and `BLOCK.VSD` (34,304 bytes), and in `INSTALL` the stencils `ASIA.VSS` (192,512 bytes) and `WORLD.VSS` (217,600 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Shapeware Visio 2.0](https://archive.org/details/shapeware-visio-v2.0): 29 September 1993, for Windows 3.1, four floppy disks
+- [Visio 4.0](https://archive.org/details/visio-4.0-for-windows-visio-1995): 1995, floppy disks
+- [Visio Technical 4.0](https://archive.org/details/visio-technical-version-4-1995): 1995, disc image
+- [Visio 5.0 Technical, Italian](https://archive.org/details/X05-63693)
+- [Visio 5.0 Standard](https://archive.org/details/X05-79491)
+- [Visio 2000 Enterprise, service release 1](https://archive.org/details/X06-25067)
+- [Visio 2002 Standard](https://archive.org/details/X08-71317)
+- [Visio 2003 Professional](https://archive.org/details/X10-14879)
 
 ## Related formats
 

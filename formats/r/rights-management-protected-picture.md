@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "MIME type", "original software"]
+needs: ["date", "MIME type"]
 ---
 
 # Rights Management protected picture (PFile)
@@ -53,7 +53,7 @@ Begins with `.pfile` (hex `2E 70 66 69 6C 65`).
 
 ## Original software
 
-None recorded yet.
+- [Microsoft Purview Information Protection Viewer 3.2.181.0](https://www.microsoft.com/en-us/download/details.aspx?id=54536): 11 November 2026, for Windows; opens protected files for people with the right to see them
 
 ## Related formats
 

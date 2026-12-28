@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # SEG-Y
@@ -54,11 +54,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of segyio: [f3.sgy](https://github.com/equinor/segyio/blob/4b914fffeb11905953ab5ad9c989152dd2e1ee6f/test-data/f3.sgy) (165,060 bytes), more in [the same folder](https://github.com/equinor/segyio/tree/4b914fffeb11905953ab5ad9c989152dd2e1ee6f/test-data), and [viking_small.segy](https://github.com/equinor/segyio/blob/4b914fffeb11905953ab5ad9c989152dd2e1ee6f/python/tutorials/viking_small.segy) (1,270,800 bytes)
 
 ## Original software
 
-None recorded yet.
+There is no original program: the format is a standard for exchange between many programs.
 
 ## Related formats
 

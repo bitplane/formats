@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The titles of archive.org were searched for "GRASP" together with "protein", "molecular", "IRIX" and "Silicon Graphics". The web archive's index of trantor.bioc.columbia.edu has nothing with the name.
 
 ## Related formats
 

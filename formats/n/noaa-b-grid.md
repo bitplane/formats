@@ -5,7 +5,7 @@ also_known_as: ["dot b", "GEOCON grid", "NADCON 5 grid"]
 kinds: ["scientific or geospatial"]
 extensions: ["b"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Linux"]
 developers: ["US National Geodetic Survey"]
 first_released: "~1990"
 date_basis: "unsourced estimate"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # NGS binary grid (.b)
@@ -47,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [g2018u0.bin](https://geodesy.noaa.gov/PC_PROD/GEOID18/Format_pc/g2018u0.bin), a real grid of the geoid model GEOID18, with the low byte first; the [download page](https://geodesy.noaa.gov/GEOID/GEOID18/downloads.shtml) has the others, also with the high byte first
+- Test files of GDAL: [test.b](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/gdrivers/data/noaa_b/test.b) (68 bytes), [test_little_endian.b](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/gdrivers/data/noaa_b/test_little_endian.b) (68 bytes)
 
 ## Original software
 
-None recorded yet.
+- [INTG 3.4 for Windows](https://geodesy.noaa.gov/PC_PROD/GEOIDPGMS/intg.exe): 9 September 2019, reads heights from the grids
+- [INTG 3.4, source](https://geodesy.noaa.gov/PC_PROD/GEOIDPGMS/intg_v34.zip)
+- [All programs and grids of GEOID18](https://geodesy.noaa.gov/GEOID/GEOID18/downloads.shtml): the maker's page, also with INTG for Linux and the tool XNTG
 
 ## Related formats
 

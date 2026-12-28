@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Gothic ZTEX texture
@@ -49,11 +49,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [erz.tex](https://github.com/GothicKit/ZenKit/blob/02789e47f24e0255116f6e7eeb8a312a1dd2440f/tests/samples/erz.tex) (10,948 bytes), a test file of ZenKit
 
 ## Original software
 
-None recorded yet.
+- [Gothic, demo, USA](https://archive.org/details/gothic-usa-demo): 2001, disc image
+- [Gothic II: Gold Edition, USA](https://archive.org/details/gothic-ii-gold-edition-usa): 2005, images of the four discs
+- [Gothic II: Gold Edition on Steam](https://store.steampowered.com/app/39510/): sold for Windows
+
+The textures are not visible in the file lists.
 
 ## Related formats
 

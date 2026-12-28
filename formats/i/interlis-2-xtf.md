@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # INTERLIS 2 transfer file
@@ -55,11 +55,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Test data for INTERLIS 2.3](https://www.interlis.ch/downloads/testdatensaetze): on the office's site, as ZIP files
+- Test files of GDAL: [ch.bazl.sicherheitszonenplan.oereb_20131118.xtf](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/ili/ch.bazl.sicherheitszonenplan.oereb_20131118.xtf) (250,525 bytes), [fpds2_v1_1.xtf](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/ili/fpds2_v1_1.xtf) (179,364 bytes)
+- [Beispiel1.xtf](https://github.com/claeis/ilivalidator/blob/75c1612325b930b3321b373c2df774be5192c72a/docs/Beispiel1.xtf) (471 bytes), an example of ilivalidator
 
 ## Original software
 
-None recorded yet.
+There is no original program: INTERLIS is a common format for many programs. The office's site offers tools for it:
+
+- [INTERLIS tools](https://www.interlis.ch/downloads): among them the compiler ili2c and the checker ilivalidator
+- [iG/Check](https://www.interlis.ch/downloads/igcheck): checks transfer files
 
 ## Related formats
 

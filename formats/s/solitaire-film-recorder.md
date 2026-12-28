@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Solitaire" together with "film recorder" and "Management Graphics".
 
 ## Related formats
 

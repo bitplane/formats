@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # ACT image (X-Wing series)
@@ -56,7 +56,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [X-Wing vs. TIE Fighter, demo](https://archive.org/details/XWingVsTIEFighter): 1997, for Windows
+- [TIE Fighter, CD-ROM edition, German](https://archive.org/details/star-wars-tie-fighter-cd-rom-edition-german-deutsch): 1995, for DOS, disc image
+- [X-Wing vs. TIE Fighter, Europe](https://archive.org/details/StarWarsXWingVsTIEFighterEurope): 1997, disc images
+- [Balance of Power, Europe](https://archive.org/details/StarWarsXWingVsTIEFighterBalanceOfPowerEurope): the add-on
 
 ## Related formats
 

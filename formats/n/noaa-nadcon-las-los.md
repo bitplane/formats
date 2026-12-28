@@ -7,8 +7,8 @@ extensions: ["las", "los", "geo"]
 mime_types: []
 platforms: []
 developers: ["US National Geodetic Survey"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1990"
+date_basis: "sourced limit: by the manual, a notice of 10 August 1990 describes NADCON as the federal standard"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # NADCON grid files (LAS and LOS)
@@ -47,11 +47,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [GRIDS.zip](https://web.archive.org/web/20041101033701/http://www.ngs.noaa.gov/PC_PROD/NADCON/GRIDS.zip), the grids of NADCON 2.10 in the web archive; not opened for this page
+- Test files of GDAL: [wyhpgn.los](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/gdrivers/data/loslas/wyhpgn.los) (2,992 bytes)
 
 ## Original software
 
-None recorded yet.
+- [NADCON 2.10](https://web.archive.org/web/20041101033745/http://www.ngs.noaa.gov/PC_PROD/NADCON/NADCON.zip): 5 August 2004, saved from the maker's site
+- [NADCON 2.10, source](https://web.archive.org/web/20041101033827/http://www.ngs.noaa.gov/PC_PROD/NADCON/source/SOURCE.zip)
+- [Its manual](https://web.archive.org/web/20041031161834/http://www.ngs.noaa.gov/PC_PROD/NADCON/Readme.htm)
+
+Neither program was opened for this page.
 
 ## Related formats
 
@@ -89,6 +94,6 @@ In a `.los` file a positive shift points to the west. A `.geo` file holds height
 
 ## Sources
 
-- Date: no source
 - [Report NOS NGS 63 by the National Geodetic Survey, section 10.1](https://geodesy.noaa.gov/library/pdfs/NOAA_TR_NOS_NGS_0063.pdf)
 - [GDAL loslasdataset.cpp](https://github.com/OSGeo/gdal/blob/9c267dcc9d8293c99c85e59823c257bff0ef6986/frmts/raw/loslasdataset.cpp)
+- Date: [NADCON 2.10, manual](https://web.archive.org/web/20041031161834/http://www.ngs.noaa.gov/PC_PROD/NADCON/Readme.htm)

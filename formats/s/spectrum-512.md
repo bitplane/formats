@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["spectrum512U", "spectrum512C", "spectrum512S"]
 opened_by: "library"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Spectrum 512 (SPU, SPC, SPS)
@@ -65,10 +65,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [Spectrum 512 pictures on a Gemini Atari disc](http://cd.textfiles.com/geminiatari/FILES/GRAPHICS/SPECPICS/): `.spc` and `.sps`
+- [Atari ST collection of TOSEC](https://archive.org/details/Atari_ST_TOSEC_2012_04_23), in `Atari_ST_TOSEC_2012_04_23.zip`: `Spectrum 512 Picture Collection Disk 1 (19xx)(-).zip` (502,740 bytes) and `Disk 2` (479,891 bytes), in the folder `Atari ST [TOSEC]/Compilations/Applications`
 
 ## Original software
 
-None recorded yet.
+- [Atari ST collection of TOSEC](https://archive.org/details/Atari_ST_TOSEC_2012_04_23): in `Atari_ST_TOSEC_2012_04_23.zip`, folder `Atari ST [TOSEC]/Applications/[ST]`: `Spectrum 512 (1987)(Antic Software).zip` (77,050 bytes) and `Spectrum 512 v1.01 (1987)(Antic Software).zip` (360,843 bytes)
 
 ## Related formats
 

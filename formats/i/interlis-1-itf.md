@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # INTERLIS 1 transfer file
@@ -54,11 +54,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of GDAL: [Beispiel.itf](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/ili/Beispiel.itf) (837 bytes), [surface.itf](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/ili/surface.itf) (4,047 bytes)
+- [Beispiel1a.itf](https://github.com/claeis/ilivalidator/blob/75c1612325b930b3321b373c2df774be5192c72a/test/data/Beispiel1a.itf), a test file of ilivalidator
 
 ## Original software
 
-None recorded yet.
+There is no original program: INTERLIS is a common format for many programs. The office's site offers tools for it:
+
+- [INTERLIS tools](https://www.interlis.ch/downloads): among them the compiler ili2c and the checker ilivalidator
 
 ## Related formats
 

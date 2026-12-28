@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Team17 picture (Worms IMG)
@@ -57,7 +57,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Worms 2, demo](https://archive.org/details/Worms2_1020): September 1997, `worms2demo05sepa.zip` (14,270,026 bytes)
+- [Worms 2](https://archive.org/details/Worms_2_Microprose_Team_17_0-524-47-101): the full game, disc image
 
 ## Related formats
 

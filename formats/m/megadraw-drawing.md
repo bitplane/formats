@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "MegaDraw", "Master Draw" and "MegaBitz". A MegaDraw for DOS of 1990 is there, but it is a different program. The web archive has nothing from megabitz.co.uk but a refusal.
 
 ## Related formats
 

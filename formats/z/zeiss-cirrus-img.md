@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The machine writes the files. The titles of archive.org were searched for "Cirrus" together with "Zeiss".
 
 ## Related formats
 

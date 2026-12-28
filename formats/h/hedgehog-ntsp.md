@@ -5,7 +5,7 @@ also_known_as: ["NTSI", "Needle texture streaming"]
 kinds: ["texture", "document, catalogue or container"]
 extensions: ["ntsp", "dds"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Sonic Team"]
 first_released: "<=2022"
 date_basis: "sourced limit: the year of the game Sonic Frontiers"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "platform", "original software"]
+needs: ["date", "samples"]
 ---
 
 # NTSP and NTSI textures (Hedgehog Engine 2)
@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Sonic Frontiers on Steam](https://store.steampowered.com/app/1237320/): 2022, the game for Windows, sold there
 
 ## Related formats
 
@@ -121,3 +121,4 @@ None recorded yet.
 - [`Info.cs`](https://github.com/hedge-dev/SharpNeedle/blob/37af2aaed03499249c135d9b41dc793d30a98b50/Source/SharpNeedle/Framework/HedgehogEngine/Needle/TextureStreaming/Info.cs)
 - [Hedgehog Engine 2 textures](https://hedgedocs.com/index.php/Hedgehog_Engine_2_-_Textures)
 - [TrID's list](https://mark0.net/soft-trid-deflist-n.html)
+- Platform: [Sonic Frontiers on Steam](https://store.steampowered.com/app/1237320/)

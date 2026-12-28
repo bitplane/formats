@@ -5,7 +5,7 @@ also_known_as: ["Wind Atlas Analysis and Application Program map"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["map"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Technical University of Denmark (DTU)"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # WAsP map file
@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [WAsP suite and WAsP Map Editor](https://wasp.dtu.dk/download): the maker's page: WAsP 12.10.112, and the Map Editor 12.4.30.111, which is free
 
 ## Related formats
 

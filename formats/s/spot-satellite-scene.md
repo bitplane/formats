@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "specification", "samples", "original software"]
+needs: ["date", "specification", "samples"]
 ---
 
 # SPOT satellite scene (CEOS)
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+There is no original program: the files are how the pictures of the satellites were given out.
 
 ## Related formats
 

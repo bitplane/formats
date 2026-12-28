@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "ViewPoint", "Xerox Star", "Dandelion", "Interlisp" and "Medley", for programs only. A disk set of ViewPoint 2.0 is there, but it is other software.
 
 ## Related formats
 

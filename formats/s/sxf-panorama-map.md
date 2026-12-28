@@ -5,7 +5,7 @@ also_known_as: ["Storage and eXchange Format", "Panorama SXF"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["sxf"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Topographic Service of the Russian armed forces", "KB Panorama"]
 first_released: "1992"
 date_basis: "sourced"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # SXF map file (KB Panorama)
@@ -53,11 +53,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of GDAL: [100_test.sxf](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/sxf/100_test.sxf) (33,508 bytes)
 
 ## Original software
 
-None recorded yet.
+- [GIS Panorama 15](https://gisinfo.ru/download/download.htm): the maker's page for downloads, for Windows
+- [Older versions of GIS Panorama](https://gisinfo.ru/download/download_archives.htm): 13.6.9.50 to 15.6.0.66
 
 ## Related formats
 

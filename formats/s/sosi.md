@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # SOSI (Norwegian map data)
@@ -53,11 +53,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of GDAL: [test_duplicate_fields.sos](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/sosi/test_duplicate_fields.sos) (7,839 bytes)
 
 ## Original software
 
-None recorded yet.
+There is no original program: SOSI is the Norwegian standard for exchange between many programs.
 
 ## Related formats
 

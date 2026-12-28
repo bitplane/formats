@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Axio CSM", "Zeiss LSM" and "AxioVision".
 
 ## Related formats
 

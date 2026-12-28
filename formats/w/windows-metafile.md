@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["wmf"]
 opened_by: "library"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Windows Metafile
@@ -98,7 +98,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Windows 3.0 SDK](https://archive.org/details/win30sdk): 1 June 1990, the kit for writing programs for Windows 3.0
+- [Windows 3.0 SDK, disk images](https://archive.org/details/microsoft-windows-3.0-sdk-1990-3.5-720k): 1990
+- [Windows 3.0a, Italian](https://archive.org/details/microsoft-windows-3.0a-italian-3.5-720k.-7z): disk images
+
+Windows itself writes and draws the files, for any program that asks for it.
 
 ## Related formats
 

@@ -5,7 +5,7 @@ also_known_as: ["Zeiss MIRAX", "3DHISTECH MRXS"]
 kinds: ["raster", "scientific or geospatial"]
 extensions: ["mrxs"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["3DHISTECH", "Zeiss"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # MIRAX slide (MRXS)
@@ -59,7 +59,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [SlideViewer 2.9.0](https://partners.3dhistech.com/software-downloads/): the maker's page for downloads, for Windows
+- [SlideViewer](https://www.3dhistech.com/software/slide-viewer/): what the viewer does
+
+The program of the scanner itself is not offered there.
 
 ## Related formats
 
@@ -122,3 +125,4 @@ None recorded yet.
 - [OpenSlide: MIRAX format](https://openslide.org/formats/mirax/)
 - [OpenSlide's reader](https://github.com/openslide/openslide/blob/d2236a83cd4bffcab49cc0b8a95b5e4597656a93/src/openslide-vendor-mirax.c)
 - [bioformats2raw: MiraxReader.java](https://github.com/glencoesoftware/bioformats2raw/blob/8494bfff993d860ef2d1c7f9782e270765da9c21/src/main/java/com/glencoesoftware/bioformats2raw/MiraxReader.java)
+- SlideViewer and MRXS: [3DHISTECH, software downloads](https://partners.3dhistech.com/software-downloads/)

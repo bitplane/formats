@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Sakura" together with "slide" and "scanner". The maker's site could not be read.
 
 ## Related formats
 

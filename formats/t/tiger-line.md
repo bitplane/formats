@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # TIGER/Line files
@@ -54,11 +54,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [11001.zip](https://www2.census.gov/geo/tiger/TIGER1992/11/11001.zip), the District of Columbia in the edition of 1992
+- [TGR11001.ZIP](https://www2.census.gov/geo/tiger/tiger2006se/DC/TGR11001.ZIP), the same in the second edition of 2006
+- [All editions](https://www2.census.gov/geo/tiger/) on the server of the Census Bureau
 
 ## Original software
 
-None recorded yet.
+There is no original program: the files are how the Census Bureau gave out its maps.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # VFK (Czech cadastral exchange format)
@@ -55,10 +55,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [Anonymised files from the maker](https://services.cuzk.cz/vfk/anonym/)
+- Test files of GDAL: [bylany.vfk](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/vfk/bylany.vfk) (16,530 bytes)
 
 ## Original software
 
-None recorded yet.
+There is no original program: the files are how the land registry gives out its data.
 
 ## Related formats
 

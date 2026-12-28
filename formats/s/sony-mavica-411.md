@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["mavicaThumbnail"]
 opened_by: "library"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Sony Mavica 411
@@ -68,7 +68,12 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+The cameras write the files themselves. These disks belong to them:
+
+- [Digital Mavica MVC-FD5, floppy disk](https://archive.org/details/sony_digital_mavica_floppy_mvc_df5): files of August 1997, an installer that came with the camera
+- [Digital Mavica, demo](https://archive.org/details/mavica-demo): for Windows
+
+That these disks have a program for the small pictures is not proven.
 
 ## Related formats
 

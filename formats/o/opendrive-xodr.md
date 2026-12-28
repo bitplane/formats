@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "original software"]
+needs: ["original software"]
 ---
 
 # ASAM OpenDRIVE
@@ -61,11 +61,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Signalized_T_Intersection.xodr](https://github.com/asam-ev/ASAM-OpenX-Examples/blob/669b7403a0b23bfc2e69f976f46ebfd42b8fb708/ASAM_OpenDRIVE/Signalized_T_Intersection.xodr), an example by ASAM
+- [test.xodr](https://github.com/pageldev/libOpenDRIVE/blob/f26ea3665a725b53f0a13690b019796522220989/tests/test.xodr) (333,663 bytes), a test file of libOpenDRIVE
+- Test files of GDAL: [5g_living_lab_A39_Wolfsburg-West.xodr](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/ogr/data/xodr/5g_living_lab_A39_Wolfsburg-West.xodr) (797,446 bytes), a real motorway
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "OpenDRIVE", for programs only. The web archive's index of vires.com has no file with a name that points to the format or to its road editor.
 
 ## Related formats
 

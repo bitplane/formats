@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program Photos is part of the Palm Zire 71 itself. The discs that came with it are there; whether they have the program for the computer that belongs to it was not checked:
+
+- [Palm Zire 71, both discs](https://archive.org/details/palm-zire-71-cds): files of March 2003; `Palm_Zire_71-CD1-Desktop_software.iso` has the folder `Palm Desktop`
 
 ## Related formats
 

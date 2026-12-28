@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # ROI_PAC raster
@@ -49,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of GDAL: [srtm.dem](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/gdrivers/data/roipac/srtm.dem) (240 bytes), [srtm.dem.rsc](https://github.com/OSGeo/gdal/blob/c9aa849e9a51941f02093f081deac54259fa4a31/autotest/gdrivers/data/roipac/srtm.dem.rsc) (650 bytes)
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for the program's name. The web archive's index of roipac.org has no saved package.
 
 ## Related formats
 
