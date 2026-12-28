@@ -3,7 +3,7 @@ id: leica-lif
 name: "Leica LIF"
 also_known_as: ["Leica Image File Format"]
 kinds: ["scientific or geospatial"]
-extensions: ["lif"]
+extensions: ["lif", "lifext"]
 mime_types: []
 platforms: []
 developers: ["Leica Microsystems"]
@@ -40,11 +40,14 @@ Names other tools give it: `Leica Image File Format`.
 
 These are versions of Leica's document.
 
+A `.lifext` file (Leica Image File Extension) can stand beside a `.lif` file and holds optional extra image data for it. It is built in the same way, but its XML text begins with `<LMSDataContainerEnhancedHeader`.
+
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | [Bio-Formats](https://bio-formats.readthedocs.io/en/stable/formats/leica-lif.html) | reads versions 1.0 and 2.0 |
+| [liffile](https://github.com/cgohlke/liffile), a Python library | reads `.lif` and `.lifext`, but not every feature |
 | Leica Application Suite X | the maker's own; Bio-Formats lists it as freely available |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -83,3 +86,4 @@ None recorded yet.
 - [Bio-Formats format table](https://bio-formats.readthedocs.io/en/stable/supported-formats.html)
 - [Bio-Formats: `LIFReader.java`](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/LIFReader.java)
 - [TrID definitions](https://mark0.net/soft-trid-deflist.html)
+- [liffile: `liffile.py`](https://github.com/cgohlke/liffile/blob/a93a4b394035a63857c6da406efdff48ae0aab72/liffile/liffile.py): the ending `.lifext`

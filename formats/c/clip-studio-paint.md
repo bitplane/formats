@@ -54,6 +54,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Manga Studio 5 and early Clip Studio Paint](../m/manga-studio-5-lip.md): the `.lip` files that the program made before
 - [Photoshop](../p/psd.md): `clip_to_psd` converts to it
 
 ## Technical specification

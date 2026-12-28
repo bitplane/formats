@@ -1,6 +1,6 @@
 # All formats
 
-6457 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+6464 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -962,6 +962,7 @@
 | <=1991 | [Microsoft Test screen file](formats/m/microsoft-test-screen.md) | scn wts | raster, document, catalogue or container | original software |
 | <=1991 | [MOEP map file](formats/b/bc-moep.md) |  | vector, scientific or geospatial | closed program only |
 | ~1991 | [NEOchrome Master](formats/n/neochrome-master.md) | neo rst | raster | open tool |
+| <=1991 | [Neutral Raster File (NRF)](formats/n/neutral-raster-file.md) | nrf | raster | closed program only |
 | <=1991 | [NIFF (Navy Image File Format)](formats/n/niff-navy-image-file-format.md) | nif ct3 | raster | original software |
 | <=1991 | [NIFF (xloadimage)](formats/n/niff-xloadimage.md) | niff | raster | open tool |
 | <=1991 | [NorthCAD-3D drawing](formats/n/northcad-3d-drawing.md) | n3d | 3D model or scene | nothing found |
@@ -1492,7 +1493,7 @@
 | 1994 | [ImgStar](formats/i/imgstar.md) | flt cpx | raster | open tool |
 | <=1994 | [InShape IIM](formats/i/inshape-iim.md) | iim | raster | open tool |
 | <=1994 | [Interleaf image](formats/i/interleaf-image.md) | iimg img | raster | library |
-| <=1994 | [IVUE (Live Picture)](formats/i/ivue.md) | ivue | raster | original software |
+| <=1994 | [IVUE (Live Picture)](formats/i/ivue.md) | ivue ivu | raster | original software |
 | <=1994 | [Jazz Jackrabbit cutscene (.0sc)](formats/j/jazz-jackrabbit-cutscene.md) | 0sc | raster, animation | open tool |
 | <=1994 | [Jazz Jackrabbit fonts (.0fn)](formats/j/jazz-jackrabbit-fonts.md) | 0fn 000 | raster, game graphics, sprite or bitmap font | open tool |
 | <=1994 | [Jazz Jackrabbit menu and panel](formats/j/jazz-jackrabbit-screens.md) | 000 | raster, game graphics, sprite or bitmap font | open tool |
@@ -1700,6 +1701,7 @@
 | <=1995 | [LaTeX-CAD](formats/l/latex-cad.md) | lp sp | vector | open tool |
 | 1995 | [LDraw model and part](formats/l/ldraw.md) | ldr dat mpd | 3D model or scene | open tool |
 | <=1995 | [Lightscape LSA](formats/l/lightscape-lsa.md) | lsa | 3D model or scene | original software |
+| <=1995 | [LivePix and Live Picture project (LPI, FITS)](formats/l/livepix-lpi.md) | lpi fit | document, catalogue or container, raster | original software |
 | 1995 | [Logitech Fotoman PXN](formats/l/logitech-fotoman-pxn.md) | pxn | camera raw | open tool |
 | <=1995 | [M4 engine graphics (M4SS)](formats/m/m4-engine-graphics.md) | tt fnt cod ss ssb ssc hag | raster, game graphics, sprite or bitmap font | open tool |
 | <=1995 | [Magic Composer pictures and animation (RSC)](formats/c/composer-engine-graphics.md) | rsc | game graphics, sprite or bitmap font, animation, document, catalogue or container | open tool |
@@ -2639,6 +2641,7 @@
 | 2000 | [JP2](formats/j/jp2.md) | jp2 | raster | library |
 | 2000 | [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md) | j2k j2c jpc | raster | library |
 | ~2000 | [JPK AFM](formats/j/jpk-afm.md) | jpk jpk-qi-image jpk-force jpk-force-map jpk-qi-data | scientific or geospatial | open tool |
+| <=2000 | [KazooPicture (KZP)](formats/k/kazoopicture-kzp.md) | kzp | 3D model or scene | original software |
 | <=2000 | [KeeBoo book](formats/k/keeboo-book.md) | 7xb sxr | document, catalogue or container | closed program only |
 | 2000 | [KIFF](formats/k/kiff.md) | kif kiff | raster | original software |
 | <=2000 | [Kinko's Document Format (KDF)](formats/k/kinkos-kdf.md) | kdf | document, catalogue or container | original software |
@@ -2979,6 +2982,7 @@
 | <=2002 | [Pegs](formats/p/pegs.md) | pxs pxa | raster | closed program only |
 | <=2002 | [Penguin Works PXL picture](formats/p/penguin-works-pxl.md) | pxl | raster | open tool |
 | <=2002 | [PhotoFantasy FSY](formats/p/photofantasy-fsy.md) | fsy | raster | unproven decoder only |
+| 2002 | [Photojunction album](formats/p/photojunction-album.md) |  | document, catalogue or container | original software |
 | <=2002 | [Photomatrix CAT](formats/p/photomatrix-cat.md) | cat | raster | closed program only |
 | ~2002 | [Photoshop Thumbnail Cache](formats/p/photoshop-thumbnail-cache.md) | md0 tb0 bc bct | raster | original software |
 | <=2002 | [Piles'O'Tiles DXP](formats/p/piles-o-tiles.md) | dxp | game graphics, sprite or bitmap font | original software |
@@ -3275,6 +3279,7 @@
 | <=2004 | [MD5 mesh and animation](formats/m/md5-mesh-and-animation.md) | md5mesh md5anim md5camera | 3D model or scene, animation | open tool |
 | <=2004 | [Michigan: Report from Hell TME textures](formats/m/michigan-report-from-hell-tme.md) | tme gmd gmf | texture | open tool |
 | <=2004 | [MSH model (RF Online)](formats/r/rf-online-msh.md) | msh | 3D model or scene | open tool |
+| <=2004 | [MyPhotoZip photo](formats/m/myphotozip.md) |  | raster | original software |
 | <=2004 | [mySewnet Cross Stitcher design (KRZ)](formats/m/mysewnet-cross-stitcher-krz.md) | krz | vector | original software |
 | 2004 | [NeatReceipts](formats/n/neatreceipts.md) | nrx nrf nrt nrbak nwbak | document, catalogue or container | original software |
 | <=2004 | [NeoEngine scene (NSCE)](formats/n/neoengine-nsce.md) | nsce | 3D model or scene | library |
@@ -3489,7 +3494,7 @@
 | 2006 | [JPEG XR](formats/j/jpeg-xr.md) | jxr hdp wdp jxra jxrs | raster | library |
 | <=2006 | [Jump Ultimate Stars picture (DSIG)](formats/j/jump-ultimate-stars-dig.md) | dig | raster, game graphics, sprite or bitmap font | open tool |
 | <=2006 | [Kirby: Squeak Squad picture (BIN)](formats/k/kirby-squeak-squad-bin.md) | bin | game graphics, sprite or bitmap font | open tool |
-| <=2006 | [Leica LIF](formats/l/leica-lif.md) | lif | scientific or geospatial | open tool |
+| <=2006 | [Leica LIF](formats/l/leica-lif.md) | lif lifext | scientific or geospatial | open tool |
 | <=2006 | [LiLiM ABM picture](formats/l/lilim-abm.md) | abm | raster, animation | open tool |
 | <=2006 | [Liquid Entertainment font (LFN)](formats/l/liquid-entertainment-lfn.md) | lfn | game graphics, sprite or bitmap font | original software |
 | <=2006 | [MapInfo Workspace](formats/m/mapinfo-workspace.md) | wor mws | document, catalogue or container, scientific or geospatial | open tool |
@@ -4259,6 +4264,7 @@
 | 2014 | [Kvantum theme](formats/k/kvantum-theme.md) | kvconfig | document, catalogue or container, vector | open tool |
 | <=2014 | [Leica Cyclone point clouds (PTS, PTX, PTG)](formats/l/leica-pts-ptx.md) | pts ptx ptg | 3D model or scene, scientific or geospatial | open tool |
 | <=2014 | [Life Forms figure (LF)](formats/l/life-forms-lf.md) | lf | 3D model or scene | closed program only |
+| <=2014 | [Manga Studio 5 and early Clip Studio Paint (LIP)](formats/m/manga-studio-5-lip.md) | lip cmc | raster | original software |
 | <=2014 | [Materialize 3D! model (M3D)](formats/m/materialize-3d-m3d.md) | m3d | 3D model or scene | closed program only |
 | ~2014 | [Meta Raster Format (NASA MRF)](formats/m/meta-raster-format.md) | mrf | scientific or geospatial | open tool |
 | <=2014 | [Moonlight Creator RAW (MLRAW)](formats/m/moonlight-creator-mlraw.md) | mlraw | 3D model or scene | closed program only |
@@ -5745,6 +5751,7 @@
 |  | [N3 model (N3PMESH, N3CSKINS)](formats/a/ares-n3-mesh.md) | n3pmesh n3cskins | 3D model or scene | open tool |
 |  | [NADCON grid files (LAS and LOS)](formats/n/noaa-nadcon-las-los.md) | las los geo | scientific or geospatial | library |
 |  | [NAGS NGP picture](formats/n/nags-ngp.md) | ngp | raster | open tool |
+|  | [Namco texture for the GameCube (NUTC)](formats/n/namco-nutc.md) | nut | texture | open tool |
 |  | [NanoDLP plate archive](formats/n/nanodlp-plate.md) | nanodlp | raster | open tool |
 |  | [NanoFocus NMS height map](formats/n/nanofocus-nms.md) | nms | scientific or geospatial | library |
 |  | [Nanosurf NHF](formats/n/nanosurf-nhf.md) | nhf | scientific or geospatial | open tool |
@@ -9750,6 +9757,7 @@
 - KWC: see [Flipnote Studio 3D (KWZ)](formats/f/flipnote-studio-3d-kwz.md)
 - KWK: see [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md)
 - KWS: see [KeyWallet skin](formats/k/keywallet-skin.md)
+- KZP: see [KazooPicture (KZP)](formats/k/kazoopicture-kzp.md)
 - Kai's Power Tools: see [MetaTools composite file (CCmF)](formats/m/metatools-composite-file.md)
 - KaleidaGraph data: see [KaleidaGraph plot (QPC, QDA)](formats/k/kaleidagraph.md)
 - KaleidaGraph layout: see [KaleidaGraph plot (QPC, QDA)](formats/k/kaleidagraph.md)
@@ -9875,6 +9883,7 @@
 - LICEcap Format: see [LICEcap LCF](formats/l/licecap-lcf.md)
 - LIDIL: see [LIDIL (HP DeskJet)](formats/l/lidil-hp-deskjet.md)
 - LIM: see [Little Big Adventure graphics](formats/l/little-big-adventure-graphics.md)
+- LIP: see [Manga Studio 5 and early Clip Studio Paint (LIP)](formats/m/manga-studio-5-lip.md)
 - LIT: see [Fractal Design Painter frisket and other libraries](formats/p/painter-frisket.md)
 - LIZD: see [Live Interior 3D project](formats/l/live-interior-3d.md)
 - LJ4GL2: see [Epson GL/2](formats/e/epson-gl2.md)
@@ -9889,6 +9898,7 @@
 - LPC: see [Kogado Studio LPC picture set](formats/k/kogado-lpc.md)
 - LPD: see [Avery Label Pro and DesignPro](formats/a/avery-label-design.md)
 - LPG: see [Kogado Studio LPG picture](formats/k/kogado-lpg.md)
+- LPI: see [LivePix and Live Picture project (LPI, FITS)](formats/l/livepix-lpi.md)
 - LPK: see [ArcGIS layer file (LYR, LYRX)](formats/a/arcgis-layer.md)
 - LPKT: see [huneX M2D and MGrp](formats/h/hunex-m2d.md)
 - LPKX: see [ArcGIS layer file (LYR, LYRX)](formats/a/arcgis-layer.md)
@@ -9984,6 +9994,7 @@
 - LithTech LTB: see [LithTech binary model (LTB)](formats/l/lithtech-ltb.md)
 - LithTech map: see [LithTech world (DAT)](formats/l/lithtech-dat.md)
 - Littlest Pet Shop model: see [Gameloft model (RK)](formats/l/littlest-pet-shop-rk.md)
+- Live Picture FITS: see [LivePix and Live Picture project (LPI, FITS)](formats/l/livepix-lpi.md)
 - Live Picture image view: see [IVUE (Live Picture)](formats/i/ivue.md)
 - Live! RIF: see [Zoetrope RIF animation](formats/z/zoetrope-rif.md)
 - LiveFont: see [LiveType media](formats/l/livetype-media.md)
@@ -10588,6 +10599,7 @@
 - NPY: see [NumPy NPY / NPZ](formats/n/numpy-npy.md)
 - NPZ: see [NumPy NPY / NPZ](formats/n/numpy-npy.md)
 - NR-VMP: see [BrainVoyager volume map (VMP)](formats/b/brainvoyager-vmp.md)
+- NRF: see [Neutral Raster File (NRF)](formats/n/neutral-raster-file.md)
 - NRI: see [Trickster Online sprite (NORI)](formats/t/trickster-online-nori.md)
 - NSD: see [Needlework Source Design (NSD)](formats/n/needlework-source-design.md)
 - NSIDC-0051 binary: see [NSIDC sea ice concentration grid](formats/n/nsidc-sea-ice-grid.md)
@@ -10620,6 +10632,7 @@
 - NUI: see [nuru image](formats/n/nuru-image.md)
 - NUP: see [nuru image](formats/n/nuru-image.md)
 - NUT Open Container Format: see [NUT container](formats/n/nut-container.md)
+- NUTC: see [Namco texture for the GameCube (NUTC)](formats/n/namco-nutc.md)
 - NUTEXB: see [NUTEXB texture](formats/n/nutexb.md)
 - NUV: see [NuppelVideo (NUV)](formats/n/nuppelvideo.md)
 - NUVIE: see [Nuvie](formats/n/nuvie.md)
@@ -10643,6 +10656,7 @@
 - NXV: see [NextDAAD video (NXV 2)](formats/n/nextdaad-nxv.md)
 - NXVID: see [NextDAAD video (NXV 2)](formats/n/nextdaad-nxv.md)
 - Nailfile: see [ImageFX thumbnail (IFF NAIL)](formats/i/imagefx-thumbnail.md)
+- Namco Universal Texture: see [Namco texture for the GameCube (NUTC)](formats/n/namco-nutc.md)
 - Namco texture for the Nintendo Switch: see [NUTEXB texture](formats/n/nutexb.md)
 - NanoSIMS image: see [Cameca SIMS image (IM)](formats/c/cameca-sims-im.md)
 - Nanosurf Studio: see [Nanosurf NHF](formats/n/nanosurf-nhf.md)

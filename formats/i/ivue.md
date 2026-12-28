@@ -3,7 +3,7 @@ id: ivue
 name: "IVUE (Live Picture)"
 also_known_as: ["IVUE/C", "Live Picture image view"]
 kinds: ["raster"]
-extensions: ["ivue"]
+extensions: ["ivue", "ivu"]
 mime_types: []
 platforms: ["Classic Mac OS"]
 developers: ["Live Picture"]
@@ -26,7 +26,7 @@ The picture format of Live Picture, a Macintosh program from the 1990s for editi
 
 ## How to recognise it
 
-Ending `.ivue`, Mac file type `IVUE`. The first bytes are not known.
+Ending `.ivue`, or `.ivu` in the guide of MGI PhotoSuite. Mac file type `IVUE`. The first bytes are not known.
 
 ## Versions and variants
 
@@ -49,6 +49,7 @@ No program for current systems was found.
 - [Live Picture tutorial](https://archive.org/details/LivePictureTutorial) (1994), a scan
 - [MacWEEK, volume 10, number 8](https://archive.org/details/mac-week-v-10-n-8) (1996): a scan is first saved as IVUE, and the changes are kept apart from it as FITS
 - [Plug-in Power](https://archive.org/details/pluginpowerenerg0000beal) (1996), a book, calls IVUE the internal format of Live Picture
+- [MGI PhotoSuite User Guide](https://archive.org/details/Macintosh_Garden_Manuals_2024_U_V), in the file `USERGUIDE`: lists IVUE with the ending IVU and calls it equivalent to FlashPix
 
 ## Samples
 
@@ -65,6 +66,7 @@ None of them was opened for this page.
 ## Related formats
 
 - [FlashPix](../f/flashpix.md): the successor
+- [LivePix and Live Picture project](../l/livepix-lpi.md): the edits, kept apart from the picture
 
 ## Technical specification
 
@@ -77,7 +79,7 @@ From the patent:
 - All copies together make the file about a third larger.
 - In IVUE/C every rectangle is packed by itself, with JPEG or another method. Live Picture had three levels of quality.
 
-The program edited the packed file and used the full one only for the final output. The edits were kept in a file of their own, called FITS, which is a list of commands and has nothing to do with the [FITS](../f/flexible-image-transport-system.md) of astronomy.
+The program edited the packed file and used the full one only for the final output. The edits were kept in a file of their own, called [FITS](../l/livepix-lpi.md), which is a list of commands and has nothing to do with the [FITS](../f/flexible-image-transport-system.md) of astronomy.
 
 ## Open questions and notes
 

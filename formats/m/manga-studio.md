@@ -22,7 +22,7 @@ needs: ["versions", "specification", "reverse engineering"]
 
 # Manga Studio
 
-Comic pages from Comic Studio, a drawing program by the Japanese company Celsys. It was sold in the West as Manga Studio, first by E Frontier and then by Smith Micro. A page is a `.cpg` file, and a story made of several pages has a `.cst` file. The later program Clip Studio Paint, sold for a while as "Manga Studio 5", has [its own format](../c/clip-studio-paint.md).
+Comic pages from Comic Studio, a drawing program by the Japanese company Celsys. It was sold in the West as Manga Studio, first by E Frontier and then by Smith Micro. A page is a `.cpg` file, and a story made of several pages has a `.cst` file. The later program Clip Studio Paint, sold for a while as "Manga Studio 5", has [its own format](../m/manga-studio-5-lip.md).
 
 ## How to recognise it
 
@@ -44,6 +44,7 @@ No open reader was found.
 | Program | What it does |
 |---|---|
 | Comic Studio / Manga Studio up to version 4 | the original program |
+| Manga Studio 5 (closed) | opens a `.cpg` page, though some layers may not come over as they were. The EX edition also opens a `.cst` story and turns it into files of its own kind ([user guide](https://archive.org/details/manga-studio-5.0.4-user-guide)) |
 
 ## Documentation
 
@@ -65,6 +66,7 @@ None of them was opened for this page.
 
 ## Related formats
 
+- [Manga Studio 5](../m/manga-studio-5-lip.md): the files of the next version
 - [Clip Studio Paint](../c/clip-studio-paint.md): the later program by the same company
 
 ## Technical specification
@@ -73,7 +75,7 @@ Not written yet.
 
 ## Open questions and notes
 
-- This page used to say that Clip Studio Paint can import `.cpg` and `.cst` files. The manual page it was based on now shows something else and does not mention them, so this could not be checked.
+- Whether today's Clip Studio Paint still opens `.cpg` and `.cst` files was not checked.
 
 ## Sources
 
@@ -81,3 +83,4 @@ Not written yet.
 - <https://archive.org/details/ms-debut>
 - Date: <https://en.wikipedia.org/wiki/Clip_Studio_Paint>
 - [Manga Studio EX 4 demo](https://archive.org/details/manga-studio-ex-demo-4-e): the list of its files
+- [Manga Studio 5.0.4 User Guide](https://archive.org/details/manga-studio-5.0.4-user-guide): what version 5 opens

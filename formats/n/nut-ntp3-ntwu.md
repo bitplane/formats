@@ -64,6 +64,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Namco texture for the GameCube](../n/namco-nutc.md): the older kind, with the signature `NUTC`
 - [GTX (Wii U)](../w/wii-u-gtx.md): the description of a texture that `NTWU` holds
 - [NUD model](../n/namco-nud-model.md): the models that go with it
 - [NUTEXB texture](../n/nutexb.md): the format of the next Smash Bros. game
