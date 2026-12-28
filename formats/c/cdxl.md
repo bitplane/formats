@@ -7,8 +7,8 @@ extensions: ["cdxl", "xl"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Commodore"]
-first_released: "~1990"
-date_basis: "estimate, with a sourced limit of <=1994"
+first_released: "<=1991"
+date_basis: "sourced limit: the date of the manual of the CDXL Toolkit"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -49,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [MultimediaWiki: CDXL](https://wiki.multimedia.cx/index.php/CDXL), with the layout
 - [FFmpeg: `cdxl.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/cdxl.c)
 - [Wikipedia: CDXL](https://en.wikipedia.org/wiki/CDXL)
+- [CDTV CDXL Toolkit, developer documentation](https://archive.org/details/cdtv-cdxl-toolkit-developer-documentation), version 1.0, October 1991
 
 ## Samples
 
@@ -57,7 +58,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [CDXL Toolkit, documentation](https://archive.org/details/cdtv-cdxl-toolkit-developer-documentation), version 1.0, October 1991, for developers of programs for the CDTV
+
+This is only the manual. In December 2026 archive.org was searched for the toolkit itself, without a result.
 
 ## Related formats
 
@@ -88,6 +91,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: [Wikipedia](https://en.wikipedia.org/wiki/CDXL) (made in the late 1980s and early 1990s for the CDTV; the patent is from March 1994)
+- Date: [manual of the CDXL Toolkit](https://archive.org/details/cdtv-cdxl-toolkit-developer-documentation) (October 1991); [Wikipedia](https://en.wikipedia.org/wiki/CDXL) (made in the late 1980s and early 1990s for the CDTV; the patent is from March 1994)
 - [ffmpeg: `libavcodec/cdxl.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/cdxl.c)
 - [MultimediaWiki: CDXL](https://wiki.multimedia.cx/index.php/CDXL)

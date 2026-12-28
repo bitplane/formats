@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Cotton Club LMG picture
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Kureuta](https://archive.org/details/20230309_20230309_0844), Cotton Club, a CD, for Windows. Whether it holds pictures of this kind was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

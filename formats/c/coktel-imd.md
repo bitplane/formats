@@ -7,8 +7,8 @@ extensions: ["imd"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Coktel Vision"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1991"
+date_basis: "sourced limit: the year of Fascination, the oldest of the games that MultimediaWiki names"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "extension"]
+needs: ["date", "samples"]
 ---
 
 # Coktel Vision film (IMD)
@@ -46,6 +46,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - ScummVM, [`coktel_decoder.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/coktel_decoder.cpp): source of a reader
+- [MultimediaWiki: IMD](https://wiki.multimedia.cx/index.php/IMD), with the layout and a list of games
+- ScummVM, [`videoplayer.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/engines/gob/videoplayer.cpp), which gives the ending `.IMD`
 
 ## Samples
 
@@ -53,7 +55,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fascination](https://archive.org/details/fascination_202106), 1994, the CD, for DOS
+- [Fascination, set up for newer Windows](https://archive.org/details/fascination-mr-abandonware), the CD edition of the game of 1991, in an installer
+- [Lost in Time](https://archive.org/details/lost-in-time), 1993, the CD, for DOS
+- [Inca](https://archive.org/details/inca-1993), 1993, the CD, for DOS
+- [Goblins Quest 3, demo](https://downloads.scummvm.org/frs/demos/gob/gob3-dos-demo-en.zip), for DOS, from the [demos of ScummVM](https://www.scummvm.org/demos/)
+- [Lost in Time, demo](https://downloads.scummvm.org/frs/demos/gob/lostintime-dos-ni-demo-en.zip), for DOS, from the same place
+
+None of them was opened for this page. The films stand inside larger files, such as `INTRO.STK`.
 
 ## Related formats
 
@@ -131,10 +140,10 @@ The size of the pictures isn't in the file; the game has to know it. The file be
 - ScummVM warns that methods with double rows are untested ("renderBlockSparse2Y").
 - With bit 0x10, ScummVM sets at most 255 − first colour of the 16 colours.
 
-This rests on one reader. No search for a second one was made.
+The page in MultimediaWiki is a second description.
 
 ## Sources
 
-- Date: no source
+- Date: [MultimediaWiki: IMD](https://wiki.multimedia.cx/index.php/IMD) (the games); [Fascination](https://archive.org/details/fascination-mr-abandonware) (its year)
 - ScummVM, [`coktel_decoder.h`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/coktel_decoder.h): the maker
 - [`coktel_decoder.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/coktel_decoder.cpp)

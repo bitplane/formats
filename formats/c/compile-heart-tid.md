@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # TID texture (Hyperdimension Neptunia)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Hyperdimension Neptunia, American edition](https://archive.org/details/hyperdimension-neptunia-blus-30701), 2011, for the PlayStation 3. Whether it holds textures of this kind was not checked
+- [Hyperdimension Neptunia Re;Birth1, American edition](https://archive.org/details/hyperdimension-neptunia-re-birth-1-usa-psvita), for the PlayStation Vita
+
+None of them was opened for this page.
 
 ## Related formats
 

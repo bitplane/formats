@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # CityGML
@@ -60,10 +60,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - The [OGC's page](https://www.ogc.org/standards/citygml/) links to a list of cities with open 3D models.
+- [Berlin in 3D](https://archive.org/details/berlin-citygml): the city's open data, one ZIP file for each district (not opened)
 
 ## Original software
 
-None recorded yet.
+- [3D City Database Importer/Exporter](https://github.com/3dcitydb/importer-exporter/releases), open source, from the 3DCityDB project. It reads and writes CityGML for a database; the newest version seen is 5.5.3
+- [eveBIM](https://archive.org/details/eve-bim-pc-mac), 4.2.4.585 for Windows and 3.6.1.428 for macOS, a viewer that names CityGML among its formats
+
+None of them was opened for this page.
 
 ## Related formats
 

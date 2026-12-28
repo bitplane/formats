@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker and its programs, without a result. The maker's site refuses automated readers and was not opened.
 
 ## Related formats
 

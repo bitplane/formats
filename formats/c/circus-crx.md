@@ -7,8 +7,8 @@ extensions: ["crx"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Circus"]
-first_released: "<=2008"
-date_basis: "sourced limit: the date of the oldest program that has it"
+first_released: "<=2002"
+date_basis: "sourced limit: the dates of the files on the D.C. Da Capo Corasto Disc"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Circus CRX picture
@@ -58,11 +58,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [D.C. Da Capo Corasto Disc](https://archive.org/details/CORASTO): `CoraData/char/BLACK.CRX` of 2 June 2002 and `CoraData/char/back/KabeCg01.CRX` in `CORASTO.iso`, which has 309 such files (not opened)
 
 ## Original software
 
-None recorded yet.
+- [D.C. Da Capo Corasto Disc](https://archive.org/details/CORASTO), Circus, 2002, for Windows, with a trial of Da Capo
+- [D.C. III](https://archive.org/details/d.-c.-iii), 2013, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

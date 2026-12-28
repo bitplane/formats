@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Carmageddon: Max Damage TDX texture
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Carmageddon: Max Damage](https://archive.org/details/carmageddon-max-damage), 2016, version 1.0.0.9902d from the shop GOG, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -5,7 +5,7 @@ also_known_as: [".cxdlp", "CXSW3D"]
 kinds: ["raster"]
 extensions: ["cxdlp"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS"]
 developers: ["Creality"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Creality CXDLP sliced model
@@ -56,7 +56,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [HALOT BOX](https://archive.org/details/crealitymirror-archive-halot-box), Creality's own program, many versions: for Windows from 3.5.0 (July 2022) to 4.4.0, for macOS to 4.6.1
+- [Download page of the maker](https://www.creality.com/download), lists HALOT BOX
+
+None of them was opened for this page.
 
 ## Related formats
 

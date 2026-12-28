@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Condemned and Shadow of Mordor TEXR texture
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Condemned: Criminal Origins](https://archive.org/details/condemned-csf), Monolith, build 15848, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # MT Framework texture (Capcom)
@@ -54,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lost Planet: Extreme Condition](https://archive.org/details/lost-planet-extreme-condition-2007-capcom-havok-2-disc-set), 2007, two discs, for Windows
+- [Lost Planet: Extreme Condition, disc for the press](https://archive.org/details/lost-planet-ec-review-nov-6-2006.-7z), November 2006, for the Xbox 360
+- [Street Fighter IV 1.00.06](https://archive.org/details/STREET_FIGHTER_IV_1.00.06_ios_3.0), for iOS. Whether its textures are of this kind was not checked
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "documentation"]
+needs: ["documentation"]
 ---
 
 # Cinepak
@@ -50,11 +50,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [FFmpeg's samples](http://samples.ffmpeg.org/V-codecs/CVID/): films in AVI and MOV, for example `lisa.avi`, `handss.avi` and `coke_maxquiz.mov` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Cinepak Codec 1.10.0.11](https://archive.org/details/cinepakcodec1.10.0.11_20231027), Radius, 1995, for Windows
+- [Cinepak Pro, demo](https://archive.org/details/cinepak-pro-qtx-demo), December 2001, for QuickTime
+- [Video for Windows 1.1e](https://archive.org/details/VFW11E), Microsoft, 1994, which holds Cinepak (`ICCVID.DR_`)
+- [QuickTime 2.0, beta](https://archive.org/details/QuickTime20Beta), Apple, 1994. Whether it holds Cinepak was not checked
+
+None of them was opened for this page.
 
 ## Related formats
 

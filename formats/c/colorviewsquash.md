@@ -7,8 +7,8 @@ extensions: ["rgb"]
 mime_types: []
 platforms: ["Atari 8-bit"]
 developers: ["Clay Halliwell"]
-first_released: "~1994"
-date_basis: "estimate, with a sourced limit of <=2011"
+first_released: "<=1995"
+date_basis: "sourced limit: a club magazine of February 1995 that names the program"
 registry_ids:
   just_solve: "ColorViewSquash"
   pronom: []
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [New Generation Atari Magazin 4/2002](https://archive.org/details/atari_amng402), in German: says that ColorViewSquash turns three files for red, green and blue into one `.RGB` file
 
 ## Samples
 
@@ -50,7 +50,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the name, also in the full texts. It is named in magazines, but the program was not found.
 
 ## Related formats
 
@@ -66,6 +66,7 @@ From RECOIL's source. After `RGB1` come the length of a title (1 byte) and the t
 
 ## Sources
 
-- Date: [RECOIL news](https://recoil.sourceforge.net/news.html) (read since version 1.2.0 of its forerunner FAIL, 16 December 2011)
+- Date: [Mid-Florida Atari Computer Club, bulletin of February 1995](https://archive.org/details/mid-florida-atari-computer-club-bulletin-vol-12-no-2-feb-1995)
+- Readers: [RECOIL news](https://recoil.sourceforge.net/news.html) (read since version 1.2.0 of its forerunner FAIL, 16 December 2011)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ColorViewSquash), CC0
 - [recoil: `recoil.fu` line 19582](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L19582)

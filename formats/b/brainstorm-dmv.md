@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["dmv", "mov"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: ["Brainstorm Technology"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the dates of the films on the CD of F1 Manager"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date"]
 ---
 
 # DMV video (Brainstorm Technology)
@@ -43,14 +43,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2), files `src/input/decoders/dmv.rs` and `FORMATS.md`
+- [MultimediaWiki: DMV](https://wiki.multimedia.cx/index.php/DMV), with the layout and a list of games
 
 ## Samples
 
-None recorded yet.
+- [F1 Manager](https://archive.org/details/f1-manager): `F1/MOVIE/INTRO.MOV` of 8 March 1996 and 22 more in `F1Manager.ISO`. The sizes seen are whole multiples of 43,797 bytes (not opened)
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for the maker's name, without a result. The address brainstorm.com belonged to a seller of internet lines in 1998. No game or trailer with this video is known by name.
+- [F1 Manager](https://archive.org/details/f1-manager), Software 2000 and Europress, 1996, for DOS
+- [Mystery of Plastic City, part II](https://archive.org/details/msdos_Mystery_of_Plastic_City_Part_II_The_1996), 1996, for DOS
+- [Software 2000 demo CD](https://archive.org/details/democd_202512), 1995, German. Whether it holds such films was not checked
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -107,9 +112,9 @@ A copy starts at (distance + length) bytes before the current place, so it never
 ## Open questions and notes
 
 - The reader treats the commands 6 and 7 like 1. Whether they occur isn't known.
-- This rests on one reader. No search for a second one was made.
+- MultimediaWiki speaks of a palette of 253 colours, with the first three colours unused. The reader in NihAV takes 255 colours.
 
 ## Sources
 
-- Date: no source
+- Date: the list of files of [F1 Manager](https://archive.org/details/f1-manager)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

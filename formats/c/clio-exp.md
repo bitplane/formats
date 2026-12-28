@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker, without a result. A web search for the maker's site found nothing either.
 
 ## Related formats
 

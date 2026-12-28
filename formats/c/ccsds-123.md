@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # CCSDS 123 image compression
@@ -54,7 +54,9 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- [Emporda](https://github.com/gici-uab/emporda), open source, in Java, packs and unpacks files of the first version of the standard
+
+In December 2026 archive.org was searched for the name of the standard too, without a result.
 
 ## Related formats
 

@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/SUPPORTED.md>
 - [GoDot: IPaint saver](https://www.godot64.de/german/s_ipaint.htm): the header, the colours and the packing (in German)
 
 ## Samples
@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the program for the Commodore 128, without a result.
 
 ## Related formats
 

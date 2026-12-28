@@ -5,10 +5,10 @@ also_known_as: [".cxdlpv4", "CXDLP version 4"]
 kinds: ["raster"]
 extensions: ["cxdlpv4"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS"]
 developers: ["Creality"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2023"
+date_basis: "sourced limit: the notes on version 4.1.0 of HALOT BOX, June 2023, which name the format"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Creality CXDLPv4 sliced model
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [HALOT BOX](https://archive.org/details/crealitymirror-archive-halot-box), Creality's own program, many versions: for Windows from 3.5.0 (July 2022) to 4.4.0, for macOS to 4.6.1
+- [Download page of the maker](https://www.creality.com/download), lists HALOT BOX
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -83,7 +86,7 @@ No second reader has been compared.
 
 ## Sources
 
-- Date: no source
+- Date: [notes on HALOT BOX 4.1.0](https://archive.org/download/crealitymirror-archive-halot-box/software/halot-box/windows/v4-1-0/metadata.json), June 2023
 - [UVtools](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/README.md)
 - [CrealityCXDLPv4File.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/CrealityCXDLPv4File.cs)
 - [PixelPairRleCodec.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/PixelPairRleCodec.cs)

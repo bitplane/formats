@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker, without a result. The [site of the maker](https://www.createc.de/LT-STMAFM/) describes its program for the microscopes, but its downloads don't have it.
 
 ## Related formats
 

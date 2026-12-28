@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # City of Heroes TEXTURE
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [City of Heroes, Deluxe edition](https://archive.org/details/COHDELUXE), Cryptic Studios and NCsoft, February 2005, the European edition, for Windows
+- [City of Heroes: Going Rogue, Complete Collection](https://archive.org/details/city-of-heroes-going-rogue-complete-collection), 2010, a DVD, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

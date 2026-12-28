@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # COLLADA
@@ -52,11 +52,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Test files of assimp](https://github.com/assimp/assimp/tree/b4af70c194cb7a8d35a3f32e8fe464c28e9a6809/test/models/Collada), for example `COLLADA.dae`, `Cinema4D.dae` and `cameras.dae` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [OpenCOLLADA 1.6.68](https://github.com/KhronosGroup/OpenCOLLADA/releases/tag/v1.6.68), November 2018, open source, with exporters for 3ds Max and Maya
+
+It was not opened for this page.
 
 ## Related formats
 

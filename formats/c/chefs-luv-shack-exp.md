@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Chef's Luv Shack EXP textures
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [South Park: Chef's Luv Shack](https://archive.org/details/LUVSHACK): `Disk1/data/scred/Pc/Acclaim1/pc_high.exp` and `pc_low.exp` of 5 October 1999 in `LUVSHACK.ISO` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [South Park: Chef's Luv Shack](https://archive.org/details/LUVSHACK), Acclaim, 1999, the CD, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

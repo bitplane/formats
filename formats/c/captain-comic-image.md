@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Captain Comic image
@@ -47,11 +47,15 @@ This comes from ModdingWiki's lists of tools. No files have been opened to test 
 
 ## Samples
 
-None recorded yet.
+- [The Adventures of Captain Comic](https://archive.org/details/adventures-of-captain-comic): `SYS000.EGA` to `SYS004.EGA` of 1 May 1988 in `Captain Comic.zip` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [The Adventures of Captain Comic](https://archive.org/details/adventures-of-captain-comic), Michael Denio, 1988, for DOS
+- [The Adventures of Captain Comic, another copy](https://archive.org/details/msdos_The_Adventures_of_Captain_Comic_1988), 1988
+- [Captain Comic II](https://archive.org/details/000718-CaptainComic2), 1990, a disk of the sequel. Whether it has pictures of this kind was not checked
+
+None of them was opened for this page.
 
 ## Related formats
 

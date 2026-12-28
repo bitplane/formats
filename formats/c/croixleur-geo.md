@@ -7,8 +7,8 @@ extensions: ["geo"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["souvenir circ."]
-first_released: "<=2012"
-date_basis: "sourced limit: the year of Touhou Maihana"
+first_released: "<=2011"
+date_basis: "sourced limit: the date of the trial of Touhou Maihana"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Croixleur model (GEO)
@@ -57,7 +57,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Croixleur](https://archive.org/details/Croixleur), January 2013, for Windows
+- [Touhou Maihana, trial](https://archive.org/details/maihana-soumakyou-uniting-barrage-action-c81-trial-version), December 2011, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -123,7 +126,8 @@ After it come the positions (12 bytes each), the normals (12), the texture coord
 
 ## Sources
 
-- Date and developer: [Wikipedia: List of Touhou Project fangames](https://en.wikipedia.org/wiki/List_of_Touhou_Project_fangames), where the game stands as Touhou Azure Reflections (舞華蒼魔鏡)
+- Date: the list of files of the [trial of Touhou Maihana](https://archive.org/details/maihana-soumakyou-uniting-barrage-action-c81-trial-version)
+- Developer: [Wikipedia: List of Touhou Project fangames](https://en.wikipedia.org/wiki/List_of_Touhou_Project_fangames), where the game stands as Touhou Azure Reflections (舞華蒼魔鏡)
 - [`fmt_TouhouMaihana_geo.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_TouhouMaihana_geo.py)
 - [XeNTaX forum: Touhou Maihana](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Touhou%20Maihana_9438.md)
 - [`fmt_croixleur_geo.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_croixleur_geo.py)

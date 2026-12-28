@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Caramel BOX FCB (fcb1)
@@ -58,7 +58,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Shamana Shamana, trial](https://archive.org/details/shamana_trial), Caramel BOX, April 2004, for Windows. Whether it holds files of this kind was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

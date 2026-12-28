@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # CD Graphics (CD+G)
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Karaoke Builder 2.0](https://archive.org/details/tucows_241589_Karaoke_Builder), April 2002, for Windows, makes such discs
+- [Karaoke Builder Studio](https://archive.org/details/tucows_296970_Karaoke_Builder_Studio), October 2004, for Windows
+- [Karaoke Builder Player 2.2.29](https://archive.org/details/karaokebuilder-2.2.29), a player
+
+None of them was opened for this page.
 
 ## Related formats
 

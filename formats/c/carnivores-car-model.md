@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # CAR model (Carnivores)
@@ -48,11 +48,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Carnivores with patches](https://archive.org/details/carnivores_202607): `TIREX.CAR` and `WEAPON1.CAR` of 11 December 1998 in the folder `HUNTDAT` of the patch for Direct3D (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Carnivores](https://archive.org/details/Carnivores_1998), Action Forms, 1998, the CD, for Windows
+- [Carnivores with patches](https://archive.org/details/carnivores_202607), the game with a patch for Direct3D and a later repair for the sound
+- [Carnivores: Ice Age, American edition](https://archive.org/details/carnivores-ice-age-usa-alt), 2001, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["crg", "delmPaint"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Calamus Raster Graphic
@@ -63,7 +63,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Calamus 1.09n](https://archive.org/details/dmc-calamus-v1.09n), DMC, September 1990, two disks, for the Atari ST
+- [Calamus for Windows 95](https://archive.org/details/CALAMUS_ZIP), October 1995
+
+None of them was opened for this page.
 
 ## Related formats
 

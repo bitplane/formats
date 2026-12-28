@@ -7,8 +7,8 @@ extensions: ["tff"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["New Generation Software"]
-first_released: "<=1995"
-date_basis: "sourced limit: the year of the game"
+first_released: "<=1994"
+date_basis: "sourced limit: the dates of the fonts on the CD of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Chewy font (TFF)
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Chewy: Esc from F5](https://archive.org/details/chewy-esc-from-f5): `TXT/4X5.TFF`, `TXT/6X8.TFF` and `TXT/8X8.TFF`, all of 1994 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Chewy: Esc from F5](https://archive.org/details/chewy-esc-from-f5), Play Byte, 1997, a CD
+- [Chewy: Esc von F5](https://archive.org/details/chewy-esc-von-f-5-1995-cdde), 1995, the German CD
+- [Chewy, German demo](https://downloads.scummvm.org/frs/demos/chewy/chewy-dos-demo-de.zip), for DOS, from the [demos of ScummVM](https://www.scummvm.org/demos/)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -80,5 +84,5 @@ The letters come one after another, each by rows from the top. There is one bit 
 
 ## Sources
 
-- Date and maker: <https://en.wikipedia.org/wiki/Chewy:_Esc_from_F5>
+- Date: the list of files of [Chewy: Esc from F5](https://archive.org/details/chewy-esc-from-f5); year of the game (1995) and maker: <https://en.wikipedia.org/wiki/Chewy:_Esc_from_F5>
 - [`font.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/chewy/font.cpp)

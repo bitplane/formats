@@ -62,7 +62,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Chaos;Head Noah](https://archive.org/details/chaos-head-noah_202206), 5pb., February 2009, for the Xbox 360, Japanese edition. Whether it uses this texture was not checked
+
+In December 2026 archive.org was also searched for the maker's own programs. Only development kits that are not public came up.
 
 ## Related formats
 

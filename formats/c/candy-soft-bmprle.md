@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker and for games that GARbro's list names, without a result. The [site of the maker](https://web.archive.org/web/20081218095115/http://www.candysoft.jp/ohp/main.htm), saved in 2008, has pages on its games and downloads; the first page of the downloads is not in the web archive.
 
 ## Related formats
 

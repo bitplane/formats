@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for games of Compedia. It has several, such as [Casper: Geheimnis im Schloss](https://archive.org/details/Casper_-_Geheimnis_im_Schloss-DE-trgf) of 2006, but which games use this film is not known.
 
 ## Related formats
 

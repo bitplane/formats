@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # CRH film (Dark Earth, Nightmare Creatures)
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Nightmare Creatures](https://archive.org/details/nightmarecreatures-1997): `CRH/GO.CRH` of 14 October 1997, 4 MB (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Nightmare Creatures](https://archive.org/details/nightmarecreatures-1997), Kalisto, 1997, for Windows
+- [Nightmare Creatures, European, Dutch and American discs](https://archive.org/details/nightmarecreatures-pc-redump), 1997, for Windows
+- [Dark Earth](https://archive.org/details/dark-earth-win-en-iso-version), Kalisto, two discs in English, for Windows
+- [Dark Earth, Italian edition](https://archive.org/details/darkearthita), October 1997, two discs
+
+None of them was opened for this page.
 
 ## Related formats
 

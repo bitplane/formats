@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Cocktail Soft WMK mask
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Nyan Nyan Taifuu (娘々台風)](https://archive.org/details/nyannyan_202204), Cocktail Soft, January 1996, for Windows 95
+- [Pia Carrot e Youkoso!!, edition for Vista](https://archive.org/details/pia-carrot-e-youkoso-1), 2007, for Windows. Changed copy: its description says that it was patched; no unchanged copy was found
+- [Pia Carrot e Youkoso!! 2, edition of 2001](https://archive.org/details/pia-carrot-e-youkoso-2), for Windows. Changed copy: patched in the same way; no unchanged copy was found
+
+None of them was opened for this page. Whether they hold pictures of this kind is not known.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["printers"]
 developers: ["Comtec", "Zebra"]
-first_released: "<=2011"
-date_basis: "sourced limit: the manual that was read is of April 2011"
+first_released: "<=2005"
+date_basis: "sourced limit: the date of an older edition of the manual"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - Zebra: [CPCL Programming Manual](https://www.zebra.com/content/dam/zebra_new_ia/en-us/manuals/printers/common/programming/cpcl-pm-en.pdf), April 2011 (PDF), with all commands
 - Gainscha, a maker of label printers: [`CPCLData.m`](https://github.com/gainscha/ios-gsdk/blob/32d91acbdfd215e23d9a7571a163e50f82cb0415/GSDK/CPCLData.m) and [`CPCLCommand.m`](https://github.com/gainscha/ios-gsdk/blob/32d91acbdfd215e23d9a7571a163e50f82cb0415/GSDK/CPCLCommand.m), which turn a picture into commands
+- [CPCL Programming Manual, revision P](https://archive.org/details/manualzilla-id-5916418), April 2005, an older edition
 
 ## Samples
 
@@ -52,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. [Zebra's guide for the P4T printer](https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/product/p4t-ug-en.pdf) names Label Vista, its free program for Windows that makes labels in this language. In December 2026 archive.org was searched for Label Vista, without a result; Zebra's page for developers refuses automated readers.
 
 ## Related formats
 
@@ -85,7 +86,7 @@ Fonts are files in the printer: `.CPF` for one size, `.CSF` for fonts that can b
 
 ## Sources
 
-- Date: <https://www.zebra.com/content/dam/zebra_new_ia/en-us/manuals/printers/common/programming/cpcl-pm-en.pdf>
+- Date: [CPCL Programming Manual, revision P](https://archive.org/details/manualzilla-id-5916418), April 2005
 - <https://github.com/kimtrien/virtual-label-printer/blob/1e5fc39c25f43dd16f5e43c12fbcb33b1d424c4d/src/cpcl.ts>
 - [CPCL Programming Manual](https://www.zebra.com/content/dam/zebra_new_ia/en-us/manuals/printers/common/programming/cpcl-pm-en.pdf)
 - [`CPCLData.m`](https://github.com/gainscha/ios-gsdk/blob/32d91acbdfd215e23d9a7571a163e50f82cb0415/GSDK/CPCLData.m)

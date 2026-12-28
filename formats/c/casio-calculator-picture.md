@@ -65,7 +65,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for ClassPad Manager and the maker's converter for pictures. Only [manuals](https://archive.org/details/manuallib-id-2629648) came up. The maker's site for schools refuses automated readers and was not opened.
 
 ## Related formats
 

@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dave Pape's page on the World Data Bank](https://web.archive.org/web/20010506131213/http://www.evl.uic.edu:80/pape/data/WDB/), saved in 2001. It has the data as text, and says that a packed binary form was at `gatekeeper.dec.com/pub/graphics/data/cia-wdb`. Whether that was this form is not known
+
+In December 2026 archive.org was searched for a copy of that server with the data, without a result.
 
 ## Related formats
 

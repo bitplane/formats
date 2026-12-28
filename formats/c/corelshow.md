@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["corelSHOW"]
 opened_by: "open tool"
 status: researched
-needs: ["original software", "specification"]
+needs: ["specification"]
 ---
 
 # CorelSHOW presentation
@@ -55,10 +55,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [`40WNNR.ZIP`](http://cd.textfiles.com/monstmedia/GRAPHICS/40WNNR.ZIP), which holds `40WINNER.SHW`, from an old shareware CD
+- [CorelDRAW 5](https://archive.org/details/CorelDraw5): `SHOW/SAMPLES/LESSON.SHW` of 19 May 1994, `SHOW/SAMPLES/SAMPLE.SHW` and `SHOW/BACKGRDS/SAMPLE.SHB` on the first disc (not opened)
+- [CorelDRAW 4](https://archive.org/details/coreldraw4oem): `ENGLISH/SHOW/BACKGRDS/SAMPLE.SHB` of 1 February 1994 (not opened)
+- [CorelDRAW 3, Spanish edition](https://archive.org/details/d-3-b-2-span): `LIBRARY/SHOW/BACKGRDS/BLKWHT.SHB` and `CLASSIC.SHB` of 9 November 1992 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [CorelDRAW 3](https://archive.org/details/corel_draw_3.0), 1992, the CD, for Windows
+- [CorelDRAW 3, Spanish edition](https://archive.org/details/d-3-b-2-span), on a disc of PC Magazine, February 1996
+- [CorelDRAW 4](https://archive.org/details/coreldraw4oem), an edition sold with computers
+- [CorelDRAW 5](https://archive.org/details/CorelDraw5), 1994 and 1995
+
+None of them was opened for this page.
 
 ## Related formats
 

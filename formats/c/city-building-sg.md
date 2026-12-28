@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # City-building games graphics (SG2, SG3 and 555)
@@ -52,11 +52,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Caesar III](https://archive.org/details/Caesar_III_Sierra_Studios_Impressions_1998): `555/0_fired.555` and `555/01b.555` of 18 September 1998, with other `.555` and `.sg2` files (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Caesar III](https://archive.org/details/Caesar_III_Sierra_Studios_Impressions_1998), Impressions and Sierra, 1998, the CD, for Windows
+- [Caesar III, American edition](https://archive.org/details/CaesarIIIUSA), 1998
+- [Caesar III, demo](https://archive.org/details/CaesarIiiDemo), 1998, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Magic Composer pictures and animation (RSC)
@@ -53,11 +53,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Baba Yaga and the Magic Geese](https://archive.org/details/babayagawin): `BABAYAGA/MENU/CREDITS.RSC` of 14 September 1995 in `BABAYAGA.iso` (not opened)
+- [Darby the Dragon](https://archive.org/details/DARBY): `DATA/PAGE01.RSC` of 18 May 1996 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Baba Yaga and the Magic Geese](https://archive.org/details/babayagawin), 1995, the CD, for Windows
+- [The Little Samurai](https://archive.org/details/SAMWIN), 1995, the CD, for Windows
+- [Imo and the King](https://archive.org/details/IMOWIN), 1995, for Windows
+- [Darby the Dragon](https://archive.org/details/DARBY), 1996, for Windows
+- [Gregory and the Hot Air Balloon](https://archive.org/details/gregory-and-the-hot-air-balloon_202401), 1996, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

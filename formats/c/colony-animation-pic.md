@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # The Colony animation (PIC)
@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Colony](https://archive.org/details/TheColony_Macintosh), David Alan Smith, 1988, a disk for Classic Mac OS
+
+It was not opened for this page.
 
 ## Related formats
 

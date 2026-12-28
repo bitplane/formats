@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker and its games Kyrie, Blood Royal, Exile and Crave, without a result. The [site of the maker](https://web.archive.org/web/20040202002800/http://www.cherrysoft.co.jp/cherrysoft/main.htm), saved in 2004, shows Kyrie of January 2004 as its last game.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Command & Conquer tileset
@@ -67,7 +67,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Command & Conquer, demo](https://archive.org/details/CommandConquerDemo), Westwood Studios, October 1995, for DOS
+- [Command & Conquer](https://archive.org/details/command-conquer-1), 1995, the CD, for DOS
+- [Command & Conquer: Red Alert, demo](https://archive.org/details/CommandConquerRedAlert_1020), 1996
+
+None of them was opened for this page. The tiles stand inside the `.MIX` files, such as `DEMO.MIX` and `DESERT.MIX`.
 
 ## Related formats
 

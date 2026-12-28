@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Tropel, without a result. The address of the maker's page on these machines no longer answers.
 
 ## Related formats
 

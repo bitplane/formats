@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker and all its games, without a result. The [site of the maker](https://web.archive.org/web/20041205125056/http://www.carriere.jp/products.html), saved in 2004, lists its games for Windows, among them Marionette (2003) and Angel Maid (2004), and a [page with patches](https://web.archive.org/web/20041209041755/http://www.carriere.jp/support.html). Whether the patches were saved too was not found out.
 
 ## Related formats
 

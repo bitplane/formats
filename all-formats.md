@@ -734,7 +734,6 @@
 | <=1990 | [Canon Navigator Fax](formats/c/canon-navigator-fax.md) | fax can | fax or scanned page | closed program only |
 | <=1990 | [Catacomb tiles (CGACHARS, EGACHARS)](formats/c/catacomb-chars.md) | cat ca2 | raster, game graphics, sprite or bitmap font | open tool |
 | <=1990 | [CCOGIF](formats/c/ccogif.md) |  | vector, scientific or geospatial | closed program only |
-| ~1990 | [CDXL](formats/c/cdxl.md) | cdxl xl | animation | open tool |
 | ~1990 | [Centauri Logo Editor](formats/c/centauri-logo-editor.md) | cle | raster | open tool |
 | <=1990 | [Centurion: Defender of Rome font](formats/c/centurion-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | <=1990 | [Cinema 4D scene](formats/c/cinema-4d.md) | c4d mc4d | 3D model or scene, animation | library |
@@ -905,10 +904,12 @@
 | <=1991 | [C64 Hires-Editor](formats/c/c64-hires-editor.md) | het | raster | open tool |
 | <=1991 | [Cabaret raw picture (ColourPic, SuperPic)](formats/c/cabaret-raw-picture.md) | raw | raster | original software |
 | 1991 | [Calamus vector document (CVD)](formats/c/calamus-vector-document.md) | cvd | vector | original software |
+| <=1991 | [CDXL](formats/c/cdxl.md) | cdxl xl | animation | open tool |
 | 1991 | [CFAST Disney Animation Studio](formats/c/cfast-disney-animation-studio.md) | cft | animation | nothing found |
 | 1991 | [Cinepak](formats/c/cinepak.md) |  | video | open tool |
 | <=1991 | [ClarisWorks drawing and painting](formats/c/clarisworks-drawing.md) | cwk | vector, raster, document, catalogue or container | open tool |
 | ~1991 | [CMP](formats/c/cmp.md) | cmp | raster | original software |
+| <=1991 | [Coktel Vision film (IMD)](formats/c/coktel-imd.md) | imd | video, animation | open tool |
 | <=1991 | [ComGraphix Data Exchange Format](formats/c/cgdef.md) | cgdef | vector, scientific or geospatial | closed program only |
 | <=1991 | [Cover Girl Strip Poker font](formats/c/cover-girl-strip-poker-font.md) | ppp | game graphics, sprite or bitmap font | open tool |
 | <=1991 | [Cruise for a Corpse font (FNT)](formats/c/cruise-fnt.md) | fnt | game graphics, sprite or bitmap font | open tool |
@@ -1480,8 +1481,8 @@
 | <=1994 | [Caligari trueSpace object and scene (COB, SCN)](formats/c/caligari-truespace.md) | cob scn | 3D model or scene, animation | open tool |
 | <=1994 | [CFA animation (The Elder Scrolls)](formats/d/daggerfall-cfa.md) | cfa | animation, game graphics, sprite or bitmap font | open tool |
 | <=1994 | [ChangeFSI packed portable bitmap (P15)](formats/c/changefsi-p15.md) |  | raster | original software |
+| <=1994 | [Chewy font (TFF)](formats/c/chewy-tff.md) | tff | game graphics, sprite or bitmap font | open tool |
 | <=1994 | [CIF pictures (The Elder Scrolls)](formats/e/elder-scrolls-cif.md) | cif | animation, game graphics, sprite or bitmap font | open tool |
-| ~1994 | [ColorViewSquash](formats/c/colorviewsquash.md) | rgb | raster | open tool |
 | 1994 | [CompuLog](formats/c/compulog.md) | cat dat | scientific or geospatial | nothing found |
 | <=1994 | [CorelFLOW chart (CFL)](formats/c/corel-flow-chart.md) | cfl | vector | original software |
 | ~1994 | [Crayola ART](formats/c/crayola-art.md) | art | raster | closed program only |
@@ -1672,9 +1673,9 @@
 | <=1995 | [CFO film (Chewy: Esc from F5)](formats/c/chewy-cfo.md) | tap | animation | open tool |
 | <=1995 | [CGE bitmap (VBM)](formats/c/cge-vbm.md) | vbm | raster, game graphics, sprite or bitmap font | open tool |
 | ~1995 | [CH$](formats/c/ch.md) | ch$ chr$ ch- | raster | open tool |
-| <=1995 | [Chewy font (TFF)](formats/c/chewy-tff.md) | tff | game graphics, sprite or bitmap font | open tool |
 | <=1995 | [ClarisDraw clip art library](formats/c/clarisdraw-library.md) | clb | vector, document, catalogue or container | original software |
 | <=1995 | [Color Font Maker pattern (CFM)](formats/c/color-font-maker-pattern.md) | cfm | font, raster | original software |
+| <=1995 | [ColorViewSquash](formats/c/colorviewsquash.md) | rgb | raster | open tool |
 | <=1995 | [Command & Conquer tileset](formats/c/command-and-conquer-tileset.md) | tem win des sno int | raster, game graphics, sprite or bitmap font | open tool |
 | 1995 | [CONK sprites](formats/c/conk-sprites.md) | sprites | game graphics, sprite or bitmap font | original software |
 | <=1995 | [Dark Forces 3D object (3DO)](formats/d/dark-forces-3do.md) | 3do | 3D model or scene | open tool |
@@ -1930,7 +1931,6 @@
 | 1996 | [Cavewars animation and dialog](formats/c/cavewars-animation.md) | fin fdg | game graphics, sprite or bitmap font, animation | original software |
 | 1996 | [Cavewars font](formats/c/cavewars-font.md) | fnt | game graphics, sprite or bitmap font | original software |
 | 1996 | [Cavewars sprite](formats/c/cavewars-sprite.md) | spr | game graphics, sprite or bitmap font | original software |
-| ?1996 | [CCX (Corel)](formats/c/ccx-corel.md) | ccx | vector | open tool |
 | <=1996 | [CDA film (Alien Incident)](formats/a/alien-incident-cda.md) | cda | animation | open tool |
 | ~1996 | [Character Studio Biped motion (BIP)](formats/c/character-studio-biped-motion.md) | bip | 3D model or scene | closed program only |
 | <=1996 | [Chinon ES-1000 camera (CMT)](formats/c/chinon-es-1000-camera.md) | cmt | camera raw | unproven decoder only |
@@ -1950,6 +1950,7 @@
 | <=1996 | [Desktop Adventures tiles](formats/d/desktop-adventures-tiles.md) | daw dta | raster, game graphics, sprite or bitmap font | open tool |
 | <=1996 | [Diablo TRN](formats/d/diablo-trn.md) | trn | game graphics, sprite or bitmap font | open tool |
 | 1996 | [Discworld film (BMV)](formats/d/discworld-2-bmv.md) | bmv | video | open tool |
+| <=1996 | [DMV video (Brainstorm Technology)](formats/b/brainstorm-dmv.md) | dmv mov | animation | open tool |
 | >=1996 | [DocuWorks (XDW, XBD)](formats/d/docuworks.md) | xdw xbd | document, catalogue or container, fax or scanned page | open tool |
 | 1996 | [DrawStudio](formats/d/drawstudio.md) | dsdr | vector | library |
 | <=1996 | [DVM movie still](formats/d/dvm-movie-still.md) | dvm | raster | open tool |
@@ -2329,6 +2330,7 @@
 | <=1998 | [BVH (Biovision Hierarchy)](formats/b/bvh-biovision-hierarchy.md) | bvh | 3D model or scene, animation | open tool |
 | ~1998 | [C64 Super Hires Interlace FLI Editor](formats/c/c64-super-hires-interlace-fli-editor.md) | sif | raster | open tool |
 | <=1998 | [CAR model (Carnivores)](formats/c/carnivores-car-model.md) | car | 3D model or scene, animation, texture | open tool |
+| <=1998 | [CCX (Corel)](formats/c/ccx-corel.md) | ccx | vector | open tool |
 | <=1998 | [cdrLabel label](formats/c/cdrlabel-label.md) | clb | document, catalogue or container | original software |
 | ~1998 | [Champions' Interlace](formats/c/champions-interlace.md) | cci cin | raster | open tool |
 | <=1998 | [Charisma 3D Animation System files (CHA, CHO)](formats/c/charisma-3d-animation.md) | cha cho | 3D model or scene, animation | nothing found |
@@ -3015,6 +3017,7 @@
 | ~2002 | [Bootsplash graphics (Linux)](formats/b/bootsplash-graphics.md) |  | raster | closed program only |
 | <=2002 | [BYU SIR scatterometer image](formats/b/byu-sir-scatterometer-image.md) | sir | scientific or geospatial | open tool |
 | <=2002 | [Cartes Michelin](formats/c/cartes-michelin.md) | big | scientific or geospatial | unproven decoder only |
+| <=2002 | [Circus CRX picture](formats/c/circus-crx.md) | crx | raster | open tool |
 | <=2002 | [CMX](formats/c/cmx.md) | cmx | vector | open tool |
 | <=2002 | [Computer Muzys font (IFT)](formats/c/computer-muzys-font.md) | ift | font | original software |
 | <=2002 | [Core IDC](formats/c/core-idc.md) | idc | raster | unproven decoder only |
@@ -3507,6 +3510,7 @@
 | 2005 | [CCSDS 122 image compression](formats/c/ccsds-122.md) | ccsds | scientific or geospatial | open tool |
 | <=2005 | [CeledyDraw drawing](formats/c/celedydraw-drawing.md) | cdw | vector, document, catalogue or container | original software |
 | 2005 | [Comic Life (COMICDOC, COMICLIFE)](formats/c/comic-life.md) | comicdoc cl2doc cl2arc comiclife | document, catalogue or container | open tool |
+| <=2005 | [CPCL (Comtec Printer Control Language)](formats/c/cpcl-comtec-printer-control-language.md) |  | document, catalogue or container | open tool |
 | <=2005 | [DDJ texture (Silkroad Online)](formats/s/silkroad-ddj.md) | ddj | texture | open tool |
 | <=2005 | [Dead Days model (WTF)](formats/d/dead-days-wtf.md) | wtf | 3D model or scene | closed program only |
 | <=2005 | [DeLorme drawing layer](formats/d/delorme-draw-an1.md) | an1 | vector, scientific or geospatial | open tool |
@@ -3828,7 +3832,6 @@
 | ~2008 | [Chrome SpecForce TEX](formats/c/chrome-specforce-tex.md) | tex | texture | open tool |
 | ~2008 | [Cinema 4D catalog](formats/c/cinema-4d-catalog.md) | cat | document, catalogue or container | open tool |
 | 2008 | [CinemaDNG](formats/c/cinemadng.md) | dng | camera raw | library |
-| <=2008 | [Circus CRX picture](formats/c/circus-crx.md) | crx | raster | open tool |
 | <=2008 | [CITS Data Transfer Format](formats/c/cits-qlf.md) | qlf | vector, scientific or geospatial | closed program only |
 | 2008 | [CityGML](formats/c/citygml.md) | gml | 3D model or scene, scientific or geospatial | open tool |
 | <=2008 | [CMVS engine picture PB3](formats/c/cvns-pb3.md) | pb3 jbp | raster | open tool |
@@ -4147,8 +4150,8 @@
 | <=2011 | [Benyuan CSM](formats/b/benyuan-csm.md) | csm | scientific or geospatial | open tool |
 | <=2011 | [Code V INT](formats/c/code-v-int.md) | int | scientific or geospatial | open tool |
 | <=2011 | [Conquer Online C3 model](formats/c/conquer-online-c3.md) | c3 | 3D model or scene, animation | open tool |
-| <=2011 | [CPCL (Comtec Printer Control Language)](formats/c/cpcl-comtec-printer-control-language.md) |  | document, catalogue or container | open tool |
 | ~2011 | [CRN (crunch)](formats/c/crn-crunch.md) | crn res | texture | open tool |
+| <=2011 | [Croixleur model (GEO)](formats/c/croixleur-geo.md) | geo | 3D model or scene | open tool |
 | <=2011 | [CTXB texture (Grezzo)](formats/g/grezzo-ctxb.md) | ctxb | texture | open tool |
 | <=2011 | [Digital Reality model (BMOD, DRS)](formats/d/digital-reality-model.md) | bmod drs | 3D model or scene | closed program only |
 | >=2011 | [DMPBM (Nintendo 3DS)](formats/d/dmpbm-nintendo-3ds.md) | dmpbm | raster, game graphics, sprite or bitmap font | open tool |
@@ -4261,7 +4264,6 @@
 | <=2012 | [BrainVoyager volume map (VMP)](formats/b/brainvoyager-vmp.md) | vmp | scientific or geospatial | open tool |
 | <=2012 | [Brother P-touch Editor label](formats/p/p-touch-editor-label.md) | lbx lbt | document, catalogue or container, raster, vector | open tool |
 | 2012 | [CCSDS 123 image compression](formats/c/ccsds-123.md) | ccsds | scientific or geospatial | open tool |
-| <=2012 | [Croixleur model (GEO)](formats/c/croixleur-geo.md) | geo | 3D model or scene | open tool |
 | <=2012 | [Darksiders II model (DCM)](formats/d/darksiders-2-dcm.md) | dcm | 3D model or scene | open tool |
 | 2012 | [DAZ Studio DSON (DSF, DUF)](formats/d/daz-dson-dsf-duf.md) | dsf duf | 3D model or scene | open tool |
 | <=2012 | [Diablo III appearance (APP)](formats/d/diablo-iii-app.md) | app | 3D model or scene | open tool |
@@ -4797,6 +4799,7 @@
 | 2023 | [C64 Commodore Grafix](formats/c/c64-commodore-grafix.md) | cgx | raster, animation | open tool |
 | <=2023 | [C64 OS PETSCII picture (.pet)](formats/c/c64-os-petscii-image.md) | pet | text or character art, raster | open tool |
 | <=2023 | [CHITUBOX project (CHITUBOX, CTP)](formats/c/chitubox-project.md) | chitubox ctp | 3D model or scene | open tool |
+| <=2023 | [Creality CXDLPv4 sliced model](formats/c/creality-cxdlpv4.md) | cxdlpv4 | raster | open tool |
 | <=2023 | [Keyence ZON](formats/k/keyence-zon.md) | zon | scientific or geospatial | open tool |
 | <=2023 | [LabSpec XML](formats/l/labspec-xml.md) | xml | scientific or geospatial | open tool |
 | 2023 | [Linwood Butterfly note (BFLY, TBFLY)](formats/b/butterfly-note.md) | bfly tbfly | vector, document, catalogue or container | open tool |
@@ -5193,7 +5196,6 @@
 |  | [CoCo Newsroom clip art](formats/c/coco-newsroom-art.md) | art | raster | open tool |
 |  | [Cocos2d CCZ packed texture](formats/c/cocos2d-ccz.md) | ccz | texture, document, catalogue or container | open tool |
 |  | [Code V (QMS printer language)](formats/q/qms-code-v.md) |  | document, catalogue or container | original software |
-|  | [Coktel Vision film (IMD)](formats/c/coktel-imd.md) | imd | video, animation | open tool |
 |  | [Collage Maker collage (CLG)](formats/c/collage-maker.md) | clg clgx | document, catalogue or container | original software |
 |  | [Color Computer 3 HRS picture](formats/c/coco-3-hrs.md) | hrs |  | open tool |
 |  | [Color Computer PIX picture](formats/c/coco-pix-digitised-picture.md) | pix | raster | open tool |
@@ -5221,7 +5223,6 @@
 |  | [Crash Time 2 PTX texture](formats/c/crash-time-2-ptx.md) | ptx | raster, texture | open tool |
 |  | [Crazy Machines archive (FST)](formats/c/crazy-machines-fst.md) | fst | document, catalogue or container, 3D model or scene, texture, game graphics, sprite or bitmap font | open tool |
 |  | [Creality CXDLP sliced model](formats/c/creality-cxdlp.md) | cxdlp | raster | open tool |
-|  | [Creality CXDLPv4 sliced model](formats/c/creality-cxdlpv4.md) | cxdlpv4 | raster | open tool |
 |  | [Creation Workshop and NovaMaker sliced model (CWS)](formats/c/creation-workshop-cws.md) | cws | raster | library |
 |  | [Creative ZEN CMV](formats/c/creative-zen-cmv.md) | cmv | video | unproven decoder only |
 |  | [CRI Sofdec2 USM](formats/c/cri-sofdec2-usm.md) | usm | video | open tool |
@@ -5322,7 +5323,6 @@
 |  | [DirectX Tool Kit SpriteFont](formats/d/directxtk-spritefont.md) | spritefont | game graphics, sprite or bitmap font | library |
 |  | [Discovery PR1 and AN1 picture](formats/d/discovery-pr1.md) | pr1 an1 | raster, animation | open tool |
 |  | [Discworld Japanese font (MULTIBYT.FNT)](formats/d/discworld-psx-japanese-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
-|  | [DMV video (Brainstorm Technology)](formats/b/brainstorm-dmv.md) | dmv mov | animation | open tool |
 |  | [Doctor Who: The Adventure Games EMTR texture](formats/d/doctor-who-emtr.md) | emtr | raster, texture | open tool |
 |  | [Dogenzaka Lab A picture](formats/d/dogenzaka-lab-a.md) | a | raster | open tool |
 |  | [Dokapon font (FNT)](formats/d/dokapon-fnt.md) | fnt | game graphics, sprite or bitmap font | open tool |

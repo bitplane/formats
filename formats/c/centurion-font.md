@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Centurion: Defender of Rome font
@@ -47,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Centurion: Defender of Rome](https://archive.org/details/centurion-defender-of-rome): `OVL0.OVL` of 25 May 1990, 96,272 bytes (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Centurion: Defender of Rome](https://archive.org/details/centurion-defender-of-rome), 1990, for DOS
+- [Centurion: Defender of Rome, disks](https://archive.org/details/CDOR-DOS), Electronic Arts, 1990, disks for VGA and for EGA and Tandy, with the manual
+
+None of them was opened for this page.
 
 ## Related formats
 
