@@ -7,15 +7,15 @@ extensions: ["ban", "bro", "biz", "cal", "car", "cer", "env", "fax", "sig", "cft
 mime_types: []
 platforms: ["Windows"]
 developers: ["MicroLogic Software", "Broderbund Software"]
-first_released: "~1995"
-date_basis: "unsourced estimate"
+first_released: "<=1993"
+date_basis: "sourced limit: the year of version 1.00.04"
 registry_ids:
   just_solve: "PrintMaster"
   pronom: ["fmt/1300", "fmt/1302"]
   wikidata: []
   loc: []
   dexvert: ["printMasterDocument"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "reverse engineering", "documentation"]
 ---
@@ -70,8 +70,15 @@ No open reader for the full picture was found.
 
 ## Original software
 
-- PrintMaster Gold, a Windows program, is on [archive.org](https://archive.org/search?query=title%3A%28printmaster+gold%29) in several versions, for example [version 1](https://archive.org/details/msdos_PrintMaster_Gold_1.00.04_5.25)
+- [PrintMaster Gold 1.00.04](https://archive.org/details/msdos_PrintMaster_Gold_1.00.04_5.25) (1993)
+- [1.00.09 for Windows](https://archive.org/details/pmgoldwin) (1993)
+- [Gold Classic 2](https://archive.org/details/pm30cl21) (1995)
+- [Gold 3](https://archive.org/details/print-master-gold_202501) (1996) for Windows 3.1 and 95
+- [Demo 2.10.40](https://archive.org/details/PMWDEMO) (1996)
+- [Gold Publishing Suite 4.0](https://archive.org/details/printmaster-gold-publishing-suite-v4.0-1997-mindscape-cd) (1997)
 - [PrintMaster 7 for Windows 95](https://archive.org/details/PrintMaster_v7.0_-_Win95_Eng)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -90,7 +97,7 @@ Not known. Only the outer file, a Microsoft compound file, is understood.
 
 ## Sources
 
-- Date: no source
+- Date: [PrintMaster Gold 1.00.04](https://archive.org/details/msdos_PrintMaster_Gold_1.00.04_5.25)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PrintMaster Gold document)
 - [PRONOM fmt/1300](https://pronom.nationalarchives.gov.uk/fmt/1300) and [PRONOM fmt/1302](https://pronom.nationalarchives.gov.uk/fmt/1302)
 - [ArchiveTeam wiki: PrintMaster](https://fileformats.archiveteam.org/wiki/PrintMaster)

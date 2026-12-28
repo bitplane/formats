@@ -7,15 +7,15 @@ extensions: ["xml", "bmp", "png"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: "<=2006"
-date_basis: "sourced limit: the year on the documentation of Windows CE 5.0"
+first_released: "<=2004"
+date_basis: "sourced limit: the emulator of Windows CE 5.0"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples", "date"]
 ---
@@ -55,6 +55,13 @@ None recorded yet.
 
 Skins came with Platform Manager for Windows CE, in `Sdk\Wce500\Samples\Emulator_skins`, and with Visual Studio, in `SmartDevices\Skins`.
 
+- [Emulator of Windows CE 5.0](https://archive.org/details/win-ce-5-emulator) (August 2004)
+- [the same, for installing without a network](https://archive.org/details/windows-ce-5.0-emulator-offline-install)
+- [Emulator of Windows CE .NET 4.2](https://archive.org/details/microsoft-windows-ce.-net-4.2-device-emulator) (2003)
+- [Emulator of Windows CE 6](https://archive.org/details/win-ce-6-emulator_202110)
+
+None of them was opened for this page. Whether 4.2 already had such skins isn't known.
+
 ## Related formats
 
 None known.
@@ -93,6 +100,7 @@ None recorded yet.
 
 ## Sources
 
+- The date: [Emulator of Windows CE 5.0](https://archive.org/details/win-ce-5-emulator)
 - [Emulator Skin Files (Windows CE 5.0)](https://learn.microsoft.com/en-us/previous-versions/windows/embedded/ms905128(v=msdn.10))
 - [Emulator Skin XML Schema (Windows CE 5.0)](https://learn.microsoft.com/en-us/previous-versions/windows/embedded/ms905130(v=msdn.10))
 - [Emulator Skin Samples (Windows CE 5.0)](https://learn.microsoft.com/en-us/previous-versions/windows/embedded/ms905129(v=msdn.10))

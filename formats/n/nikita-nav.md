@@ -46,7 +46,7 @@ None recorded yet.
 
 ## Original software
 
-- Parkan: The Imperial Chronicles
+- [Parkan: The Imperial Chronicles](https://archive.org/details/parkan-dejiny-imperia) in Czech, as Parkan: Dějiny Impéria (1998). It was not opened for this page
 
 ## Related formats
 

@@ -7,15 +7,15 @@ extensions: ["adf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["PY Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2003"
+date_basis: "sourced limit: a copy of August 2003"
 registry_ids:
   just_solve: "Actual Drawing"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "software that opens it"]
 ---
@@ -51,7 +51,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Actual Drawing](https://archive.org/details/tucows_209240_Actual_Drawing) (August 2003)
+- [Trial of version 6](https://archive.org/details/actual-drawing-setup-6) (2003)
+- [Version 7.4](https://archive.org/details/actual-drawing-setup-7.4) (2006)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -67,6 +71,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Actual Drawing](https://archive.org/details/tucows_209240_Actual_Drawing)
 - [ArchiveTeam wiki: Actual Drawing](http://fileformats.archiveteam.org/wiki/Actual_Drawing)
 - [TrID's list](https://mark0.net/soft-trid-deflist.html)

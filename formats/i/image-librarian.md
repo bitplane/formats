@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # Image Librarian
@@ -51,12 +51,13 @@ None found yet.
 
 ## Samples
 
-None recorded yet.
+- [Image Librarian 0.1](https://archive.org/details/IMGLIB01_ZIP), inside `IMGLIB01.ZIP`: `EXAMPLE1.RIL` and `EXAMPLE2.RIL`. They were not opened
 
 ## Original software
 
 - [Image Librarian 1.0](http://cd.textfiles.com/cica/cica9608/disk2/DISC2/GRAPHICS/IMGLIB01.ZIP), Windows 3.x
 - [Image Librarian 2.0a](https://www.sac.sk/download/graph/imglib20.zip), Windows
+- [Image Librarian 0.1](https://archive.org/details/IMGLIB01_ZIP) (1996), as the title at the Internet Archive has it. Its package has the same name as the one listed here as 1.0
 
 ## Related formats
 

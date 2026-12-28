@@ -56,7 +56,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Visual Studio 2005 Professional](https://archive.org/details/en_vs_2005_pro_dvd_202207)
+- [Visual Studio 2008](https://archive.org/details/VisualStudio2008_Collection), a collection
+
+Neither was opened for this page.
 
 ## Related formats
 

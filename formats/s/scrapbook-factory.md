@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering"]
 ---
@@ -52,6 +52,13 @@ None recorded yet.
 ## Original software
 
 - [Art Explosion Scrapbook Factory Standard 2.0](https://archive.org/details/art-explosion-scrapbook-factory-standard-v2.0-2003-nova-development-cd) (2003) for Windows. The package was not unpacked for this page.
+- [Standard 2.0](https://archive.org/details/art-explosion-scrap-book-factory-standard-v-2.0) (2003), another copy
+- [Standard 3.0](https://archive.org/details/setup_20260426) (2005), perhaps not complete
+- [Deluxe 3](https://archive.org/details/scrapbook-factory-deluxe-3) (2005), four CDs
+- [Deluxe 5](https://archive.org/details/05SNW-01D)
+- [Standard](https://archive.org/details/Nova_ScrapbookFactory_USA), without a version number
+
+None of these was opened for this page.
 
 ## Related formats
 

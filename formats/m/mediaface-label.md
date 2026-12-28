@@ -7,15 +7,15 @@ extensions: ["ntf", "mfp", "ntp", "ntt"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Neato", "Fellowes"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the CD with version 1.64"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "software that opens it"]
 ---
@@ -53,10 +53,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [MediaFACE 1.64](https://archive.org/details/mediafacev164pc_v102mac), the CD at the Internet Archive, has templates (`.ntt`) in its folder `TEMPLATE`
+- [MediaFACE image library 1.2](https://archive.org/details/media-face) (files of 1999) has more of them, in `TEMPLATE` inside `MediaFACE.iso`
 
 ## Original software
 
 - [MediaFACE 1.64 for Windows and 1.02 for the Macintosh](https://archive.org/details/mediafacev164pc_v102mac), the CD of 1998 at the Internet Archive. Its readme says that the program was called CDFACE before.
+- [MediaFACE II](https://archive.org/details/MediaFACEII) (2000)
+- [MediaFACE II](https://archive.org/details/mediaface_ii) (2001)
+- [MediaFACE II 2.3.1](https://archive.org/details/media-face-ii) (2001)
+- [MediaFACE 4.0.1](https://archive.org/details/MediaFACE4V.4.0.1.272003) (2003)
+
+The four later versions were not opened for this page.
 
 ## Related formats
 
@@ -72,7 +79,7 @@ No layout was found. The manual says that a picture is either stored whole in th
 
 ## Sources
 
-- Date: no source
+- Date: [MediaFACE 1.64](https://archive.org/details/mediafacev164pc_v102mac)
 - [*MediaFACE II*](https://archive.org/details/manualzilla-id-6039922), the manual
 - [TrID's list for M](https://mark0.net/soft-trid-deflist-m.html)
 - [for N](https://mark0.net/soft-trid-deflist-n.html)

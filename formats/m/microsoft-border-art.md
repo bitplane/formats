@@ -7,17 +7,17 @@ extensions: ["bdr"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: "~1993"
-date_basis: "unsourced estimate"
+first_released: "<=1996"
+date_basis: "sourced limit: the disc of Publisher 97"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["microsoftBorderArt"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Microsoft border art
@@ -51,11 +51,16 @@ None found for the file format.
 
 ## Samples
 
-The fifteen files are on the Publisher 97 disc, in the `Borders` folder.
+The fifteen files are on the [Publisher 97 disc](https://archive.org/details/microsoft-publisher-97), in the folder `BORDERS`, for example `MSPUB1A.BDR`. They were not opened for this page.
 
 ## Original software
 
 - [Microsoft Publisher 97](https://archive.org/details/microsoft-publisher-97) on archive.org
+- [Publisher 97 Deluxe](https://archive.org/details/PUB40CD)
+- [Publisher 2.0](https://archive.org/details/MicrosoftPublisher2.0) (1993)
+- [Publisher 1.0a](https://archive.org/details/publ-10-a) (1991)
+
+It isn't known whether 1.0a and 2.0 have `.bdr` files.
 
 ## Related formats
 
@@ -71,8 +76,7 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Microsoft Publisher 97](https://archive.org/details/microsoft-publisher-97)
 - <https://ftp.zx.net.nz/pub/archive/ftp.microsoft.com/MISC/KB/en-us/169/246.HTM>
-- <https://archive.org/details/microsoft-publisher-97>
 - <https://ftp.zx.net.nz/pub/archive/ftp.microsoft.com/MISC/KB/en-us/212/639.HTM>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Microsoft Border art)

@@ -45,10 +45,15 @@ Nothing found besides the program itself.
 ## Samples
 
 - <http://samples.mplayerhq.hu/game-formats/space-adventure-mov/>
+- [Dinosaur Adventure and Space Adventure](https://archive.org/details/Dinosaur_Adventure_Space_Adventure_Knowledge_Adventure_1993), inside the disc image: `.MOV` files in `DINO/MOVIES`, for example `ALLOMOVE.MOV` (January 1993). They were not opened, so it isn't certain that they are of this kind
 
 ## Original software
 
-- Space Adventure by Knowledge Adventure
+- [Dinosaur Adventure and Space Adventure](https://archive.org/details/Dinosaur_Adventure_Space_Adventure_Knowledge_Adventure_1993) (1993), a disc with both programs
+- [Space Adventure with Buzz Aldrin and Tom McDonough](https://archive.org/details/Space_Adventure_With_Buzz_Aldrin_and_Tom_McDonough_Knowledge_Adventure_1994) (1994)
+- [Space Adventure for the Macintosh](https://archive.org/details/Knowledge_Adventure_Space_Adventure_-_Macintosh_ENG)
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -55,6 +55,7 @@ None recorded yet.
 
 - [SkinCrafter 1.3.1 demo](https://archive.org/details/tucows_323811_SkinCrafter) (January 2004) for Windows. The package was not unpacked for this page.
 - [Maker's page](https://web.archive.org/web/20041229070510/http://www.skincrafter.com:80/) of December 2004, in the Wayback Machine
+- [Michael Hardy's Skin Builder](https://archive.org/details/skinbuilder) for SkinCrafter 3, another program that makes skins. It was not opened for this page
 
 ## Related formats
 

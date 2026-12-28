@@ -48,11 +48,14 @@ No finished program was found. The unfinished engine named under Documentation h
 
 ## Samples
 
-None recorded yet.
+- [The disc of the game](https://archive.org/details/sttng_finalunity), inside `STARTREK.iso`: `LEGALEZE.SPR`. It was not opened
 
 ## Original software
 
-None recorded yet.
+- [Star Trek: The Next Generation, A Final Unity](https://archive.org/details/sttng_finalunity) (1995) for DOS
+- [Demo](https://archive.org/details/StarTrekTheNextGenerationAFinalUnity_1020) (1995)
+
+Neither was opened for this page. The game only reads the files.
 
 ## Related formats
 

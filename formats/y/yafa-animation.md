@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples"]
+needs: ["software that opens it"]
 ---
 
 # YAFA animation
@@ -36,7 +36,8 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Wildfire and CyberYAFA (Amiga) | make and play the files |
+| Wildfire (Amiga) | makes and plays the files |
+| [CyberYAFA 0.1 beta](http://aminet.net/package/gfx/show/cyberyafa) (Amiga, 1996), by Miguel Fides | plays only the kind with bytes and XPK, on a CyberGfx graphics card |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -46,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- DATAWORLD, a show by WK-Artworks from January 1996, is a set of such files at Aminet, for example [Elements.yafa](http://aminet.net/package/demo/tp95/dw-eleme) and [Lightball.yafa](http://aminet.net/package/demo/tp95/dw-light)
+- [creamed](http://aminet.net/package/pix/anim/creamed) (1998), a film clip in HAM8
+
+None of them was opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [CyberYAFA 0.1 beta](http://aminet.net/package/gfx/show/cyberyafa) (June 1996), a player only. It was not opened for this page. Wildfire was not found
 
 ## Related formats
 
@@ -101,3 +105,4 @@ The description doesn't say whether a change is made to the last picture or to t
 
 - [Just Solve the File Format Problem: YAFA](http://fileformats.archiveteam.org/wiki/YAFA)
 - [YAFA-doc](https://aminet.net/package/docs/misc/YAFA-doc)
+- [CyberYAFA](http://aminet.net/package/gfx/show/cyberyafa), the text of its author

@@ -52,6 +52,9 @@ No description was found.
 
 - [Click 'N Design 3D Silver Edition](https://archive.org/details/clickndesign3dsilver) (2001) at the Internet Archive, for both systems
 - [CD Stomper with Click'N Design 3D 5.1](https://archive.org/details/cd-stomper-clickn-design-3d-1291000400) (2004, Avery Dennison) at the Internet Archive
+- [Click'N Design 3D](https://archive.org/details/ClickNDesign3D) (2002)
+- [Version 5](https://archive.org/details/clickn-design-3d-v5) (2004)
+- [Version 5.1.4](https://archive.org/details/clickn-design-3d-5.1.4) for Windows, with 3.4.2 for the Macintosh (2004)
 
 The programs were not run.
 

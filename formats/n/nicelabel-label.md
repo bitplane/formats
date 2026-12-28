@@ -7,8 +7,8 @@ extensions: ["lbl"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["NiceLabel", "Loftware"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: a copy of August 2002"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples"]
+needs: ["date", "specification"]
 ---
 
 # NiceLabel label
@@ -48,11 +48,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [NiceLabel 5](https://archive.org/details/nice-label-5), inside `NiceLabel.zip`: labels in `NiceLabel/Samples`, for example `Chemical/Labels/chemical.lbl` and `Watch/Labels/watch.lbl`. They were not opened
 
 ## Original software
 
-None recorded yet.
+- [NiceLabel](https://archive.org/details/tucows_278409_NiceLabel_Barcode_Label_Software) (August 2002) for Windows
+- [NiceLabel 5](https://archive.org/details/nice-label-5)
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -68,6 +71,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [NiceLabel](https://archive.org/details/tucows_278409_NiceLabel_Barcode_Label_Software)
 - [Utilities](https://www.nicelabel.com/Downloads/Utilities)
 - [TrID's list](https://mark0.net/soft-trid-deflist-l.html)

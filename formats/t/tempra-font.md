@@ -51,6 +51,8 @@ No description was found. The help of Tempra Show, on the CD below, only names t
 - [Tempra Media](https://archive.org/details/tempra-media) (1993) at the Internet Archive: a CD with Tempra programs, fonts and shows
 - [Tempra Vision](https://archive.org/details/tempra-vision) and [Tempra Pro 3](https://archive.org/details/temppro-1) at the Internet Archive
 - [Tempra 1.4](https://winworldpc.com/product/tempra) at WinWorld
+- [Tempra Access](https://archive.org/details/tempra-access) (1992), and [another copy](https://archive.org/details/Nova_TempraAccess_USA)
+- [Tempra Special Edition](https://archive.org/details/tempra-se)
 
 The programs were not run.
 

@@ -7,8 +7,8 @@ extensions: ["res"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1993"
+date_basis: "sourced limit: the 32-bit kind, on the disc of the Win32 SDK of July 1993"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Windows compiled resource file (RES)
@@ -47,11 +47,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Win32 SDK, final release](https://archive.org/details/win32-sdk-final-release-nt-31), on the disc: `MSTOOLS/SAMPLES/SDKTOOLS/ANIEDIT/ANIDLGS.RES`
+- [Windows 3.1 SDK](https://archive.org/details/windows-3.1-sdk), on the disc: `WINDEV/MSSETUP/BLDCUI/DIALOGS.RES`, from before the 32-bit kind
+
+Neither file was opened for this page.
 
 ## Original software
 
-- Microsoft resource compiler (`rc.exe`)
+Microsoft resource compiler (`rc.exe`), in the development kits:
+
+- [Win32 SDK, final release](https://archive.org/details/win32-sdk-final-release-nt-31) (July 1993), `MSTOOLS/BIN/I386/RC.EXE` on the disc, for the 32-bit kind
+- [Windows 3.1 SDK](https://archive.org/details/windows-3.1-sdk) (1992), `WINDEV/BIN/RC.EXE` on the disc, for the 16-bit kind
+- [Windows 2.1 SDK](https://archive.org/details/windows-2-1-sdk) (1988), images of the floppy disks. Whether the compiler is on them was not checked
 
 ## Related formats
 
@@ -123,7 +130,7 @@ So an `.ico` file can be made again from the list and the pictures: the last fie
 
 ## Sources
 
-- Date: no source
+- Date: [Win32 SDK, final release](https://archive.org/details/win32-sdk-final-release-nt-31)
 - [Resource File Formats](https://learn.microsoft.com/en-us/windows/win32/menurc/resource-file-formats)
 - [RESOURCEHEADER](https://learn.microsoft.com/en-us/windows/win32/menurc/resourceheader)
 - [Resource Types](https://learn.microsoft.com/en-us/windows/win32/menurc/resource-types)

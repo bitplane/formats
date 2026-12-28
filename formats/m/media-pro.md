@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Media Pro
@@ -59,7 +59,7 @@ None found for the file format.
 
 ## Samples
 
-None recorded yet.
+- [Catalogues](https://github.com/thorsted/PRONOM_Research/tree/1da3769e7a1c3596b0746edbaa9e67a271b8fd28/Submissions/iView/Samples), collected by T. Thorsted for PRONOM. By their names they come from iView 1.3 to 3.1, Expression Media 1 and 2 and Phase One Media Pro. They were not opened
 
 ## Original software
 

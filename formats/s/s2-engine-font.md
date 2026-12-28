@@ -7,15 +7,15 @@ extensions: ["ft2"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["S2 Engine"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2013"
+date_basis: "sourced limit: the year of version 1.4.5 beta"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [S2 Engine HD 1.4.5 beta](https://archive.org/details/s-2-engine-1-4-5-beta-setup) (2013) for Windows. It was not opened for this page
 
 ## Related formats
 
@@ -66,6 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [S2 Engine HD 1.4.5 beta](https://archive.org/details/s-2-engine-1-4-5-beta-setup)
 - [TrID's list](https://mark0.net/soft-trid-deflist.html): the mark
 - [S2ENGINE HD manual: FontsViewer](http://www.s2powered.com/Docs/html/d7/dcc/_fonts_viewer.html)

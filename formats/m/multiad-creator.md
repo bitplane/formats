@@ -7,15 +7,15 @@ extensions: ["crtr"]
 mime_types: ["application/vnd.multiad.creator"]
 platforms: ["Macintosh"]
 developers: ["Multi-Ad"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the year of Multi-Ad Creator 2"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Multi-Ad Creator 2](https://archive.org/details/multi-ad-creator2) (1997) for Macintosh System 7.5, with a reference manual
+- [MultiAd Creator Desktop Professional](https://archive.org/details/tucows_212434_MultiAd_Creator_Desktop_Professional) (November 2002)
+
+Neither was opened for this page. Whether version 2 already writes files with the mark described above isn't known.
 
 ## Related formats
 
@@ -66,5 +69,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Multi-Ad Creator 2](https://archive.org/details/multi-ad-creator2)
 - [Entry in the list of web types](https://www.iana.org/assignments/media-types/application/vnd.multiad.creator)

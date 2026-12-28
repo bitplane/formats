@@ -7,8 +7,8 @@ extensions: ["cpd"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Web Technology"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2012"
+date_basis: "sourced limit: the year of version 1.27 at the Internet Archive"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -51,6 +51,10 @@ None recorded yet.
 ## Original software
 
 - [Manga Maker Comipo](https://store.steampowered.com/app/262490/Manga_Maker_Comipo/), Steam
+- [ComiPo! 1.27.00, English](https://archive.org/details/comipo-en-1.27.00) (2012)
+- [Bonus material 1.7](https://archive.org/details/comipo-bonus-1-7) (2013)
+
+The two copies at the Internet Archive were not opened for this page.
 
 ## Related formats
 
@@ -66,5 +70,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [ComiPo! 1.27.00, English](https://archive.org/details/comipo-en-1.27.00)
 - [What is new in the English version](https://amm-comipo.blogspot.com/2018/10/manga-maker-comipo-englishsteam-ver.html)

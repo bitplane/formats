@@ -7,15 +7,15 @@ extensions: ["fvanim"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: a copy of July 2004"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "developer", "samples", "specification"]
 ---
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Powerbullet Presenter](https://archive.org/details/tucows_331052_Powerbullet_Presenter) (July 2004) for Windows. It was not opened for this page
 
 ## Related formats
 
@@ -66,5 +66,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Powerbullet Presenter](https://archive.org/details/tucows_331052_Powerbullet_Presenter)
 - [List of animations for PowerBullet Presenter](http://www.ingenieriasimple.com/powerbullet/index.html)

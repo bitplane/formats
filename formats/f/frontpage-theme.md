@@ -7,8 +7,8 @@ extensions: ["elm"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: "<=1998"
-date_basis: "sourced limit: the year in the name of FrontPage 98"
+first_released: "<=1997"
+date_basis: "sourced limit: a disc of FrontPage 98 from 1997"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Microsoft FrontPage 98](https://archive.org/details/microsoft-frontpage-98) (1997) for Windows
+- [FrontPage 98 Beta 1](https://archive.org/details/front-page-98-beta-1-german) (1997), in German
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -75,5 +78,6 @@ The files are CSS style sheets and GIF pictures; the program also allows for JPE
 
 ## Sources
 
+- The date: [Microsoft FrontPage 98](https://archive.org/details/microsoft-frontpage-98)
 - [frontpage98-css, main.go](https://github.com/aryxs3m/frontpage98-css/blob/5d660ffde399274fbcbfec46d857ab247bdcd4c2/main.go)
 - [frontpage98-css, README](https://github.com/aryxs3m/frontpage98-css/blob/5d660ffde399274fbcbfec46d857ab247bdcd4c2/README.md)

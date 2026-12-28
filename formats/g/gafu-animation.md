@@ -7,15 +7,15 @@ extensions: []
 mime_types: []
 platforms: ["NEC PC-98", "FM Towns"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1994"
+date_basis: "sourced limit: GAFLOAD of 15 November 1994"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "developer", "samples", "specification"]
 ---
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [GAFLOAD](https://www.vector.co.jp/soft/dos/art/se016587.html) (November 1994), the player. It was not opened for this page. The Gafu Compiler was not found
 
 ## Related formats
 
@@ -66,5 +66,4 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
-- [Vector: GAFLOAD](https://www.vector.co.jp/soft/dos/art/se016587.html)
+- Date and program: [Vector: GAFLOAD](https://www.vector.co.jp/soft/dos/art/se016587.html)

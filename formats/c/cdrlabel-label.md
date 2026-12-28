@@ -53,7 +53,6 @@ None recorded yet.
 ## Original software
 
 - [cdrLabel 4.1](https://archive.org/details/cdrlabel) (7 July 1998) for Windows. Only the help file was opened for this page
-- [The same version](https://archive.org/details/cdrlab-41) from another source
 - cdrLabel 2.0 (12 January 1998), listed as `cdrlab20.zip` in [the list of the CICA disc](http://cd.textfiles.com/cica32/disk1/00GLOBAL.TXT)
 
 ## Related formats

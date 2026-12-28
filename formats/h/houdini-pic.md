@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Houdini 6.5.51](https://archive.org/details/houdini-6.5.51-irix.tar) for IRIX, the package of the makers; its description there says 6.5.67. It was not opened for this page
 
 ## Related formats
 

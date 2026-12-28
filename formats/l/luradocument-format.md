@@ -39,7 +39,7 @@ None recorded yet.
 | Program | What it does |
 |---|---|
 | IrfanView | has a plug-in, `LDF.DLL`, that reads and writes the format |
-| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/LuraDocument) (C#) | has a reader and a writer, checked by its author against IrfanView's plug-in |
+| [PNGCrushCS](https://github.com/Hawkynt/PNGCrushCS/tree/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/LuraDocument) (C#) | has a reader and a writer, checked by its author against IrfanView's plug-in |
 | Konvertor | listed by the ArchiveTeam wiki |
 | XnView | in its format list, but needs a closed or Windows-only part |
 
@@ -47,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [PNGCrushCS: LuraDocument notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraDocument/SPEC.md): LuraTech never published the format. These notes were worked out by taking IrfanView's plug-in apart, and are the only description found.
+- [PNGCrushCS: LuraDocument notes](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/LuraDocument/SPEC.md): LuraTech never published the format. These notes were worked out by taking IrfanView's plug-in apart, and are the only description found.
 
 ## Samples
 
@@ -86,5 +86,5 @@ For each pixel the mask chooses between foreground and background.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/LuraDocument_Format), CC0
 - <https://github.com/Hawkynt/PNGCrushCS/issues/935>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 252
-- [PNGCrushCS: LuraDocument notes](https://github.com/Hawkynt/PNGCrushCS/blob/main/Hawkynt.FileFormats.Images/Formats/LuraDocument/SPEC.md)
+- [PNGCrushCS: LuraDocument notes](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/LuraDocument/SPEC.md)
 - [TrID definitions](https://mark0.net/soft-trid-deflist.html)

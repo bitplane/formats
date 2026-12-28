@@ -59,7 +59,10 @@ Two searches found no page by Microsoft about the format.
 
 ## Original software
 
-Microsoft has [withdrawn the program](https://www.microsoft.com/en-us/research/project/image-composite-editor/). Version 1.3.5 was [offered in 2010](https://web.archive.org/web/20110101121443/http://research.microsoft.com/en-us/um/redmond/groups/ivm/ICE).
+Microsoft has [withdrawn the program](https://www.microsoft.com/en-us/research/project/image-composite-editor/). Version 1.3.5 was [offered in 2010](https://web.archive.org/web/20110101121443/http://research.microsoft.com/en-us/um/redmond/groups/ivm/ICE). Copies at the Internet Archive, not opened for this page:
+
+- [versions 1.4.4 (64-bit) and 2.0.3](https://archive.org/details/ice-2.0.3-for-32-bit-windows_202303)
+- [version 2.0.3](https://archive.org/details/microsoft-image-composite-editor), 32-bit and 64-bit
 
 ## Related formats
 

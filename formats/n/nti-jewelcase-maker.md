@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
@@ -51,7 +51,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+NTI CD-Maker, the program that JewelCase Maker belongs to:
+
+- [CD-Maker 2000 Standard 5.0.11](https://archive.org/details/nti-cd-maker-standard-edition-full-version-5.0.11-2001) (2001)
+- [CD-Maker 6 Gold 6.5.0.35](https://archive.org/details/nti-cd-maker-6-gold-version-6.5.0.35-2003-english-oem) (2003)
+- [CD-Maker Gold 6.7](https://archive.org/details/nti-cdmaker-gold) (2004)
+- [CD-Maker 7 Gold](https://archive.org/details/nti-cdm-7) (2005)
+
+None of them was opened for this page.
 
 ## Related formats
 

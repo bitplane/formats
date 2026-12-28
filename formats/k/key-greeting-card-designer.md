@@ -7,15 +7,15 @@ extensions: ["crd", "dsn"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["SoftKey"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the year given at the Internet Archive"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "software that opens it"]
 ---
@@ -72,6 +72,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Key Greeting Card Designer](https://archive.org/details/GREETCARD)
 - [TrID's list for C](https://mark0.net/soft-trid-deflist-c.html)
 - [for D](https://mark0.net/soft-trid-deflist-d.html)

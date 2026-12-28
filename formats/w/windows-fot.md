@@ -7,8 +7,8 @@ extensions: ["fot"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1993"
+date_basis: "sourced limit: files on the disc of Windows NT 3.1"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Windows font resource file (FOT)
@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Win32 SDK with Windows NT 3.1](https://archive.org/details/win32-sdk-final-release-nt-31) (July 1993), on the disc: 14 files in the folder `MIPS`, for example `ARIAL.FOT`. They were not opened
 
 ## Original software
 
-None recorded yet.
+- [Win32 SDK with Windows NT 3.1](https://archive.org/details/win32-sdk-final-release-nt-31) (July 1993). It was not opened for this page
 
 ## Related formats
 
@@ -66,6 +66,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Win32 SDK with Windows NT 3.1](https://archive.org/details/win32-sdk-final-release-nt-31)
 - First bytes: [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
 - [Microsoft: CreateScalableFontResourceW](https://learn.microsoft.com/en-us/windows/win32/api/wingdi/nf-wingdi-createscalablefontresourcew)

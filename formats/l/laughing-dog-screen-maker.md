@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["laughingDog"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "reverse engineering", "documentation"]
 ---

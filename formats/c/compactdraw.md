@@ -7,15 +7,15 @@ extensions: ["idr"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["MediaChance"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2000"
+date_basis: "sourced limit: the year of version 1.0 at the Internet Archive"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "documentation", "second reader"]
 ---
@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-CompactDRAW by MediaChance.
+- [CompactDRAW 1.0](https://archive.org/details/cmpdraw1_zip) (2000)
+- [CompactDRAW 1.03](https://archive.org/details/cmpdr103_zip) (2000)
+
+Both are by MediaChance. Neither was opened for this page.
 
 ## Related formats
 
@@ -70,5 +73,5 @@ The layout isn't known. The maker says only what a project holds: the objects, t
 
 ## Sources
 
-- Date: no source
+- Date: [CompactDRAW 1.0](https://archive.org/details/cmpdraw1_zip)
 - [Questions and answers about CompactDRAW](https://www.mediachance.com/faq2.htm)

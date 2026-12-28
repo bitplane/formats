@@ -57,6 +57,10 @@ None recorded yet.
 
 - [WhereIsIt 2.16](https://archive.org/details/where216_zip) (2000) for Windows. The package was not unpacked for this page.
 - [A collection of versions](https://archive.org/details/whereisit_releases) for Windows. It was not unpacked for this page
+- [WhereIsIt 2.12](https://archive.org/details/where212_zip) (September 1999)
+- [WhereIsIt 2.16a](https://archive.org/details/wii216a_zip) (March 2000)
+
+The last two were not opened for this page either.
 
 ## Related formats
 

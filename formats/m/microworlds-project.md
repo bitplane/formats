@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["specification", "samples", "software that opens it"]
+needs: ["specification", "software that opens it"]
 ---
 
 # MicroWorlds project
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [MicroWorlds Pro](https://archive.org/details/MWORLDSPRO), inside `MWORLDSPRO.iso`: 201 `.mw2` files, for example `PROJECTS/WELCOME/WELCOME.MW2`. They were not opened
 
 ## Original software
 
 - [Wikipedia: MicroWorlds](https://en.wikipedia.org/wiki/MicroWorlds)
+- [MicroWorlds Pro](https://archive.org/details/MWORLDSPRO) (1999) by Logo Computer Systems, an image of the disc. It was not opened for this page
 
 ## Related formats
 

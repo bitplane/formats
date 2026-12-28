@@ -3,19 +3,19 @@ id: mmvr-story
 name: "MMVR story (MVR, MRI)"
 also_known_as: []
 kinds: ["animation", "document, catalogue or container"]
-extensions: ["mvr mri"]
+extensions: ["mvr", "mri"]
 mime_types: []
 platforms: ["NEC PC-98"]
 developers: ["Keiko Nakayama (中山恵子)"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: MMVRC of 26 February 1995"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "specification"]
 ---
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MMVRC](https://www.vector.co.jp/soft/dos/art/se019905.html) (February 1995) by Keiko Nakayama (中山恵子), which makes the stories. It was not opened for this page. The player was not found
 
 ## Related formats
 
@@ -67,5 +67,4 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
-- [Vector: MMVRC](https://www.vector.co.jp/soft/dos/art/se019905.html)
+- Date and program: [Vector: MMVRC](https://www.vector.co.jp/soft/dos/art/se019905.html)

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q111395829"]
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---
@@ -63,8 +63,10 @@ None found yet.
 
 ## Original software
 
-- MGI PhotoSuite 4.0 (2001); Windows 32-bit; full program
-- MGI PhotoSuite 3 SE and 4.0 on archive.org
+- [MGI PhotoSuite SE 1.06](https://archive.org/details/mgi_photosuite_se) (1999)
+- [MGI PhotoSuite SE 1.1](https://archive.org/details/photosuite_202103) (2000) for the Macintosh
+- [MGI PhotoSuite III SE](https://archive.org/details/photo-cam) (1999), a disc that came with a camera
+- [MGI PhotoSuite 4.0](https://archive.org/details/MGIPhotoSuite4.02001) (2001) for 32-bit Windows, the full program
 - [Roxio PhotoSuite 5](https://archive.org/details/RoxioPhotoSuite52003) (2003) for Windows, an image of the disc. The program was not run for this page
 - [MGI PhotoSuite 8.06](https://winworldpc.com/product/photosuite) for Windows, at WinWorld
 

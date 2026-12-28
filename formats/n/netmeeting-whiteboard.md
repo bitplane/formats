@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
@@ -51,6 +51,7 @@ None recorded yet.
 ## Original software
 
 - [NetMeeting 2.0, several beta versions](https://archive.org/details/MSNetmeeting2Betas), on archive.org. Whether these save `.nmw` files is not known, since the wiki names version 3.01.
+- [NetMeeting 3.01](https://archive.org/details/MicrosoftNetmeeting301), the version that the wiki names. It was not opened for this page
 
 ## Related formats
 

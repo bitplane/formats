@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["specification", "samples", "software that opens it"]
+needs: ["specification", "software that opens it"]
 ---
 
 # Macromedia Action! presentation
@@ -55,11 +55,20 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Presentation Kit 3.0](https://archive.org/details/action-3.0), inside `ACTION_3.0.iso`: `ACTION30/SAMPLE.ACT`, five `.STA` files such as `RESUME.STA`, and templates (`.TPL`) in `ACTION30/TEMPLATE`
+- [Action! 2.5 SE and ClipMedia 2 SE](https://archive.org/details/Macromedia_Action_2.5SE_ClipMedia_2_SE_-_Win31_ENG), inside the disc image: `ACTIONSE/SAMPLE.ACT` and templates (`.TPL`)
+
+Neither was opened for this page.
 
 ## Original software
 
 - [WinWorld: Macromedia Action! 1.0](https://winworldpc.com/product/action)
+- [Action! 2.5](https://archive.org/details/action_v25)
+- [Action! 2.5 SE with ClipMedia 2 SE](https://archive.org/details/Macromedia_Action_2.5SE_ClipMedia_2_SE_-_Win31_ENG)
+- [Action! Presentation Kit 3.0](https://archive.org/details/action-3.0) (August 1994)
+- [Trial of Action! 3.0](https://archive.org/details/ACTION_zip_30_Macromedia) (1994). It cannot save
+
+None of the four copies at the Internet Archive was opened for this page.
 
 ## Related formats
 

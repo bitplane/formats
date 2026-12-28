@@ -7,17 +7,17 @@ extensions: ["amx"]
 mime_types: []
 platforms: ["NEC PC-98", "Fujitsu FM16", "Fujitsu FMR", "FM Towns"]
 developers: ["Hayashi Tatsuya", "Matsubara Katsuyuki"]
-first_released: "<=1995"
-date_basis: "sourced limit: the date in a list of downloads"
+first_released: "<=1991"
+date_basis: "sourced limit: a film for it, 10 February 1991"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # ANIMAX animation
@@ -42,11 +42,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None recorded yet.
+- [Lessons by Kaoru Mizumura](https://www.vector.co.jp/soft/dos/art/se004808.html) (水村かおる, August 1991, Japanese): how to make a film and write its script. The package was not opened
 
 ## Samples
 
-None recorded yet.
+- [S_Dream](https://www.vector.co.jp/soft/dos/art/se004478.html) (「夢を見た…」, February 1991), a film
+- [All ANIMAX data at Vector](https://www.vector.co.jp/vpack/filearea/dos/art/anime/animax/data/), seven packages
+
+None of them was opened for this page.
 
 ## Original software
 
@@ -66,6 +69,9 @@ None recorded yet.
 
 ## Sources
 
+- The date: [Vector: S_Dream](https://www.vector.co.jp/soft/dos/art/se004478.html)
+- [Vector: ANIMAX, step 1](https://www.vector.co.jp/soft/dos/art/se004808.html)
+- [Vector: list of ANIMAX data](https://www.vector.co.jp/vpack/filearea/dos/art/anime/animax/data/)
 - [Vector: ANIMAX](https://www.vector.co.jp/soft/dos/art/se004757.html), in Japanese: features, by the authors
 - [Vector: ANIMAX](https://www.vector.co.jp/soft/dos/art/se004469.html), another entry
 - [Vector: list of ANIMAX programs](https://www.vector.co.jp/vpack/filearea/dos/art/anime/animax/): programs, all dated December 1995

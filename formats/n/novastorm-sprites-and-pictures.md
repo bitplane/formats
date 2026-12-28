@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["novastormSpriteSheets"]
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # Novastorm sprites and pictures
@@ -47,11 +47,14 @@ No program that opens it was found.
 
 ## Samples
 
+- [The CD of the game](https://archive.org/details/novastorm-1994-ms-dos-cd-rom), inside `SCAVENG4.ISO`: 220 `.spr` files, for example `COMMON/SPRITES/BLBEAM.SPR`, and 28 `.img` files, for example `COMMON/CONSOLE.IMG`. They were not opened
 - TrID's definitions were made from 217 sprite and 28 picture files; the videos of the same family are at samples.mplayerhq.hu/game-formats/novastorm-media
 
 ## Original software
 
 - [Novastorm for DOS](https://archive.org/details/Novastorm_1994_Psygnosis), on archive.org. The game only reads the files.
+- [Novastorm for DOS](https://archive.org/details/novastorm-1994-ms-dos-cd-rom) (1994), the CD
+- [Demo](https://archive.org/details/Novastorm) (1994)
 
 ## Related formats
 

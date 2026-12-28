@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["Windows"]
 developers: ["ParcPlace Systems"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2000"
+date_basis: "sourced limit: the files that were studied were written in 2000"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,11 @@ Ten assemblies come with [freeCAD of 2000](../f/freecad-koh-assembly.md). The la
 
 ## Original software
 
-- VisualWorks
+- [VisualWorks 2.5](https://archive.org/details/visualworks-2.5) (September 1995)
+- [VisualWorks Personal 5i](https://archive.org/details/visualworks-personal-v5i-linux) (1998) for Linux
+- [VisualWorks 7.7.1, for non-commercial use](https://archive.org/details/visualworks-7.7.1-nc)
+
+None of them was opened for this page.
 
 ## Related formats
 

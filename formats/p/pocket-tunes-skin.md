@@ -7,17 +7,17 @@ extensions: ["pdb", "xml"]
 mime_types: []
 platforms: ["Palm OS"]
 developers: []
-first_released: "<=2007"
-date_basis: "sourced limit: the date of the makers' manual (02/06/07)"
+first_released: "<=2003"
+date_basis: "sourced limit: the program's history names skins as new in version 2.1, 12 November 2003"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["developer", "specification", "samples"]
+needs: ["developer", "specification"]
 ---
 
 # Pocket Tunes skin
@@ -56,11 +56,15 @@ The makers' [Skin Design Reference Manual](https://new.palmdb.net/content/files/
 
 ## Samples
 
-None recorded yet. The manual says that an example of the XML file comes with PTSC.
+- [Pocket Tunes of June 2004](https://archive.org/details/tucows_293721_Pocket_Tunes), inside `pTunes.zip`: the skins `HiFiSkin.pdb` and `HiFiLowRes.pdb`. They were not opened
+
+The manual says that an example of the XML file comes with PTSC.
 
 ## Original software
 
-Pocket Tunes and PTSC. The addresses in the manual were not tried.
+- [Pocket Tunes](https://archive.org/details/tucows_293721_Pocket_Tunes) (June 2004) for Palm OS
+
+PTSC, the program that makes the skins, was not found. The addresses in the manual were not tried.
 
 ## Related formats
 
@@ -124,4 +128,5 @@ Places are given by `Bounds` with `X`, `Y`, `Width` and `Height`.
 
 ## Sources
 
+- The date: [history of Pocket Tunes](https://archive.org/download/tucows_293721_Pocket_Tunes/pTunes.zip/history.txt)
 - [Pocket Tunes Skin Design Reference Manual](https://new.palmdb.net/content/files/media-music/pocket-tunes/Skin_Design_Reference_Manual.pdf)

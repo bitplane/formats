@@ -51,6 +51,11 @@ None recorded yet.
 ## Original software
 
 - [Wikipedia: SoftMaker Office](https://en.wikipedia.org/wiki/SoftMaker_Office)
+- [FreeOffice 2012](https://archive.org/details/freeoffice-2012-en)
+- [SoftMaker Office 2006](https://archive.org/details/softmaker_office2006) for Windows CE
+- [FreeOffice 2024](https://archive.org/details/softmaker-freeoffice-2024-for-windows) for Windows
+
+None of the packages was opened for this page.
 
 ## Related formats
 

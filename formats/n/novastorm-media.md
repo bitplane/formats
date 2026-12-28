@@ -48,11 +48,15 @@ No open reader was found.
 
 ## Samples
 
+- [The CD of the game](https://archive.org/details/novastorm-1994-ms-dos-cd-rom), inside `SCAVENG4.ISO`: 280 `.fa`, 46 `.fza`, 45 `.mza` and 41 `.flm` files, for example `COMMON/COUNT5.FLM`. They were not opened
 - <http://samples.mplayerhq.hu/game-formats/novastorm-media/> (from MultimediaWiki; not opened)
 
 ## Original software
 
-None found yet.
+- [Novastorm for DOS](https://archive.org/details/novastorm-1994-ms-dos-cd-rom) (1994), the CD
+- [Demo](https://archive.org/details/Novastorm) (1994)
+
+Neither was opened for this page. The game only reads the files.
 
 ## Related formats
 

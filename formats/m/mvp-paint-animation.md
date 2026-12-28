@@ -7,15 +7,15 @@ extensions: ["af"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["MVP Software"]
-first_released: "~1992"
-date_basis: "unsourced estimate"
+first_released: "<=1992"
+date_basis: "sourced limit: the date of an `.af` file in the package"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["mvpPaintAnimation"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering", "documentation"]
 ---
@@ -42,11 +42,12 @@ None found.
 
 ## Samples
 
+- [MVP Paint](https://archive.org/details/MVPPaint_1020), inside `mvpp24.zip`: `MVPPAINT.AF` (1,110 bytes, 10 December 1992). It was not opened, so it isn't certain that it is an animation
 - TrID's definition was made from 3 files
 
 ## Original software
 
-- [MVP Paint](https://archive.org/details/MVPPaint_1020) on archive.org, shareware. Whether this copy can save animations was not checked.
+- [MVP Paint](https://archive.org/details/MVPPaint_1020) on archive.org, shareware. Its description there names animation among the features. The program was not run.
 
 ## Related formats
 
@@ -62,6 +63,5 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date: [MVP Paint](https://archive.org/details/MVPPaint_1020)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (MVP Paint Animation Format)
-- <https://archive.org/details/MVPPaint_1020>
