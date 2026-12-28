@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # GoDot font (Commodore 64)
@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [godotfonts.zip](http://www.godot64.de/download/godotfonts.zip), the fonts on the [font page](https://www.godot64.de/german/fonts.htm) of the program
 
 ## Original software
 

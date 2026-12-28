@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # HomeBrew / Gateworld picture
@@ -42,12 +42,12 @@ No open reader was found.
 
 ## Samples
 
-None found yet.
+- [G.O.R.G.](https://archive.org/details/gorg_cd_rom), spring of 1994: [`CASTA.HPI`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/CINEMA/SLIDE/CASTA.HPI) (64,832 bytes), [`CASTB.HPI`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/CINEMA/SLIDE/CASTB.HPI) (64,832 bytes), [`ENDING1A.HPI`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/CINEMA/SLIDE/ENDING1A.HPI) (64,832 bytes)
 
 ## Original software
 
 - [GateWorld: The Home Planet](https://archive.org/details/gateworld-the-home-planet) (1993), DOS game, archive.org; only reads the format
-- G.O.R.G., a later version of the game on CD by Microforum
+- [G.O.R.G.](https://archive.org/details/gorg_cd_rom), a later version of the game on CD by Microforum, with files of 1994, for DOS
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # GrayPaint
@@ -47,7 +47,7 @@ No open reader for the full picture was found.
 
 ## Samples
 
-None recorded yet.
+- The database of [Gray Paint 2.0](https://archive.org/details/tucows_171527_Gray_Paint), March 2001: [`GrayPaintDB.PDB`](https://archive.org/download/tucows_171527_Gray_Paint/GrayPaint2.zip/GrayPaintDB.PDB) (20,640 bytes)
 
 ## Original software
 

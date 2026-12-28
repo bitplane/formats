@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["specification", "samples"]
+needs: ["specification"]
 ---
 
 # GrafEq document
@@ -44,7 +44,7 @@ The format belongs to GrafEq 2.05 and later. It is the same on Windows and on th
 
 ## Samples
 
-None recorded yet.
+- Examples of [GrafEq 2.08](https://archive.org/details/grafq208_zip), September 1998, among 65 of them: [`ratbeams.gqs`](https://archive.org/download/grafq208_zip/grafq208.zip/grafeq/examples/single/abstract/simple/ratbeams.gqs) (735 bytes), [`pythtrip.gqs`](https://archive.org/download/grafq208_zip/grafq208.zip/grafeq/examples/single/abstract/simple/pythtrip.gqs) (739 bytes), [`pads.gqs`](https://archive.org/download/grafq208_zip/grafq208.zip/grafeq/examples/multiple/pads.gqs) (970 bytes), [`forest.gqs`](https://archive.org/download/grafq208_zip/grafq208.zip/grafeq/examples/multiple/forest.gqs) (1,729 bytes)
 
 ## Original software
 
@@ -65,6 +65,7 @@ Not published. The entry at IANA says so.
 ## Open questions and notes
 
 - The entry at IANA gives the two endings together. What differs between `.gqf` and `.gqs` wasn't found.
+- The examples of [GrafEq 2.03](https://archive.org/details/GQ203D31_ZIP), of September 1995, end in `.gds` and `.gdf`. These are probably the older forms
 
 ## Sources
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["homeBrewPalette"]
 opened_by: "nothing found"
 status: researched
-needs: ["samples", "specification"]
+needs: ["specification"]
 ---
 
 # HomeBrew / Gateworld palette
@@ -42,12 +42,13 @@ No open reader was found.
 
 ## Samples
 
-None found yet.
+- [G.O.R.G.](https://archive.org/details/gorg_cd_rom), spring of 1994: [`LEVEL100.HPA`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/LEVELS/LEVEL100.HPA) (832 bytes), [`LEVEL101.HPA`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/LEVELS/LEVEL101.HPA) (832 bytes), [`LEVEL102.HPA`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/LEVELS/LEVEL102.HPA) (832 bytes)
+- [GateWorld 2.01](https://archive.org/details/gateworld_the_home_planet_episode_1), 1993: [`GTWRLD1.HPA`](https://archive.org/download/gateworld_the_home_planet_episode_1/gateworld201.zip/GTWRLD1.HPA) (832 bytes)
 
 ## Original software
 
 - [GateWorld: The Home Planet](https://archive.org/details/gateworld-the-home-planet) (1993), DOS game, archive.org; only reads the format
-- G.O.R.G., a later version of the game on CD by Microforum
+- [G.O.R.G.](https://archive.org/details/gorg_cd_rom), a later version of the game on CD by Microforum, with files of 1994, for DOS
 
 ## Related formats
 

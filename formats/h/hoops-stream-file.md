@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "software that opens it"]
+needs: ["date", "software that opens it"]
 ---
 
 # HOOPS Stream File (HSF)
@@ -45,13 +45,11 @@ The text `;; HSF V`, then the version, such as `18.10`. To the format itself thi
 
 ## Samples
 
-None recorded yet.
+- In the collection [pronom-research](https://github.com/glepore70/pronom-research/tree/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/h/hsf): [`Pin_Gage_Assm.hsf`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/h/hsf/Pin_Gage_Assm.hsf) (52,838 bytes), [`5549board_stackJAN2004.hsf`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/h/hsf/5549board_stackJAN2004.hsf) (189,535 bytes), [`5549DOMcollar_installJAN2004.hsf`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/h/hsf/5549DOMcollar_installJAN2004.hsf) (266,028 bytes)
 
 ## Original software
 
 - [HOOPS Visualize](https://www.techsoft3d.com/products/hoops/visualize), Tech Soft 3D: trial of the present library. Whether it still reads HSF was not checked
-
-It was not opened for this page.
 
 ## Related formats
 

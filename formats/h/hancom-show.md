@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "software that opens it"]
+needs: ["date", "specification", "software that opens it"]
 ---
 
 # Hancom Show presentation (SHOW)
@@ -49,14 +49,13 @@ By the ending. No mark is known.
 
 ## Samples
 
-None recorded yet.
+- Slide documents that come with Hancom Slide 2007, July 2006: [`page1.hpt`](https://archive.org/download/hoffice-2007_202410/HOFFICE2007.iso/Install/Hnc/HSlide70/Pageform/page1.hpt) (4,314 bytes), [`page3.hpt`](https://archive.org/download/hoffice-2007_202410/HOFFICE2007.iso/Install/Hnc/HSlide70/Pageform/page3.hpt) (5,742 bytes), [`page14.hpt`](https://archive.org/download/hoffice-2007_202410/HOFFICE2007.iso/Install/Hnc/HSlide70/Pageform/page14.hpt) (8,886 bytes). No file of the three newer kinds was found
 
 ## Original software
 
 - [Hancom Office 2010](https://archive.org/details/hoffice-2010), disc image, and [another copy](https://archive.org/details/hoffice-2010_202602).
 - [Hancom Office 2005](https://archive.org/details/hoffice-2005), two disc images. It is of the years of the `.hpt` files.
-
-None of them was opened for this page.
+- [Hancom Office 2007](https://archive.org/details/hoffice-2007_202410), disc image, with Hancom Slide
 
 ## Related formats
 

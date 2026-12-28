@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "reverse engineering", "samples", "software that opens it"]
+needs: ["date", "reverse engineering", "software that opens it"]
 ---
 
 # Microsoft Greetings Workshop project
@@ -52,7 +52,7 @@ No description of the files was found.
 
 ## Samples
 
-One file, `TEST1.GWP` in the folder `PSS`, is on the CD of version 2.0 below and on the first one of the Deluxe edition. It has 250,880 bytes.
+One file, [`TEST1.GWP`](https://archive.org/download/microsoft-greetings-workshop-2.0/Microsoft%20Greetings%20Workshop%202.0.iso/PSS/TEST1.GWP) in the folder `PSS`, is on the CD of version 2.0 below and on the first one of the Deluxe edition. It has 250,880 bytes.
 
 ## Original software
 

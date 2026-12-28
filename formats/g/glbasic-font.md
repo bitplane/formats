@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "documentation"]
+needs: ["date", "developer", "documentation"]
 ---
 
 # GLBasic font settings
@@ -45,7 +45,7 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- In a repository of games written in GLBasic: [`Smalfont.glfont`](https://github.com/metzzo/123-basic/blob/a21019645303c951f7b2b4fe0cb1a2c52d04b5d7/Tests/JumpIt/JumpIt.app/Media/Smalfont.glfont) (351 bytes), [`Smalfont2.glfont`](https://github.com/metzzo/123-basic/blob/a21019645303c951f7b2b4fe0cb1a2c52d04b5d7/Tests/JumpIt/JumpIt.app/Media/Smalfont2.glfont) (327 bytes), beside the picture `smalfont.png` that the first one names
 
 ## Original software
 
@@ -61,9 +61,7 @@ A text file with a heading in square brackets and one setting on each line.
 
 ## Open questions and notes
 
-That the picture is saved apart follows only from the words `OUTPUTPNG` and `SAVENAME`.
-
-The program was not opened for this page.
+That the picture is saved apart follows from the words `OUTPUTPNG` and `SAVENAME`; in the sample `SaveName` is the path of a PNG file that stands in the same folder.
 
 ## Sources
 

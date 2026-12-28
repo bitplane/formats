@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["reverse engineering"]
 ---
 
 # HomeBrew / Gateworld sprite
@@ -42,12 +42,12 @@ No open reader was found.
 
 ## Samples
 
-None found yet.
+- [G.O.R.G.](https://archive.org/details/gorg_cd_rom), spring of 1994: [`BLEH.HSK`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/ACTORS/BLEH.HSK) (81 bytes), [`ROBTSHOT.HSK`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/ACTORS/ROBTSHOT.HSK) (226 bytes), [`COINSTAR.HSK`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/ACTORS/COINSTAR.HSK) (290 bytes), [`MAPMARKR.HSK`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/ACTORS/MAPMARKR.HSK) (441 bytes)
 
 ## Original software
 
 - [GateWorld: The Home Planet](https://archive.org/details/gateworld-the-home-planet) (1993), DOS game, archive.org; only reads the format
-- G.O.R.G., a later version of the game on CD by Microforum
+- [G.O.R.G.](https://archive.org/details/gorg_cd_rom), a later version of the game on CD by Microforum, with files of 1994, for DOS
 
 ## Related formats
 

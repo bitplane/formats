@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["homeBrewIcon"]
 opened_by: "nothing found"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["reverse engineering"]
 ---
 
 # HomeBrew / Gateworld icon
@@ -52,11 +52,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [G.O.R.G.](https://archive.org/details/gorg_cd_rom), spring of 1994: [`LEVEL203.HIC`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/LEVELS/LEVEL203.HIC) (82,157 bytes), [`LEVEL207.HIC`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/LEVELS/LEVEL207.HIC) (82,199 bytes), [`LEVEL303.HIC`](https://archive.org/download/gorg_cd_rom/GORG%20CD-ROM.iso/GORG/LEVELS/LEVEL303.HIC) (91,329 bytes); the kind with one file for each level
+- [GateWorld 2.01](https://archive.org/details/gateworld_the_home_planet_episode_1), 1993: [`GTWRLD1.HIC`](https://archive.org/download/gateworld_the_home_planet_episode_1/gateworld201.zip/GTWRLD1.HIC) (303,896 bytes) for a whole world, and the tile file [`GTWRLD1.HTI`](https://archive.org/download/gateworld_the_home_planet_episode_1/gateworld201.zip/GTWRLD1.HTI) (3,136 bytes)
 
 ## Original software
 
 - [GateWorld: The Home Planet](https://archive.org/details/gateworld-the-home-planet) (1993), DOS game, archive.org; only reads the format
+- [G.O.R.G.](https://archive.org/details/gorg_cd_rom), a later version of the game on CD by Microforum, with files of 1994, for DOS
 
 ## Related formats
 
