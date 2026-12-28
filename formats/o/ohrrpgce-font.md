@@ -5,8 +5,8 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fnt", "ohf"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows", "Linux", "macOS", "Android"]
+developers: ["James Paige", "OHRRPGCE Developers"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "samples"]
+needs: ["date", "samples"]
 ---
 
 # OHRRPGCE font (FNT, OHF)
@@ -71,10 +71,12 @@ A character is 8 × 8 pixels in 8 bytes. A byte is a **column**, from left to ri
 
 ## Open questions and notes
 
-None recorded yet.
+- The first version was written in 1996 in QuickBASIC on a DOS computer, by the readme, and released in 1997, by Wikipedia. Whether it had the same font file is not known.
 
 ## Sources
 
 - Date: no source
 - [OHRRPGCE wiki: FNT](https://rpg.hamsterrepublic.com/ohrrpgce/FNT)
 - OHRRPGCE, [`util.bas`](https://github.com/ohrrpgce/ohrrpgce/blob/1e1ca17103778bcba7fcfba2167bd11da863b6d0/util.bas), [`allmodex.bas`](https://github.com/ohrrpgce/ohrrpgce/blob/1e1ca17103778bcba7fcfba2167bd11da863b6d0/allmodex.bas), [`fontedit.bas`](https://github.com/ohrrpgce/ohrrpgce/blob/1e1ca17103778bcba7fcfba2167bd11da863b6d0/fontedit.bas)
+- Developer: [Wikipedia: OHRRPGCE](https://en.wikipedia.org/wiki/OHRRPGCE)
+- Platforms: [OHRRPGCE, readme](https://github.com/ohrrpgce/ohrrpgce/tree/1e1ca17103778bcba7fcfba2167bd11da863b6d0)

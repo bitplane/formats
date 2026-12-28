@@ -5,7 +5,7 @@ also_known_as: ["RSPiX font"]
 kinds: ["font", "game graphics, sprite or bitmap font"]
 extensions: ["fnt"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Classic Mac OS", "Linux"]
 developers: ["RWS Inc"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform"]
+needs: ["date"]
 ---
 
 # Postal font
@@ -78,3 +78,4 @@ None recorded yet.
 - [RSPiX, `Cfnt.h`](https://github.com/dfrezell/postal1/blob/23e42fc767f08aa4c953b6c521765cc614acf217/RSPiX/Src/GREEN/BLiT/Cfnt.h)
 - [RSPiX, `Fspr1.cpp`](https://github.com/dfrezell/postal1/blob/23e42fc767f08aa4c953b6c521765cc614acf217/RSPiX/Src/GREEN/BLiT/Fspr1.cpp)
 - [TrID: Postal Font](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/fnt-postal.trid.xml)
+- Platforms: [Wikipedia: Postal](https://en.wikipedia.org/wiki/Postal_%281997_video_game%29)

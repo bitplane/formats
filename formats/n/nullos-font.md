@@ -6,7 +6,7 @@ kinds: ["font"]
 extensions: ["nsf"]
 mime_types: []
 platforms: ["NULLos"]
-developers: []
+developers: ["Max Robert Mühlbronner"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "developer"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # NULLos font (NSF)
@@ -69,3 +69,4 @@ No description was found. Only the first bytes are known.
 - Date: no source
 - [TrID's list, letter N](https://mark0.net/soft-trid-deflist-n.html)
 - [NULLos](https://nullos.de/)
+- Developer: [NULLos: legal notice](https://nullos.de/impressum.html) (German)

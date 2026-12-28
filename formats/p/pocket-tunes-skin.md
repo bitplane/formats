@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["pdb", "xml"]
 mime_types: []
 platforms: ["Palm OS"]
-developers: []
+developers: ["NormSoft"]
 first_released: "<=2003"
 date_basis: "sourced limit: the program's history names skins as new in version 2.1, 12 November 2003"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["developer", "specification"]
+needs: ["specification"]
 ---
 
 # Pocket Tunes skin
@@ -130,3 +130,4 @@ Places are given by `Bounds` with `X`, `Y`, `Width` and `Height`.
 
 - The date: [history of Pocket Tunes](https://archive.org/download/tucows_293721_Pocket_Tunes/pTunes.zip/history.txt)
 - [Pocket Tunes Skin Design Reference Manual](https://new.palmdb.net/content/files/media-music/pocket-tunes/Skin_Design_Reference_Manual.pdf)
+- Developer: [Pocket Tunes, copy of January 2006](https://web.archive.org/web/20060101024740/http://www.pocket-tunes.com:80/), copyright line

@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["xml", "db", "omc2"]
 mime_types: []
 platforms: ["Android"]
-developers: []
+developers: ["OruxMaps"]
 first_released: "<=2010"
 date_basis: "sourced limit: Mobile Atlas Creator could write the format from version 1.8 beta 1 of 24 August 2010"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "developer"]
+needs: ["date", "samples"]
 ---
 
 # OruxMaps map (OTRK2.XML)
@@ -85,7 +85,7 @@ In both kinds x and y count from 0 at the top left corner of the map, not of the
 
 ## Open questions and notes
 
-None recorded yet.
+- By the list of versions on the maker's site, OruxMaps 1.0.0 is of 10 August 2009, and the maker's program for making maps, OruxMapsDesktop, of September 2009. Whether they already had this format is not said.
 
 ## Sources
 
@@ -94,3 +94,4 @@ None recorded yet.
 - [`oruxmap.cpp`](https://github.com/tumic0/GPXSee/blob/325ebbb6d4b72737dc813a436a267b7ffa007639/src/map/oruxmap.cpp)
 - [`OruxMaps.java`](https://github.com/larroy/mobac/blob/a94c3bc6926e2202122de9c93c5661a2a905c2f7/src/main/java/mobac/program/atlascreators/OruxMaps.java)
 - [`OruxMapsSqlite.java`](https://github.com/larroy/mobac/blob/a94c3bc6926e2202122de9c93c5661a2a905c2f7/src/main/java/mobac/program/atlascreators/OruxMapsSqlite.java)
+- Developer: [OruxMaps, copy of January 2013](https://web.archive.org/web/20130114095302/http://www.oruxmaps.com/), copyright line and list of versions (Spanish)

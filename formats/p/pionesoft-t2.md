@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font", "document, catalogue or containe
 extensions: []
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
+developers: ["PioneSoft"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "extension", "developer", "specification", "second reader"]
+needs: ["date", "extension", "specification", "second reader"]
 ---
 
 # PioneSoft T2
@@ -85,3 +85,4 @@ The width is rounded up to a multiple of 8 for one byte, 16 for 4 bits and 4 for
 
 - Date: no source
 - [PS2 Visual Novel Tool, `pioneSoft.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/pioneSoft.gd)
+- Developer: the reader, and [Wikipedia: Orange Pocket](https://ja.wikipedia.org/wiki/Orange_Pocket) (Japanese), which names PioneSoft as publisher of the PlayStation 2 version

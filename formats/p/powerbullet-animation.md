@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["fvanim"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["DDD Pty Ltd"]
 first_released: "<=2004"
 date_basis: "sourced limit: the date of the program's entry at Tucows, July 2004"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "specification"]
+needs: ["date", "specification"]
 ---
 
 # PowerBullet animation (FVANIM)
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: [Powerbullet Presenter](https://archive.org/details/tucows_331052_Powerbullet_Presenter)
 - [List of animations for PowerBullet Presenter](http://www.ingenieriasimple.com/powerbullet/index.html)
+- Developer: [Powerbullet, copy of December 2006](https://web.archive.org/web/20061230075050/http://www.powerbullet.com:80/index.php)

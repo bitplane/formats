@@ -6,7 +6,7 @@ kinds: ["raster", "vector", "document, catalogue or container"]
 extensions: ["plp"]
 mime_types: []
 platforms: ["Android"]
-developers: []
+developers: ["App Holdings"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "documentation", "samples", "date", "second reader"]
+needs: ["documentation", "samples", "date", "second reader"]
 ---
 
 # PixelLab project
@@ -111,6 +111,7 @@ There are many more names, for shadow, outline, relief and depth. An object has 
 - One key of the drawn shapes, `qUDmYrz`, has a name without meaning. It holds the kind of shape.
 - One website calls the format plain text. That fits only the `data.plab` inside.
 - Still to find: a source by the maker
+- App Holdings is the name at Google Play today. The internal name of the program has `imaginstudio` in it, so it may have begun with another maker.
 
 ## Sources
 
@@ -122,3 +123,4 @@ There are many more names, for shadow, outline, relief and depth. An object has 
 - [psd2plp, README](https://github.com/Lemuelnk/psd2plp/blob/e18989c4a9d0779f37bf63596d8fe138b55cdc47/README.md)
 - [What is a PixelLab PLP file](https://www.bannerplp.com/2023/01/what-is-pixellab-plp-file-how-to-open.html)
 - [psd2plp, notes on the format](https://github.com/Lemuelnk/psd2plp/blob/e18989c4a9d0779f37bf63596d8fe138b55cdc47/docs/PLP_FORMAT.md)
+- Developer: [PixelLab at Google Play](https://play.google.com/store/apps/details?id=com.imaginstudio.imagetools.pixellab)

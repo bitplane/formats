@@ -6,7 +6,7 @@ kinds: ["raster", "animation", "video"]
 extensions: ["sup"]
 mime_types: ["application/x-pgs"]
 platforms: ["any"]
-developers: []
+developers: ["Blu-ray Disc Association"]
 first_released: "<=2009"
 date_basis: "sourced limit: the patent application that describes it"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["developer", "specification", "samples"]
+needs: ["specification", "samples"]
 ---
 
 # Blu-ray subtitles (PGS, SUP)
@@ -98,3 +98,4 @@ None recorded yet.
 
 - [Presentation Graphic Stream](https://blog.thescorpius.com/index.php/2017/07/15/presentation-graphic-stream-sup-files-bluray-subtitle-format/)
 - [`supdec.c`](https://ffmpeg.org/doxygen/7.1/supdec_8c_source.html)
+- Developer: [Wikipedia: Blu-ray](https://en.wikipedia.org/wiki/Blu-ray), which has these subtitles as a part of the disc format

@@ -26,7 +26,7 @@ A theme for the chat program mIRC: a text file with colours, fonts and the wordi
 
 ## How to recognise it
 
-A text file with a section `[mts]` and, in it, a line `MTSVersion`.
+A text file with the ending `.mts`. The line `[mts]` stands before all settings, and the lines `Name` and `MTSVersion` must be there.
 
 ## Versions and variants
 
@@ -64,17 +64,26 @@ None known.
 
 ## Technical specification
 
-One setting on each line: a name, a space and the value. A semicolon starts a comment.
+This follows the text of the standard. There is one setting on each line: a name, a space and the value. Capital and small letters in the names are the same. A line that starts with a semicolon is a comment. Files that belong to the theme lie in the same folder.
 
 | Name | What it is |
 |---|---|
-| `Name`, `Author`, `Version`, `Description` | about the theme |
-| `Colors`, `RGBColors` | the colours of mIRC's parts, and the 16 colours themselves as red, green and blue |
-| `FontDefault`, `FontChan`, `FontQuery` | font and size |
+| `Name`, `Author`, `Email`, `Website`, `Description`, `Version` | about the theme |
+| `MTSVersion` | the version of the standard, as `n.nn` |
+| `Colors` | the colours of mIRC's parts: 26 numbers with commas, in the order of `mirc.ini` |
+| `RGBColors` | the 16 colours themselves: 16 groups with spaces between them, each red, green and blue with commas |
+| `BaseColors` | four colour numbers for the theme's own texts, used there as `<c1>` to `<c4>` |
+| `CLineOP`, `CLineVoice`, `CLineMe` and others | the colour of a name in the list of users, by the user's rank |
+| `CLineCharOP` and others | colour number and sign to put before the name, such as `11@` |
+| `FontDefault`, `FontChan`, `FontQuery` | font, comma, size; `,B` after it for bold |
+| `Prefix`, `ParenText` | a text for `<pre>`, and how to put a message in brackets |
+| `Timestamp`, `TimestampFormat` | `ON` or `OFF`, and how the time is written |
 | `Script` | a script file that belongs to the theme |
-| `Join`, `Part`, `TextChan`, `RAW.474` and many more | the wording of a message, with places such as `<nick>` and `<chan>` |
-| `ImageStatus`, `ImageMirc`, `ImageChan`, `ImageQuery`, `ImageToolbar`, `ImageSwitchbar` | how to place a picture, and its file |
-| `ImageButtons` | a file with the buttons of the toolbar |
+| `Join`, `Part`, `TextChan`, `RAW.474` and many more | the wording of a message, with places such as `<nick>` and `<chan>`; or `!Script` and a line of code for mIRC |
+| `SndJoin`, `SndNotice` and others | a sound file for an event |
+| `Scheme1`, `Scheme2` and so on | the names of the colour schemes |
+| `ImageStatus`, `ImageMirc`, `ImageChan`, `ImageQuery`, `ImageToolbar`, `ImageSwitchbar` | how to place a picture, a space, and its file |
+| `ImageButtons` | a file with the buttons of the toolbar, without a word for the place |
 
 A picture is placed by one of the words `center`, `fill`, `normal`, `stretch`, `photo` and `tile`. The themes in the repository use BMP, JPEG and PNG files.
 
@@ -82,7 +91,7 @@ Sections `[scheme1]`, `[scheme2]` and so on hold other colours for the same them
 
 ## Open questions and notes
 
-- The names above come from the scripts and themes. They were not compared with the text of the standard, which was found later.
+- The names were first taken from the scripts and themes. All of them stand in the text of the standard, draft 8.2 of version 1.1.
 
 ## Sources
 

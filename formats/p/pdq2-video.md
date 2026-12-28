@@ -6,7 +6,7 @@ kinds: ["video"]
 extensions: []
 mime_types: []
 platforms: ["DOS", "Sega Saturn"]
-developers: []
+developers: ["Attention to Detail"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "developer", "extension", "reverse engineering"]
+needs: ["date", "samples", "extension", "reverse engineering"]
 ---
 
 # PDQ2 (The Incredible Hulk: The Pantheon Saga)
@@ -95,3 +95,4 @@ A command for a square can also stand for several squares. How the number is giv
 
 - Date: <https://en.wikipedia.org/wiki/The_Incredible_Hulk:_The_Pantheon_Saga>
 - [PDQ2](https://wiki.multimedia.cx/index.php?title=PDQ2)
+- Developer of the game: the same article of Wikipedia

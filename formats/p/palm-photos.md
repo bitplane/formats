@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["pdb", "db"]
 mime_types: []
 platforms: ["Palm OS"]
-developers: []
+developers: ["Palm"]
 first_released: "<=2003"
 date_basis: "sourced limit: copyright year of the reader"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "developer", "second reader", "original software"]
+needs: ["date", "samples", "second reader", "original software"]
 ---
 
 # Palm Photos database
@@ -111,3 +111,4 @@ The record of a deleted photo is empty. The database starts with the usual list 
 ## Sources
 
 - [ZirePhoto.pm](https://github.com/gitpan/p5-Palm/blob/027c62ad3a4d36354854259bc9eac525699b3411/lib/ZirePhoto.pm)
+- Developer: [Wikipedia: Zire Handheld](https://en.wikipedia.org/wiki/Zire_Handheld)

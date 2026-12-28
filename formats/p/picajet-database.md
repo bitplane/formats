@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["bdi"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["PicaJet.com"]
 first_released: "<=2004"
 date_basis: "sourced limit: PicaJet is in the Tucows archive with the date 17 July 2004"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "samples", "specification", "documentation", "reverse engineering"]
+needs: ["date", "samples", "specification", "documentation", "reverse engineering"]
 ---
 
 # PicaJet database (BDI)
@@ -73,3 +73,4 @@ The bytes aren't described anywhere that was found.
 ## Sources
 
 - [Konvertor's list](https://www.logipole.com/formats-g-en.htm)
+- Developer: [PicaJet, copy of January 2007](https://web.archive.org/web/20070101011819/http://www.picajet.com/en/index.php), copyright line

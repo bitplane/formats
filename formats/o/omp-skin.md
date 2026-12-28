@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: ["cos"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["SoftEther Corporation", "tsukulus"]
 first_released: "<=2013"
 date_basis: "sourced limit: the dates of the skins in the trial version of Charamin Studio, 18 March 2013"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["documentation", "developer"]
+needs: ["documentation"]
 ---
 
 # Charamin OMP skin
@@ -68,3 +68,4 @@ No description was found. Only the first bytes are known.
 
 - Date: the skins in the [trial version of Charamin Studio](https://archive.org/details/Charamin-Studio-Trial), 18 March 2013
 - [TrID: OMP Skin](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/cos-omp.trid.xml)
+- Developer: [Charamin](http://www.charamin.com/), copyright line (Japanese)
