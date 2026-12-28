@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # Paintpro (DOS)
@@ -26,7 +26,7 @@ A picture from Paintpro, a paint program for DOS that Vince Weaver wrote as a sc
 
 ## How to recognise it
 
-The file starts with `PAINTPROV5.0` or `PAINTPROV6.0`. The extension is `.ppp`; TrID also names `.tb1`.
+The file starts with `PAINTPROV5.0` or `PAINTPROV6.0`. The extension is `.ppp`; TrID also names `.tb1`, which the author's game TB1 uses.
 
 ## Versions and variants
 
@@ -47,7 +47,9 @@ Paintpro and the author's DOS programs, which he offers with their source. No ot
 
 ## Samples
 
-None recorded yet.
+- In the author's repository, version 6.0: [`XMASOPEN.PPP`](https://github.com/deater/dos_programs/blob/d29eefc00d6b1a0e50c9a731bba8b73f667197e3/xmas/XMAS96/XMASOPEN.PPP) (2,343 bytes), [`SHEPHERD.PPP`](https://github.com/deater/dos_programs/blob/d29eefc00d6b1a0e50c9a731bba8b73f667197e3/xmas/XMAS96/SHEPHERD.PPP) (5,421 bytes), [`TBGORG.PPP`](https://github.com/deater/dos_programs/blob/d29eefc00d6b1a0e50c9a731bba8b73f667197e3/paintpro.v6/TBGORG.PPP) (17,952 bytes)
+- Version 5.0: [`SHIPS.TB1`](https://github.com/deater/dos_programs/blob/d29eefc00d6b1a0e50c9a731bba8b73f667197e3/games/TB1/SHIPS.TB1) (4,182 bytes), [`TBSOBJ.TB1`](https://github.com/deater/dos_programs/blob/d29eefc00d6b1a0e50c9a731bba8b73f667197e3/games/TB1/TBSOBJ.TB1) (4,233 bytes), pictures of his game TB1
+- Text files of numbers, in the folder of version 5.0: [`TANKS.PPO`](https://github.com/deater/dos_programs/blob/d29eefc00d6b1a0e50c9a731bba8b73f667197e3/paintpro.v5/TANKS.PPO) (748 bytes), [`SANTA.PRO`](https://github.com/deater/dos_programs/blob/d29eefc00d6b1a0e50c9a731bba8b73f667197e3/paintpro.v5/SANTA.PRO) (953 bytes), [`SAMPLE.PPO`](https://github.com/deater/dos_programs/blob/d29eefc00d6b1a0e50c9a731bba8b73f667197e3/paintpro.v5/SAMPLE.PPO) (6,406 bytes). They begin with the word `PARTIAL`
 
 ## Original software
 

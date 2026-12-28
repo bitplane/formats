@@ -829,6 +829,7 @@
 | 1990 | [PaintShop Pro](formats/p/paintshop-pro.md) | psp pspimage jbr pspbrush jsl pfr tub pspmask pspframe pat tex msk | raster | open tool |
 | >=1990 | [PC/GEOS bitmap font](formats/p/pc-geos-font.md) | fnt | game graphics, sprite or bitmap font, vector | open tool |
 | 1990 | [Perfect Forms](formats/p/perfect-forms.md) | frm | vector | unproven decoder only |
+| <=1990 | [Personal Fonts Maker font](formats/p/personal-fonts-maker-font.md) | fnt set | game graphics, sprite or bitmap font | original software |
 | 1990 | [PhotoChrome](formats/p/photochrome.md) | pcs | raster | open tool |
 | ~1990 | [Photoshop brush](formats/p/photoshop-brush.md) | abr | raster | open tool |
 | ~1990 | [Pi (image format)](formats/p/pi-image-format.md) | pi | raster | open tool |
@@ -2889,7 +2890,6 @@
 | <=2000 | [Pacific Warriors Q textures](formats/p/pacific-warriors-q.md) | q | texture | open tool |
 | <=2000 | [Pan TBL mask](formats/p/pan-tbl.md) | tbl | raster | open tool |
 | <=2000 | [PBA Bowling 2 TEX texture](formats/p/pba-bowling-2-tex.md) | tex | texture | open tool |
-| <=2000 | [Personal Fonts Maker font](formats/p/personal-fonts-maker-font.md) | fnt set | game graphics, sprite or bitmap font | original software |
 | ~2000 | [PGX (JPEG 2000)](formats/p/pgx-jpeg-2000.md) | pgx | raster | library |
 | ~2000 | [PictureGear Pocket](formats/p/picturegear-pocket.md) | prc | raster | unproven decoder only |
 | <=2000 | [PicViewer STG](formats/p/picviewer-stg.md) | stg | document, catalogue or container | closed program only |
@@ -4797,6 +4797,7 @@
 | <=2016 | [Orbiter planet texture](formats/o/orbiter-planet-texture.md) | tex tree bin | texture, document, catalogue or container | open tool |
 | <=2016 | [Panono panorama (UPF)](formats/p/panono-upf.md) | upf | raster, document, catalogue or container | open tool |
 | 2016 | [Perfect Pix](formats/p/perfect-pix.md) | pph odd eve rwo rwe pct | raster | open tool |
+| <=2016 | [Photo Pos Pro objects (POBJS)](formats/p/photo-pos-pro-object.md) | pobjs pobj | vector, raster | original software |
 | <=2016 | [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md) | pxf pof ped kwk psf | vector | original software |
 | <=2016 | [RE Engine TEX texture](formats/r/re-engine-tex.md) | tex | texture | open tool |
 | <=2016 | [SDF package with textures (Snowdrop engine)](formats/s/snowdrop-sdf.md) | sdftoc sdfdata | document, catalogue or container, texture | open tool |
@@ -6132,7 +6133,6 @@
 |  | [PHD (Netlib polyhedra)](formats/p/phd-netlib.md) | phd | 3D model or scene | open tool |
 |  | [Philips PAR/REC](formats/p/philips-par-rec.md) | par rec | raster, scientific or geospatial | library |
 |  | [Photo Aging (FFX)](formats/p/photo-aging-ffx.md) | ffx | raster | closed program only |
-|  | [Photo Pos Pro objects (POBJS)](formats/p/photo-pos-pro-object.md) | pobjs pobj | vector, raster | original software |
 |  | [PhotoForLife (ABM)](formats/p/photoforlife-abm.md) | abm | document, catalogue or container | closed program only |
 |  | [PhotoFrame show (LFS)](formats/p/photoframe-show.md) | lfs | document, catalogue or container | closed program only |
 |  | [Photoshop Color Swatches](formats/p/photoshop-color-swatches.md) | aco | raster, vector | open tool |

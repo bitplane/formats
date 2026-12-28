@@ -7,8 +7,8 @@ extensions: ["fnt", "set"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Cloanto"]
-first_released: "<=2000"
-date_basis: "sourced limit: the date of the free copy on Aminet"
+first_released: "<=1990"
+date_basis: "sourced limit: the dates of the character sets in the package on Aminet, 21 June 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Personal Fonts Maker font
@@ -49,7 +49,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In the [package on Aminet](http://aminet.net/package/gfx/edit/PFM) by the maker, fonts of May 1991 in `PFM/PFM_Fonts/`: `Gemini_16.fnt` (3,332 bytes), `Andromeda_16.fnt` (3,496), `Oberon_16.fnt` (3,712)
+- Character sets of June 1990 in `PFM/PFM_CharSets/`: `7BIT/7USA.set` (1,808 bytes), `C64/C64CHR1.set` (2,576), `Macintosh.set` (3,630), `Amiga.set` (3,992)
 
 ## Original software
 
@@ -107,5 +108,6 @@ None recorded yet.
 
 ## Sources
 
+- Date: the list of files in [the package on Aminet](http://aminet.net/package/gfx/edit/PFM), with character sets of 21 June 1990
 - [TrID's list](https://mark0.net/soft-trid-deflist.html): the name `PDM DEFS`
 - [Personal Fonts Maker on Aminet](http://aminet.net/package/gfx/edit/PFM)
