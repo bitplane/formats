@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples", "documentation"]
 ---
@@ -82,6 +82,7 @@ What the unpacked data looks like was not found in any source.
 - The maker says of `.monojson` only that it is plain text, made for keeping drawings under version control, and that editing it by hand or a bad merge can spoil a file. The names of its fields were not found.
 - [monodraw-mcp](https://codeberg.org/jasonfagan/monodraw-mcp) is another tool for both forms (not checked: the site refuses automated readers).
 - The JSON written by the command line tool would be the easiest way to learn more about the drawing itself. Its structure isn't recorded here.
+- Monodraw also has snippets, shapes of the user's own that can be used again. A list of file endings gives them the ending `.monosnippet`; the maker's changelog does not name one.
 
 ## Sources
 

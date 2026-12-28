@@ -3,7 +3,7 @@ id: poser-files
 name: "Poser scene and library files (PZ3, CR2, PP2, PZ2 …)"
 also_known_as: ["Poser Scene", "Poser Character", "Poser Prop", "Poser Pose", "CR2"]
 kinds: ["3D model or scene", "animation"]
-extensions: ["pz3", "pzz", "cr2", "crz", "pp2", "ppz", "pz2", "p2z", "fc2", "fcz", "hr2", "hrz", "hd2", "hdz", "lt2", "ltz", "cm2", "cmz", "mc6", "mcz", "mt5", "mz5"]
+extensions: ["pz3", "pzz", "cr2", "crz", "pp2", "ppz", "pz2", "p2z", "fc2", "fcz", "hr2", "hrz", "hd2", "hdz", "lt2", "ltz", "cm2", "cmz", "mc6", "mcz", "mt5", "mz5", "rsr"]
 mime_types: []
 platforms: ["Windows", "Macintosh"]
 developers: ["Fractal Design", "MetaCreations", "Bondware"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date"]
+needs: ["samples", "date", "original software"]
 ---
 
 # Poser scene and library files (PZ3, CR2, PP2, PZ2 …)
