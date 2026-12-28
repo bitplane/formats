@@ -7,8 +7,8 @@ extensions: ["drw", "mdb", "accdb"]
 mime_types: []
 platforms: []
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2000"
+date_basis: "sourced limit: a description of the format of 15 May 2000 is named in a manual"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "samples", "documentation", "second reader"]
+needs: ["date", "developer", "samples", "documentation"]
 ---
 
 # FalconView drawing
@@ -46,6 +46,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/falconview/falconview.htm) and [on its shapes](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/falconview/Feature_Representation.htm)
+- [Moving-Map Composer, manual of version 3.5](https://archive.org/details/DTIC_ADA415697), US Naval Research Laboratory, June 2003: says that the drawings are Microsoft Access files and names the description of the format
+- [ViewPoint User's Guide 2.1.2](https://archive.org/details/manualzilla-id-6866008): a program that imports the `.drw` files
 
 ## Samples
 
@@ -80,10 +82,11 @@ The numbers of the types, and how size and style are written, are not known.
 
 ## Open questions and notes
 
-None.
+- Still to find: Falconview Drawing File Format Interface Control Document, 15 May 2000, for FalconView 3.1.1
 
 ## Sources
 
-- Date: no source
+- Date: [Moving-Map Composer, manual of version 3.5](https://archive.org/details/DTIC_ADA415697), which names that description
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/falconview/falconview.htm)
 - [on its shapes](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/falconview/Feature_Representation.htm)
+- [ViewPoint User's Guide 2.1.2](https://archive.org/details/manualzilla-id-6866008)

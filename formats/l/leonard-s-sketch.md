@@ -57,7 +57,7 @@ None found.
 
 ## Technical specification
 
-Whether the file differs from other ObjectGraphics files is not known.
+Not known. By PC Magazine, ObjectGraphics files have a head, then an object `TGraphSpace` and one called `TPicture`. The word `GraphSpace` near the start of these files suggests the same thing without the head `OGL_FILE`, but that is a guess.
 
 ## Open questions and notes
 
@@ -69,3 +69,4 @@ Whether the file differs from other ObjectGraphics files is not known.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/LEONARD%27s_Sketch), CC0
 - [dexvert: `src/format/image/leonardsSketchDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/leonardsSketchDrawing.js)
 - [TrID definitions](https://mark0.net/soft-trid-deflist.html)
+- [PC Magazine, 14 April 1992: files of ObjectGraphics](https://archive.org/details/PC-Mag-1992-04-14)

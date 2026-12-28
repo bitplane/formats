@@ -6,9 +6,9 @@ kinds: ["vector", "scientific or geospatial"]
 extensions: []
 mime_types: []
 platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Government of Alberta"]
+first_released: "<=1990"
+date_basis: "sourced limit: a conference paper of 1990 describes it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "documentation", "samples", "second reader"]
+needs: ["date", "documentation", "samples", "second reader"]
 ---
 
 # Digital Map Data Format
 
-DMDF is a text format for topographic maps. Its objects are marked with the feature codes of a Canadian standard, the CCSM National Standards for the Exchange of Digital Topographic Data.
+DMDF is a text format for topographic maps. It was made for the digital maps of Alberta in Canada at a scale of 1:20,000 and then used elsewhere too, as there was hardly anything else. British Columbia built its own [MOEP map file](../b/bc-moep.md) on it. Its objects are marked with the feature codes of a Canadian standard, the CCSM National Standards for the Exchange of Digital Topographic Data.
 
 ## How to recognise it
 
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/dmdf/dmdf.htm).
 - [FME's list of the fields](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/dmdf/Feature_Representation.htm).
+- [GIS 90, papers of a symposium in Victoria, Canada](https://archive.org/details/micro_IA40243308_2431), 1990: a paper on Canadian exchange formats, page 273 of the book, has a paragraph on DMDF
 
 ## Samples
 
@@ -59,7 +60,7 @@ None recorded yet.
 
 ## Technical specification
 
-The layout of the text is not known. What the file can hold:
+The layout of the text is not known. It is ASCII with fields of a fixed width: 10 digits for x and y, 8 for the height. The head is very short. What the file can hold:
 
 | Type | Contents |
 |---|---|
@@ -71,10 +72,10 @@ The feature code has up to 10 letters and digits. The rotation is counted anticl
 
 ## Open questions and notes
 
-- Who made the format, and when, was not found.
+- The year in which it was made was not found.
 
 ## Sources
 
-- Date: no source
+- Date: [GIS 90, papers of a symposium in Victoria, Canada](https://archive.org/details/micro_IA40243308_2431) (1990)
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/dmdf/dmdf.htm)
 - [FME's list of the fields](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/dmdf/Feature_Representation.htm)

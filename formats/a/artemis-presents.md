@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [TrID's list](https://mark0.net/soft-trid-deflist.html)
+- [A NASA report of July 1994](https://archive.org/details/NASA_NTRS_Archive_19940031227), section 2.2.3: what the program was used for. It joined texts and drawings with charts that the planning program had written as plot files (HP-GL, HP-GL/2 or text)
 
 ## Samples
 
@@ -67,3 +68,4 @@ None recorded yet.
 ## Sources
 
 - [TrID's list](https://mark0.net/soft-trid-deflist.html)
+- [A NASA report of July 1994](https://archive.org/details/NASA_NTRS_Archive_19940031227)

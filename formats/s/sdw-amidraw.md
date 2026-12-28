@@ -24,7 +24,7 @@ needs: ["specification", "reverse engineering", "documentation"]
 
 SDW is a vector graphics format associated with [Ami Pro](https://fileformats.archiveteam.org/wiki/Ami_Pro) and [Lotus Word Pro](https://fileformats.archiveteam.org/wiki/Lotus_Word_Pro).
 
-At least some versions are associated with something called AmiDraw (a component of Ami Pro? or maybe AmiDraw is the name of the format?).
+The Ami Pro User's Guide of 1993 calls AmiDraw a collection of 100 pieces of clip art that came with the program.
 
 ## How to recognise it
 
@@ -58,7 +58,7 @@ None found.
 ## Original software
 
 - Lotus Ami Pro 1.2, 3.0 and 3.1; Windows 16-bit; full program
-- Lotus Ami Pro 1.2 for Windows is on archive.org; KeyView Pro, the converter dexvert runs, is there as KeyViewPro
+- [Lotus Ami Pro 1.2B](https://archive.org/details/lotus-ami-pro-1.2b) (1991) and [another copy of it](https://archive.org/details/lotus-ami-pro-1.2-b-for-windows-1.2-b-1991-01-3.5-720-k-english) on floppy disks for Windows 2. KeyView Pro, the converter dexvert runs, is there as KeyViewPro
 
 ## Related formats
 
@@ -84,3 +84,4 @@ Not known.
 - <https://pronom.nationalarchives.gov.uk/x-fmt/290>
 - <https://archive.org/details/lotus-ami-pro-3.1>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (AmiDraw Drawing)
+- [Ami Pro User's Guide (1993), only seen in the search view of the book](https://archive.org/details/bwb_Y0-BVZ-471)

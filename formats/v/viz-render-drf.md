@@ -7,8 +7,8 @@ extensions: ["drf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Autodesk"]
-first_released: "<=2006"
-date_basis: "sourced limit: the year of a book on the program"
+first_released: "<=2005"
+date_basis: "sourced limit: the year of the first book on the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -55,7 +55,7 @@ None recorded yet.
 ## Original software
 
 - VIZ Render itself was part of a CAD program and was not found on its own
-- The book [Mastering Autodesk VIZ Render](https://archive.org/details/masteringautodes0000aubi_p9q8) (2006) by Paul F. Aubin, to borrow at the Internet Archive. It was not opened for this page
+- The book [Mastering Autodesk VIZ Render](https://archive.org/details/masteringautodes0000aubi_p9q8) (2006) by Paul F. Aubin, to borrow at the Internet Archive. The first edition, [Mastering VIZ Render](https://archive.org/details/masteringvizrend0000aubi) (2005), came with a disc and says that the program was new with Architectural Desktop 2005. Neither was opened for this page
 
 ## Related formats
 
@@ -72,6 +72,7 @@ Not described by the maker. The unit of length in VIZ Render is always the metre
 
 ## Sources
 
-- The date: [Mastering Autodesk VIZ Render](https://archive.org/details/masteringautodes0000aubi_p9q8), from the entry in the catalogue
+- Date: [Mastering VIZ Render](https://archive.org/details/masteringvizrend0000aubi) (2005), from the entry in the catalogue
+- [Mastering Autodesk VIZ Render](https://archive.org/details/masteringautodes0000aubi_p9q8), the same
 - [VIZ Render files](https://help.autodesk.com/cloudhelp/2015/ENU/3DSMax/files/GUID-D6442E00-DF02-4409-BE5B-5183E3441B90.htm)
 - [Working with files from VIZ Render](https://help.autodesk.com/cloudhelp/2015/ENU/3DSMax/files/GUID-CAEFA579-8070-4505-A507-536BC3CC957E.htm)

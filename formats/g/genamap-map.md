@@ -5,10 +5,10 @@ also_known_as: ["Genasys GenaMap"]
 kinds: ["vector"]
 extensions: ["fh", "ff", "fl", "fe", "fn", "fc", "ft", "tg", "ts"]
 mime_types: []
-platforms: []
+platforms: ["Unix"]
 developers: ["Genasys"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: a report of 1999 on the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "platform", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # GenaMap map
@@ -33,6 +33,7 @@ Look for a file ending in `.FH`. It is the header and gives the type number of t
 - Type 3: a table of attributes.
 - Type 4: flat maps with points, lines and areas.
 - Type 5: the same with heights.
+- Type 7: pictures made of pixels. The place of an imported picture on the map stands in the `.IF` and `.FH` files.
 - Type 10: maps with text labels.
 
 ## What opens it
@@ -46,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [FME: Genasys GenaMap reader](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/genamap/genamap.htm)
+- [GIS prototyping with Genasys products](https://archive.org/details/micro_IA40243302_0515), a Canadian report of 1999: how pictures and maps are brought into GenaMap
 
 ## Samples
 
@@ -53,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+GenaMap by Genasys, for Unix with X11. No copy was found.
 
 ## Related formats
 
@@ -83,5 +85,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [GIS prototyping with Genasys products](https://archive.org/details/micro_IA40243302_0515) (1999)
 - [FME: Genasys GenaMap reader](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/genamap/genamap.htm)

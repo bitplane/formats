@@ -7,8 +7,8 @@ extensions: ["daz", "dso", "dsd", "dsv"]
 mime_types: []
 platforms: ["Windows", "macOS"]
 developers: ["DAZ 3D"]
-first_released: ""
-date_basis: ""
+first_released: "<=2007"
+date_basis: "sourced limit: a review of version 1.4.16"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -75,3 +75,4 @@ Not published, and no description by others was found. The maker only says: bina
 
 - [list of file endings](http://docs.daz3d.com/public/software/dazstudio/4/referenceguide/tech_articles/file_extensions/start)
 - [introduction to the DSON specification](http://docs.daz3d.com/doku.php/public/dson_spec/start)
+- Date: [ATPM, January 2007](https://archive.org/details/ATPMezineVolume13), a review of DAZ Studio 1.4.16. It is a limit for the program

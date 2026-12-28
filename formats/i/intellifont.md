@@ -45,14 +45,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Wikipedia: Intellifont](https://en.wikipedia.org/wiki/Intellifont)
 - [Just Solve the File Format Problem: IntelliFont](http://fileformats.archiveteam.org/wiki/IntelliFont)
+- [Peter Karow: Digital Typefaces, Description and Formats (1994)](https://archive.org/details/digital-typefaces-description-and-formats), chapter 8.2 by Jochen Lau: what the files of a font disk are for
+- [AmigaWorld Tech Journal, October 1991](https://archive.org/details/AmigaWorld_Tech_Journal_Volume_1_Number_4_1991-10_IDG_Communications_US), "Font Formats", pages 52 and 53: for programmers, without a full layout
 
 ## Samples
 
-- [Aminet: text/ifont](http://aminet.net/text/ifont) (address from Just Solve, not opened)
+- [Aminet: text/ifont](http://aminet.net/text/ifont), 75 packages of fonts for the Amiga, the oldest from March 1992
 
 ## Original software
 
-None recorded yet.
+- [HP Intellifont Kit 1.1](https://archive.org/details/IFW11_ZIP) (1992) at the Internet Archive, to use the fonts with Windows and a LaserJet III. It was not opened for this page
 
 ## Related formats
 
@@ -61,7 +63,17 @@ None recorded yet.
 
 ## Technical specification
 
-No layout has been found. HP's PCL manuals point to a paper called Intellifont Scalable Typeface Format for it, which was not found on the web.
+The exact layout has not been found. HP's PCL manuals and the book by Karow point to a paper called Intellifont Scalable Typeface Format (Agfa Compugraphic, 1991) for it, which was not found on the web.
+
+What the book and an article for Amiga programmers say:
+
+- A disk of fonts has a directory, an index of the fonts, and two files for each font: the font attribute file and the font display file.
+- The directory is text. It has the size and date of the disk and the name of each font, says whether it is for text or for headlines, and names its kerning table.
+- The font attribute file has the licence, the numbers of the characters, their widths and other measures.
+- The font display file has the outlines and the rules for fitting them to the dots of a small letter.
+- Each file is divided into blocks that are known by a 16-bit number, the key name. The list at the start of the file gives for each key name the value itself or the place of the block.
+- Numbers have the low byte first, on the Amiga too.
+- The curves are not Béziers. The file has points on the outline, with further points that belong to them.
 
 ## Open questions and notes
 
@@ -72,3 +84,6 @@ None recorded yet.
 - Date, printers and Amiga: [Wikipedia: Intellifont](https://en.wikipedia.org/wiki/Intellifont)
 - First bytes: [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
 - [Just Solve the File Format Problem: IntelliFont](http://fileformats.archiveteam.org/wiki/IntelliFont)
+- [Peter Karow: Digital Typefaces, Description and Formats (1994)](https://archive.org/details/digital-typefaces-description-and-formats)
+- [AmigaWorld Tech Journal, October 1991](https://archive.org/details/AmigaWorld_Tech_Journal_Volume_1_Number_4_1991-10_IDG_Communications_US)
+- [HP: PCL 5 Printer Language Technical Reference](https://archive.org/details/printermanual-pcl-5-printer-language-technical-reference)

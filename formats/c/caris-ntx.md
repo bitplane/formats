@@ -49,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/ntx/ntx.htm), [on its features](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/ntx/Feature_Representation.htm) and [on the head](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/ntx/Headers.htm)
 - [Manual of NTXShape](https://ntxshape.sourceforge.net/user_manual.html), by ESRI Canada
+- [Users' Guide to the Digital Topographic Data Base of New Brunswick](https://archive.org/details/manualzilla-id-6857685), version 1.1, January 1998: how the maps of a Canadian province were given out as NTX. The files are about half as large as those that CARIS works with and leave out which lines and areas touch
 
 ## Samples
 
@@ -90,7 +91,7 @@ The arrangement of the bytes is not known.
 
 ## Open questions and notes
 
-None.
+- Maps of New Brunswick were sold on CD-ROM as `NBccnn.NTX`. Look for such a disc
 
 ## Sources
 
@@ -98,3 +99,4 @@ None.
 - [on its features](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/ntx/Feature_Representation.htm)
 - [on the head](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/ntx/Headers.htm)
 - [Manual of NTXShape](https://ntxshape.sourceforge.net/user_manual.html)
+- [Users' Guide to the Digital Topographic Data Base of New Brunswick](https://archive.org/details/manualzilla-id-6857685)

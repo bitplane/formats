@@ -7,8 +7,8 @@ extensions: ["gsb"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Golden Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1991"
+date_basis: "sourced limit: a magazine of March 1991 names the boundary files"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [GSI, GSB: file description](https://surferhelp.goldensoftware.com/subsys/subsys_gsigsb_hid_gsigsb_filedesc.htm), Surfer's help
 - [GSB export](https://grapherhelp.goldensoftware.com/Gsb-Export.htm), Grapher's help
+- [Surfer 8 User's Guide](https://archive.org/details/manualzilla-id-6856456), page 586: the file holds lines, areas and points, without their look. The samples `Demogrid.gsb` and `CA.GSB` came with the program
 
 ## Samples
 
@@ -52,6 +53,8 @@ None recorded yet.
 ## Original software
 
 Surfer and Grapher by Golden Software.
+
+- [Surfer 6](https://archive.org/details/surfer-6) (1996) and [Surfer 7](https://archive.org/details/surfer-7) (1999) at the Internet Archive. Neither was opened for this page
 
 ## Related formats
 
@@ -77,6 +80,9 @@ The bytes of the format are not known.
 
 ## Sources
 
-- Date: no source
+- Date: [Computer Graphics World, March 1991](https://archive.org/details/computer-graphics-world-march-1991), which says that MapViewer imports Golden Software boundary files. It does not give their ending
 - [GSI, GSB: file description](https://surferhelp.goldensoftware.com/subsys/subsys_gsigsb_hid_gsigsb_filedesc.htm)
 - [GSB export](https://grapherhelp.goldensoftware.com/Gsb-Export.htm)
+- [Surfer 8 User's Guide](https://archive.org/details/manualzilla-id-6856456)
+- [Surfer 6](https://archive.org/details/surfer-6)
+- [Surfer 7](https://archive.org/details/surfer-7)

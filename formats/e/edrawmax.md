@@ -52,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [eddx2json.py](https://github.com/SuxLeing/Eddx2JSON/blob/4737ee2a25600759ecc0edb03afcec7b2432cb15/eddx2json.py), an independent reader for mind maps
 - [SKILL.md](https://github.com/shaowen310/skills/blob/f8533fd117d8ed24f296b7d15e72c28e1d2c2fa4/eddx-translate/SKILL.md), instructions for an AI tool that translates the text in EDDX files
 - [parse.rs](https://github.com/Treboroliver/rdrawcraft/blob/9bc3ea6895b62a1c28272e467f370bab77df064e/crates/eddx/src/parse.rs), a reader in Rust from a project made with AI tools. It guesses at many names and disagrees with the description above; see the notes
+- [Edraw Max 7.9, guide in French](https://archive.org/details/manualzilla-id-6380415): names `.edx` and `.eddx` as the two project files that can be edited again, and says that only `.eddx` can hold attached files
 
 ## Samples
 
@@ -117,3 +118,4 @@ A point of the shape is at `GPinX` + (x − `LocPinX`) on the page; with `FlipX`
 - [eddx2json.py](https://github.com/SuxLeing/Eddx2JSON/blob/4737ee2a25600759ecc0edb03afcec7b2432cb15/eddx2json.py)
 - [SKILL.md](https://github.com/shaowen310/skills/blob/f8533fd117d8ed24f296b7d15e72c28e1d2c2fa4/eddx-translate/SKILL.md)
 - [parse.rs](https://github.com/Treboroliver/rdrawcraft/blob/9bc3ea6895b62a1c28272e467f370bab77df064e/crates/eddx/src/parse.rs)
+- [Edraw Max 7.9, guide in French](https://archive.org/details/manualzilla-id-6380415)

@@ -5,10 +5,10 @@ also_known_as: ["CGDEF"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["cgdef"]
 mime_types: []
-platforms: []
+platforms: ["Classic Mac OS"]
 developers: ["ComGraphix"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1991"
+date_basis: "sourced limit: a magazine of August 1991 names the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "documentation", "platform", "second reader"]
+needs: ["date", "samples", "documentation", "second reader"]
 ---
 
 # ComGraphix Data Exchange Format
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-MapGraphix.
+MapGraphix for the Macintosh, by ComGraphix of Clearwater, Florida. In 1991 the part that took maps in and gave them out was called MapLink. No copy was found.
 
 ## Related formats
 
@@ -75,6 +75,6 @@ None.
 
 ## Sources
 
-- Date: no source
+- Date: [MacWEEK, 20 August 1991](https://archive.org/details/mac-week-v-5-n-29). It is a limit for the program; the format is not named there
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/cgdef/cgdef.htm)
 - [on its shapes](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/cgdef/Feature_Representation.htm)

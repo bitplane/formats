@@ -5,7 +5,7 @@ also_known_as: ["VCam graphics", "muplotml"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["xvc", "xvz"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Linux"]
 developers: ["SciFace"]
 first_released: ""
 date_basis: "no source"
@@ -52,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 MuPAD was made at the University of Paderborn and then by SciFace, which MathWorks bought in 2008. Scientific Word uses it for its plots.
+- [MuPAD Pro 3.1.1](https://archive.org/details/mupad_pro_311) for Windows and [MuPAD 3.2.0](https://archive.org/details/mupad-3.2.0-2-linux-i386) for Linux, at the Internet Archive. Neither was opened for this page
 
 ## Related formats
 
@@ -90,3 +91,5 @@ Some files also carry `PropCat` and `PropInfo` elements, which list the settings
 
 - Date: no source
 - Maker and history: [MuPAD](https://en.wikipedia.org/wiki/MuPAD), Wikipedia
+- [MuPAD Pro 3.1.1](https://archive.org/details/mupad_pro_311)
+- [MuPAD 3.2.0](https://archive.org/details/mupad-3.2.0-2-linux-i386)

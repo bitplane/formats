@@ -7,8 +7,8 @@ extensions: ["sif"]
 mime_types: []
 platforms: ["VMS"]
 developers: ["Intergraph"]
-first_released: "<=1985"
-date_basis: "sourced limit: Laser-Scan's description names an Intergraph manual of 12 May 1985"
+first_released: "1979"
+date_basis: "sourced: a report for the US Army of November 1984"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["documentation", "second reader", "specification"]
+needs: ["documentation", "specification"]
 ---
 
 # Intergraph SIF
@@ -47,6 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [SIF format description](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_DOC/CONVERT/REFERENCE/SIF_FORMAT.RNO), Laser-Scan, after Intergraph's manual DIXD4110
 - The converter that writes the format, among others [SIFDID.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFDID.SRC) (first command), [SIFLST.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFLST.SRC) (lines), [SIFCIR.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFCIR.SRC) (circles), [SIFARC.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFARC.SRC) (arcs), [SIFTXT.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFTXT.SRC) (texts), [SIFSYM.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFSYM.SRC) (symbols)
+- [Graphics Translators for Computer-Aided Drafting and Design](https://archive.org/details/DTIC_ADA148892), a report for the US Army, November 1984: pages 11 and 12 tell where the format comes from and what kinds of command it has
+- [Software Conversion of SLF to SIF](https://archive.org/details/DTIC_ADA161086), July 1985: programs for the US Army on VAX/VMS that turn map data in the format SLF into SIF and back
 
 ## Samples
 
@@ -54,7 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-Intergraph's drawing systems. The LAMPS system of Laser-Scan could read and write the format.
+Intergraph's drawing systems. Two pairs of programs moved the files to and from Intergraph's own drawings: Translator-In and Translator-Out (TRI, TRO), and Binary Tape Input and Output (BTI, BTO). The LAMPS system of Laser-Scan could read and write the format. In 1984 most makers of drawing systems for architects and engineers offered a translator for it.
 
 ## Related formats
 
@@ -95,7 +97,7 @@ ASCII lines of 40 to 80 characters, normally 72, filled up with blanks. A longer
 - For circles, the list in Laser-Scan's description gives the centre as `CE=`, its detailed part as `OR=`. The converter writes `CE=`, followed by the key `P1=` twice.
 - SIF2IFF also knows the commands `PTN`, `TPC`, `PAR`, `PLN`, `CLP` and `PA3`.
 - [Andor SIF](../a/andor-sif.md) and [NXEngine sprite information (SIF)](../n/nxengine-sif.md) have the same ending and nothing to do with it.
-- Still to find: Intergraph's own manual
+- Still to find: Intergraph's own manuals. The US Army's report names two: SIF Users Guide (DIXD0500, 15 November 1980) and SIF Command Language Implementation (DIXD1300, 30 May 1982). Laser-Scan used a third, DIXD4110
 - Still to find: the binary form, if there was one
 
 ## Sources
@@ -107,3 +109,5 @@ ASCII lines of 40 to 80 characters, normally 72, filled up with blanks. A longer
 - [SIFARC.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFARC.SRC)
 - [SIFTXT.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFTXT.SRC)
 - [SIFSYM.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFSYM.SRC)
+- Date: [Graphics Translators for Computer-Aided Drafting and Design](https://archive.org/details/DTIC_ADA148892)
+- [Software Conversion of SLF to SIF](https://archive.org/details/DTIC_ADA161086)

@@ -6,7 +6,7 @@ kinds: ["vector", "scientific or geospatial"]
 extensions: ["crd", "inp", "mos"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Moss Systems"]
 first_released: "<=1986"
 date_basis: "sourced limit: date in the source of Laser-Scan's writer; it follows a MOSS document that was first published in 1975 and revised in 1981"
 registry_ids:
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["developer", "documentation", "specification", "software that opens it"]
+needs: ["documentation", "specification", "software that opens it"]
 ---
 
 # MOSS GENIO
 
-Text format for lines in space from the program MOSS. Road builders still use it: road design programs write it, and surveying programs read it. A model is made of named strings, and each string is a row of points. The name comes from GENIO, the command of MOSS for "general input and output".
+Text format for lines in space from the program MOSS. Road builders still use it: road design programs write it, and surveying programs read it. MOSS and GENIO were trade marks of Moss Systems Limited. A model is made of named strings, and each string is a row of points. The name comes from GENIO, the command of MOSS for "general input and output".
 
 ## How to recognise it
 
@@ -37,6 +37,7 @@ GENIO has several numbered options for different kinds of data. Only 080, the ge
 | Program | What it does |
 |---|---|
 | [Trimble Access](https://help.fieldsystems.trimble.com/trimble-access/latest/en/genioroad-define.htm) (closed) | Its part for roads shows the strings of a file and makes a road from them. |
+| TopSURV (closed) | imports and exports points as MOSS GENIO |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -46,6 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [GENIO roads](https://help.fieldsystems.trimble.com/trimble-access/latest/en/genioroad-intro.htm), help of Trimble Access, with the endings
 - [To export GENIO files from 12d Model](https://help.fieldsystems.trimble.com/trimble-access/latest/en/genioroad-export-from-12dmodel.htm), Trimble
 - The converter itself: [IFFBDY.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/I2MOSS/SRC/IFFBDY.SRC) (head and end lines) and [MOSCOD.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/I2MOSS/SRC/MOSCOD.SRC) (points)
+- [TopSURV Reference Manual](https://archive.org/details/manualzilla-id-5908989), whose appendix (page A-15) shows an example of a file
+- [Manual of the GTS-700](https://archive.org/details/manualzilla-id-6274204), a surveying instrument that saves points as MOSS GENIO, in Spanish. It names the owner of the trade marks
 
 ## Samples
 
@@ -86,7 +89,7 @@ As written by the converter. A file is a set of cards: ASCII lines of 80 charact
 - The description says that the offset is first northing, then easting, and the end pair the other way round. The converter writes the X offset of the map first, that is the easting. One of the two must be wrong, and no file was compared.
 - A string that passes through the end pair needs another pair, for example 9999.999 twice.
 - With an offset, no coordinate may be negative.
-- Still to find: maker and platforms from a source
+- Still to find: the platforms from a source
 - Still to find: the MOSS document itself
 - Still to find: the other options of GENIO
 
@@ -98,3 +101,5 @@ As written by the converter. A file is a set of cards: ASCII lines of 80 charact
 - [GENIO roads](https://help.fieldsystems.trimble.com/trimble-access/latest/en/genioroad-intro.htm)
 - [To define a GENIO road](https://help.fieldsystems.trimble.com/trimble-access/latest/en/genioroad-define.htm)
 - [To export GENIO files from 12d Model](https://help.fieldsystems.trimble.com/trimble-access/latest/en/genioroad-export-from-12dmodel.htm)
+- [TopSURV Reference Manual](https://archive.org/details/manualzilla-id-5908989)
+- [Manual of the GTS-700](https://archive.org/details/manualzilla-id-6274204)

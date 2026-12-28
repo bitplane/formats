@@ -5,19 +5,19 @@ also_known_as: ["XWinPlot layout"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["xwp"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Bruker"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: installation guide of the program package"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "platform", "software that opens it", "second reader"]
+needs: ["date", "samples", "software that opens it", "second reader"]
 ---
 
 # XWIN-PLOT layout
@@ -34,12 +34,13 @@ The one example seen says version 4.7. Other versions were not seen.
 
 ## What opens it
 
-No other program that reads the file was found.
+XWIN-PLOT itself opens the files, and the command `autoplot` of XWIN-NMR prints a spectrum with a saved layout. No other program that reads them was found.
 
 ## Documentation
 
 - [XWIN-PLOT](https://users.wfu.edu/wrightmw/xwinplot.html), a guide for users at Wake Forest University. It shows how layouts are saved and used, not what is in them.
 - [service-dept.xwp](https://github.com/CamNMRService/cam-ts3/blob/30a4ef21c9c92d2f299e46428b5f12799601bbf7/layouts/service/service-dept.xwp), a layout of a university service. The section below was read from it.
+- [XWIN-NMR Processing Manual](https://archive.org/details/manualzilla-id-5769578), Bruker: the commands `xwinplot` and `autoplot`
 
 ## Samples
 
@@ -48,6 +49,7 @@ No other program that reads the file was found.
 ## Original software
 
 XWIN-PLOT and XWIN-NMR (Bruker).
+Bruker's installation guide of 2004 for Windows XP lists XWIN-PLOT as a part of the package NMR SUITE 3.5. No copy of the program was found.
 
 ## Related formats
 
@@ -78,6 +80,8 @@ The number after the name in the first lines looks like a version of that kind o
 
 ## Sources
 
-- Date: no source
+- Date: [NMR SUITE 3.5 Installation Guide, 2004](https://archive.org/details/manualzilla-id-5677616)
 - [XWIN-PLOT](https://users.wfu.edu/wrightmw/xwinplot.html)
 - [service-dept.xwp](https://github.com/CamNMRService/cam-ts3/blob/30a4ef21c9c92d2f299e46428b5f12799601bbf7/layouts/service/service-dept.xwp)
+- [Bruker: XWIN-NMR Processing Manual](https://archive.org/details/manualzilla-id-5769578)
+- [Bruker: NMR SUITE 3.5 Installation Guide for Windows XP, 2004](https://archive.org/details/manualzilla-id-5677616)

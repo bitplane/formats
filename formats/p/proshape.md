@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["proShapeDrawing"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "reverse engineering", "documentation"]
 ---
@@ -76,7 +76,7 @@ None found.
 ## Original software
 
 - Pro-Shape 1.1 (1991); Windows 16-bit; shareware
-- Pro-Shape v1.1 on archive.org
+- [Pro-Shape 1.1](https://archive.org/details/PSHAPE11_ZIP) at the Internet Archive
 
 ## Related formats
 

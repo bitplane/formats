@@ -7,8 +7,8 @@ extensions: ["kvb"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["MSR Enterprises"]
-first_released: "<=2004"
-date_basis: "sourced limit: version 4.01"
+first_released: "<=1996"
+date_basis: "sourced limit: a magazine of July 1996 names the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -69,5 +69,6 @@ The name `CDrawText` looks like the name of a class in a program written with Mi
 
 ## Sources
 
-- The date: [Klick-N-View Business Cards](https://archive.org/details/tucows_373673_Klick-N-View_Business_Cards) and the maker's page
+- Date: [PC Computing, July 1996](https://archive.org/details/pc-computing-magazine-v9i7), which names it as a program for Windows 95
+- [Klick-N-View Business Cards](https://archive.org/details/tucows_373673_Klick-N-View_Business_Cards)
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/k/kvb-knvbc.trid.xml)

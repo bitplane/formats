@@ -7,8 +7,8 @@ extensions: ["mwf", "mwx"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Autodesk"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2003"
+date_basis: "sourced limit: the help file of the viewer"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -33,6 +33,8 @@ The `.mwx` form is XML. The first bytes of `.mwf` weren't found.
 - `.mwf`: the form for the browser.
 - `.mwx`: the same as XML, for editing by programs.
 
+Release 6.5 (2004) changed the `.mwf` form. MapGuide Author converts older files when it opens them.
+
 ## What opens it
 
 | Program | What it does |
@@ -45,6 +47,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Autodesk: migrating from MapGuide 6.5](http://images.autodesk.com/apac_sapac_main/files/migrating_from_autodesk_mapguide_60.5_to_the_new_mapguide_technology.pdf)
+- [What's New in Release 6.5](https://archive.org/details/manualsbase-id-67914), Autodesk, April 2004: the new form of the file
+- [Help of MapGuide Viewer](https://archive.org/details/manualzilla-id-6802908) (2003, in German): how a map is called from a web page
 
 ## Samples
 
@@ -68,5 +72,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Autodesk MapGuide Viewer help, 2003](https://archive.org/details/manualzilla-id-6802908)
 - [Autodesk: migrating from MapGuide 6.5](http://images.autodesk.com/apac_sapac_main/files/migrating_from_autodesk_mapguide_60.5_to_the_new_mapguide_technology.pdf)
+- [Autodesk MapGuide: What's New in Release 6.5](https://archive.org/details/manualsbase-id-67914)
+- [Autodesk MapGuide Viewer help, 2003 (in German)](https://archive.org/details/manualzilla-id-6802908)

@@ -71,10 +71,11 @@ The rest isn't known.
 
 ## Open questions and notes
 
-None recorded yet.
+- The guide of [Li'l Bits Star Trek Font Pack](https://archive.org/details/bitstream-lil-bits-the-star-trek-font-pack-17051-a01) (1992), a set of Bitstream's fonts, says that MakeUp needs newer files to work with it. So there may be two versions
 
 ## Sources
 
 - Date: [WinWorld](https://winworldpc.com/product/bitstream-makeup), which dates version 1.0 to 1992
 - [TrID's definition of the document](https://mark0.net/soft-trid-deflist-m.html), `mku.trid.xml` in its pack of definitions
 - [TrID's definition of the picture library](https://mark0.net/soft-trid-deflist-p.html), `pxl-mku.trid.xml` in its pack of definitions
+- [Li'l Bits Star Trek Font Pack](https://archive.org/details/bitstream-lil-bits-the-star-trek-font-pack-17051-a01)

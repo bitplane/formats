@@ -7,8 +7,8 @@ extensions: ["gdf"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "<=1996"
-date_basis: "sourced limit: GDF 3.0 is the European standard ENV 14825:1996, Wikipedia"
+first_released: "<=1992"
+date_basis: "sourced limit: version 2.1 is of October 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "second reader", "documentation"]
+needs: ["date", "samples", "second reader", "documentation"]
 ---
 
 # Geographic Data Files (GDF)
@@ -32,6 +32,8 @@ GDF is the standard exchange format for road maps in car navigation systems. Map
 
 | Version | Standard | What is said about it |
 |---|---|---|
+| GDF 2.1 | | October 1992 |
+| GDF 2.2 | | November 1994 |
 | GDF 3.0 | ENV 14825:1996 | European; came out of the project EDRM (European Digital Road Map) |
 | GDF 4.0 | ISO 14825:2004 | international |
 | GDF 5.0 | ISO 14825:2011 | adds XML and SQL forms and three dimensions |
@@ -51,6 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [ISO 14825:2011](https://www.iso.org/standard/54610.html), the standard, sold by ISO; it was not read for this page.
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/gdf/gdf.htm), with the levels and the names of the records.
 - [Wikipedia: Geographic Data Files](https://en.wikipedia.org/wiki/Geographic_Data_Files), history and versions.
+- [Vehicle location and navigation systems](https://archive.org/details/vehiclelocationn0000zhao) (1997), a book by Yilin Zhao, with the dates of versions 2.1 and 2.2. Only parts of it were seen, in the search of the Internet Archive
 
 ## Samples
 
@@ -88,3 +91,4 @@ FME hands on the records under the names of the standard and refers to the stand
 - [ISO 14825:2011](https://www.iso.org/standard/54610.html)
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/gdf/gdf.htm)
 - [Wikipedia: Geographic Data Files](https://en.wikipedia.org/wiki/Geographic_Data_Files)
+- [Vehicle location and navigation systems](https://archive.org/details/vehiclelocationn0000zhao)

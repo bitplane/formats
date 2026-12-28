@@ -49,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 None found from the maker beyond the page of the manual below.
 
 - [PageStream manual: Installing fonts](https://pagestream.org/?action=Documents&id=1043)
+- [AmigaWorld Tech Journal, October 1991](https://archive.org/details/AmigaWorld_Tech_Journal_Volume_1_Number_4_1991-10_IDG_Communications_US), "Font Formats", page 53: a short account of the outlines
 
 ## Samples
 
@@ -65,15 +66,17 @@ None recorded yet.
 
 ## Technical specification
 
-None found.
+Not found. An article of 1991 says that the outlines are lines, arcs and Bézier curves, without hints and not encrypted, and that Soft-Logik gave its description to programmers for nothing.
 
 ## Open questions and notes
 
 - A list of fonts in an Australian Atari magazine of 1991 calls the `.DMF` files fonts for dot matrix printers, `.12H`, `.24H` and `.36H` screen fonts, and `.FM` the measures. The page above calls the `.DMF` files outlines
+- An Amiga magazine of the same year also calls the `.DMF` files outlines
 
 ## Sources
 
-- Date: no source
+- Date: [MAG, 1991](https://archive.org/details/mag-the-australian-atari-gazette-91-03), a list of fonts
 - [TrID's list](https://mark0.net/soft-trid-deflist.html): the marks
 - [PageStream manual: Installing fonts](https://pagestream.org/?action=Documents&id=1043)
 - [MAG, The Australian Atari Gazette, 1991: PageStream fonts](https://archive.org/details/mag-the-australian-atari-gazette-91-03)
+- [AmigaWorld Tech Journal, October 1991](https://archive.org/details/AmigaWorld_Tech_Journal_Volume_1_Number_4_1991-10_IDG_Communications_US)

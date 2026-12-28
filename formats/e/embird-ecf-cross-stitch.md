@@ -51,6 +51,7 @@ None recorded yet.
 ## Original software
 
 - [Embird](https://www.embird.net/)
+- [Embird Plus](https://archive.org/details/tucows_250854_Embird_Plus) (2002) at the Internet Archive. Not opened for this page, so it is not known whether it has the Cross Stitch part
 
 ## Related formats
 
@@ -70,3 +71,4 @@ None recorded yet.
 - Date: not found
 - [Embird: file formats](https://www.embird.net/sw/embird/formats.htm)
 - [TrID definition for `.ecf`](https://github.com/Papyrus7914/TrId2-file-type-identifier/blob/04ad7159f266b5e94de2215ea876a8b6a8fef49f/database/%28ecf%29%20%28application_octet-stream%29%20Embird%20Cross%20stitch%20Format.yaml)
+- [Embird Plus](https://archive.org/details/tucows_250854_Embird_Plus)

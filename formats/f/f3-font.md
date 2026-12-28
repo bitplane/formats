@@ -7,8 +7,8 @@ extensions: ["f3b"]
 mime_types: []
 platforms: ["SunOS", "Solaris"]
 developers: ["Folio", "Sun Microsystems"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1989"
+date_basis: "sourced limit: The NeWS Book, 1989, describes a program that makes them"
 registry_ids:
   just_solve: "F3 font"
   pronom: []
@@ -44,6 +44,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Wikipedia: F3 (font format)](https://en.wikipedia.org/wiki/F3_(font_format))
 - [Just Solve the File Format Problem: F3 font](http://fileformats.archiveteam.org/wiki/F3_font)
+- [Peter Karow: Digital Typefaces, Description and Formats (1994)](https://archive.org/details/digital-typefaces-description-and-formats), chapter 8.4 by Jochen Lau: what is in a font
+- [The NeWS Book](https://archive.org/details/bitsavers_sunNeWSThe_11666863) (1989), page 221: the first fonts and the program TypeMaker, which made them
 
 ## Samples
 
@@ -51,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [OpenWindows Version 2](https://archive.org/details/sun-openwindows-2) (1990) for Sun computers at the Internet Archive, a CD that has the fonts too. It was not opened for this page
 
 ## Related formats
 
@@ -59,7 +61,13 @@ None recorded yet.
 
 ## Technical specification
 
-No layout has been found.
+The exact layout has not been found. The book by Karow names Sun's own paper for it, F3 Font Format Specification (1991), and tells this:
+
+- A font is a small program in a language of its own. Each command is one byte with a number, and its values follow.
+- The file has a head with the box around all letters, a table for finding the characters by number, a part that is run before all characters, and then the characters.
+- Outlines are straight lines, cubic Béziers or conics.
+- There are no ready-made hints. The font's program itself works out how a letter is fitted to the dots.
+- A separate text file, the F3 map file, gives the characters their PostScript names. Widths and kerning are in AFM files, a text form by Adobe.
 
 ## Open questions and notes
 
@@ -67,6 +75,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [The NeWS Book, 1989](https://archive.org/details/bitsavers_sunNeWSThe_11666863)
 - What it is: [Wikipedia: F3 (font format)](https://en.wikipedia.org/wiki/F3_(font_format)), [Just Solve](http://fileformats.archiveteam.org/wiki/F3_font)
 - First bytes: [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
+- [Peter Karow: Digital Typefaces, Description and Formats (1994)](https://archive.org/details/digital-typefaces-description-and-formats)
+- [The NeWS Book, 1989](https://archive.org/details/bitsavers_sunNeWSThe_11666863)
+- [Sun OpenWindows Version 2](https://archive.org/details/sun-openwindows-2)

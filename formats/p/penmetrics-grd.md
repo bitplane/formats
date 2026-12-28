@@ -5,10 +5,10 @@ also_known_as: ["PenMetrics GRD"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["grd"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["PenMetrics"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: a manual of the program is from 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "documentation", "platform", "second reader"]
+needs: ["date", "samples", "documentation", "second reader"]
 ---
 
 # FieldNotes GRD
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/grd/grd.htm) and [on its shapes](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/grd/Feature_Representation.htm)
+- [ProbeCorder manual](https://archive.org/details/DTIC_ADA286971), US Army, about a program for archaeologists that works inside FieldNotes. It shows how a map is opened as a `.GRD` file, and says that FieldNotes 4.0 runs on Windows 3.1
 
 ## Samples
 
@@ -92,6 +93,7 @@ None.
 
 ## Sources
 
-- Date: no source
+- Date: [ProbeCorder manual](https://archive.org/details/DTIC_ADA286971), which cites a manual of FieldNotes from 1995
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/grd/grd.htm)
 - [on its shapes](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/grd/Feature_Representation.htm)
+- [ProbeCorder manual](https://archive.org/details/DTIC_ADA286971)

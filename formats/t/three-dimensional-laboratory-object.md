@@ -51,6 +51,7 @@ No description was found.
 - [TrID's definition of the object](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/t/tdo-tdl.trid.xml), from 7 files
 - [TrID's definition of the animation](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/t/tda-tdl.trid.xml), from 3 files
 - [TrID's definition of the data](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/t/tdd-tdl.trid.xml), from 4 files
+- [ASM Sonderausgabe](https://archive.org/details/asm-sonderausgabe) (in German), a magazine with a description of the program: it makes stereograms of random dots, of patterns, and moving ones
 
 ## Samples
 
@@ -84,3 +85,4 @@ Text, with these headings by TrID's lists:
 - [TrID's definition of the object](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/t/tdo-tdl.trid.xml)
 - [TrID's definition of the animation](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/t/tda-tdl.trid.xml)
 - [TrID's definition of the data](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/t/tdd-tdl.trid.xml)
+- [ASM Sonderausgabe](https://archive.org/details/asm-sonderausgabe)

@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: []
 developers: ["National Geophysical Data Center"]
-first_released: "<=1993"
-date_basis: "sourced limit: the year in the name"
+first_released: "1993"
+date_basis: "sourced: laid down at a meeting in December 1993"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "MIME type", "second reader"]
+needs: ["MIME type", "second reader"]
 ---
 
 # HYD93
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [FME's page on the records](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/hyd93/Feature_Representation.htm)
 - [Head of survey H06188](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/H06001-H08000/H06188/GEODAS/H06188_h93.htm), an example from the data centre
+- [Glossary of Physical Oceanography and Related Disciplines](https://archive.org/details/glossary-of-physical-oceanography-and-related-disciplines): the full name is "Hydrographic Surveys Data Exchange Format". A task group laid it down at the data centre in December 1993
 
 ## Samples
 
@@ -60,6 +61,7 @@ None recorded yet.
 
 - [CARIS NTX](../c/caris-ntx.md), for data of the same kind
 - [S-57 (electronic navigational chart)](../s/s-57.md), charts
+- MGD77, an older format for measurements at sea, which HYD93 is based on
 
 ## Technical specification
 
@@ -98,3 +100,4 @@ A survey has a head of 24 numbered records with facts about it.
 
 - [FME's page on the records](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/hyd93/Feature_Representation.htm)
 - [Head of survey H06188](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/H06001-H08000/H06188/GEODAS/H06188_h93.htm)
+- Date: [Glossary of Physical Oceanography and Related Disciplines](https://archive.org/details/glossary-of-physical-oceanography-and-related-disciplines)

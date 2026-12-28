@@ -58,7 +58,7 @@ None found yet.
 ## Original software
 
 - PEP 1.3 and 1.7; DOS; shareware
-- No copy was found on archive.org
+- No copy was found on archive.org. [Newsletter of the North Texas PC Users Group, September 1995](https://archive.org/details/NTPCUG_Newsletter_1995-09) lists it on disk 994 of its library, with a description
 
 ## Related formats
 
@@ -76,3 +76,4 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/PDL_(Trionum)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PDL_(Trionum)), CC0
+- [Newsletter of the North Texas PC Users Group, September 1995](https://archive.org/details/NTPCUG_Newsletter_1995-09)

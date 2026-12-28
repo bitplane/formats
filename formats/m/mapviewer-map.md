@@ -44,6 +44,7 @@ No description was found.
 
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/g/gsm-map.trid.xml) for version 1.0, from 3 files
 - [WinWorld](https://winworldpc.com/product/mapviewer): what the program is
+- [Computer Graphics World, March 1991](https://archive.org/details/computer-graphics-world-march-1991): news of the program, for Windows 3.0 at $249. Outlines of the countries of the world, the US and its counties came with it
 
 ## Samples
 
@@ -72,3 +73,4 @@ None recorded yet.
 
 - Date: [WinWorld](https://winworldpc.com/product/mapviewer), which dates version 1.0 to 1991
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/g/gsm-map.trid.xml)
+- [Computer Graphics World, March 1991](https://archive.org/details/computer-graphics-world-march-1991)

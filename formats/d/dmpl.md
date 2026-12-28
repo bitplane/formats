@@ -47,6 +47,7 @@ No program that turns DM/PL into a picture was found.
 - [DM/PL Command Language](https://archive.org/details/hi-dmpl-command-language), Houston Instrument, 1984: the maker's manual
 - [M-28 and M-600 DMPL commands](https://downloads.ioline.com/support/600/M-28_M-600-DMPL_Commands.pdf) (PDF; linked from Wikipedia, not opened)
 - [Wikipedia: DMPL](https://en.wikipedia.org/wiki/DMPL)
+- Manuals of plotters by Houston Instrument: [DMP-51 and DMP-52](https://archive.org/details/hi-dmp-51-52-operation-manual) (1985), [DMP-60](https://archive.org/details/houston-instruments-dmp-60-manual) (1990) and [DMP-160](https://archive.org/details/houston-instrument-dmp-160-series-plotters-operation-manual)
 
 ## Samples
 
@@ -85,3 +86,6 @@ None recorded yet.
 - <https://en.wikipedia.org/wiki/DMPL>
 - Date: [manual, copyright 1984](https://archive.org/details/hi-dmpl-command-language)
 - [dmpl-builder](https://github.com/nielsiano/dmpl-builder)
+- [DMP-51 and DMP-52](https://archive.org/details/hi-dmp-51-52-operation-manual)
+- [DMP-60](https://archive.org/details/houston-instruments-dmp-60-manual)
+- [DMP-160](https://archive.org/details/houston-instrument-dmp-160-series-plotters-operation-manual)

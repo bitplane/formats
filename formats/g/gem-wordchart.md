@@ -47,6 +47,7 @@ The file itself isn't described anywhere that was found.
 - [GEM WordChart](https://archive.org/details/bitsavers_digitalResChartAug87_2456470), the manual of August 1987: which files the program writes
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/w/wch-gem.trid.xml), from 11 files
 - [WinWorld](https://winworldpc.com/product/gem-wordchart): what the program is
+- [Introducing the GEM publication and presentation graphics team](https://archive.org/details/introducing-the-gem-publication-and-presentation-graphics-team-1987), a leaflet of 1987 by the maker
 
 ## Samples
 
@@ -77,3 +78,4 @@ None recorded yet.
 - Date: [WinWorld](https://winworldpc.com/product/gem-wordchart), which has two copies dated 19 February and 22 April 1986
 - [GEM WordChart](https://archive.org/details/bitsavers_digitalResChartAug87_2456470)
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/w/wch-gem.trid.xml)
+- [Introducing the GEM publication and presentation graphics team](https://archive.org/details/introducing-the-gem-publication-and-presentation-graphics-team-1987)

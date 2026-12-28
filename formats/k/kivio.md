@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-Kivio, a part of KOffice for KDE. It began as Queesio by Dave Marotti and was then developed together with theKompany.com. Its [read-me file](https://github.com/KDE/koffice/blob/963f9d243673337651c1b402360322d2519e47f0/kivio/README) tells the story.
+Kivio, a part of KOffice for KDE. It began as Queesio by Dave Marotti and was then developed together with theKompany.com. Its [read-me file](https://github.com/KDE/koffice/blob/963f9d243673337651c1b402360322d2519e47f0/kivio/README) tells the story. The source of KOffice is at the Internet Archive in version [1.3](https://archive.org/details/koffice-1.3.tar) and [1.3.3](https://archive.org/details/tucows_31918_KOffice) (2004). Neither was unpacked for this page.
 
 ## Related formats
 

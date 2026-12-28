@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "software that opens it"]
+needs: ["date", "samples", "software that opens it"]
 ---
 
 # Playground SDK font (MVEC)
@@ -26,7 +26,7 @@ Fonts for games made with the Playground SDK by PlayFirst. The outlines are quad
 
 ## How to recognise it
 
-No mark is known.
+The file starts with `MVC4`, by the maker's guide.
 
 ## Versions and variants
 
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Playground SDK Reference Guide, version 5.0.7.1 (no address by the maker was found). Its table of contents has a section 13.5 "File Format Specification", on page 132. The text of that chapter was missing in the copy that was read.
+- [Playground SDK Reference Guide](https://archive.org/details/playground-sdk-2pdf) by PlayFirst, at the Internet Archive. Chapter 13 describes the whole format
 
 ## Samples
 
@@ -58,7 +58,39 @@ None known.
 
 ## Technical specification
 
-None found, except that the maker's guide has a chapter on it, as said above.
+From chapter 13 of the maker's guide. Numbers are little-endian. A VALUE is a signed number of 16 bits, divided by 128.
+
+| Size | Contents |
+|---|---|
+| 4 | `MVC4` |
+| 2 | number of glyphs |
+| 6 | not used |
+| 18 for each glyph | table of glyphs |
+| the rest | drawing commands of the glyphs |
+
+An entry in the table of glyphs, as the guide lists it:
+
+| Type | Contents |
+|---|---|
+| u32 | Unicode number |
+| VALUE | smallest x |
+| VALUE | largest x |
+| VALUE | smallest y |
+| VALUE | largest y |
+| VALUE | distance to the start of the next glyph |
+| u32 | place of the drawing commands, from the start of the file |
+
+The drawing commands:
+
+| Bytes | Command |
+|---|---|
+| `02 01` | start; must come before the first line or curve. A glyph that draws nothing can do without it |
+| `04` x y | move the pen |
+| `05` x y | line |
+| `06` x1 y1 x2 y2 | quadratic curve to the second point, with the first as control point |
+| `08` | end of the glyph |
+
+The coordinates are VALUEs. Outlines are filled by the even-odd rule. There is no table for kerning.
 
 ## Open questions and notes
 
@@ -66,4 +98,4 @@ None recorded yet.
 
 ## Sources
 
-- Playground SDK Reference Guide, version 5.0.7.1
+- [Playground SDK Reference Guide](https://archive.org/details/playground-sdk-2pdf), version 5.0.7.1

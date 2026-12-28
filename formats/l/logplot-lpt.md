@@ -7,8 +7,8 @@ extensions: ["lpt"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["RockWare"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the manual of LogPlot 2003 has a copyright of 1983 to 2002; the older form of LogPlot 98 is not dated"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -44,6 +44,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [LogPlot 7 manual](https://www.rockware.com/downloads/documentation/logplot/logplot7_manual.pdf), by RockWare. It says what the file holds, not how
+- [LogPlot 2003 manual](https://archive.org/details/manualzilla-id-5693492): says that the format changed, and that LogPlot 2003 and LogView do not show logs compiled with LogPlot 98 or older
+- [LogPlot User Manual](https://archive.org/details/manualzilla-id-6883756) (copyright up to 2007)
 
 ## Samples
 
@@ -73,5 +75,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [LogPlot 2003 manual](https://archive.org/details/manualzilla-id-5693492), with the years of its copyright
 - [LogPlot 7 manual](https://www.rockware.com/downloads/documentation/logplot/logplot7_manual.pdf)
+- [LogPlot 2003 manual](https://archive.org/details/manualzilla-id-5693492)
+- [LogPlot User Manual](https://archive.org/details/manualzilla-id-6883756)

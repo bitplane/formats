@@ -42,6 +42,7 @@ None recorded.
 ## Documentation
 
 - [YAODL manual page, edited by Paul Bourke](https://paulbourke.net/dataformats/yaodl/)
+- [Nondestructive Evaluation for Data Fusion](https://archive.org/details/DTIC_ADA364303), a report of May 1998: programs of the authors (`neut2ydl` and others) write surfaces from X-ray scans as `.ydl` files, and others (`ydl2cncc`, `ydl2ucd`) turn such files into other forms
 
 ## Samples
 
@@ -99,3 +100,4 @@ A name has to be given before it is used. Comments stand between `/*` and `*/`, 
 
 - [YAODL manual page, edited by Paul Bourke](https://paulbourke.net/dataformats/yaodl/)
 - [The parser of the new powerflip](https://github.com/remileonard/legacy_opengl_demo/blob/d55d81b71c586b715b91b757ccc424764d707a93/src/powerflip/yaodl.c) and [its description](https://github.com/remileonard/legacy_opengl_demo/blob/d55d81b71c586b715b91b757ccc424764d707a93/src/powerflip/README.md)
+- [Nondestructive Evaluation for Data Fusion](https://archive.org/details/DTIC_ADA364303)

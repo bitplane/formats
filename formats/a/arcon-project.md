@@ -6,18 +6,18 @@ kinds: ["vector", "3D model or scene"]
 extensions: ["acp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source; the oldest sample is from August 1996"
+developers: ["mb Software"]
+first_released: "<=1996"
+date_basis: "sourced limit: the oldest sample is from August 1996"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["arConProject"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "developer"]
+needs: ["date"]
 ---
 
 # ArCon project
@@ -42,7 +42,8 @@ No open reader was found.
 
 ## Documentation
 
-None found.
+No description of the file was found.
+- [ARCON User Guide](https://archive.org/details/manualzilla-id-6894536) (2013), by Eleco, about its English version of the program. It says that projects end in `.acp`, not how they are built
 
 ## Samples
 
@@ -51,6 +52,7 @@ None found.
 ## Original software
 
 - Versions from 1996 to 2005 on [several discs at DiscMaster](https://discmaster.textfiles.com/search?format=arConProject)
+- [ArCon Domus 3D](https://archive.org/details/arcondomus), a CD by mb Software with ArCon 2.0, at the Internet Archive. Not opened for this page
 
 ## Related formats
 
@@ -214,3 +216,5 @@ A dormer has the storey at 8, its front line as 4 × f32 at 28 and the text `GAU
 
 - <https://discmaster.textfiles.com/search?format=arConProject>
 - [dexvert](https://github.com/Sembiance/dexvert), which names the format `arConProject`
+- [ArCon Domus 3D](https://archive.org/details/arcondomus)
+- [ARCON User Guide](https://archive.org/details/manualzilla-id-6894536)

@@ -5,10 +5,10 @@ also_known_as: ["FMV", "MakerVector"]
 kinds: ["vector"]
 extensions: ["fmv"]
 mime_types: []
-platforms: ["Windows", "Macintosh", "Unix"]
+platforms: ["Windows", "Classic Mac OS", "Unix"]
 developers: ["Frame Technology", "Adobe"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: Adobe says that it came with version 5; a disc of version 5.5 is of 1997"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -32,6 +32,8 @@ A separate file begins with ASCII `<MakerVector`, three characters for the versi
 
 Inside a MIF file the data are text: the line `=FrameVector`, the line `&%v`, then `&<MakerVector6.0>` and lines that begin with `&`. The bytes are written as hexadecimal digits. `\x` turns this on and off.
 
+It was new in FrameMaker 5. A copy of an imported drawing inside a document is marked with the code `FRMV`, one of pixels with `FRMI`.
+
 FrameImage is the sister format for pixels. It is a [Sun raster](../s/sun-raster.md) picture in the same text form, after a line `=FrameImage`.
 
 ## What opens it
@@ -46,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [MIF Reference](https://help.adobe.com/de_DE/framemaker/2020/pdfs/mifref.pdf), Adobe: chapter 14 on FrameVector and chapter 13 on FrameImage
 - [TrID's list](https://mark0.net/soft-trid-deflist-f.html)
+- [MIF Reference Online Manual](https://archive.org/details/manualzilla-id-5770795), Adobe, 2002: an older form of the same manual, with a list of what changed in each version
 
 ## Samples
 
@@ -53,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [FrameMaker+SGML 5.5](https://archive.org/details/Adobe_FrameMaker_Plus_SGML_5.5_Adobe_90008105_08-1997_Macintosh) (August 1997) for the Macintosh, a disc. It was not opened for this page.
 
 ## Related formats
 
@@ -147,6 +150,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [MIF Reference Online Manual](https://archive.org/details/manualzilla-id-5770795) and the disc of FrameMaker 5.5
 - [MIF Reference](https://help.adobe.com/de_DE/framemaker/2020/pdfs/mifref.pdf)
 - [TrID's list](https://mark0.net/soft-trid-deflist-f.html)

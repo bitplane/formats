@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: []
 developers: ["Canadian Council on Geomatics"]
-first_released: "<=1994"
-date_basis: "sourced limit: the date of the oldest description"
+first_released: "<=1990"
+date_basis: "sourced limit: a conference paper of 1990 describes it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -30,7 +30,8 @@ A text file whose first record starts with the code `VDR`. Its last record has t
 
 ## Versions and variants
 
-None recorded.
+- **CCSM format.** The older name, after the Canadian Council on Surveying and Mapping.
+- **Version 2.3** of October 1994 is the one that FME describes.
 
 ## What opens it
 
@@ -45,6 +46,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [FME, CCOGIF reader and writer](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/ccogif.htm): the structure of a volume. It names the standard: version 2.3, October 1994.
 - [FME, CCOGIF metadata records](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Metadata_Features.htm): the list of records. The pages beside it list the fields of each record: [volume](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Volume_Descriptor_Record.htm), [data set](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Data_Set_Header_Record.htm), [data group](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Data_Group_Header_Record.htm), [theme](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Data_Theme_Header_Record.htm).
 - [FME, CCOGIF entities](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Entity_Features.htm): what all objects share, with pages for [points](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Point_Entity_Features.htm), [lines](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Line_Entity_Features.htm) and [areas](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Area_Entity_Features.htm).
+- [GIS 90, papers of a symposium in Victoria, Canada](https://archive.org/details/micro_IA40243308_2431), 1990: a paper on Canadian exchange formats has a paragraph on it
+- [Spatial data library documentation](https://archive.org/details/micro_IA40243306_1638), 1997, section 4.2: a group of public offices, companies and universities made the format in the 1980s
 
 ## Samples
 
@@ -85,7 +88,7 @@ FME's lists give a width for each field, for instance 4 characters for the recor
 
 ## Open questions and notes
 
-- The standard itself wasn't found online in one search.
+- The standard itself wasn't found online.
 
 ## Sources
 
@@ -99,3 +102,5 @@ FME's lists give a width for each field, for instance 4 characters for the recor
 - [points](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Point_Entity_Features.htm)
 - [lines](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Line_Entity_Features.htm)
 - [areas](https://docs.safe.com/fme/2017.0/html/FME_Desktop_Documentation/FME_ReadersWriters/ccogif/Area_Entity_Features.htm)
+- Date: [GIS 90, papers of a symposium in Victoria, Canada](https://archive.org/details/micro_IA40243308_2431) (1990)
+- [Spatial data library documentation](https://archive.org/details/micro_IA40243306_1638)

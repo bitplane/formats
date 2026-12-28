@@ -52,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - [Ventura Publisher 2.0](https://archive.org/details/venturapublisher-2.0)
+- [Ventura Publisher 3.0](https://archive.org/details/ventura-publisher-3.0-fr-720k-flux) (1990), in French. Not opened for this page
 
 ## Related formats
 
@@ -71,3 +72,4 @@ Not written yet.
 - Date: <https://en.wikipedia.org/wiki/Ventura_Publisher>
 - [dexvert: `src/format/image/venturaPublisher.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/venturaPublisher.js)
 - <https://archive.org/details/venturapublisher-2.0>
+- [Ventura Publisher 3.0](https://archive.org/details/ventura-publisher-3.0-fr-720k-flux)

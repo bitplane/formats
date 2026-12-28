@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["DOS"]
 developers: ["Autodesk", "Yost Group"]
 first_released: "~1990"
-date_basis: "unsourced estimate"
+date_basis: "estimate: the year of the first 3D Studio"
 registry_ids:
   just_solve: ""
   pronom: ["x-fmt/102"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["threeDStudio2DShape"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # 3D Studio 2D shape
@@ -42,11 +42,11 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+- [Inside 3D Studio Release 3](https://archive.org/details/Inside3DStudioR3) (1994), a book: how the 2D Shaper saves and loads the files. The layout isn't described
 
 ## Samples
 
-None recorded yet.
+- [El gran libro del 3D Studio 4](https://archive.org/details/el-gran-libro-del-3-d-studio-4), the CD of a Spanish book of 1995: nine files in `3DS4/SHAPES`, such as `ZAHNRAD.SHP`. They were not opened for this page
 
 ## Original software
 
@@ -66,10 +66,12 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: 3ds Max](https://en.wikipedia.org/wiki/Autodesk_3ds_Max), for the first 3D Studio
 - <https://download.autodesk.com/us/3DSmax/2012help/files/GUID-B8F52339-828A-4BE7-BD59-F92B77514FB-2628.htm>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (3D Studio Shape)
 - <https://www.nationalarchives.gov.uk/PRONOM/x-fmt/102>
 - <https://archive.org/details/3ds3studio>
 - [Wikipedia: Autodesk 3ds Max](https://en.wikipedia.org/wiki/Autodesk_3ds_Max)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `3D Studio Shape`
+- [Inside 3D Studio Release 3, 1994](https://archive.org/details/Inside3DStudioR3)
+- [El gran libro del 3D Studio 4, CD, 1995](https://archive.org/details/el-gran-libro-del-3-d-studio-4)

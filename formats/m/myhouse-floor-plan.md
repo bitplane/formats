@@ -5,17 +5,17 @@ also_known_as: ["My House project", "My House floor data"]
 kinds: ["vector", "3D model or scene"]
 extensions: ["0", "1", "2", "3", "prj", "myh"]
 mime_types: []
-platforms: ["Windows"]
-developers: ["DesignWare"]
-first_released: ""
-date_basis: ""
+platforms: ["DOS", "Windows"]
+developers: ["DesignWare", "DesignSoft"]
+first_released: "<=1994"
+date_basis: "sourced limit: the oldest sample files"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["poly/myHouseProject", "poly/myHouseFloorData"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification"]
 ---
@@ -52,7 +52,9 @@ No open reader was found.
 
 ## Documentation
 
-None found.
+No description of the files was found.
+
+- [Guide of myHouse 3.07](https://archive.org/details/manualzilla-id-6354710), DesignSoft (in French): how to use the program, which saves projects as `.myh`
 
 ## Samples
 
@@ -62,7 +64,10 @@ None found.
 
 ## Original software
 
-None checked.
+- [My House](https://archive.org/details/design-waremy-house_202204) (1992) for DOS. Whether it writes the same files is not known
+- [myHouse Classic Edition](https://archive.org/details/designware-myhouse-classic-edition), version 1.5 for Windows, a CD of 1996
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -225,8 +230,12 @@ A surface is 4 bytes for colour and a flag, a u8 length and 40 bytes for the nam
 - Some stairs and landings with numbers that don't fit.
 - The library files `.BT2` and `.BT3`, and the scene files `.SCM` and `.SCP`.
 - The `.MYH` file was seen only unpacked. The names in it suggest an OLE compound file.
+- PC Magazine of June 1996 reviews version 2.0 for Windows and says that it can neither read nor write DXF files
 
 ## Sources
 
 - The samples above, read with a script written for this page
 - `READ.ME` of the program, for "Change Color"
+- [Guide of myHouse 3.07 (in French)](https://archive.org/details/manualzilla-id-6354710)
+- [PC Magazine, 25 June 1996](https://archive.org/details/PC-Mag-1996-06-25)
+- [Popular Electronics, August 1993: the DOS version](https://archive.org/details/PopularElectronics199308)

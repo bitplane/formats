@@ -7,8 +7,8 @@ extensions: ["ifo"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["CursorArts"]
-first_released: "<=2004"
-date_basis: "sourced limit: the date of the program's entry at a download site"
+first_released: "<=1999"
+date_basis: "sourced limit: version 1.1 of 1999 is described with vector objects"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -54,6 +54,7 @@ None recorded yet.
 ## Original software
 
 - [ImageForge PRO 3.41](https://archive.org/details/tucows_194881_ImageForge_PRO) (2004) for Windows. The package was not unpacked for this page.
+- [ImageForge PRO 1.1](https://archive.org/details/imfpro11_zip) (1999), [2.5](https://archive.org/details/imf_pr25_zip) (2000) and [2.94](https://archive.org/details/imf_p294_zip) (2000), also not unpacked
 
 ## Related formats
 
@@ -69,5 +70,6 @@ The bytes aren't described anywhere that was found.
 
 ## Sources
 
-- The date: [ImageForge PRO](https://archive.org/details/tucows_194881_ImageForge_PRO)
+- Date: [ImageForge PRO 1.1](https://archive.org/details/imfpro11_zip), whose description names vector objects
+- [ImageForge PRO 3.41](https://archive.org/details/tucows_194881_ImageForge_PRO)
 - [ImageForge PRO](https://web.archive.org/web/20050107051051/http://www.cursorarts.com:80/ca_imf.html)

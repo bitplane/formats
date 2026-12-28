@@ -7,8 +7,8 @@ extensions: ["vda"]
 mime_types: []
 platforms: []
 developers: ["Verband der Automobilindustrie"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1986"
+date_basis: "sourced limit: DIN 66301 is of July 1986"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -30,6 +30,9 @@ The first line is a name, `=`, `HEADER`, `/` and a number, with any spaces betwe
 
 ## Versions and variants
 
+- **1.0**: became the German standard DIN 66301, in July 1986
+- **2.0**: announced in 1987, with more in it than 1.0
+
 Every sample says `VDAFS VERSION : 2.0` in its header.
 
 ## What opens it
@@ -40,7 +43,9 @@ Every sample says `VDAFS VERSION : 2.0` in its header.
 
 ## Documentation
 
-The standard itself was not found.
+The standard itself was not found. For version 2.0 it is called "VDA/VDMA VDA-Flächenschnittstelle (VDAFS) Version 2.0".
+- [PTC Translator Products User Guide](https://archive.org/details/manualzilla-id-6923529), about a program for CADDS that reads and writes versions 1.0 and 2.0
+- [Product data exchange](https://archive.org/details/productdataexcha0000bloo) (1995), a book by M. Susan Bloor, with the date of DIN 66301. Only parts of it were seen, in the search of the Internet Archive
 
 ## Samples
 
@@ -92,3 +97,5 @@ After that each object is `NAME = KIND / values`, with commas between the values
 - <https://en.wikipedia.org/wiki/VDA-FS>
 - <https://discmaster.textfiles.com/search?format=vdafsCADDataExchangeFormat>
 - [dexvert](https://github.com/Sembiance/dexvert), which names the format `vdafsCADDataExchangeFormat`
+- Date: [Product data exchange](https://archive.org/details/productdataexcha0000bloo)
+- [PTC Translator Products User Guide](https://archive.org/details/manualzilla-id-6923529)

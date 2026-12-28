@@ -5,10 +5,10 @@ also_known_as: ["SPANS Vector Archive", "SPANS ASCII Vectors"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["veh", "vec", "tba", "top", "vtx", "tbb"]
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["DOS", "OS/2", "AIX"]
+developers: ["TYDAC Technologies"]
+first_released: "<=1990"
+date_basis: "sourced limit: an article of 1990 on the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "documentation", "samples"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # SPANS vector files
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [SPANS vector archive (VEH)](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N283.html), PCI's page about the text form
 - [SPANS binary format (TBB/VTX)](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N279.html), PCI's page about the binary form
+- [IBM Personal Systems Developer, Fall 1990](https://archive.org/details/fall-1990-ibm-personal-systems-developer-magazine): an article on the program. It could take in and give out more than 20 formats
 
 ## Samples
 
@@ -54,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-- SPANS
+- SPANS (Spatial Analysis System) by TYDAC Technologies, first for DOS, then for OS/2 and AIX. No copy was found.
 
 ## Related formats
 
@@ -79,6 +80,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [IBM Personal Systems Developer, Fall 1990](https://archive.org/details/fall-1990-ibm-personal-systems-developer-magazine). It is a limit for the program; the files are not named there
 - [SPANS vector archive (VEH)](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N283.html)
 - [SPANS binary format (TBB/VTX)](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N279.html)

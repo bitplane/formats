@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # MultiExpress fax cover
@@ -58,6 +58,8 @@ None recorded yet.
 - [MultiExpress Data and Fax 3.0](https://winworldpc.com/product/multiexpress-data-and-fax) (1995) at WinWorld
 - [MultiExpress 2.0](https://archive.org/details/multi-tech-multi-express-v-2.0) at the Internet Archive
 
+- [MultiExpress 1.03A](https://archive.org/details/multi-tech-multi-express-v-1.03-a) (1992) and [MultiExpress 2.1](https://archive.org/details/mewfax-210) (1994) at the Internet Archive
+
 They were not opened for this page.
 
 ## Related formats
@@ -77,3 +79,5 @@ None recorded yet.
 - Date: [WinWorld](https://winworldpc.com/product/multiexpress-data-and-fax), which dates version 3.0 to 1995
 - [TrID's definition of the cover](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/cvr-medf.trid.xml)
 - [TrID's definition of the small picture](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/m/min-medf.trid.xml)
+- [MultiExpress 1.03A](https://archive.org/details/multi-tech-multi-express-v-1.03-a)
+- [MultiExpress 2.1](https://archive.org/details/mewfax-210)

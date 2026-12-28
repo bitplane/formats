@@ -54,7 +54,10 @@ None recorded yet.
 - [StarOffice 5.2](https://archive.org/details/staroffice52) (2000) at the Internet Archive
 - [Star Division Business Pack](https://winworldpc.com/product/staroffice) (1995, German) at WinWorld. This older collection has StarBase, StarCalc and StarWriter 2
 
-They were not opened for this page.
+None of them was opened for this page. The list of contents of the disc of 4.0 shows no chart.
+- [StarOffice 3.1 for OpenLinux](https://archive.org/details/starofficev31_openlinux_700star001) (1997), the version for Linux
+- [StarOffice 4.0](https://archive.org/details/staroffice-4-0-oem-sp2-star-division-1998) (1998, German)
+- [StarOffice 6](https://archive.org/details/so6-windows-en) (2002) for Windows
 
 ## Related formats
 

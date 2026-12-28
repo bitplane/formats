@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: ["std"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["SureThing"]
-first_released: "<=2003"
-date_basis: "sourced limit: the package at the Internet Archive"
+developers: ["MicroVision Development"]
+first_released: "<=1999"
+date_basis: "sourced limit: a disc of 1999 with the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -53,6 +53,7 @@ None recorded yet.
 ## Original software
 
 - [SureThing CD Labeler](https://archive.org/details/tucows_219403_SureThing_CD_Labeler) (2003) for Windows. The package was not unpacked for this page.
+- [SureThing CD Labeler Starter Edition](https://archive.org/details/Sure_Thing_CD_Labeler_Starter_Edition_MicroVision_Development_1999) (1999) by MicroVision Development, a disc with the program and its guide as a PDF, but no labels. It was not opened for this page.
 
 ## Related formats
 
@@ -68,5 +69,6 @@ Only the eight bytes at the start are known. The bytes after the start aren't de
 
 ## Sources
 
-- The date: [SureThing CD Labeler](https://archive.org/details/tucows_219403_SureThing_CD_Labeler)
+- Date: [SureThing CD Labeler Starter Edition](https://archive.org/details/Sure_Thing_CD_Labeler_Starter_Edition_MicroVision_Development_1999)
+- [SureThing CD Labeler](https://archive.org/details/tucows_219403_SureThing_CD_Labeler)
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/std.trid.xml)

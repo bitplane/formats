@@ -65,9 +65,10 @@ Only the first letters are known.
 
 ## Open questions and notes
 
-None recorded yet.
+- In 1981 the same company already sold a Diagraph for the terminal HP 2647A, by [HP's catalogue](https://archive.org/details/bitsavers_hpterminalsplayTerminalApplicationSoftwareCatalogS_2961837) (page 13). Whether its files are of this kind is not known
 
 ## Sources
 
 - Date: [WinWorld](https://winworldpc.com/product/diagraph), which dates version 3.5 to 1986
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/d/dia-v3.trid.xml)
+- [HP Display Terminal Application Software Catalog, summer 1981](https://archive.org/details/bitsavers_hpterminalsplayTerminalApplicationSoftwareCatalogS_2961837)

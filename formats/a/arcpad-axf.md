@@ -7,8 +7,8 @@ extensions: ["axf"]
 mime_types: []
 platforms: []
 developers: ["Esri"]
-first_released: ""
-date_basis: "no source"
+first_released: "2007"
+date_basis: "sourced: Esri says that ArcPad 7.1 of December 2007 brought the new format"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "second reader"]
+needs: ["samples", "second reader"]
 ---
 
 # ArcPad AXF
@@ -30,7 +30,7 @@ The own format of ArcPad, Esri's program for maps on handheld computers. One fil
 
 ## Versions and variants
 
-None known.
+None known. ArcPad 7.1 (December 2007) was the first version with this format.
 
 ## What opens it
 
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [FME's page on the format](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/arcpadaxf/arcpadaxf.htm)
+- [Neuheiten in ArcGIS 9.3](https://archive.org/details/manualzilla-id-6789655) (in German), Esri, July 2008: says since when the format exists, and that an extension for ArcGIS Desktop moves data in and out of it
 
 ## Samples
 
@@ -79,5 +80,5 @@ None.
 
 ## Sources
 
-- Date: no source
+- Date: [Neuheiten in ArcGIS 9.3](https://archive.org/details/manualzilla-id-6789655)
 - [FME's page on the format](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/arcpadaxf/arcpadaxf.htm)
