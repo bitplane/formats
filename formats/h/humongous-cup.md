@@ -7,8 +7,8 @@ extensions: ["cup"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Humongous Entertainment"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the date of a file on a demo disc"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # CUP animation (Humongous Entertainment)
@@ -48,11 +48,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `DEMOS/BASEDEMO/BASEDEMO.CUP` (10,044,774 bytes, 22 July 1998) on the [Demo Sampler of 1998](https://archive.org/details/demosampler_H1721)
 
 ## Original software
 
-None recorded yet.
+- [Demo Sampler, autumn 1998](https://archive.org/details/demosampler_H1721), Windows, part number 04-00000H1721
+- [Interactive Demo Sampler](https://archive.org/details/he-sampler), 1996; whether it has `.cup` files is not known
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -119,6 +122,6 @@ A filling byte can stand at the end so that the size is even.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [file list of the Demo Sampler](https://archive.org/details/demosampler_H1721)
 - [ScummVM: cup_player_he.cpp](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/engines/scumm/he/cup_player_he.cpp)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

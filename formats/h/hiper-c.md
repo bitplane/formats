@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The Internet Archive was searched for driver discs of the C3000 and C5000 series and has only manuals. Oki's American page of [drivers for colour printers](https://www.oki.com/us/printing/support/drivers-and-utilities/color/index.html) lists only other models.
 
 ## Related formats
 

@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - FFmpeg, [`iv8.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/iv8.c): reader
 - PNGCrushCS, [notes on IV8](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Iv8/SPEC.md): description
+- [IndigoVision's products](http://web.archive.org/web/2005/http://www.indigovision.com/products.htm), saved in 2005: describes the 8000 transmitters, which send MPEG-4, and the recording program for Windows
 
 ## Samples
 
@@ -51,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. The Internet Archive was searched for the maker's name. The maker's site, as saved in December 2005, offered its software only on request.
 
 ## Related formats
 

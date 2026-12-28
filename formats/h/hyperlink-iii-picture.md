@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # HyperLink III picture
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [HyperLink 2.5e](http://www.zimmers.net/anonftp/pub/cbm/c64/comm/), `hyperlink25e.d64.gz` (59,207 bytes) in the Commodore archive of zimmers.net; described there as "HyperLink internet tool for C64"
+
+It was not opened for this page.
 
 ## Related formats
 

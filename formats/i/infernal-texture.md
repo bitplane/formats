@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Infernal texture
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `game/compressed textures.zap` (774,263,339 bytes) in the [copy of the game](https://archive.org/details/infernalpc). The archive was not opened
 
 ## Original software
 
-None recorded yet.
+- [Infernal](https://archive.org/details/infernalpc), Windows, 2007, an installed copy
+
+It was not opened for this page.
 
 ## Related formats
 

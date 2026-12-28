@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Heroes VI model (GOBJ)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Might & Magic Heroes VI, Scandinavian disc](https://archive.org/details/might-magic-heroes-vi), Windows
+- [Might & Magic: Heroes VI](https://store.steampowered.com/app/48220/) on Steam, dated 13 October 2011, with a demo
+
+None of them was opened for this page.
 
 ## Related formats
 

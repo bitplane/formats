@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Heroes & Generals mesh (BIN)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Heroes & Generals, the last version from Steam](https://archive.org/details/heroes-generals.-7z), Windows, 5.2 GB
+- [Heroes & Generals "Zhukov"](https://archive.org/details/heroes-and-generals-live-zhukov.-7z), called an early prototype by the uploader
+
+None of them was opened for this page.
 
 ## Related formats
 

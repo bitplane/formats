@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Heroes of Might and Magic III PCX
@@ -54,7 +54,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [demo of The Restoration of Erathia](https://archive.org/details/HeroesOfMightAndMagicIiiTheRestorationOfErathia), Windows, 1999 (`h3demo.exe`)
+- [The Restoration of Erathia](https://archive.org/details/heroes-of-might-and-magic-iii-the-restoration-of-erathia-usa-europe), Windows, a Scandinavian release of 2006
+- [Heroes III Complete, demo](https://archive.org/details/heroes_3_complete_demo), Macintosh, 2000
+- [Heroes III for Linux](https://archive.org/details/Heroes_of_Might_and_Magic_III_Linux), 1999
+
+None of them was opened for this page.
 
 ## Related formats
 

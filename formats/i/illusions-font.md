@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Illusions engine font (Duckman)
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- `DATA/DUCKMAN.GAM` (29,560,832 bytes) on the [disc of Duckman](https://archive.org/details/duckman-game-cd) is the file with many things. The font in it was not looked for
 
 ## Original software
 
-None recorded yet.
+- [Duckman: The Graphic Adventures of a Private Dick](https://archive.org/details/duckman-game-cd), Windows, 1997
+
+It was not opened for this page.
 
 ## Related formats
 

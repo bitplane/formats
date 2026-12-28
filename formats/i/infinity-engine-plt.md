@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Infinity Engine paper doll (PLT)
@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [demo of Baldur's Gate](https://archive.org/details/BALDUR), Windows, 1998
+- [Baldur's Gate](https://archive.org/details/rootifera-baldur-s-gate-1998), Windows, 1998, five discs
+- [demo of Baldur's Gate II: Shadows of Amn](https://archive.org/details/bg2demo), 2000
+
+None of them was opened for this page.
 
 ## Related formats
 

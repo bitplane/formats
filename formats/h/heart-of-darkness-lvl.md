@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Heart of Darkness level file
@@ -57,7 +57,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Heart of Darkness 1.1.04](https://archive.org/details/heart-of-darkness-us-1998-win-1.1.04us), Windows, 1998, American disc
+- [demo for Windows](https://archive.org/details/hod_demo-weben1_2), 1998
+- [large demo for Windows](https://archive.org/details/Heart_of_Darkness_demo_big), 1998; its file list shows a film (`paf/hod_demo.paf`) but no `.lvl` file
+- [demo given away with Kellogg's cereals](https://archive.org/details/hodkelloggs), about 2001
+- [Heart of Darkness for the PlayStation](https://archive.org/details/heart-of-darkness-psx-german), 1998, German release
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # RoQ video (id Software, Trilobyte)
@@ -60,7 +60,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [demo #1 of The 11th Hour](https://archive.org/details/Eleventh_Hour_demo), 1995
+- [demo #2 of The 11th Hour](https://archive.org/details/11th_Hour_demo), 1995; the films are in `MEDIA/*.GJD`
+- [Quake III Arena, demo](https://archive.org/details/QuakeIiiArenaDemo), Windows, 1999 (`Q3ADemo.exe`)
+
+None of them was opened for this page.
 
 ## Related formats
 

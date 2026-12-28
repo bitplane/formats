@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["hus"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Husqvarna Viking"]
 first_released: "~1995"
 date_basis: "unsourced estimate"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["husqvarnaViking"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Husqvarna HUS embroidery
@@ -53,10 +53,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: husqvarnaViking](https://sembiance.com/fileFormatSamples/image/husqvarnaViking/)
+- The disc of the [Professional Embroidery System 5](https://archive.org/details/husqvarna-viking-professional-embroidery-system-5-1998) has `.hus` files, for example `ROSEBUD.HUS` (4,050 bytes), in `Husqpro/Design/HUS1` and `Husqpro/Convert/Convert1`
 
 ## Original software
 
-None found yet.
+- [Husqvarna Viking Professional Embroidery System 5](https://archive.org/details/husqvarna-viking-professional-embroidery-system-5-1998), Windows 95, 98 and NT, 1998 (disc image)
+- [Husqvarna Embroidery System 1.31](https://archive.org/details/husq2.144), images of three diskettes
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -77,5 +81,5 @@ None recorded yet.
 - <https://github.com/EmbroidePy/pyembroidery>
 - [dexvert: `src/format/image/husqvarnaViking.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/husqvarnaViking.js)
 - [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HUS)
-- [pyembroidery: HusReader.py](https://github.com/EmbroidePy/pyembroidery/blob/main/pyembroidery/HusReader.py)
+- [pyembroidery: HusReader.py](https://github.com/EmbroidePy/pyembroidery/blob/c16d1b46390a1632ee36ff98eb8b3ec01934a8e9/pyembroidery/HusReader.py)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Husqvarna Viking embroidery format)

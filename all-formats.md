@@ -376,6 +376,7 @@
 | 1987 | [GRABBER](formats/g/grabber.md) | com exe | raster | open tool |
 | 1987 | [Hanako drawing](formats/h/hanako.md) | drh dra srh jsh jah jth jbh juh jhd jht jhdc jhtc | vector | closed program only |
 | 1987 | [HyperCard stack](formats/h/hypercard-stack.md) |  | document, catalogue or container | open tool |
+| <=1987 | [IBM Picture Interchange Format](formats/i/ibm-picture-interchange-format-pif.md) | pif | vector | open tool |
 | 1987 | [Idrisi raster](formats/i/idrisi-raster.md) | rst img | scientific or geospatial | open tool |
 | ~1987 | [IFF RGB8 / RGBN (Turbo Silver)](formats/i/iff-rgb8-rgbn.md) | rgb8 rgbn | raster | open tool |
 | <=1987 | [ImageWise Picture](formats/i/imagewise-picture.md) | iw | raster | closed program only |
@@ -479,7 +480,6 @@
 | <=1988 | [HotShot Graphics picture](formats/h/hotshot-graphics-picture.md) | hsg scr | raster, text or character art | original software |
 | ~1988 | [IBM 23XX printer raster](formats/i/ibm-23xx-printer-raster.md) |  | raster | nothing found |
 | ~1988 | [IBM CAD drawing](formats/i/ibm-cad-drawing.md) | dwg ipr | vector | original software |
-| <=1988 | [IBM Picture Interchange Format](formats/i/ibm-picture-interchange-format-pif.md) | pif | vector | open tool |
 | 1988 | [IFF ANIM](formats/i/iff-anim.md) | anim | animation | open tool |
 | ~1988 | [IFF PBM (DeluxePaint PC)](formats/i/iff-pbm.md) | lbm bbm | raster | open tool |
 | ~1988 | [ILWIS raster map](formats/i/ilwis-raster-map.md) | mpr mpl | scientific or geospatial | open tool |
@@ -1307,6 +1307,7 @@
 | ~1993 | [IMG Scan](formats/i/img-scan.md) | rwl raw rwh | raster | open tool |
 | ~1993 | [IMPACJ](formats/i/impacj.md) | imj | raster | original software |
 | ~1993 | [IMT (IM Tools)](formats/i/imt-im-tools.md) | imt | raster | library |
+| <=1993 | [IMV video (ICOM Simulations)](formats/i/icom-imv.md) | imv | animation | open tool |
 | 1993 | [IndyPaint](formats/i/indypaint.md) | tru | raster | open tool |
 | <=1993 | [Interactive Girls Club picture (DMP)](formats/i/interactive-girls-dmp.md) | dmp | raster, game graphics, sprite or bitmap font | open tool |
 | <=1993 | [Interspective cutscene (Innocent Until Caught, Guilty)](formats/i/interspective-animation.md) | dat | animation, game graphics, sprite or bitmap font | open tool |
@@ -1864,6 +1865,7 @@
 | <=1996 | [ASAP WordPower presentation](formats/a/asap-wordpower.md) | asp | document, catalogue or container | original software |
 | ?1996 | [Atari Falcon Music Compile 2 (RAGC)](formats/a/atari-falcon-music-compile-2.md) | ragc | raster | open tool |
 | ~1996 | [AutoFX PhotoGraphic Edges AFX](formats/a/autofx-photographic-edges-afx.md) | afx | raster | closed program only |
+| <=1996 | [AVF film (Her Interactive)](formats/h/her-interactive-avf.md) | avf | animation | open tool |
 | <=1996 | [BeBox screen dump](formats/b/bebox-screen-dump.md) |  | raster | open tool |
 | 1996 | [Bethesda BSI texture](formats/b/bethesda-bsi-texture.md) | bsi | texture | open tool |
 | <=1996 | [BIN graphics and films (7th Level)](formats/0-9/7th-level-bin.md) | bin | game graphics, sprite or bitmap font, animation, document, catalogue or container | open tool |
@@ -2110,6 +2112,7 @@
 | ~1997 | [EPOC Sketch](formats/e/epoc-sketch.md) |  | raster | open tool |
 | <=1997 | [Esm Software PIX](formats/e/esm-software-pix.md) | pix | raster | open tool |
 | <=1997 | [ETV video (Hercules)](formats/h/hercules-etv.md) | etv | animation | open tool |
+| <=1997 | [EVA (HP palmtop animation)](formats/h/hp-palmtop-eva.md) | eva | animation, video | open tool |
 | <=1997 | [F1 Manager Professional font](formats/f/f1-manager-font.md) | fnt | game graphics, sprite or bitmap font | original software |
 | <=1997 | [Fairy Dust game pictures (SGV, VGR, RAL)](formats/f/fairy-dust-picture.md) | sgv vgr ral | raster, game graphics, sprite or bitmap font | closed program only |
 | <=1997 | [Fallout AAF font](formats/f/fallout-aaf.md) | aaf | game graphics, sprite or bitmap font | open tool |
@@ -2247,7 +2250,6 @@
 | <=1998 | [Assault Wing font](formats/a/assault-wing-font.md) | fnt | game graphics, sprite or bitmap font | original software |
 | <=1998 | [Assault Wing sprite](formats/a/assault-wing-sprite.md) | spr | game graphics, sprite or bitmap font | original software |
 | ?1998 | [Atari 8-bit Plama 256](formats/a/atari-8-bit-plama-256.md) | pls | raster | open tool |
-| <=1998 | [AVF film (Her Interactive)](formats/h/her-interactive-avf.md) | avf | animation | open tool |
 | <=1998 | [AVHRR SST image](formats/a/avhrr-sst-image.md) | sst | scientific or geospatial | closed program only |
 | 1998 | [BAM](formats/b/bam.md) | bam | game graphics, sprite or bitmap font | open tool |
 | 1998 | [Base64 inline image (data: URI)](formats/b/base64-inline-image.md) | txt | document, catalogue or container | library |
@@ -2267,6 +2269,7 @@
 | <=1998 | [City-building games graphics (SG2, SG3 and 555)](formats/c/city-building-sg.md) | sg2 sg3 555 | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | <=1998 | [CNM and CI2 film (Arxel Tribe)](formats/a/arxel-tribe-cnm.md) | cnm ci2 | video | open tool |
 | <=1998 | [Crystallographic Binary File (CBF) and imgCIF](formats/c/crystallographic-binary-file.md) | cbf cif | scientific or geospatial | open tool |
+| <=1998 | [CUP animation (Humongous Entertainment)](formats/h/humongous-cup.md) | cup | animation | open tool |
 | 1998 | [Daikatana / SiN texture (SWL)](formats/d/daikatana-sin-texture.md) | swl | texture | open tool |
 | <=1998 | [DemonStar GLB picture](formats/d/demonstar-glb.md) | glb | game graphics, sprite or bitmap font | open tool |
 | 1998 | [Dia](formats/d/dia.md) | dia | vector | open tool |
@@ -5114,7 +5117,6 @@
 |  | [CTX 10 texture (Kadokawa)](formats/k/kadokawa-ctx.md) | ctx | texture | open tool |
 |  | [Cubic Player animation (CPANI)](formats/c/cubic-player-animation.md) | dat | animation | open tool |
 |  | [Cubit facet file (FAC)](formats/c/cubit-facet.md) | fac | 3D model or scene, scientific or geospatial | original software |
-|  | [CUP animation (Humongous Entertainment)](formats/h/humongous-cup.md) | cup | animation | open tool |
 |  | [CursorFX theme](formats/c/cursorfx-theme.md) | cursorfx | icon or cursor, animation, document, catalogue or container | open tool |
 |  | [CursorXP theme](formats/c/cursorxp-theme.md) | CurXPTheme | icon or cursor, animation, document, catalogue or container | open tool |
 |  | [Cutout vector picture graphic (PCC)](formats/c/cutout-vector-picture.md) | pcc | vector | closed program only |
@@ -5300,7 +5302,6 @@
 |  | [Europe Racer IMG picture](formats/e/europe-racer-img.md) | img ind | texture | open tool |
 |  | [Eurotherm Review QuickChart (URQ)](formats/e/eurotherm-review-quickchart.md) | urq | document, catalogue or container | original software |
 |  | [Eushully GP picture](formats/e/eushully-gp.md) |  | raster | open tool |
-|  | [EVA (HP palmtop animation)](formats/h/hp-palmtop-eva.md) | eva | animation, video | open tool |
 |  | [Event Horizons MOV film](formats/e/event-horizons-mov.md) | mov | animation | open tool |
 |  | [Evil Dead mesh (PC_MESH)](formats/e/evil-dead-pc-mesh.md) | pc_mesh | 3D model or scene | open tool |
 |  | [Experience Engine font](formats/e/experience-engine-font.md) | fnt | font, game graphics, sprite or bitmap font | original software |
@@ -5540,7 +5541,6 @@
 |  | [IMP animation (Amstrad CPC)](formats/c/cpc-imp-animation.md) | imp | raster, animation, game graphics, sprite or bitmap font | open tool |
 |  | [ImpDraw v2 screen (Amstrad CPC)](formats/i/impdraw-screen.md) | scr | raster | open tool |
 |  | [Imspector DBL](formats/i/imspector-dbl.md) | dbl | raster, scientific or geospatial | library |
-|  | [IMV video (ICOM Simulations)](formats/i/icom-imv.md) | imv | animation | open tool |
 |  | [Inbro embroidery](formats/i/inbro-inb-embroidery.md) | inb | vector | open tool |
 |  | [IncrediFlash animation](formats/i/incrediflash-animation.md) | ifl | animation | nothing found |
 |  | [IncrediMail notifier](formats/i/incredimail-notifier.md) | imn | animation, document, catalogue or container | original software |

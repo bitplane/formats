@@ -7,7 +7,7 @@ extensions: ["pif"]
 mime_types: []
 platforms: ["IBM mainframe", "IBM 3270 PC", "OS/2"]
 developers: ["IBM"]
-first_released: "<=1988"
+first_released: "<=1987"
 date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # IBM Picture Interchange Format
@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [GDDM Base Programming Reference, volume 2](https://archive.org/details/bitsavers_ibm370GDDMogrammingReferenceVolume2Sep1988_22701269), SC33-0332-1, September 1988, IBM: the order of the parts, and how PIF differs from GDF.
 - [PMPIC.PAS](https://github.com/gladir/OS2-0/blob/fbfed76206763f1005cd8845d1b8aea08739235f/DLL/PMPIC.PAS): a reader in Pascal, from a project that rewrites OS/2. It was written with the help of Claude (`CLAUDE.md`, and most commits are marked so), which makes it weak evidence.
+- [Presentation Manager Reference, volume 2](https://archive.org/details/bitsavers_ibmpcos2OSdowsPresentationManagerReferenceVolume21_24059983), 1987: names PICICHG, the program that turns a metafile into an interchange file
 
 ## Samples
 
@@ -53,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [OS/2 Extended Edition 1.30](https://archive.org/details/OS2EE130), 1990, images of 19 diskettes
+- [OS/2 Extended Edition 1.32, German](https://archive.org/details/IBM-OS2-1.32-German), 1992; volume 1 of its manual describes the programs PICICHG, PICPRINT and PICSHOW
+- [OS/2 1.x at WinWorld](https://winworldpc.com/product/os-2-1x/13), further versions
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -84,6 +89,6 @@ On a personal computer PIF is a normal DOS file. On a mainframe it is kept in re
 
 ## Sources
 
-- Date: the date of the manual.
+- Date, as a limit: the date of the [Presentation Manager Reference, volume 2](https://archive.org/details/bitsavers_ibmpcos2OSdowsPresentationManagerReferenceVolume21_24059983)
 - [GDDM Base Programming Reference, volume 2](https://archive.org/details/bitsavers_ibm370GDDMogrammingReferenceVolume2Sep1988_22701269)
 - [PMPIC.PAS](https://github.com/gladir/OS2-0/blob/fbfed76206763f1005cd8845d1b8aea08739235f/DLL/PMPIC.PAS)

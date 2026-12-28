@@ -7,8 +7,8 @@ extensions: ["avf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Her Interactive"]
-first_released: "<=1998"
-date_basis: "sourced limit: the year of the first Nancy Drew game"
+first_released: "<=1996"
+date_basis: "sourced limit: the year of The Vampire Diaries, which uses the older kind"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # AVF film (Her Interactive)
@@ -48,11 +48,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The discs of [The Vampire Diaries](https://archive.org/details/TheVampireDiaries1996) have `.avf` files in the folder `CDVIDEO`: 350 on disc 1 and 281 on disc 2, for example `BHEXTD.AVF` (115,765 bytes)
 
 ## Original software
 
-None recorded yet.
+- [The Vampire Diaries](https://archive.org/details/TheVampireDiaries1996), Windows, 1996, three discs
+- [Nancy Drew: Secrets Can Kill](https://archive.org/details/nancy-drew-secrets-can-kill-disc-1), Windows, two discs
+- [Nancy Drew: Stay Tuned for Danger](https://archive.org/details/nancy-drew-stay-tuned-for-danger-usa-canada-rerelease), Windows, 1999, a later release
+- [Nancy Drew: Message in a Haunted Mansion](https://archive.org/details/28691-CD), Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -116,7 +121,7 @@ The older files have no palette. For The Vampire Diaries it is in BMP files of t
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Nancy_Drew:_Secrets_Can_Kill>
+- Date, as a limit: [the discs of The Vampire Diaries](https://archive.org/details/TheVampireDiaries1996), 1996
 - [ScummVM: video.cpp](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/engines/nancy/resource/video.cpp)
 - [decompress.cpp](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/engines/nancy/resource/decompress.cpp)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

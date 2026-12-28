@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Ikusabune TBM picture
@@ -58,7 +58,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Galaxy Angel, trial edition](https://archive.org/details/broccoli_0001t), Windows, 2002
+- [Galaxy Angel Moonlit Lovers, trial](https://archive.org/details/gaml-trial-dx), Windows, 2003
+- [Galaxy Angel](https://archive.org/details/Nova_GalaxyAngel_JPN), four discs, Japanese
+- [Project Sylpheed, prototype](https://archive.org/details/ProjectSylpheed20070404), Xbox 360, April 2007
+
+None of them was opened for this page.
 
 ## Related formats
 

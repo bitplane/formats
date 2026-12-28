@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Human Resource Machine picture
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Human Resource Machine](https://store.steampowered.com/app/375820/) on Steam, 15 October 2015, for Windows, macOS and Linux
+- [the same](https://www.gog.com/game/human_resource_machine) at GOG
+- [the maker's page of the game](https://tomorrowcorporation.com/humanresourcemachine)
+
+None of them was opened for this page.
 
 ## Related formats
 

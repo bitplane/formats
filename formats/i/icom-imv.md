@@ -5,10 +5,10 @@ also_known_as: ["ICOM video"]
 kinds: ["animation"]
 extensions: ["imv"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: ["ICOM Simulations"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1993"
+date_basis: "sourced limit: the date of the files on a disc"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date"]
 ---
 
 # IMV video (ICOM Simulations)
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- 162 `.imv` files of February 1993 on the disc of [Sherlock Holmes: Consulting Detective, volume 1](https://archive.org/details/Sherlock_Holmes_Consulting_Detective_Vol._1_Ver._4_ICOM_Simulations), for example `DEMO/GLASS.IMV` (724,992 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Sherlock Holmes: Consulting Detective, volume 1, version 4](https://archive.org/details/Sherlock_Holmes_Consulting_Detective_Vol._1_Ver._4_ICOM_Simulations), DOS, disc
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -103,5 +105,5 @@ Colours are red, green, blue up to 63.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [file list of Sherlock Holmes: Consulting Detective, volume 1](https://archive.org/details/Sherlock_Holmes_Consulting_Detective_Vol._1_Ver._4_ICOM_Simulations)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

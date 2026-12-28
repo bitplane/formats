@@ -5,7 +5,7 @@ also_known_as: ["Violet IGI"]
 kinds: ["raster"]
 extensions: ["igi"]
 mime_types: []
-platforms: ["Windows"]
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["Glare Technologies"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Indigo Image (IGI)
@@ -52,7 +52,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Indigo Renderer 4.4.18 for Windows](https://downloads.indigorenderer.com/dist/beta/IndigoRenderer_4.4.18_Setup.exe)
+- [the same for macOS](https://downloads.indigorenderer.com/dist/beta/IndigoRenderer4.4.18.dmg)
+- [the same for Linux](https://downloads.indigorenderer.com/dist/beta/IndigoRenderer_v4.4.18.tar.gz)
+- the maker's [page of downloads](https://www.indigorenderer.com/download-indigo-renderer)
+
+None of them was opened for this page.
 
 ## Related formats
 

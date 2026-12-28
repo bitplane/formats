@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The Internet Archive and GitHub were searched for the name, and the author's page has no link to the program.
 
 ## Related formats
 

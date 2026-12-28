@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No game is linked: the source of NitroPaint, on which this page rests, doesn't say which games have these files.
 
 ## Related formats
 

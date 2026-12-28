@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["video"]
 extensions: []
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: ["Lore Design Limited"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "extension", "samples", "original software"]
+needs: ["date", "extension", "samples"]
 ---
 
 # FMV film (Highlander: The Last of the MacLeods)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Highlander: The Last of the MacLeods, unfinished version for the PC](https://archive.org/details/highlander-last-of-the-macleods-pc), DOS, by Lore Design; the item says 1995
+- [the prototype in another copy](https://archive.org/details/highlander_202406), DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

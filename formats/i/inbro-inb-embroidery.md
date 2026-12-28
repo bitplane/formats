@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The Internet Archive was searched for the maker's name.
 
 ## Related formats
 

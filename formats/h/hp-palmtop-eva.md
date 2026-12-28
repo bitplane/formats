@@ -7,8 +7,8 @@ extensions: ["eva"]
 mime_types: []
 platforms: ["HP 100LX/200LX"]
 developers: ["Tetsushi Yamamoto"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the date of the file `PEVA250.COM` on a disc"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date"]
 ---
 
 # EVA (HP palmtop animation)
@@ -48,14 +48,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 - dexvert, [`evaVideo.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2avi/evaVideo/evaVideo.txt): description, with a reader beside it whose file says it was written by an AI program
 - MultimediaWiki, [EVA](https://wiki.multimedia.cx/index.php?title=EVA): description of all three versions
 - PNGCrushCS, [`eva-format.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Eva/eva-format.md): description made from that of MultimediaWiki
+- `pds/multimedia/eva5fmt.zip` (6,604 bytes) on the [HP 200LX Millenium CD](https://archive.org/details/HP200LX_Millenium_CD_Hitel_PDA): by its name a description of EVA5. Not opened
 
 ## Samples
 
-None recorded yet.
+- The [HP 200LX Millenium CD](https://archive.org/details/HP200LX_Millenium_CD_Hitel_PDA) has `pds/korea/2.eva` (870,062 bytes) and `pds/korea/evasmpl.lzh` (145,710 bytes)
 
 ## Original software
 
-None recorded yet.
+- [HP 200LX Millenium CD](https://archive.org/details/HP200LX_Millenium_CD_Hitel_PDA), made by the HP palmtop users of the Korean network HiTEL. It has the player `must/clkupdrv/PEVA250.COM` (10 November 1997) and the packages `eva250.zip` and `z3_eva.zip` in `pds/multimedia`
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -106,7 +109,7 @@ All numbers count from 0, nothing is added. In the first reading the byte before
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [file list of the HP 200LX Millenium CD](https://archive.org/details/HP200LX_Millenium_CD_Hitel_PDA)
 - [`evaVideo.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2avi/evaVideo/evaVideo.txt)
 - [EVA](https://wiki.multimedia.cx/index.php?title=EVA)
 - [`eva-format.md`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Eva/eva-format.md)
