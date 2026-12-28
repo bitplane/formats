@@ -1475,6 +1475,7 @@
 | <=1994 | [Actor98 PIC picture](formats/a/actor98-pic.md) | pic | raster | open tool |
 | 1994 | [AFNI BRIK / HEAD](formats/a/afni-brik-head.md) | BRIK HEAD | scientific or geospatial | open tool |
 | <=1994 | [American Laser Games film (MM)](formats/a/american-laser-games-mm.md) | mm | video | open tool |
+| <=1994 | [AmiBlitz3 font](formats/a/amiblitz3-font.md) | fns | game graphics, sprite or bitmap font | original software |
 | <=1994 | [Amstrad CPC snapshot (SNA)](formats/a/amstrad-cpc-snapshot.md) | sna | document, catalogue or container | open tool |
 | <=1994 | [ANM animation (Maelstrom)](formats/m/maelstrom-1992-anm.md) | anm | animation | open tool |
 | 1994 | [Apple QuickTake raw](formats/a/apple-quicktake-raw.md) | qtk | camera raw | open tool |
@@ -5144,7 +5145,6 @@
 |  | [Ambios AMB](formats/a/ambios-amb.md) | amb | scientific or geospatial | open tool |
 |  | [Ameco NEW embroidery](formats/a/ameco-new-embroidery.md) | new | vector | open tool |
 |  | [Ami Pro bitmap](formats/a/ami-pro-bitmap.md) | bmt | raster | closed program only |
-|  | [AmiBlitz3 font](formats/a/amiblitz3-font.md) | fns | game graphics, sprite or bitmap font | original software |
 |  | [Amiga game picture (RF1)](formats/a/amiga-game-rf1.md) | rf1 | raster | closed program only |
 |  | [Amiga OSX3 (BRU)](formats/a/amiga-osx3.md) | bru | raster | closed program only |
 |  | [Amiga outline font (OTAG)](formats/a/amiga-outline-font.md) | otag font | vector, document, catalogue or container | open tool |

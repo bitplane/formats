@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Arsenal Extended Power RGBRLE picture

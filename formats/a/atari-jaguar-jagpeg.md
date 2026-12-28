@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-- [Atari Jaguar SDK](https://archive.org/details/jaguar_dev_manual): in the same item as the manual. Not checked for the picture tools
+- [Atari Jaguar SDK](https://archive.org/details/jaguar_dev_manual): in the same item as the manual. `Atari Jaguar SDK.7z` has the packer `BIN/CBPEG.EXE` (18 October 1994) and, in the folder `BPEG`, the source of the unpacker `BPEG.S` with a `README.TXT` and two test pictures, `FISH.TGA` and `PATRICK.TGA`
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "specification", "date"]
+needs: ["specification", "date"]
 ---
 
 # ArcReader published map (PMF)
@@ -46,13 +46,15 @@ The file can hold a flat map or a 3D globe.
 
 ## Samples
 
-None recorded yet.
+From the data disc of ArcView 9.3:
+
+- [`Imagery and Shaded Relief (Global).pmf`](https://archive.org/download/arcview93/Elev_Image_2008.ISO/Imagery%20and%20Shaded%20Relief%20%28Global%29.pmf) (761,344 bytes)
+- [`World Images.pmf`](https://archive.org/download/arcview93/Elev_Image_2008.ISO/World%20Images.pmf) (1,133,568 bytes)
+- [`Global Elevation.pmf`](https://archive.org/download/arcview93/Elev_Image_2008.ISO/Global%20Elevation.pmf) (1,273,856 bytes)
 
 ## Original software
 
 - [ArcView 9.3](https://archive.org/details/arcview93), Esri, 2008, for Windows: the item says that the free viewer ArcReader is on the disc too
-
-It was not opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Applixware Graphics
@@ -54,13 +54,25 @@ No open reader for the full picture was found.
 
 ## Samples
 
-None recorded yet.
+From the disc of Applixware Office for FreeBSD, which has more than 2,000 of these files:
+
+- [`axdata/eng/tutor/grafix.ag`](https://archive.org/download/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999.iso/axdata%2Feng%2Ftutor%2Fgrafix.ag) (294 bytes)
+- [`axart/banners/banner29.ag`](https://archive.org/download/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999.iso/axart%2Fbanners%2Fbanner29.ag) (300 bytes)
+- [`axart/arrows/arow012u.ag`](https://archive.org/download/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999.iso/axart%2Farrows%2Farow012u.ag) (328 bytes)
+- [`axart/stars/star030.ag`](https://archive.org/download/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999.iso/axart%2Fstars%2Fstar030.ag) (341 bytes)
+- [`axart/games/chips_01.ag`](https://archive.org/download/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999.iso/axart%2Fgames%2Fchips_01.ag) (493,843 bytes)
+
+From the PRONOM research collection of glepore70:
+
+- [`1_symb11.ag`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/a/ag/1_symb11.ag) (3,695 bytes)
+- [`1_symb10.ag`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/a/ag/1_symb10.ag) (5,083 bytes)
+- [`2manluge.ag`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/a/ag/2manluge.ag) (7,575 bytes)
 
 ## Original software
 
 - ApplixWare 4.3.7 (1997); Linux; full program
 - ApplixWare For Red Hat Linux 4.3.7 on archive.org
-- [Applixware Office for FreeBSD](https://archive.org/details/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999) (November 1999) and [Applixware Office 5.0 for Linux](https://archive.org/details/applixware-office-5.0-linux-x-86) (2000), disc images at the Internet Archive. Neither was opened for this page
+- [Applixware Office for FreeBSD](https://archive.org/details/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999) (November 1999) and [Applixware Office 5.0 for Linux](https://archive.org/details/applixware-office-5.0-linux-x-86) (2000), disc images at the Internet Archive
 
 ## Related formats
 

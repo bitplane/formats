@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "specification", "versions"]
+needs: ["specification", "versions"]
 ---
 
 # ArcGIS map document (MXD, SXD, 3DD)
@@ -57,14 +57,18 @@ The layout changed with the releases of ArcGIS. ArcMap can save a copy for 8.3, 
 
 ## Samples
 
-None recorded yet.
+From the data disc of ArcView 9.3:
+
+- [`Imagery and Shaded Relief (Global).mxd`](https://archive.org/download/arcview93/Elev_Image_2008.ISO/Imagery%20and%20Shaded%20Relief%20%28Global%29.mxd) (1,795,072 bytes)
+- [`Global Elevation.mxd`](https://archive.org/download/arcview93/Elev_Image_2008.ISO/Global%20Elevation.mxd) (2,330,112 bytes)
+- [`World Images.mxd`](https://archive.org/download/arcview93/Elev_Image_2008.ISO/World%20Images.mxd) (2,579,968 bytes)
+
+No `.sxd` or `.3dd` file was found.
 
 ## Original software
 
 - [ArcGIS Desktop 10, education edition](https://archive.org/details/ArcGIS_Desktop_Education_Edition_121230_ERSI_10_2010), Esri, 2010, for Windows
 - [ArcView 9.3](https://archive.org/details/arcview93), Esri, 2008, for Windows; the item says that the program has to be activated
-
-None of them was opened for this page.
 
 ## Related formats
 
