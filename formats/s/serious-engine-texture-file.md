@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["texture"]
 extensions: ["tex", "tbn"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Croteam"]
 first_released: "2001"
 date_basis: "sourced"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["croteamTextureFile"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Serious Engine texture file
@@ -60,7 +60,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 Not all of these have been checked against the table above.
 
-- [Serious Engine, at GitHub](https://github.com/Croteam-official/Serious-Engine) (e.g., [Texture.cpp](https://github.com/Croteam-official/Serious-Engine/blob/master/Sources/Engine/Graphics/Texture.cpp))
+- [Serious Engine, at GitHub](https://github.com/Croteam-official/Serious-Engine/tree/b408e88a16fd01aa1cfd0e0a999c86c2c1437c9e) (e.g., [Texture.cpp](https://github.com/Croteam-official/Serious-Engine/blob/b408e88a16fd01aa1cfd0e0a999c86c2c1437c9e/Sources/Engine/Graphics/Texture.cpp))
 
 ## Documentation
 
@@ -77,7 +77,10 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Serious Sam Test 1](https://archive.org/details/samtest_05292000) (Croteam, 29 May 2000, Windows)
+- [Serious Sam: The First Encounter, special demo disc](https://archive.org/details/SeriousSamDemoSpecialEdition) (13 June 2001, Windows)
+- [Serious Sam: The First Encounter 1.00](https://archive.org/details/serious-sam-the-first-encounter-jp-2001-win-1.00) (2001, Windows): the Japanese edition
+- [Serious Engine, source](https://github.com/Croteam-official/Serious-Engine/tree/b408e88a16fd01aa1cfd0e0a999c86c2c1437c9e) (Croteam): the maker's repository
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Serious Engine model (MDL)
@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Serious Sam Test 1](https://archive.org/details/samtest_05292000) (Croteam, 29 May 2000, Windows)
+- [Serious Sam: The First Encounter, special demo disc](https://archive.org/details/SeriousSamDemoSpecialEdition) (13 June 2001, Windows)
+- [Serious Sam: The First Encounter 1.00](https://archive.org/details/serious-sam-the-first-encounter-jp-2001-win-1.00) (2001, Windows): the Japanese edition
+- [Serious Engine, source](https://github.com/Croteam-official/Serious-Engine/tree/b408e88a16fd01aa1cfd0e0a999c86c2c1437c9e) (Croteam): the maker's repository
 
 ## Related formats
 

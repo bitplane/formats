@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "developer", "samples"]
 ---
 
 # Ruida laser cutter job
@@ -48,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [MeerK40t: `rdjob.py`](https://github.com/meerk40t/meerk40t/blob/d511944e08788e88077727f682957759884ff5ca/meerk40t/ruida/rdjob.py), source of the reader and writer
 - [MeerK40t: notes on Ruida](https://github.com/meerk40t/meerk40t/blob/d511944e08788e88077727f682957759884ff5ca/meerk40t/ruida/README.md)
+- [Ruida, manuals](http://www.rd-acs.com/download?type=manual), in Chinese: the manual of RDWorks 8 is among them
 
 ## Samples
 
@@ -55,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [RDWorks V8](http://www.rd-acs.com/download?type=software) (Windows): Ruida's own page, with version 8.01.72 in December 2026
+
+The page has other programs by Ruida too.
 
 ## Related formats
 

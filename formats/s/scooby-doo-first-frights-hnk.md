@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Scooby-Doo! First Frights HNK textures
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Scooby-Doo! First Frights, demo](https://archive.org/details/sdff-demo) (2009, Windows)
+- [Scooby-Doo! First Frights](https://archive.org/details/scooby-doo.-first.-frights) (Windows): the whole game
+- [Scooby-Doo! First Frights, another copy](https://archive.org/details/scooby-doo-first-frights)
 
 ## Related formats
 

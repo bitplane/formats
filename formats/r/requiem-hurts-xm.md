@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Requiem Hurts model (XM)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Requiem Hurts, trial version](https://archive.org/details/RequiemHurtsDemo) (Illusion, Windows)
+- [Requiem Hurts](https://archive.org/details/RequiemHurts) (Illusion, Windows): the whole game, for adults
 
 ## Related formats
 

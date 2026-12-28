@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Riot Engine texture (The Suffering)
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Suffering](https://archive.org/details/the-suffering) (Surreal Software, 2004)
+- [The Suffering, Spanish version](https://archive.org/details/Videogame_hjtr4t) (2004, Windows)
+- [The Suffering: Ties That Bind, demo](https://archive.org/details/Suffering2) (Surreal Software, 2005, Windows): the next game
 
 ## Related formats
 

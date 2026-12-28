@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # MSH model (RF Online)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [RF Online, disc 1](https://archive.org/details/RISINGFORCE-BRDISC1) (Level Up! Interactive, 2006, Windows): the Brazilian version
+- [RF Online, disc 2](https://archive.org/details/RISINGFORCE-BRDISC2)
+- [RF Online, disc 3](https://archive.org/details/RISINGFORCE-BRDISC3)
+- [RF Online Episode 2](https://archive.org/details/rfonline-ep2-installer) (Codemasters, October 2007, Windows): installer
+- [RF Online Episode 1, GIGA Final Collection](https://archive.org/details/rf-online-giga-final-collection) (2007, Windows)
 
 ## Related formats
 

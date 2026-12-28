@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy is linked.
 
 ## Related formats
 

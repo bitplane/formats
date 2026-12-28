@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [raxis.h](https://github.com/RigakuOxfordDiffraction/d-star-trek/blob/733c2433ba815203747b8cfea10b148cdf769b49/DTTREK/raxis.h) and [raxis.cpp](https://github.com/RigakuOxfordDiffraction/d-star-trek/blob/733c2433ba815203747b8cfea10b148cdf769b49/DTTREK/raxis.cpp), the reader of d*TREK, a program of the maker's own group
 - [raxisimage.py](https://github.com/silx-kit/fabio/blob/7557d5b7250953fc6db628d814c8d2e1e91d911b/src/fabio/raxisimage.py), FabIO's reader
 - [raxis.py](https://github.com/cctbx/cctbx_project/blob/4404e3ef9f769cce2054a118d2e22f6133c88bac/iotbx/detectors/raxis.py), the reader of cctbx
+- [CrystalClear 1.3.6, manual](https://archive.org/details/manualzilla-id-6668118), in Japanese: Rigaku's program for measuring with CCD detectors
 
 ## Samples
 
@@ -54,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org have no program for the R-AXIS, only manuals, and the web archive's lists for rigaku.com could not be read.
 
 ## Related formats
 

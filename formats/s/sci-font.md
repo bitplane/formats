@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Sierra SCI font
@@ -56,7 +56,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [King's Quest IV: The Perils of Rosella](https://archive.org/details/kq4_1988) (Sierra, 1988, DOS): one of the first games with the engine
+- [Leisure Suit Larry 2](https://archive.org/details/leisure-suit-larry-ii_525) (Sierra, 1988, DOS): the 5.25-inch disks
+- [Leisure Suit Larry 2, 3.5-inch disks](https://archive.org/details/leisuresuitlarry2720k) (DOS)
+- [Police Quest II: The Vengeance](https://archive.org/details/policequest_2_msdos) (Sierra, November 1988, DOS)
 
 ## Related formats
 

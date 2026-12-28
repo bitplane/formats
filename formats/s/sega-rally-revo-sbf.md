@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # SEGA Rally Revo data file and mesh (SBF)
@@ -53,7 +53,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [SEGA Rally Revo](https://archive.org/details/SEGA_Rally_Revo_CSF) (Sega, 2007, Windows): the files of the Steam version
+- [SEGA Rally Revo, another copy](https://archive.org/details/sega-rally-revo_202607) (Windows)
 
 ## Related formats
 

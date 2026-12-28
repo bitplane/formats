@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles and makers on archive.org have no copy of the games that the tools name: Trouble Outsiders (Petit, 1996), Happening Journey (Euphony Production, 1998) and Utsusemi ni Fureru Mono (Carmine, 2007).
 
 ## Related formats
 

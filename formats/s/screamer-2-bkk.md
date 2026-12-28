@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Screamer 2 and Screamer Rally BKK pictures
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Screamer 2, demo](https://archive.org/details/Screamer2_1020) (Milestone, published by Virgin Interactive, 1996, DOS)
+- [Screamer 2](https://archive.org/details/msdos_Screamer_2_1996) (1996, DOS)
+- [Bleifuss 2](https://archive.org/details/bleifuss-2-back-to-games): the German version, in an edition of 2005
+- [Bleifuss Rally](https://archive.org/details/srally_202010) (1997): the German version of Screamer Rally
 
 ## Related formats
 

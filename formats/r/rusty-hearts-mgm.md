@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Rusty Hearts model (MGM)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Rusty Hearts](https://archive.org/details/rusty-hearts) (Stairway Games, 2011, Windows): the files of the Steam version
+- [Rusty Hearts, another copy](https://archive.org/details/RustyHearts_579)
 
 ## Related formats
 

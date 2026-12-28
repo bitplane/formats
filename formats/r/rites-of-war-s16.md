@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "specification", "original software"]
+needs: ["date", "samples", "documentation", "specification"]
 ---
 
 # Rites of War picture bank (.s16)
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Warhammer 40,000: Rites of War, demo](https://archive.org/details/RITES) (Strategic Simulations, June 1999, Windows)
+- [Test version of 5 June 1999](https://archive.org/details/Warhammer40000RitesofWar19990605)
+- [Test version of 8 June 1999](https://archive.org/details/Warhammer40000RitesofWarDemo19990608): demo
+- [Test version of 6 July 1999](https://archive.org/details/Warhammer40000RitesofWar19990706)
+- [Warhammer 40,000: Rites of War](https://archive.org/details/warhammer-40-000-rites-of-war) (Windows): the whole game
 
 ## Related formats
 

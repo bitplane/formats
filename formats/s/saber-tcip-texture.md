@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "versions", "original software"]
+needs: ["date", "samples", "documentation", "versions"]
 ---
 
 # Saber Interactive TCIP texture (.pct, .tcip)
@@ -62,7 +62,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [TimeShift, multiplayer demo](https://archive.org/details/Timeshift-MP-Demo_X360) (13 November 2007, Xbox 360): in German
+- [TimeShift](https://archive.org/details/timeshift_xbox_360) (Xbox 360): the disc, in English
+- [TimeShift, GOG version](https://archive.org/details/game-timeshift-2.0.0.3) (Windows)
 
 ## Related formats
 

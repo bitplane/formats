@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # HTEX texture (Sakura Wars: So Long, My Love)
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Sakura Wars: So Long, My Love, test version](https://archive.org/details/SakuraWarsSoLongMyLoveNov112009prototype) (11 November 2009): made a little over a month before the American version
 
 ## Related formats
 

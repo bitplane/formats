@@ -49,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org have no copy of the game for the Nintendo DS, only advertisements and the DVD of a book.
 
 ## Related formats
 

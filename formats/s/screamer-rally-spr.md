@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Screamer Rally SPR pictures
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Bleifuss Rally](https://archive.org/details/srally_202010) (1997): the CD of the German version
+- [Screamer Rally](https://archive.org/details/screamerrally-1997) (1997)
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Scooby-Doo! First Frights model (RenderModelTemplate)
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Scooby-Doo! First Frights, demo](https://archive.org/details/sdff-demo) (2009, Windows)
+- [Scooby-Doo! First Frights](https://archive.org/details/scooby-doo.-first.-frights) (Windows): the whole game
+- [Scooby-Doo! First Frights, another copy](https://archive.org/details/scooby-doo-first-frights)
 
 ## Related formats
 
@@ -101,5 +103,5 @@ Numbers have the low byte first. A block has the length of its data (4 bytes), t
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/"Scooby-Doo!_First_Frights">
+- Date: <https://en.wikipedia.org/wiki/Scooby-Doo!_First_Frights>
 - [Viewer_HNK_RENDERMODELTEMPLATE.java](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_HNK_RENDERMODELTEMPLATE.java)

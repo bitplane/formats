@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # RTrace SFF
@@ -48,7 +48,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Franzis Ray Tracing Box](https://archive.org/details/franzisraytracingbox) (1994): a German CD with programs for ray tracing; `RAYTRACE/RTRACE/` has RTrace for DOS
+
+The author's own place for the program was not found.
 
 ## Related formats
 

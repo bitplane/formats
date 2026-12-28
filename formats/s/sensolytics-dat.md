@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org gave nothing, the maker's site sensolytics.de offers no program, and the web archive's list for it has none.
 
 ## Related formats
 

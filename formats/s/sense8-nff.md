@@ -5,7 +5,7 @@ also_known_as: ["Neutral File Format", "WTK NFF"]
 kinds: ["3D model or scene"]
 extensions: ["nff"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Sense8"]
 first_released: ""
 date_basis: ""
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "date"]
+needs: ["samples", "date"]
 ---
 
 # Sense8 NFF (WorldToolKit)
@@ -57,7 +57,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [WorldToolKit for Windows, demo 1.01](https://archive.org/details/Sense8_WorldToolKit_Demo_1) (Sense8, 7 June 1994)
+
+The demo comes with models, by its description. The setup keeps its files in one packed file, so whether they are of this kind isn't known.
 
 ## Related formats
 

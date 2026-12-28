@@ -541,6 +541,7 @@
 | <=1988 | [QL Professional Publisher page](formats/q/ql-professional-publisher.md) | _hdf |  | nothing found |
 | <=1988 | [RenderMan Interface Bytestream (RIB)](formats/r/renderman-rib.md) | rib | 3D model or scene | open tool |
 | 1988 | [RTrace SFF](formats/r/rtrace-sff.md) | sff | 3D model or scene | open tool |
+| 1988 | [RUN Paint](formats/r/run-paint.md) | rpm rph rpo | raster | open tool |
 | <=1988 | [SCODL](formats/s/scodl.md) | scodl scd | vector, raster | closed program only |
 | <=1988 | [Sierra SCI cursor](formats/s/sierra-sci-cursor.md) | cur | icon or cursor | open tool |
 | <=1988 | [Sierra SCI font](formats/s/sci-font.md) | fon | game graphics, sprite or bitmap font | open tool |
@@ -668,7 +669,6 @@
 | <=1989 | [Render Bender animation](formats/r/render-bender-animation.md) |  | animation | closed program only |
 | <=1989 | [RFFlow diagram](formats/r/rfflow-diagram.md) | flo | vector | original software |
 | >=1989 | [Robotron A 5105 screen](formats/r/robotron-a5105-screen.md) | scr | raster | open tool |
-| 1989 | [RUN Paint](formats/r/run-paint.md) | rpm rph rpo | raster | open tool |
 | 1989 | [SAM Coupe SCREEN$ mode 1-3](formats/s/sam-coupe-screen-mode-1-3.md) | ss1 ss2 ss3 | raster | open tool |
 | 1989 | [SAM Coupé Mode 4](formats/s/sam-coup-mode-4.md) | ss4 scs4 | raster | open tool |
 | 1989 | [SimCity graphics (PGF)](formats/s/simcity-pgf.md) | pgf | game graphics, sprite or bitmap font | open tool |

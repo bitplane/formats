@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "developer", "samples", "specification"]
 ---
 
 # Server Normal Format (SNF)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [X11R3](https://www.x.org/archive/X11R3/): the source of the X Window System, release 3, at its own site
+- [X11R4](https://www.x.org/archive/X11R4/): release 4
+- [X11R1](https://www.x.org/archive/X11R1/): release 1
+- [X11R4 and X386 for Xenix](https://archive.org/details/x-11-r-4-x-386.7z): release 4, compiled by a user
 
 ## Related formats
 

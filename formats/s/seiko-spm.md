@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org gave nothing for Seiko's microscopes, and the maker's site siint.co.jp could not be opened.
 
 ## Related formats
 

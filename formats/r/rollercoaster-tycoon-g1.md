@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # RollerCoaster Tycoon graphics file (g1.dat)
@@ -52,11 +52,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [RollerCoaster Tycoon 1 and 2, installed](https://archive.org/details/openrct2-game-files): in `OpenRCT2 Files.zip`, `Rollercoaster Tycoon 2/Data/g1.dat` and `RollerCoaster Tycoon Deluxe/Data/CSG1.DAT`
 
 ## Original software
 
-None recorded yet.
+- [RollerCoaster Tycoon](https://archive.org/details/rollercoaster-tycoon-1999-infogrames-microprose-cd-alt-1) (MicroProse, 1999, Windows)
+- [RollerCoaster Tycoon 2](https://archive.org/details/rollercoastertycoon2usarerelease) (2002, Windows): the American version, later edition
+- [RollerCoaster Tycoon 2: Time Twister](https://archive.org/details/rollercoastertycoon2timetwisteratari) (2003, Windows): an addition to the game
+- [RollerCoaster Tycoon Classic](https://archive.org/details/RCTC_SETUPDISK) (2017, Windows): the setup disc
 
 ## Related formats
 

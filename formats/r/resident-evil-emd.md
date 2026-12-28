@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Resident Evil EMD model
@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Resident Evil 2, demos for PC](https://archive.org/details/re-2-demo.-7z) (1998, Windows)
+- [Resident Evil 2](https://archive.org/details/ResidentEvil2USA) (Capcom, 1998, PlayStation): the American version, two discs
+- [Resident Evil](https://archive.org/details/resident-evil-dinamic-multimedia-1997) (Dinamic Multimedia, 1997, Windows): the Spanish edition
+- [Biohazard 3 Last Escape](https://archive.org/details/biohazard-3-last-escape-mediakite-digi-cube-pc_202203) (MediaKite, 16 June 2000, Windows): the Japanese edition
+- [Resident Evil 3 Nemesis](https://archive.org/details/Resident_Evil_3_Nemesis_SLES-02532_PlayStation) (1999, PlayStation): the European version
 
 ## Related formats
 

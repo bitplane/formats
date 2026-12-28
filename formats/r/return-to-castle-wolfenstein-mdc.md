@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "developer"]
+needs: ["date", "samples", "developer"]
 ---
 
 # Return to Castle Wolfenstein MDC
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Return to Castle Wolfenstein, demo](https://archive.org/details/WolfSPDemo) (Gray Matter Interactive, published by Activision, 2001, Windows)
+- [Return to Castle Wolfenstein](https://archive.org/details/ReturnToCastleWolfensteinUSAEurope) (2001, Windows): Collector's Edition
+- [Return to Castle Wolfenstein, Platinum Edition](https://archive.org/details/return-to-castle-wolfenstein-platinum-edition) (2003, Windows)
+- [Source of the single-player game](https://github.com/id-Software/RTCW-SP/tree/70951bc71b730efe6bcb07db7ae76ef0c4ae7c14) (id Software)
 
 ## Related formats
 

@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ojousama o Nerae](https://archive.org/details/ojousama-o-nerae) (Scoop, 1997, Windows): for adults. Changed copy: patched in February 2023 to run on later versions of Windows and without installation, by its description; no unchanged copy was found
+- [Bounty Hunter Rudy](https://archive.org/details/bounty-hunter-rudy) (Scoop, 25 October 1996, NEC PC-98)
+
+GARbro names no game with these files. Whether they have files of this kind isn't known.
 
 ## Related formats
 

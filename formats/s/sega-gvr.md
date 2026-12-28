@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Sega GVR texture
@@ -57,7 +57,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Skies of Arcadia Legends](https://archive.org/details/SkiesOfArcadiaLegendsUSA) (Sega, GameCube): the American version
+
+Sega's own tools for these files were not found.
 
 ## Related formats
 

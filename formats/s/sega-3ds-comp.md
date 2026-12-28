@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Hatsune Miku: Project Mirai DX](https://archive.org/details/hatsunemikuprojectmiraidxusa.3ds) (Sega, 2015, Nintendo 3DS): the American version
+
+This is a game by Sega. The source of Kuriimu2 names no game, so whether this one has such files isn't known.
 
 ## Related formats
 

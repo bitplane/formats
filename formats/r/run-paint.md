@@ -7,7 +7,7 @@ extensions: ["rpm", "rph", "rpo"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: ["RUN Magazine"]
-first_released: "1989"
+first_released: "1988"
 date_basis: "sourced"
 registry_ids:
   just_solve: "RUN Paint"
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: ["runPaint"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # RUN Paint
 
-Pictures from RUN Paint, a drawing program for the Commodore 64. RUN, a magazine, printed it in March 1989.
+Pictures from RUN Paint, a drawing program for the Commodore 64. RUN, a magazine, first released it on a disk in the fall of 1988 and printed it in March 1989.
 
 ## How to recognise it
 
@@ -56,6 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03), an archived copy: the memory layout of `.rpm`
 
 - [RUN, issue 63](https://archive.org/details/run-magazine-63), March 1989, on archive.org
+- [ReRUN, March/April 1989](https://archive.org/details/Re-Run_1989-04_IDG_Communications_US): the booklet of the disk, with the instructions for RUN Paint
 
 ## Samples
 
@@ -63,7 +64,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [ReRUN disks](https://archive.org/details/run-magazine-rerun-disks): `rerun-1989-03-04.d64` is the disk of March and April 1989, which has RUN Paint
 
 ## Related formats
 
@@ -90,7 +91,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/RUN_Paint>
+- Date: [ReRUN, March/April 1989](https://archive.org/details/Re-Run_1989-04_IDG_Communications_US): the editors say the program first came out on a disk in the fall of 1988
+- <http://fileformats.archiveteam.org/wiki/RUN_Paint>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/RUN_Paint), CC0
 - [dexvert: `src/format/image/runPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/runPaint.js)
 - [recoil: `recoil.fu` line 10838](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10838)

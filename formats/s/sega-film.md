@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Sega FILM (CPK)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Sega Saturn Development Tool Kit](https://archive.org/details/segasaturn-toolkit) (Sega, September 1997): Sega's kit for developers in Japan, with the Cinepak library 1.21
 
 ## Related formats
 

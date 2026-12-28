@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles and makers on archive.org gave no game of Riddle Soft, and the web archive's list for riddlesoft.com is empty.
 
 ## Related formats
 

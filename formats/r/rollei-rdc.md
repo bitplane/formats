@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org have no program for this camera, and the web archive's list for rollei.de could not be read.
 
 ## Related formats
 

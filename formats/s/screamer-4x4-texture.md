@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Screamer 4x4 textures
@@ -51,7 +51,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Screamer 4x4](https://archive.org/details/screamer-4-x-4-december-4-2000-gog_202602) (Milestone, 2000, Windows): the GOG version
+- [Screamer 4x4, another copy](https://archive.org/details/screamer-4-x-4): GOG version 2.0.0.6
 
 ## Related formats
 

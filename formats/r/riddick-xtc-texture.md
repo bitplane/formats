@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # The Chronicles of Riddick XTC texture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Chronicles of Riddick: Escape from Butcher Bay, demo](https://archive.org/details/riddick_demo_en) (Vivendi Universal Games, 2004, Windows)
+- [The Chronicles of Riddick: Escape from Butcher Bay](https://archive.org/details/the-chronicles-of-riddick-escape-from-butcher-bay) (2004): the whole game
 
 ## Related formats
 

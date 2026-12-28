@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org have no copy of Angel Gather (Gipsy, 2003), the game that GARbro names.
 
 ## Related formats
 
