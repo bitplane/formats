@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Pro Video itself was not found. The items of the Internet Archive were searched by title and maker.
+
+A later program of the same maker:
+
+- [Deputy CG](https://archive.org/details/deputy-cg) (1993, PC), four disk images and a manual. Whether it reads the files of Pro Video is not known. It was not opened for this page.
 
 ## Related formats
 
@@ -65,7 +69,6 @@ No description was found. Job files also hold the words `DEFAULT`, `GRPS` and `P
 
 ## Open questions and notes
 
-- Copies of the programs were looked for on archive.org. None was found.
 - It is not known which of the programs makes which kind of file.
 
 ## Sources

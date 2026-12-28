@@ -7,8 +7,8 @@ extensions: ["scn"]
 mime_types: []
 platforms: ["Unix", "DOS"]
 developers: ["António Costa"]
-first_released: "<=1993"
-date_basis: "sourced limit: the year on the author's description of version 1.5"
+first_released: "<=1992"
+date_basis: "sourced limit: `LOGO.SCN` on the disc of PC Graphics Unleashed is dated 20 March 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # RTrace SCN
@@ -48,11 +48,14 @@ This comes from the maker's description. No files have been opened to test it.
 
 ## Samples
 
-None recorded yet.
+- [PC Graphics Unleashed](https://archive.org/details/pc-graphics-unleashed): `PC Graphics Unleashed.iso`, folder `CH18/RTRACE`, the files `BALLS.SCN`, `CSG.SCN`, `H2SO4.SCN`, `LOGO.SCN` and `VITAM_A1.SCN`. They were not opened
 
 ## Original software
 
-None recorded yet.
+- RTrace for DOS, May 1994, with SCN2SFF and other converters, in [PC Graphics Unleashed](https://archive.org/details/pc-graphics-unleashed) (1994): `PC Graphics Unleashed.iso`, folder `CH18/RTRACE`
+- `GRAPHIC/RTRAC800.ZIP` (905,608 bytes, September 1992), and its source in `RTSRC800.ZIP`, in [Collection of Tools and Utilities](https://archive.org/details/collection-of-tools-and-utilities) (1995): `Collection of Tools and Utilities.iso`
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -110,9 +113,11 @@ The word `open` after a closed shape leaves out its lids. `patch`, `polygon` and
 
 ## Open questions and notes
 
-- RTrace and SCN2SFF themselves were not found. The Encyclopedia of Graphics File Formats has only the description.
+- The Encyclopedia of Graphics File Formats has only the description, not the programs.
 
 ## Sources
 
 - [SCN.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FRTRACE%2FSCN.TXT)
 - [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996
+- [PC Graphics Unleashed](https://archive.org/details/pc-graphics-unleashed), list of its files
+- [Collection of Tools and Utilities](https://archive.org/details/collection-of-tools-and-utilities), list of its files

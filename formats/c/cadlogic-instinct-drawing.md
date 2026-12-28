@@ -47,7 +47,7 @@ No open reader for the full picture was found.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker, and the text of its books and magazines.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the text of its books and magazines. The maker's site of today and a copy of its first page of 2001 were looked at.
 
 ## Related formats
 

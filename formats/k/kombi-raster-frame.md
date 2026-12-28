@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["kmr", "kmf"]
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["Windows"]
+developers: ["3N"]
+first_released: "<=1999"
+date_basis: "sourced limit: a review of version 2.01 in February 1999"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "original software", "developer", "platform"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # Kombi raster frame (KMR)
@@ -39,12 +39,13 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Kombi | the program itself; no copy found |
+| Kombi (Windows, closed) | the program itself |
 
 ## Documentation
 
 - [TrID: `bitmap-kmr-kombi-200`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/b/bitmap-kmr-kombi-200.trid.xml): the first bytes
 - [TrID: `kmf-kombi`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/k/kmf-kombi.trid.xml): the first bytes
+- [Review of Kombi 2.01](https://www.chip.pl/1999/02/uniwersalne-studio-dtp), CHIP, February 1999, in Polish: how the program builds documents from frames, and its own editor for pictures
 
 ## Samples
 
@@ -52,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Kombi 9.02 at Instalki](https://www.instalki.pl/download/programy/windows/grafika/sklad-publikacji-dtp/kombi/), by 3N, for Windows XP to 10: a demo version. It was not opened for this page.
 
 ## Related formats
 
@@ -64,10 +65,11 @@ No description was found. Only the first bytes are known.
 
 ## Open questions and notes
 
-- This page rests on TrID alone. Searches in public source code and in the software collections of archive.org gave no description.
+- The marks are from TrID alone. No description of the files was found.
 
 ## Sources
 
-- Date: no source
+- Date: [Review of Kombi 2.01](https://www.chip.pl/1999/02/uniwersalne-studio-dtp), CHIP, February 1999
 - [TrID: `bitmap-kmr-kombi-200`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/b/bitmap-kmr-kombi-200.trid.xml)
 - [TrID: `kmf-kombi`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/k/kmf-kombi.trid.xml)
+- [Kombi 9.02 at Instalki](https://www.instalki.pl/download/programy/windows/grafika/sklad-publikacji-dtp/kombi/)

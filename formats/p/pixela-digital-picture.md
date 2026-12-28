@@ -48,7 +48,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Which program of the maker uses these files is not known. Discs with programs of Pixela:
+
+- [ImageMixer 1.0 for Sony](https://archive.org/details/PIXELAImageMixerVer.1.0ForSony) (October 2001)
+- [ImageMixer 3](https://archive.org/details/ImageMixer3), a version sold by Panasonic
+- [Pixela Image Maker](https://archive.org/details/pixela-image-maker)
+
+The file lists of the first and the third show no `.pme` file. None of them was opened for this page.
 
 ## Related formats
 
@@ -60,7 +66,6 @@ No description was found. Only the first bytes are known.
 
 ## Open questions and notes
 
-- Pixela also made [ImageMixer](https://archive.org/details/ImageMixer3), of which Panasonic sold a version. Whether it uses these files was not checked.
 - This page rests on TrID alone. Searches in public source code and in the software collections of archive.org gave no description.
 
 ## Sources

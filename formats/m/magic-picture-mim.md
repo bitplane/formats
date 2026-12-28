@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification", "software that opens it"]
+needs: ["date", "developer", "samples", "original software", "specification"]
 ---
 
 # Magic Picture image
@@ -36,11 +36,12 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Nothing found | the only source is TrID |
+| Magic Picture (Atari, closed) | the program itself; no copy found |
 
 ## Documentation
 
 - [TrID, list of definitions, M](https://mark0.net/soft-trid-deflist-m.html): the name and the ending. The first bytes come from the definition file of TrID itself
+- [Magic Picture at Atari UpToDate](https://atariuptodate.de/en/9448/magic-picture): what the program does. Maxon sold it, for the ST, STE, TT and Falcon
 
 ## Samples
 
@@ -48,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the web was searched. The entry at Atari UpToDate has no file.
 
 ## Related formats
 
@@ -60,9 +61,10 @@ Not described in the sources opened here.
 
 ## Open questions and notes
 
-This page rests on TrID alone. Searches for the program found nothing.
+- The marks are from TrID alone. No description of the files was found.
 
 ## Sources
 
 - Date: no source
 - [TrID: Magic Picture image file bitmap](https://mark0.net/soft-trid-deflist-m.html)
+- [Magic Picture at Atari UpToDate](https://atariuptodate.de/en/9448/magic-picture)

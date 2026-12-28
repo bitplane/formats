@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "date"]
 ---
 
 # Stripe triangle strips (OBJF)
@@ -49,6 +49,7 @@ The home page of the program was not read:
 - [triangle strip & stripe](https://groups.google.com/g/comp.graphics.api.opengl/c/Q0Zjflf_KvE), comp.graphics.api.opengl: a question that explains the lines
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html) and [its history](http://3dconverter.synology.me/3doc/history-h.html)
 - [The list of September 2014](http://web.archive.org/web/20140924112648/http://3doc.i3dconverter.com:80/formats-f.html), archived copy
+- [Manual of the program](https://github.com/crtc-demos/objconvert/blob/45c44d1f0872dbe5e7fdb001f174f4a97a02ba63/stripe/stripeman.txt), `stripeman.txt`: it turns `.obj` into `.objf`
 
 ## Samples
 
@@ -56,7 +57,8 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [Source code of Stripe](https://github.com/crtc-demos/objconvert/tree/45c44d1f0872dbe5e7fdb001f174f4a97a02ba63/stripe), a copy kept in objconvert
+- [Another copy](https://github.com/Dsssyc/ReinterpretedTexture_Builder/tree/e8a3d3909b05cc522046ede4cfebbb1583ffb027/lib/stripe), kept in ReinterpretedTexture_Builder
 
 ## Related formats
 
@@ -76,3 +78,4 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)
 - [The list of September 2014](http://web.archive.org/web/20140924112648/http://3doc.i3dconverter.com:80/formats-f.html)
+- [Manual of the program](https://github.com/crtc-demos/objconvert/blob/45c44d1f0872dbe5e7fdb001f174f4a97a02ba63/stripe/stripeman.txt)

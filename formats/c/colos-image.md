@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "original software", "platform"]
+needs: ["date", "documentation", "samples", "platform"]
 ---
 
 # CoLOS image
@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| CoLOS | the program itself; no copy found |
+| CoLOS | the program itself |
 
 ## Documentation
 
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker.
+- [CoLOS Create 5.0, free to try](http://web.archive.org/web/20111016064256/http://www.markem-imaje.com:80/products/software/packaged-coding-software&p=colos_create_free_evaluation), copy of October 2011 of the page of the maker, with a link to the installer. Whether the installer itself was kept was not tested
 
 ## Related formats
 
@@ -62,9 +62,10 @@ No description was found. Only the first bytes are known.
 
 - The start looks like XML with a comment.
 - TrID stores the words further on in capitals; how they are written in the file may differ.
-- This page rests on TrID alone. Searches in public source code and in the software collections of archive.org gave no description.
+- What is said about the format rests on TrID alone. Searches in public source code and in the software collections of archive.org gave no description.
 
 ## Sources
 
 - Date: no source
 - [TrID: `image-colos`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/i/image-colos.trid.xml)
+- [CoLOS Create 5.0, free to try](http://web.archive.org/web/20111016064256/http://www.markem-imaje.com:80/products/software/packaged-coding-software&p=colos_create_free_evaluation)

@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title, and the maker's site was looked at. A [page for the free demo](http://web.archive.org/web/20000304174517/http://mynetmedia.nettaxi.com:80/mnm_free.html), saved in March 2000, is there; the program was not found.
 
 ## Related formats
 
@@ -66,3 +66,4 @@ No description was found. Only the first bytes are known.
 
 - Date: no source
 - [TrID: `skin-mns`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/skin-mns.trid.xml)
+- [MyNetMedia, free demo](http://web.archive.org/web/20000304174517/http://mynetmedia.nettaxi.com:80/mnm_free.html)

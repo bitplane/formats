@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Vanishing Point Exchange (VPE)
@@ -52,7 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Adobe Photoshop CS5 Extended](https://archive.org/details/adobe-photoshop-cs5-mac-dvd) (2010, Mac), image and scans of the DVD
+- [Adobe Photoshop CS3 Extended](https://archive.org/details/adobe_photoshop_cs3_extended)
+- [Adobe Photoshop CS6 Extended, trial, Japanese](https://archive.org/details/photoshop-13-ls-16)
+
+None of them was opened for this page.
 
 ## Related formats
 

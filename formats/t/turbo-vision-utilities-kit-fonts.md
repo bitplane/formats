@@ -7,8 +7,8 @@ extensions: ["pfe", "v12", "v14", "v16", "mce"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Alexander Levitas"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1994"
+date_basis: "sourced limit: `TVUTIL01.ZIP` on the disc Collection of Tools and Utilities is dated 12 April 1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "reverse engineering"]
+needs: ["date", "samples", "reverse engineering"]
 ---
 
 # Turbo Vision Utilities Kit fonts
@@ -42,7 +42,7 @@ By TrID's list, all three kinds start with 0A 1A, then 3 letters, then 1B 03 0C 
 
 | Program | What it does |
 |---|---|
-| Turbo Vision Utilities Kit 1.0 (DOS) | the program itself; no copy was found |
+| Turbo Vision Utilities Kit 1.0 (DOS) | the program itself |
 
 ## Documentation
 
@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- `TURBOVIS/TVUTIL01.ZIP`, 961,415 bytes, April 1994, in [Collection of Tools and Utilities](https://archive.org/details/collection-of-tools-and-utilities) (1995): `Collection of Tools and Utilities.iso`. It was not opened for this page.
 
 ## Related formats
 
@@ -67,11 +67,11 @@ No description of the layout was found. The two numbers in the endings of the sc
 
 ## Open questions and notes
 
-None recorded yet.
+- That `TVUTIL01.ZIP` is this kit rests on a search result, which names Alex Levitas and his Turbo Vision tools
 
 ## Sources
 
-- Date: no source
+- Date: [Collection of Tools and Utilities](https://archive.org/details/collection-of-tools-and-utilities), date of `TVUTIL01.ZIP`
 - [Printer fonts](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/pfe-al.trid.xml)
 - [screen fonts](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/v/vfe-al.trid.xml)
 - [mouse pointers](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/m/mce-al.trid.xml)

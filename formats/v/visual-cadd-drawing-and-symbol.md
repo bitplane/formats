@@ -7,8 +7,8 @@ extensions: ["vcd", "vcs"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Numera Software"]
-first_released: "~1994"
-date_basis: "unsourced estimate"
+first_released: "1994"
+date_basis: "sourced: WinWorld dates version 1.0 to 1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["visualCADDDrawing"]
 opened_by: "original software"
 status: researched
-needs: ["date", "versions", "original software"]
+needs: ["versions"]
 ---
 
 # Visual CADD drawing and symbol
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [Visual CADD: Reference Manual](https://archive.org/details/bwb_S0-EDN-966) (1994). It was not opened for this page
 
 ## Samples
 
@@ -50,7 +50,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- Visual CADD 1.0 (1994), and the upgrades to 1.1 (1994) and 1.2 (1995), for Windows 3.1, [at WinWorld](https://winworldpc.com/product/visual-cadd). None of them was opened for this page.
 
 ## Related formats
 
@@ -125,11 +125,10 @@ A dimension keeps its points and its style. The lines and arrows are not in the 
 
 ## Open questions and notes
 
-- No copy of the program was found on archive.org by its title.
 - Only drawings of version 1.2 were studied. Not known: the line types, most values in the settings, and what kind 2 of areas stores for its pattern.
 
 ## Sources
 
-- Date: no source
+- Date: [Visual CADD](https://winworldpc.com/product/visual-cadd), WinWorld
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Visual CADD Symbol)
 - [TrID definitions](https://mark0.net/soft-trid-e.html)

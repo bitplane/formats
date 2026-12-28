@@ -6,9 +6,9 @@ kinds: ["font"]
 extensions: ["olf"]
 mime_types: []
 platforms: ["Atari ST"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Overscan"]
+first_released: "<=1993"
+date_basis: "sourced limit: a review in August 1993; the program was shown at the CeBIT of that year"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "original software", "developer"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Overlay font (OLF)
@@ -41,6 +41,8 @@ None recorded.
 ## Documentation
 
 - [TrID: `olf-overlay`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/o/olf-overlay.trid.xml): the first bytes
+- [Overlay](https://www.stcarchiv.de/st-computer/1993/08/overlay), ST-Computer, August 1993, in German: review
+- [Overlay II](https://www.stcarchiv.de/atari-inside/1995/03/overlay-2-atari-multimedia), Atari Inside, March 1995, in German: review of the next version
 
 ## Samples
 
@@ -48,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of the full program was found. The items of the Internet Archive were searched by title and maker, and the web was searched.
+
+- [Overlay at Atari UpToDate](https://www.atariuptodate.de/en/719/overlay) gives facts about version 2.0 and links to a disk image, Floppyshop Utility 3092. This may be a demo; it was not checked
 
 ## Related formats
 
@@ -60,9 +64,10 @@ No description was found. Only the first bytes are known.
 
 ## Open questions and notes
 
-- This page rests on TrID alone. A search of archive.org gave no description.
+- The marks are from TrID alone. No description of the files was found.
 
 ## Sources
 
-- Date: no source
+- Date: [Overlay](https://www.stcarchiv.de/st-computer/1993/08/overlay), ST-Computer, August 1993
 - [TrID: `olf-overlay`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/o/olf-overlay.trid.xml)
+- [Overlay at Atari UpToDate](https://www.atariuptodate.de/en/719/overlay)

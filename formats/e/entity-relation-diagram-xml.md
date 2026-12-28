@@ -46,7 +46,7 @@ No program was found that opens it.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the web was searched.
 
 ## Related formats
 
@@ -58,7 +58,7 @@ Not described. The words TrID looks for include entities, attributes, relation p
 
 ## Open questions and notes
 
-None recorded yet.
+- The samples come from a course at NTNU in Trondheim, whose students may have used a program made for it. Its name is not known
 
 ## Sources
 

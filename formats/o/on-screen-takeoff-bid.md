@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "MIME type", "original software"]
+needs: ["date", "samples", "specification", "MIME type"]
 ---
 
 # On-Screen Takeoff bid package
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Free trial of On-Screen Takeoff](https://hub.oncenter.com/ocs-free-trial), On Center Software, for Windows. The page has a form to ask for it. It was not opened for this page.
 
 ## Related formats
 
@@ -69,3 +69,4 @@ Not published, and no open reader was found.
 - Date: no source
 - [Exporting projects](https://help.constructconnect.com/16-importing-and-exporting-bids-takeoff-and-reports-83/on-screen-takeoff-16-05-exporting-projects-829)
 - [Exporting to a bid package](https://help.constructconnect.com/16-importing-and-exporting-bids-takeoff-and-reports-83/what-s-the-difference-between-an-osp-bid-package-and-ost-takeoff-file-832)
+- [Free trial of On-Screen Takeoff](https://hub.oncenter.com/ocs-free-trial)

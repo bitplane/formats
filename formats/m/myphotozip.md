@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker, and the web was searched.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the web was searched. The maker's shop was looked at in the web archive: a [page of trial versions](http://web.archive.org/web/2004/http://shop.myphotozip.com/shop/shopdisplayproducts.asp?id=14&cat=Trial) was saved, but no program was found.
 
 ## Related formats
 

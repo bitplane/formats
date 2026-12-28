@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["ani", "qmc"]
 mime_types: []
 platforms: ["MSX"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["MST"]
+first_released: "<=1992"
+date_basis: "sourced limit: by MCCM 67, the program came out at the HCC days of 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "original software", "developer"]
+needs: ["date", "samples", "original software"]
 ---
 
 # MST Quintus animation and macro
@@ -42,6 +42,8 @@ None recorded.
 
 - [TrID: `ani-quintus`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/a/ani-quintus.trid.xml): the first bytes
 - [TrID: `qmc-quintus`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/q/qmc-quintus.trid.xml): the first bytes
+- [MSX Computer Magazine](https://archive.org/details/msx_computer_magazine), in Dutch: no. 58 (February 1993) has the manual of the demo version, no. 67 (May 1994) a review on pages 51 and 52
+- [Quintus at Generation MSX](https://forums.generation-msx.nl/software/mst/quintus/2532)
 
 ## Samples
 
@@ -49,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the web was searched. A free demo version was on the disk for subscribers of MSX Computer Magazine 58 (February 1993); that disk was not found either.
 
 ## Related formats
 
@@ -61,10 +63,12 @@ No description was found. Only the first bytes are known.
 
 ## Open questions and notes
 
-- This page rests on TrID alone. Searches of public source code and of archive.org gave no description.
+- The marks are from TrID alone. No description of the files was found.
+- Marco Soijer of MST wrote the program; the magazine sold it
 
 ## Sources
 
-- Date: no source
+- Date: [MSX Computer Magazine](https://archive.org/details/msx_computer_magazine), no. 67, May 1994, pages 51 and 52
 - [TrID: `ani-quintus`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/a/ani-quintus.trid.xml)
 - [TrID: `qmc-quintus`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/q/qmc-quintus.trid.xml)
+- [Quintus at Generation MSX](https://forums.generation-msx.nl/software/mst/quintus/2532)

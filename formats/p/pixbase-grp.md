@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the web was searched. A list of free programs has [PixView 2.3](https://bttr-software.de/freesoft/graphics.htm) by the same author, which is another program.
 
 ## Related formats
 

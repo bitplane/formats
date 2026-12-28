@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Rhea-PV2D plot (PLT)
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Demo versions of the programs of Titan Algorithms](http://web.archive.org/web/20071017015344/http://www.titanalgorithms.com:80/downloads/downloads_release/index.html), copy of October 2007: links to zipped installers for 32-bit Windows. The full versions need a code. Whether the files themselves were kept was not tested
 
 ## Related formats
 
@@ -60,8 +60,9 @@ Not described. TrID's strings show that the text is divided into sections: heade
 
 ## Open questions and notes
 
-None recorded yet.
+- The address of the maker now belongs to another site
 
 ## Sources
 
 - [Rhea-PV2D, copy of January 2009](https://web.archive.org/web/20090110151242/http://www.titanalgorithms.com:80/rhea_pv2d/)
+- [Titan Algorithms: downloads, copy of October 2007](http://web.archive.org/web/20071017015344/http://www.titanalgorithms.com:80/downloads/downloads_release/index.html)

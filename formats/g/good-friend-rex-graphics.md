@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["KidNkiD"]
 first_released: "<=2002"
-date_basis: "sourced limit: the first game on the disc images is packed on 11 December 2002. The money for the game was given in April 2000"
+date_basis: "sourced limit, resting on the probable identification of the game: the first game on the disc images is packed on 11 December 2002. The money for the game was given in April 2000"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -63,7 +63,7 @@ None recorded yet.
 - [Rex 2](https://archive.org/details/Rex-2) (2004, Windows), Russian edition
 - [White Heart Baekgu](https://archive.org/details/baekgu), a Korean disc of the first game
 
-That Good Friend Rex is this game is likely from the name and the maker, but no source says it. None of them was opened for this page.
+That Good Friend Rex is probably this game: the name and the maker fit, but no source says it. None of them was opened for this page.
 
 ## Related formats
 

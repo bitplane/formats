@@ -53,6 +53,7 @@ None recorded yet.
 ## Original software
 
 None found. By the page of maruj2fx the fonts were in the group laptop.chaos of the Japanese network NIKKEI MIX.
+No copy was found. The items of the Internet Archive were searched by title and maker.
 
 ## Related formats
 

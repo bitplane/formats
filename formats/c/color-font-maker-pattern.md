@@ -6,9 +6,9 @@ kinds: ["font", "raster"]
 extensions: ["cfm"]
 mime_types: []
 platforms: ["Amiga"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Gerrit Hillebrand"]
+first_released: "<=1995"
+date_basis: "sourced limit: the successor ColorFontMaster 2.1 is of November 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "original software", "developer"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # Color Font Maker pattern (CFM)
@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Color Font Maker (Amiga) | the program itself; no copy found |
+| Color Font Maker (Amiga) | the program itself. By the readme of its successor, that is ColorFontMaster |
 
 ## Documentation
 
@@ -48,7 +48,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ColorFontMaster 2.1](https://aminet.net/package/text/font/ColorFontMastr), November 1995, by Gerrit Hillebrand, shareware for AmigaOS 2.04 and later. By [its readme](https://aminet.net/text/font/ColorFontMastr.readme) it is the update of Oase ColorFontMaker 1.0, and the version that is not paid for cannot save patterns. It was not opened for this page.
+
+Version 1.0 itself was not found.
 
 ## Related formats
 
@@ -60,9 +62,11 @@ No description was found. Only the first bytes are known.
 
 ## Open questions and notes
 
-- This page rests on TrID alone. Searches in public source code and in the software collections of archive.org gave no description.
+- The marks are from TrID alone. No description of the files was found.
+- That Oase ColorFontMaker is the program TrID means rests on the name and on the patterns in the readme
 
 ## Sources
 
-- Date: no source
+- Date: [ColorFontMaster 2.1](https://aminet.net/package/text/font/ColorFontMastr), date at Aminet
 - [TrID: `cfm-1`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/cfm-1.trid.xml)
+- [Readme of ColorFontMaster 2.1](https://aminet.net/text/font/ColorFontMastr.readme)

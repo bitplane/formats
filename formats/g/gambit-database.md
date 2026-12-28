@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker.
+No copy was found. The items of the Internet Archive were searched by title and maker. The maker's site was looked at in the web archive, where only pages with information on Gambit are listed.
 
 ## Related formats
 

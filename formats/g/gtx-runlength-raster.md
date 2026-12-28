@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker.
+No copy was found. The items of the Internet Archive were searched by title and maker. The maker's site was looked at in the web archive: a file [`IT_Ofc20.exe`](http://web.archive.org/web/20000918085849/http://www.gtx.com:80/products/download/IT_Ofc20.exe) of the year 2000 was saved there, but which program it is was not found out.
 
 ## Related formats
 

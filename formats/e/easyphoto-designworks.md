@@ -7,8 +7,8 @@ extensions: ["ezd"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: `EZDDEMO2.EXE` on the EasyPhoto disc is dated 28 October 1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "documentation", "samples", "specification", "original software"]
+needs: ["date", "developer", "documentation", "samples", "specification"]
 ---
 
 # EasyPhoto DesignWorks document (EZD)
 
-A document of EasyPhoto DesignWorks, a program known here only by its name in the files.
+A document of EasyPhoto DesignWorks, a program on the EasyPhoto disc of Storm.
 
 ## How to recognise it
 
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [EasyPhoto, Storm](https://archive.org/details/EasyPhoto_Storm) (1996, Windows): `EASYPHOTO.ISO` has a demo of DesignWorks, `EZDDEMO2.EXE` (1,651,663 bytes), and the packed file `EZPHOTO/DESIGN.Z`. It was not opened for this page.
 
 ## Related formats
 
@@ -60,8 +60,9 @@ Not described. The parts of the compound file that TrID names are `Contents`, `P
 
 ## Open questions and notes
 
-The maker may be GST, whose DesignWorks wrote compound files too, but no source for that was found.
+DesignWorks may have been made by GST, whose own DesignWorks wrote compound files too, but no source for that was found.
+- That `EZDDEMO2.EXE` is the demo of DesignWorks rests on its name
 
 ## Sources
 
-- Date: no source
+- Date: [EasyPhoto, Storm](https://archive.org/details/EasyPhoto_Storm), dates of the files

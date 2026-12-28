@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The page at panks.tripod.com was saved in the web archive only as an empty frame, without the program.
 
 ## Related formats
 

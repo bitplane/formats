@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software", "software that opens it"]
+needs: ["date", "samples", "specification", "software that opens it"]
 ---
 
 # DEXIS X-ray image (DEX)
@@ -50,7 +50,14 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker.
+DEXIS itself was not found. The items of the Internet Archive were searched by title and maker, and the maker's site was looked at.
+
+DEXview, the free viewer, was kept from the maker's site:
+
+- [`DEXview_US.zip`, March 2007](http://web.archive.org/web/20070305052703/http://www.dexis.com:80/_index/img/DEXview_US.zip), 753,174 bytes
+- [`DEXview_US.zip`, December 2010](http://web.archive.org/web/20101225050518/http://www.dexis.com/UserFiles/File/sec_support/downloads/DEXview_US.zip), 858,021 bytes
+
+None of them was opened for this page.
 
 ## Related formats
 

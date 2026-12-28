@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # WinLIFT skin
@@ -42,6 +42,8 @@ None recorded.
 
 - [TrID: WinLIFT skin](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/skl.trid.xml): the first bytes and the names inside
 - [WinLIFT](http://www.zapsolution.com/winlift/index.htm): old address of the library; it only says that the page has moved
+- [WinLIFT](http://www.zapsolution.com/DW/US/winlift.html): the page of the library today
+- [Skin room](http://www.zapsolution.com/DW/US/skinroom.html): pictures of its skins
 
 ## Samples
 
@@ -49,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [WinLIFT](http://www.zapsolution.com/DW/US/winlift.html), by Patrice Terrier, for Windows Vista to 10: trial version with examples, [`winlift.zip`](http://www.zapsolution.com/preview/winlift.zip). It shows a reminder until it is paid for. It was not opened for this page.
 
 ## Related formats
 
@@ -61,10 +63,11 @@ A 32-bit Windows program library. The pictures are its resources, by their names
 
 ## Open questions and notes
 
-None recorded yet.
+- The page of today speaks of skins of a kind called SKI and of style sheets `.SKS`, not of `.skl`. The trial version may be too new for these files
 
 ## Sources
 
 - Date: no source
 - [TrID: WinLIFT skin](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/skl.trid.xml)
 - [WinLIFT](http://www.zapsolution.com/winlift/index.htm)
+- [WinLIFT, page of today](http://www.zapsolution.com/DW/US/winlift.html)

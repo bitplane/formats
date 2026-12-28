@@ -7,8 +7,8 @@ extensions: ["dat"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Donald A. Burrows"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: `TOPOV100.ZIP` on the disc World of Education is dated 6 September 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # TOPO topographic data
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- `TOPOV100.ZIP`, 154,013 bytes, September 1992, in [World of Education](https://archive.org/details/world-of-education) (1994): `World of Education.iso`, folder `WORLD_T`. It was not opened for this page.
 
 ## Related formats
 
@@ -60,9 +60,10 @@ No description was found.
 
 ## Open questions and notes
 
-None recorded yet.
+- By a search result, the package has a data file `TP46121.DAT` for a piece of land in the state of Washington. This was not checked
+- That `TOPOV100.ZIP` is this program rests on a search result and its name
 
 ## Sources
 
-- Date: no source
+- Date: [World of Education](https://archive.org/details/world-of-education), date of `TOPOV100.ZIP`
 - [TrID's list](https://mark0.net/soft-trid-deflist-d.html)

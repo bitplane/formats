@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["cbm"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Fong Chee Keat"]
+first_released: "<=1997"
+date_basis: "sourced limit: a list of free sound programs dates MegaMID 1.66 to 28 June 1997"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "original software", "developer"]
+needs: ["date", "documentation", "samples"]
 ---
 
 # Megamid 64-colour picture (CBM)
@@ -36,7 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| Megamid (DOS) | the program itself; no copy found |
+| Megamid (DOS) | the program itself |
 
 ## Documentation
 
@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- MegaMID 1.66, `megam166.zip`, 300,020 bytes, file date February 1999, in the [SAC archive](https://www.sac.sk/files.php?d=11&l=M). It was not opened for this page.
 
 ## Related formats
 
@@ -60,9 +60,9 @@ No description was found. Only the first bytes are known.
 
 ## Open questions and notes
 
-- This page rests on TrID alone. Searches in public source code and in the software collections of archive.org gave no description.
+- The marks are from TrID alone. No description of the files was found.
 
 ## Sources
 
-- Date: no source
+- Date and author: [List of free sound programs for DOS](https://bttr-software.de/freesoft/sound.htm)
 - [TrID: `bitmap-cbm`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/b/bitmap-cbm.trid.xml)

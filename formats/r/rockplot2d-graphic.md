@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # RockPlot2D graphic (RockWorks)
@@ -57,7 +57,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Free trial of RockWorks](https://www.rockware.com/downloads/rockware-freetrial-downloads/), two weeks, for Windows
+- RockWare also keeps [older versions](https://www.rockware.com/support/rockworks-support/rockworks-downloads/rockworks-archived-versions/), from RockWorks17 (build of January 2020) on
+
+These are of the time of `.Rw2D`. No copy of a program that wrote `.rkw` or `.rk6` was found. None of them was opened for this page.
 
 ## Related formats
 
@@ -76,3 +79,5 @@ None recorded yet.
 - [RockWorks help: files](https://help.rockware.com/rockworks/WebHelp/rw_files.htm)
 - [RockWorks help: opening older files](https://help.rockware.com/rockworks/WebHelp/rp2d_open_older.htm)
 - [RockWorks14 manual](https://archive.org/details/manualzilla-id-5969674)
+- [RockWare: free trials](https://www.rockware.com/downloads/rockware-freetrial-downloads/)
+- [RockWare: older versions](https://www.rockware.com/support/rockworks-support/rockworks-downloads/rockworks-archived-versions/)

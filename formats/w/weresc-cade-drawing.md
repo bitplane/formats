@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. The maker's website refuses automated readers, so it was not looked at.
 
 ## Related formats
 

@@ -51,7 +51,7 @@ No open reader was found.
 
 ## Original software
 
-None found.
+No copy was found. The items of the Internet Archive were searched by title and maker, and Aminet by name.
 
 ## Related formats
 

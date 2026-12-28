@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker, and the maker's site was looked at in the web archive, where the copies found are of a later time and about other programs.
 
 ## Related formats
 
