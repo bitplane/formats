@@ -3,7 +3,7 @@ id: directdraw-surface
 name: "DirectDraw Surface"
 also_known_as: ["3Dc", "ATI1", "ATI2", "DXN", "BC4", "BC5", "DDS"]
 kinds: ["texture"]
-extensions: ["dds"]
+extensions: ["dds", "texture"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft", "ATI"]
@@ -50,6 +50,10 @@ Two ways of packing textures, made by ATI. Such files have `ATI1` or `ATI2` at o
 | `ATI2` | 3Dc: two values per pixel; the same as BC5. Meant for normal maps, which store the direction of a surface instead of a colour | [Pillow](https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/src/PIL/DdsImagePlugin.py), [Wikipedia](https://en.wikipedia.org/wiki/3Dc) |
 
 Pillow and ImageMagick read them.
+
+### Under another ending
+
+The game PAYDAY 2 keeps its DDS files with the ending `.texture` ([payday2-bundle-webdav](https://github.com/kythyria/payday2-bundle-webdav/blob/3d686d4c81ac97035d20d9de82697f79c7c39404/README.md), [Steam forum](https://steamcommunity.com/app/218620/discussions/15/624076851303585945)). The `.texture` files of [Medieval II: Total War](../m/medieval-ii-texture.md) are different: they have 48 extra bytes in front.
 
 ## What opens it
 
@@ -157,3 +161,5 @@ From Wikipedia. The picture is cut into blocks of 4 × 4 pixels. A block of one 
 - [Microsoft: Programming Guide for DDS](https://learn.microsoft.com/en-us/windows/win32/direct3ddds/dx-graphics-dds-pguide)
 - <https://raw.githubusercontent.com/python-pillow/Pillow/bae84201e5887786e93671b28bba807e5362787a/src/PIL/DdsImagePlugin.py>
 - [Wikipedia: 3Dc](https://en.wikipedia.org/wiki/3Dc)
+- [payday2-bundle-webdav](https://github.com/kythyria/payday2-bundle-webdav/blob/3d686d4c81ac97035d20d9de82697f79c7c39404/README.md)
+- [Steam forum on PAYDAY 2 textures](https://steamcommunity.com/app/218620/discussions/15/624076851303585945)

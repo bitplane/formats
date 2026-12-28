@@ -3,7 +3,7 @@ id: renderware-txd
 name: "RenderWare TXD"
 also_known_as: ["Texture Dictionary"]
 kinds: ["texture"]
-extensions: ["txd", "txd_tex"]
+extensions: ["txd", "txd_tex", "tdx"]
 mime_types: []
 platforms: []
 developers: ["Criterion"]
@@ -26,7 +26,7 @@ Several pictures for walls and objects in one file, for games made with RenderWa
 
 ## How to recognise it
 
-There is no fixed signature. RenderWare files are made of blocks, and a number in each block gives the library's version. The extension is `.txd`. Game Extractor saves single pictures as `.txd_tex`.
+There is no fixed signature. RenderWare files are made of blocks, and a number in each block gives the library's version. The extension is `.txd`. Game Extractor saves single pictures as `.txd_tex`. In Tony Hawk's Pro Skater 3 the ending is `.tdx`.
 
 ## Versions and variants
 
@@ -54,6 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Texture archive](https://gtamods.com/wiki/Texture_archive), GTAMods wiki
 - [Magic.TXD: `txdread.gc.hxx`](https://github.com/FrannDzs/Magic.TXD/blob/e035c5415b5b0e766b2472ebdfb4a51f7ba79f22/vendor/rwlib/src/txdread.gc.hxx): the GameCube textures
 - [Game Extractor, `Viewer_TEX_7_TEXTEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_7_TEXTEX.java) and [Game Extractor, `Viewer_TXD_TEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TXD_TEX.java)
+- [Template for the `.tdx` files of Tony Hawk's Pro Skater 3](https://github.com/atljp/thps-modding-resources/blob/c85d6ae03c20f57b7b8e0f38a7a08360e6228286/Guitar%20Hero%20SDK/Resources/Templates/THPS3/TDXFile.bt), for the 010 Editor: reads them as RenderWare blocks
 
 ## Samples
 
@@ -120,3 +121,4 @@ The pixels lie in small tiles, as in [Nintendo's own textures](../n/nintendo-wii
 - [Magic.TXD: `txdread.gc.hxx`](https://github.com/FrannDzs/Magic.TXD/blob/e035c5415b5b0e766b2472ebdfb4a51f7ba79f22/vendor/rwlib/src/txdread.gc.hxx)
 - [Game Extractor, `Viewer_TEX_7_TEXTEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_7_TEXTEX.java)
 - [Game Extractor, `Viewer_TXD_TEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TXD_TEX.java)
+- [Template for `.tdx`](https://github.com/atljp/thps-modding-resources/blob/c85d6ae03c20f57b7b8e0f38a7a08360e6228286/Guitar%20Hero%20SDK/Resources/Templates/THPS3/TDXFile.bt)

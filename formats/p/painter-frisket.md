@@ -1,9 +1,9 @@
 ---
 id: painter-frisket
 name: "Fractal Design Painter frisket and other libraries"
-also_known_as: ["FRS", "WEV", "LIT", "GRD", "SSK", "Selection Library", "Weave Library", "Lighting Library", "Gradation Library", "Script Library"]
+also_known_as: ["FRS", "WEV", "LIT", "GRD", "SSK", "Selection Library", "Weave Library", "Lighting Library", "Gradation Library", "Script Library", "Floater Library", "Pattern Library"]
 kinds: ["vector", "document, catalogue or container"]
-extensions: ["frs", "wev", "lit", "grd", "ssk", "brs", "blk", "ifc"]
+extensions: ["frs", "wev", "lit", "grd", "ssk", "brs", "blk", "ifc", "por", "ptl"]
 mime_types: []
 platforms: ["Classic Mac OS", "Windows"]
 developers: ["Fractal Design"]
