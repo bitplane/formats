@@ -46,7 +46,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched, and the web archive's list of cgu.mcc.ac.uk has no program for this language.
 
 ## Related formats
 

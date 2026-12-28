@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # modo scene (LXO)
@@ -55,11 +55,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [assimp: `CrazyEngine.lxo` and `sphereWithVertMap.lxo`](https://github.com/assimp/assimp/tree/443680bc3b414fe2044114676067eeb1ee177d17/test/models/LWO/LXOB_Modo)
 
 ## Original software
 
-None recorded yet.
+- [MODO 601](https://archive.org/details/modo_601.7z) (Luxology, Windows)
+- [Modo 10.2 to 17.1](https://archive.org/details/foundry-modo) (Foundry, Windows, macOS and Linux): a collection of retired versions
+
+None of them was opened for this page.
 
 ## Related formats
 

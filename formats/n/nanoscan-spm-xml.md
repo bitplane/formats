@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org and the web archive's list of nanoscan.ch were searched, and today's site of the maker offers no program for its microscopes.
 
 ## Related formats
 

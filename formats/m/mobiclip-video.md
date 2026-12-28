@@ -7,8 +7,8 @@ extensions: ["mods", "moflex"]
 mime_types: []
 platforms: ["Nintendo DS", "Nintendo 3DS"]
 developers: ["Actimagine"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2009"
+date_basis: "sourced limit: the year of a game that has such films"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # MobiClip film (MODS, MOFLEX)
@@ -49,11 +49,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Films from Shin Noukyou Iku DS](https://archive.org/details/spa_001_2.mods) (2009, Nintendo DS): `.mods` files
 
 ## Original software
 
-None recorded yet.
+- [Mobiclip encoder for the Nintendo 3DS](https://archive.org/details/mobiclip-video-encoder-software-for-3-ds.-7z) (Mobiclip, Windows): writes `.moflex` files
+- [libMobiclip 1.2.2](https://archive.org/details/libMobiclip) (Mobiclip, September 2010, Windows): encoder for the Nintendo DS
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -172,7 +175,7 @@ All tables are in the source of FFmpeg.
 
 ## Sources
 
-- Date: no source
+- Date: [archive.org](https://archive.org/details/spa_001_2.mods) has `.mods` files from a Nintendo DS game of 2009
 - [`mods.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/mods.c)
 - [`moflex.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/moflex.c)
 - [`mobiclip.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/mobiclip.c)

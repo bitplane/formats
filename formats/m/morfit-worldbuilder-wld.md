@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "date"]
+needs: ["samples", "date"]
 ---
 
 # Morfit WorldBuilder world
@@ -39,6 +39,7 @@ No program that opens these files today was found.
 ## Documentation
 
 - [Description on Paul Bourke's site](https://paulbourke.net/dataformats/wld/)
+- [File format help](https://web.archive.org/web/20220823051934/http://morfit.com/download/Ver30/3DSTATEFileFormatHelp.exe): the maker's own, for version 3.0; a program that unpacks itself. It was not opened for this page
 
 ## Samples
 
@@ -46,7 +47,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [WorldBuilder](https://web.archive.org/web/20220823051945/http://morfit.com/download/trollet/MWDsetup.exe) (Morfit, Windows): an installer from the maker's site; from its name and place it is WorldBuilder, but this was not checked
+- [Demos for version 7.3](https://web.archive.org/web/20220823051945/http://morfit.com/download/comV/VC6/V7.3_Demos.zip) of the engine, for Visual C++ 6
+- [Train yard demo](https://web.archive.org/web/20220823052000/http://morfit.com/download/demos/trainyard.zip)
+
+The site was still there in 2022; today the address belongs to somebody else. None of them was opened for this page.
 
 ## Related formats
 

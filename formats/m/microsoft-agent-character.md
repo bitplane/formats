@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Microsoft Agent character
@@ -57,11 +57,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Matilda](https://archive.org/details/MatildaMicrosoftAgentCharacter) and [Negrent Father](https://archive.org/details/NegrentFatherMicrosoftAgentCharacter): characters made by users
+- [Clippit](https://archive.org/details/clippitclippy-microsoft-agent): the paper clip from Office 2000
 
 ## Original software
 
-None recorded yet.
+- [Microsoft Agent 2.0](https://web.archive.org/web/20021208163459/http://activex.microsoft.com/activex/controls/agent2/MSagent.exe) (Windows): the maker's installer
+- [Page with all downloads](https://web.archive.org/web/20030203080737/http://www.microsoft.com/products/msagent/downloads.htm) (Microsoft, February 2003)
+
+None of them was opened for this page.
 
 ## Related formats
 

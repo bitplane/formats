@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # MGIF video (Gates of Skeldal)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Brány Skeldalu](https://archive.org/details/czlevel124cd) (Napoleon Games): on the discs of the Czech magazine Level, March 2005
+- [Brány Skeldalu, installer](https://archive.org/details/score300dvd): `plne_hry/brany_skeldalu_setup.exe` on the disc of the Czech magazine Score, February 2019
+- [Brány Skeldalu, installer of 2017](https://archive.org/details/score284dvd): `Skeldal/brany_skeldalu_setup.exe` on the disc of Score, October 2017
+
+None of them was opened for this page.
 
 ## Related formats
 

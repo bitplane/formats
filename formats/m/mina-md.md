@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Storia: Ouma no Mori no Himegimi-tachi](https://archive.org/details/storia-ouma-no-mori-no-himegimi-tachi) (Mina, 2001, Windows). Changed copy: patched and made to run without installing; no unchanged copy was found
+
+This is a game for adults. It isn't the game that the sources name for this format, and whether it has such pictures isn't known. It was not opened for this page.
 
 ## Related formats
 

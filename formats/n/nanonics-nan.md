@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched; the maker's site is closed, and the web archive's list of nanonics.co.il has no program.
 
 ## Related formats
 

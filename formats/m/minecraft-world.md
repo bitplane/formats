@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Minecraft world (McRegion and Anvil)
@@ -67,7 +67,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Minecraft: Java Edition](https://www.minecraft.net/en-us/download) (Mojang, Windows, macOS and Linux): the maker's page with the launcher
+- [Minecraft server](https://www.minecraft.net/en-us/download/server): the maker's page
+
+None of them was opened for this page.
 
 ## Related formats
 

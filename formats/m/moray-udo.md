@@ -5,10 +5,10 @@ also_known_as: ["Moray UDO", "User Defined Object"]
 kinds: ["3D model or scene"]
 extensions: ["udo"]
 mime_types: []
-platforms: ["Windows"]
+platforms: ["Windows", "DOS"]
 developers: ["Lutz Kretzschmar"]
-first_released: "<=2002"
-date_basis: "sourced limit: the description of the format is dated 24 September 2002"
+first_released: "<=1997"
+date_basis: "sourced limit: the web archive saved a description of the format on 16 July 1997"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Moray user defined object (UDO)
@@ -52,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [UDO File Format, 24 September 2002 (ZIP with a Word file, archive copy)](http://web.archive.org/web/20061231233809/http://www.stmuc.com:80/moray/download/pub/moray/udospecs.zip); the maker's site no longer exists
 - [Rhino 8: Moray UDO export](https://docs.mcneel.com/rhino/8/help/en-us/fileio/moray_udo_udo_export.htm)
+- Older descriptions of the format, from the maker's site: [saved in July 1997](https://web.archive.org/web/19970716171132/http://www.stmuc.com:80/ftp/pub/moray/udofrmt.zip) and [in June 1998](https://web.archive.org/web/19980611075614/http://www.stmuc.com:80/ftp/pub/moray/udoformt.zip)
 
 ## Samples
 
@@ -59,7 +60,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Moray 3.3](https://web.archive.org/web/20040407022647/http://www.stmuc.com:80/ftp/pub/moray/moraywin33.exe) (Lutz Kretzschmar, Windows)
+- [Moray 3.2](https://web.archive.org/web/20010414021551/http://www.stmuc.com:80/ftp/pub/moray/moraywin32.exe) (Windows)
+- [Moray 3.1](https://web.archive.org/web/20000930221803/http://www.stmuc.com:80/ftp/pub/moray/moraywin31.exe) (Windows)
+- [Moray 3.0](https://web.archive.org/web/19980611075358/http://www.stmuc.com:80/ftp/pub/moray/moraywin.exe) (Windows)
+- [Moray 2.5](https://web.archive.org/web/19970716170945/http://www.stmuc.com:80/ftp/pub/moray/moray25.zip) (DOS)
+
+All are copies of the maker's site in the web archive. None of them was opened for this page.
 
 ## Related formats
 
@@ -99,3 +106,4 @@ Point numbers start at 0. The POV-Ray object should lie at its own origin, so th
 
 - [UDO File Format, 24 September 2002 (ZIP with a Word file, archive copy)](http://web.archive.org/web/20061231233809/http://www.stmuc.com:80/moray/download/pub/moray/udospecs.zip)
 - [Rhino 8: Moray UDO export](https://docs.mcneel.com/rhino/8/help/en-us/fileio/moray_udo_udo_export.htm)
+- Date: [the description saved in July 1997](https://web.archive.org/web/19970716171132/http://www.stmuc.com:80/ftp/pub/moray/udofrmt.zip)

@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [NMI App Center](https://www.nanomagnetics-inst.com/downloads) (NanoMagnetics, Windows): the maker's page, which links the program that fetches the others
+
+Which of the programs writes this format isn't known. It was not opened for this page.
 
 ## Related formats
 

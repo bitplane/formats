@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["Windows"]
 developers: ["HeR Interactive"]
-first_released: "<=1998"
-date_basis: "sourced limit: the year of the first Nancy Drew game"
+first_released: "<=1996"
+date_basis: "sourced limit: the year of The Vampire Diaries, the older game with the same engine"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Nancy Drew game font
@@ -56,7 +56,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Nancy Drew: Message in a Haunted Mansion](https://archive.org/details/nancy-drew-message-in-a-haunted-mansion) (HeR Interactive, 2000, Windows)
+- [Nancy Drew: Secrets Can Kill](https://archive.org/details/nancy-drew-secrets-can-kill-repack) (1998, Windows). Changed copy: it has a new installer; no unchanged copy was found
+- [The Vampire Diaries](https://archive.org/details/TheVampireDiaries1996) (1996, Windows): the older game about vampires
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -93,3 +97,4 @@ The picture holds the whole set of letters more than once, in several colours. T
 - Date and maker: <https://en.wikipedia.org/wiki/Nancy_Drew:_Secrets_Can_Kill>
 - [`font.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/nancy/font.cpp)
 - [`util.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/nancy/util.cpp)
+- Date: [archive.org](https://archive.org/details/TheVampireDiaries1996) gives 1996 for The Vampire Diaries

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "specification", "MIME type", "original software"]
+needs: ["date", "specification", "MIME type"]
 ---
 
 # MSN Messenger wink
@@ -52,7 +52,11 @@ None recorded.
 
 ## Original software
 
-None recorded yet.
+- [MSN Messenger 7.0](https://archive.org/details/microsoft-msn-messenger-7.0) (Microsoft, Windows)
+- [MSN Messenger 7.5](https://archive.org/details/install-msn-messenger-75) (Windows)
+- [Windows Live Messenger 8.5](https://archive.org/details/wlm-8.5) (Windows)
+
+None of them was opened for this page.
 
 ## Related formats
 

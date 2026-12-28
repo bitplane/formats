@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Mobotix MxPEG
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MxManagementCenter](https://www.mobotix.com/en/software-downloads) (Mobotix): the maker's page of downloads for its cameras and programs
+- [Older versions](https://www.mobotix.com/en/support/download-center/software-downloads-archive): the maker's archive
+
+None of them was opened for this page.
 
 ## Related formats
 

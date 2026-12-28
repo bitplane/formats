@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Mink GDF picture
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Wonpara Wars I and II](https://archive.org/details/wonpara-wars-complete): the RAR file has `.GDF` files in the folder `Wonpara_Wars_I/GDF`, such as `AAA.GDF`
 
 ## Original software
 
-None recorded yet.
+- [Wonpara Wars I and II](https://archive.org/details/wonpara-wars-complete) (Mink, 2000, Windows). Changed copy: patched and made to run without installing; no unchanged copy was found
+
+This is a game for adults. It was not opened for this page.
 
 ## Related formats
 

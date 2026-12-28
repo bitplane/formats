@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [nanoscantech.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/nanoscantech.c), Gwyddion's reader, in a copy of its source on GitHub
+- [NSpec manual](https://www.nanoscantech.com/raw/files/art_files/nspec_manual_en.pdf) (NanoScanTech). It was not opened for this page
 
 ## Samples
 
@@ -50,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The maker's [page on NSpec](https://www.nanoscantech.com/en/products/software/), the program of all its microscopes, has a manual but no program. archive.org and the web archive's list of the site were searched too.
 
 ## Related formats
 

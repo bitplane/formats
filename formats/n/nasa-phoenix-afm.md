@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "original software", "documentation"]
 ---
 
 # NASA Phoenix AFM data
@@ -43,14 +43,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [phoenix.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/phoenix.c), Gwyddion's reader, in a copy of its source on GitHub
+- [Papers on the MECA archives](https://pds-geosciences.wustl.edu/missions/phoenix/meca.htm): the page links descriptions of both kinds of files and a report on the microscopes. They were not opened for this page
 
 ## Samples
 
-None recorded yet.
+- [MECA data of Phoenix](https://pds-geosciences.wustl.edu/missions/phoenix/meca.htm) at the Planetary Data System: the page that leads to the instrument's archives. Its folders were not opened for this page
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched. The [page of the Planetary Data System](https://pds-geosciences.wustl.edu/missions/phoenix/meca.htm) offers the data and documents but no program.
 
 ## Related formats
 

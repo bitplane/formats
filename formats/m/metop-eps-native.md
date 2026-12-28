@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched. EUMETSAT's own site was not looked at, because it refuses automated readers.
 
 ## Related formats
 

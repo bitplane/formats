@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Microsoft Train Simulator shape
@@ -55,7 +55,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Microsoft Train Simulator](https://archive.org/details/Nova_MicrosoftTrainSim_JPN) (Windows): the two discs of the Japanese edition
+- [Irish Enterprise North](https://archive.org/details/irish-enterprise-north-add-on) (2006): an add-on
+- [Irish Enterprise South](https://archive.org/details/irish-enterprise-south-dundalk-to-dublin) (2007): an add-on
+
+None of them was opened for this page.
 
 ## Related formats
 

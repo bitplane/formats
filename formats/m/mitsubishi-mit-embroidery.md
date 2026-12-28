@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched; no site of the maker with its embroidery programs was found.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # MT Framework model (Capcom MOD and MRL)
@@ -66,7 +66,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lost Planet: Extreme Condition](https://archive.org/details/lost-planet-extreme-condition-2007-capcom-havok-2-disc-set) (Capcom, 2007): two discs
+- [Lost Planet, Colonies Edition](https://archive.org/details/Nova_LostPlanetExtremeConditionCEEurope), the European edition
+- [Devil May Cry 4](https://archive.org/details/xb360-devil-may-cry-4-korea) (Capcom, Xbox 360), the Korean edition
+- [Resident Evil 5](https://archive.org/details/resident_evil_5_argentine_dic_dump) (Capcom, 2009), the disc sold in Argentina
+
+None of them was opened for this page.
 
 ## Related formats
 

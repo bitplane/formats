@@ -7,8 +7,8 @@ extensions: ["byu", "g"]
 mime_types: []
 platforms: ["Unix"]
 developers: ["Brigham Young University"]
-first_released: "1987"
-date_basis: "sourced limit: the description by Ken Chin-Purcell is dated June 1987"
+first_released: "<=1984"
+date_basis: "sourced limit: the year of a guide to the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Movie BYU format, by Ken Chin-Purcell, edited by Paul Bourke](https://paulbourke.net/dataformats/moviebyu/), with a reader in C by Kalvin Quinkert
 - [Reader in VTK](https://github.com/Kitware/VTK/blob/4008e8f6c3d9257c953479ec0c75bf230eeb8750/IO/Geometry/vtkBYUReader.cxx)
 - [3D Slicer: supported data formats](https://slicer.readthedocs.io/en/latest/user_guide/data_loading_and_saving.html)
+- [A Guide to MOVIE.BYU at DTNSRDC](https://archive.org/details/DTIC_ADA138942) (David Taylor Naval Ship Research and Development Center, 1984). It was not opened for this page
 
 ## Samples
 
@@ -58,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org has [a guide to the program](https://archive.org/details/DTIC_ADA138942) of 1984 but not the program itself. No site of its maker was found.
 
 ## Related formats
 
@@ -88,3 +89,4 @@ VTK's reader finds the end of a polygon by the minus sign alone and doesn't chec
 - [Movie BYU format, by Ken Chin-Purcell, edited by Paul Bourke](https://paulbourke.net/dataformats/moviebyu/)
 - [Reader in VTK](https://github.com/Kitware/VTK/blob/4008e8f6c3d9257c953479ec0c75bf230eeb8750/IO/Geometry/vtkBYUReader.cxx)
 - [3D Slicer: supported data formats](https://slicer.readthedocs.io/en/latest/user_guide/data_loading_and_saving.html)
+- Date: [guide to the program, 1984](https://archive.org/details/DTIC_ADA138942)

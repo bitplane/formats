@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org and the web archive's list of nanonis.com were searched. The [page of SPECS](https://www.specs-group.com/nanonis/), which sells the controllers today, was looked at too.
 
 ## Related formats
 

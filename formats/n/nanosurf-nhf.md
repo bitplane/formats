@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Nanosurf Studio](https://www.nanosurf.com/en/software/nanosurf-studio) (Nanosurf): the maker's page
+- [ANA 1.3.3.4](https://www.nanosurf.com/hubfs/downloads/ANA/Online/setup_ANA-1.3.3.4.exe) (Nanosurf, Windows): analyses measurements
+
+Which of them write this format isn't known. None of them was opened for this page.
 
 ## Related formats
 

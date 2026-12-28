@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the game that the sources name; no site of the maker was found.
 
 ## Related formats
 

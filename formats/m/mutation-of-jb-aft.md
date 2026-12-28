@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Mutation of J.B. font (AFT)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Mutation of J.B.](https://archive.org/details/mutation-of-jb) (1996, DOS): the German CD-ROM
+- [Mutation of J.B., budget edition](https://archive.org/details/tgs-030-v-2-track-01) (TopWare, August 1998)
+
+None of them was opened for this page.
 
 ## Related formats
 

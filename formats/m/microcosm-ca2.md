@@ -7,8 +7,8 @@ extensions: ["ca2"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Psygnosis"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1994"
+date_basis: "sourced limit: the date of the files on the DOS disc"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # CA2 animation (Microcosm)
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Microcosm](https://archive.org/details/MicrocosmPsygnosis): `MICROCOSM.iso` has `.CA2` files in the folder `MCOSM/L0`
 
 ## Original software
 
-None recorded yet.
+- [Microcosm](https://archive.org/details/MicrocosmPsygnosis) (Psygnosis, DOS): CD-ROM
+- [Microcosm, limited edition](https://archive.org/details/microcosm-msdos) (1994, DOS)
+- [Microcosm](https://archive.org/details/microcosm-fujitsu-fm-towns-hmd-215) (March 1993, FM Towns); whether it has the same films isn't known
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -115,5 +119,5 @@ The tool shows 10 frames in a second.
 
 ## Sources
 
-- Date: no source
+- Date: the file list of the [DOS disc](https://archive.org/details/MicrocosmPsygnosis) gives May 1994
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

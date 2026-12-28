@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # GRN film (Microids)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Ultimate Domain](https://archive.org/details/ultimate-domain): the disc has `.GRN` files in the folder `ANIMS`, such as `ALLIANCE.GRN` and `INTRO.GRN`
 
 ## Original software
 
-None recorded yet.
+- [Ultimate Domain](https://archive.org/details/ultimate-domain) (Microïds, 1994, DOS): CD-ROM
+- [Genesia](https://archive.org/details/genesia-pc-100-compatible) (1994, DOS): floppy disk
+
+None of them was opened for this page.
 
 ## Related formats
 

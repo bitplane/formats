@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ginga Eiyuu Densetsu](https://archive.org/details/ginga_eiyuu_densetsu_2008) (MicroVision, October 2008, Windows)
+- [Legend of the Galactic Heroes](https://archive.org/details/legend-of-the-galactic-heroes_202603) (MicroVision, 2008, Windows)
+
+The sources name no game, so it isn't known whether these have such pictures. None of them was opened for this page.
 
 ## Related formats
 

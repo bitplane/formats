@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Microsoft Actor (Office 97 assistants, Microsoft Bob)
@@ -57,7 +57,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Microsoft Bob](https://archive.org/details/Microsoft_Bob_OEM_57835OEM_CDRM1281770) (1995, Windows): disc for makers of computers
+- [Microsoft Bob, installer](https://archive.org/details/msbobinstallaio) (1995)
+- [Office 97 Professional, upgrade](https://archive.org/details/office-97-pro_202602) (Windows), Korean
+- [Earl the Cat](https://archive.org/details/earl_20200322): an extra assistant for Office 97
+
+None of them was opened for this page.
 
 ## Related formats
 

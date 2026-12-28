@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # PMD model (MikuMikuDance)
@@ -48,11 +48,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Models by Nakao](https://archive.org/details/nakao-models): `Nakao models.zip` has many `.pmd` files
 
 ## Original software
 
-None recorded yet.
+- [MikuMikuDance 1.30, English](https://archive.org/details/mikumikudance-e130) (March 2008, Windows)
+- [MikuMikuDance 2.02](https://archive.org/details/mikumikudance-v202) (August 2008)
+- [MikuMikuDance 7.39, English](https://web.archive.org/web/20121224074401/http://www.geocities.jp:80/higuchuu4/index_e.htm): the maker's page of 2012, with links to four versions
+- [MikuMikuDance 9.32, English](https://archive.org/details/mikumikudance-9.32-64-bit-version-backup) (64-bit)
+- [MikuMikuDance 9.32](https://learnmmd.com/downloads/): LearnMMD, with 32-bit and 64-bit versions
+
+None of them was opened for this page.
 
 ## Related formats
 

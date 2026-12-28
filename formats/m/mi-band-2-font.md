@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Zepp Life](https://play.google.com/store/apps/details?id=com.xiaomi.hm.health) (Android): the maker's program for the Mi Band series, once called Mi Fit
+
+It isn't known whether today's version still has the font of the Mi Band 2. It was not opened for this page.
 
 ## Related formats
 

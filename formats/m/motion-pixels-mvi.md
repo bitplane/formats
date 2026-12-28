@@ -7,8 +7,8 @@ extensions: ["mvi"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Sirius Publishing"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the date of the player on a MovieCD"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Comedy Capers](https://archive.org/details/MovieCD_ComedyCapers) (Sirius Publishing, 1997, Windows): a MovieCD with the player in the folders `MPIXELS.31` and `MPIXELS.95`
+- [The Gate to the Mind's Eye](https://archive.org/details/GATEMINDSEYE-MovieCD) (1997, Windows): another MovieCD
+
+On the first disc the film is an `.AVI` file, not `.MVI`. The older program for DOS was not found: archive.org was searched. None of them was opened for this page.
 
 ## Related formats
 
@@ -152,7 +155,7 @@ If a rectangle covers a fourth pixel in a fourth row and one of the three rows b
 
 ## Sources
 
-- Date: no source
+- Date: the file list of [Comedy Capers](https://archive.org/details/MovieCD_ComedyCapers) gives 24 July 1996 for the setup program of the player
 - [`mvi.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/mvi.c)
 - [`motionpixels.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/motionpixels.c)
 - [`motionpixels_tablegen.h`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/motionpixels_tablegen.h)

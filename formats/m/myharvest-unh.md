@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Final Romance 4, update](https://web.archive.org/web/20030430022228/http://www.myharvest.co.jp:80/support/fr4update.exe) (MyHarvest, Windows): from the maker's site, saved in April 2003
+- [Idol Mahjong Final Romance 4](https://archive.org/details/arcade_fromanc4) (Video System, 1998): the arcade version
+
+The sources name the edition for Windows of 2002. Only its update was found; archive.org and the web archive's list of the maker's site were searched. The arcade machine has other files. None of them was opened for this page.
 
 ## Related formats
 

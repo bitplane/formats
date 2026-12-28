@@ -7,8 +7,8 @@ extensions: ["nud", "ndxr"]
 mime_types: []
 platforms: ["Xbox 360", "Wii U"]
 developers: ["Bandai Namco"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2007"
+date_basis: "sourced limit: the year of Ace Combat 6, which has such files"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # NUD model (NDP3, NDWD, NDXR)
@@ -60,7 +60,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dragon Ball Z: Burst Limit](https://archive.org/details/dragon-ball-z-burst-limit-bles-00231.7z) (Bandai Namco, 2008, PlayStation 3), the European edition
+- [Ace Combat 6: Fires of Liberation](https://archive.org/details/Acecombat6god) (Bandai Namco, 2007, Xbox 360)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -92,7 +95,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [archive.org](https://archive.org/details/Acecombat6god) gives 23 October 2007 for Ace Combat 6
 - [NUX format](https://github.com/iExplosiveRage/DBZ-Burst-Limit-ModKit/blob/dcb32c4e2904343b9f73a56be7577507a249be63/docs/NUX_FORMAT.md)
 - [`NUD.cs`](https://github.com/jam1garner/Smash-Forge/blob/5021771aba6266d42ae0b6e81c0bd7a7712d7c34/Smash%20Forge/Filetypes/Models/Nuds/NUD.cs)
 - [Template for 010 Editor](https://github.com/jam1garner/SSB4-File-Format-Documentation/blob/cfdc5725825e45f742b0e9ced24d5eb6b959e7de/nud.bt)

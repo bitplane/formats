@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["plt"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Nanosurf"]
 first_released: "<=2009"
 date_basis: "sourced limit: Gwyddion's news list, which says when the reader was added"
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Easyscan 2, 3.10](https://www.nanosurf.com/hubfs/downloads/Easyscan%202/Online/Setup_Easyscan2_v3100.exe) (Nanosurf, Windows): controls the microscope
+- [SPM S, 3.10](https://www.nanosurf.com/hubfs/downloads/SPM%20S/Online/Setup_SPM_S_v3100.exe) (Nanosurf, Windows)
+- [All programs](https://www.nanosurf.com/en/software): the maker's page
+
+Which of them write this format isn't known. None of them was opened for this page.
 
 ## Related formats
 

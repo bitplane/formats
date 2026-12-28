@@ -147,6 +147,7 @@
 | ~1984 | [MGR bitmap](formats/m/mgr-bitmap.md) | mgr | raster | library |
 | 1984 | [Micro Illustrator](formats/m/micro-illustrator.md) | mil mic | raster | open tool |
 | 1984 | [Microsoft Chart for Macintosh chart](formats/m/microsoft-chart-mac.md) |  | vector | original software |
+| <=1984 | [MOVIE.BYU geometry](formats/m/movie-byu.md) | byu g | 3D model or scene | open tool |
 | 1984 | [Overhead Express presentation](formats/o/overhead-express.md) | pre | document, catalogue or container | original software |
 | 1984 | [PCL raster / Printer Command Language](formats/p/pcl-raster-printer-command-language.md) | pcl prn | raster, vector | library |
 | 1984 | [PCPaint BSAVE](formats/p/pcpaint-bsave.md) | pic | raster | open tool |
@@ -399,7 +400,6 @@
 | <=1987 | [Mistral Grafik](formats/m/mistral-grafik.md) | mig sym mst | raster | closed program only |
 | <=1987 | [Moebius tile and graphics library](formats/m/moebius-tile-library.md) | tlb glb | game graphics, sprite or bitmap font | original software |
 | 1987 | [Mono Magic](formats/m/mono-magic.md) | mon | raster | open tool |
-| 1987 | [MOVIE.BYU geometry](formats/m/movie-byu.md) | byu g | 3D model or scene | open tool |
 | 1987 | [MSX Graphos III](formats/m/msx-graphos-iii.md) | scr alf lay shp vdc atc | raster, game graphics, sprite or bitmap font | open tool |
 | 1987 | [MSX2 Dynamic Publisher (stamp, screen, font)](formats/m/msx2-dynamic-publisher.md) | stp pct fnt pap | raster | open tool |
 | 1987 | [MyArt picture (Geneve 9640)](formats/m/myart-geneve.md) |  | raster | original software |
@@ -1482,6 +1482,7 @@
 | ~1994 | [C64 Hireslace Editor](formats/c/c64-hireslace-editor.md) | hle hil | raster | open tool |
 | ~1994 | [C64 Interlace-Super-Hires Painter](formats/c/c64-interlace-super-hires-painter.md) | ish | raster | open tool |
 | ~1994 | [C64 Super Hires Interlace Editor](formats/c/c64-super-hires-interlace-editor.md) | shi | raster | open tool |
+| <=1994 | [CA2 animation (Microcosm)](formats/m/microcosm-ca2.md) | ca2 | animation | open tool |
 | 1994 | [CADRG](formats/c/cadrg.md) | toc | scientific or geospatial | open tool |
 | <=1994 | [Caligari trueSpace object and scene (COB, SCN)](formats/c/caligari-truespace.md) | cob scn | 3D model or scene, animation | open tool |
 | <=1994 | [CFA animation (The Elder Scrolls)](formats/d/daggerfall-cfa.md) | cfa | animation, game graphics, sprite or bitmap font | open tool |
@@ -2035,12 +2036,14 @@
 | <=1996 | [MIF (MSX)](formats/m/mif-msx.md) | mif | raster | open tool |
 | 1996 | [MIX (Picture It!)](formats/m/mix-picture-it.md) | mix php | raster | original software |
 | <=1996 | [MMFW resource file](formats/m/mmfw-resource-file.md) | mmp pic mma mms snd | raster, game graphics, sprite or bitmap font | open tool |
+| <=1996 | [Motion Pixels film (MVI)](formats/m/motion-pixels-mvi.md) | mvi | video | open tool |
 | <=1996 | [MOV film (Azrael's Tear)](formats/a/azraels-tear-mov.md) | mov | animation | open tool |
 | ~1996 | [MrSID](formats/m/mrsid.md) | sid | scientific or geospatial | unproven decoder only |
 | 1996 | [Multi-Lace Editor](formats/m/multi-lace-editor.md) | mle | raster | open tool |
 | <=1996 | [Mutation of J.B. font (AFT)](formats/m/mutation-of-jb-aft.md) | aft | game graphics, sprite or bitmap font | open tool |
 | <=1996 | [Mutation of J.B. room (DAT)](formats/m/mutation-of-jb-dat.md) | dat | raster, animation | open tool |
 | <=1996 | [MVI film (Archimedean Dynasty)](formats/a/archimedean-dynasty-mvi.md) | mvi | animation | open tool |
+| <=1996 | [Nancy Drew game font](formats/n/nancy-drew-font.md) |  | game graphics, sprite or bitmap font | open tool |
 | <=1996 | [NeoDraw](formats/n/neodraw.md) | teo | vector | original software |
 | ~1996 | [NewIcons](formats/n/newicons.md) | info | icon or cursor | library |
 | <=1996 | [Newton bitmap](formats/n/newton-bitmap.md) |  | raster | original software |
@@ -2242,6 +2245,7 @@
 | 1997 | [MINOS drawing and cell library](formats/m/minos-drawing.md) | ids clb | 3D model or scene, vector | original software |
 | 1997 | [Mitsubishi DJ-1000 raw](formats/m/mitsubishi-dj-1000-raw.md) | dat | camera raw | open tool |
 | <=1997 | [MOBD sprite (KKnD)](formats/k/kknd-mobd.md) | mobd | animation, game graphics, sprite or bitmap font | open tool |
+| <=1997 | [Moray user defined object (UDO)](formats/m/moray-udo.md) | udo | 3D model or scene | open tool |
 | 1997 | [MRF (Monochrome Recursive Format)](formats/m/mrf-monochrome-recursive-format.md) | mrf | raster | library |
 | <=1997 | [Muku 2 picture](formats/m/muku-2-picture.md) |  | raster, game graphics, sprite or bitmap font | closed program only |
 | <=1997 | [MultiAd Creator document](formats/m/multiad-creator.md) | crtr | document, catalogue or container | original software |
@@ -2425,7 +2429,6 @@
 | 1998 | [MindManager map (MMAP, MMP)](formats/m/mindmanager.md) | mmap mmat xmmap xmmat mmp | vector, document, catalogue or container | open tool |
 | 1998 | [MiraMon map (MMM, MMZ, MMZX)](formats/m/miramon-map.md) | mmm mmz mmzx | scientific or geospatial, document, catalogue or container | original software |
 | <=1998 | [Multimedia Builder project](formats/m/multimedia-builder-project.md) | mbd | document, catalogue or container | closed program only |
-| <=1998 | [Nancy Drew game font](formats/n/nancy-drew-font.md) |  | game graphics, sprite or bitmap font | open tool |
 | <=1998 | [Neato MediaFACE label](formats/m/mediaface-label.md) | ntf mfp ntp ntt | document, catalogue or container | original software |
 | <=1998 | [Neversoft RLE image](formats/n/neversoft-rle.md) | rle bmr zlb | raster, game graphics, sprite or bitmap font | open tool |
 | <=1998 | [NHL FaceOff textures](formats/n/nhl-faceoff-textures.md) | dat tex tif | texture | open tool |
@@ -3097,7 +3100,6 @@
 | <=2002 | [Megalux Frame](formats/m/megalux-frame.md) | frm | raster | open tool |
 | 2002 | [Metroid Prime font (FONT)](formats/m/metroid-prime-font.md) | font | game graphics, sprite or bitmap font | open tool |
 | >=2002 | [Monarch Graphic File (MGF)](formats/m/monarch-graphic-file.md) | mgf | vector | nothing found |
-| <=2002 | [Moray user defined object (UDO)](formats/m/moray-udo.md) | udo | 3D model or scene | open tool |
 | <=2002 | [MotoGP: Ultimate Racing Technology TEX texture](formats/m/motogp-urt-tex.md) | tex | texture | open tool |
 | <=2002 | [MyHarvest UNH picture](formats/m/myharvest-unh.md) | unh | raster | open tool |
 | <=2002 | [NCR image](formats/n/ncr-image.md) | ncr | fax or scanned page | unproven decoder only |
@@ -3782,6 +3784,7 @@
 | <=2007 | [MyScript Notes page](formats/m/myscript-notes.md) | notes | vector | open tool |
 | <=2007 | [mySewnet machine font (VF3)](formats/m/mysewnet-vf3-font.md) | vf3 | vector | original software |
 | <=2007 | [Nitro Stunt Racing TEX texture](formats/n/nitro-stunt-racing-tex.md) | tex | texture | open tool |
+| <=2007 | [NUD model (NDP3, NDWD, NDXR)](formats/n/namco-nud-model.md) | nud ndxr | 3D model or scene | open tool |
 | ~2007 | [NumPy NPY / NPZ](formats/n/numpy-npy.md) | npy npz | scientific or geospatial | open tool |
 | <=2007 | [OdinFont bitmap font](formats/o/odinfont.md) | fnt | font, game graphics, sprite or bitmap font | original software |
 | <=2007 | [OLPC 565](formats/o/olpc-565.md) | 565 | raster | open tool |
@@ -4007,6 +4010,7 @@
 | <=2009 | [MapVue](formats/m/mapvue.md) | map | scientific or geospatial | open tool |
 | <=2009 | [Marmoset engine mesh (Darkest of Days, MESH)](formats/d/darkest-of-days-mesh.md) | mesh | 3D model or scene | open tool |
 | <=2009 | [Misfit Model 3D model](formats/m/misfit-model-3d-mm3d.md) | mm3d | 3D model or scene | open tool |
+| <=2009 | [MobiClip film (MODS, MOFLEX)](formats/m/mobiclip-video.md) | mods moflex | video | open tool |
 | <=2009 | [Moho project (MOHO, MOHOPROJ)](formats/m/moho-project.md) | moho mohoproj anme | animation, vector | open tool |
 | 2009 | [Monkey Island Special Edition texture (DXT)](formats/m/monkey-island-special-edition-dxt.md) | dxt | texture | open tool |
 | 2009 | [Multi-Picture Format](formats/m/multi-picture-format.md) | mpo jpg | raster | library |
@@ -5161,7 +5165,6 @@
 |  | [C64 EAFLI Edit](formats/c/c64-eafli-edit.md) | eaf | raster | original software |
 |  | [C64 Flinterlacer](formats/c/c64-flinterlacer.md) | fin | raster | nothing found |
 |  | [C64 IFLI raw screen](formats/c/c64-ifli-raw-screen.md) | raw | raster | nothing found |
-|  | [CA2 animation (Microcosm)](formats/m/microcosm-ca2.md) | ca2 | animation | open tool |
 |  | [CableMod (XML)](formats/c/cablemod-xml.md) | xml | 3D model or scene | closed program only |
 |  | [CADintosh drawing](formats/c/cadintosh-drawing.md) |  | vector | original software |
 |  | [CADRE structural model](formats/c/cadre-model.md) | fem | 3D model or scene, scientific or geospatial | original software |
@@ -5891,7 +5894,6 @@
 |  | [MIUI theme](formats/m/miui-theme.md) | mtz | document, catalogue or container, raster | open tool |
 |  | [Mixwill PB picture](formats/m/mixwill-pb.md) | pb | raster | open tool |
 |  | [Mixxx skin](formats/m/mixxx-skin.md) | xml zip | raster, vector, document, catalogue or container | open tool |
-|  | [MobiClip film (MODS, MOFLEX)](formats/m/mobiclip-video.md) | mods moflex | video | open tool |
 |  | [Mobile FAX (RFA)](formats/m/mobile-fax-rfa.md) | rfa | fax or scanned page | closed program only |
 |  | [Mobotix MxPEG](formats/m/mobotix-mxpeg.md) | mxg | video | open tool |
 |  | [modo scene (LXO)](formats/m/modo-lxo.md) | lxo lxp lxe lxl | 3D model or scene | open tool |
@@ -5902,7 +5904,6 @@
 |  | [Morfit WorldBuilder world](formats/m/morfit-worldbuilder-wld.md) | wld | 3D model or scene | open tool |
 |  | [Motion Graphics template](formats/m/motion-graphics-template.md) | mogrt aegraphic prgraphic | animation, vector, document, catalogue or container | library |
 |  | [Motion JPEG](formats/m/mjpeg-video.md) | mjpg mjpeg | video | open tool |
-|  | [Motion Pixels film (MVI)](formats/m/motion-pixels-mvi.md) | mvi | video | open tool |
 |  | [MotionCam RAW video (MCRAW)](formats/m/motioncam-mcraw.md) | mcraw | video, camera raw | open tool |
 |  | [Motorola theme (MTF)](formats/m/motorola-mobile-theme.md) | mtf | raster, document, catalogue or container | open tool |
 |  | [MOV and IMG (Knowledge Adventure, LzH2)](formats/k/knowledge-adventure-lzh2.md) | mov img im0 mv0 mvi | animation, raster | open tool |
@@ -5999,7 +6000,6 @@
 |  | [NPSD (NPS Image Editor document)](formats/n/npsd-nps-image-editor.md) | npsd | raster, document, catalogue or container | original software |
 |  | [NSystem MGD picture](formats/n/nsystem-mgd.md) | mgd | raster | open tool |
 |  | [NuCore raw picture (BMQ)](formats/n/nucore-bmq.md) | bmq | raster | open tool |
-|  | [NUD model (NDP3, NDWD, NDXR)](formats/n/namco-nud-model.md) | nud ndxr | 3D model or scene | open tool |
 |  | [NULLos font (NSF)](formats/n/nullos-font.md) | nsf | font | original software |
 |  | [Nullsoft Streaming Video (NSV)](formats/n/nullsoft-video-nsv.md) | nsv | video | open tool |
 |  | [NuppelVideo (NUV)](formats/n/nuppelvideo.md) | nuv | video | open tool |

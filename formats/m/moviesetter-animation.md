@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["movieSetter"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # MovieSetter animation
@@ -54,10 +54,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [Aminet: search for MovieSetter](https://aminet.net/search?query=moviesetter) lists movies by Eric Schwartz and others
+- Aminet: [Fool](https://aminet.net/package/pix/anim/Fool), [Herman](https://aminet.net/package/pix/anim/herman) and [Plight of the Artist](https://aminet.net/package/pix/eric/Plight_Full), the last by Eric Schwartz
+- [Eric Schwartz's disc](https://archive.org/details/cdrom-eric-schwartz-productions-archive) (October 1995): `MoviesetterIntro` in the folder `Animations/ES_Productions`
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org, Aminet and the web archive's list of golddisk.com were searched, and one web search was made.
 
 ## Related formats
 
