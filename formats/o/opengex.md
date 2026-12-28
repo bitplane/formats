@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Open Game Engine Exchange (OpenGEX)
@@ -55,7 +55,8 @@ The [example](https://github.com/EricLengyel/OpenGEX/blob/20c525da2ac7aeb1e0639c
 
 ## Original software
 
-None recorded yet.
+- [Open Game Engine Exchange](https://github.com/EricLengyel/OpenGEX/tree/20c525da2ac7aeb1e0639c7fe1f3c70d2d19b363) (Eric Lengyel): the author's repository
+- [C4 Engine](https://c4engine.com/) (Terathon): the site of the game engine by the same author
 
 ## Related formats
 

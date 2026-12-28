@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Otogi model (MDL)
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Otogi 2: Immortal Warriors, prototype of 29 June 2004](https://archive.org/details/Otogi2ImmortalWarriorsJun292004prototype) (Xbox)
+- [Otogi, Korean dubbed version](https://archive.org/details/Otogi) (Xbox). Changed copy: dubbed in Korean by its title; no unchanged copy of the full game was found
+- [Otogi, English translation](https://archive.org/details/otogi-english-translation-team-oceanic-copy) (Xbox). Changed copy: translated by Team Oceanic; no unchanged copy was found
 
 ## Related formats
 

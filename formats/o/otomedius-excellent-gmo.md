@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Otomedius Excellent model (GMO)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Otomedius Excellent](https://archive.org/details/otomedius-excellent) (Konami, 2011, Xbox 360): disc image
+- [Otomedius Excellent, additions](https://archive.org/details/otomediusexcellentdlc) (Xbox 360): downloadable content
 
 ## Related formats
 

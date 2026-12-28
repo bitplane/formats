@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # PB53 and PB8 packed tiles
@@ -58,7 +58,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Action 53](https://archive.org/details/action-53-volume-4homebrews-and-extras.-7z): four volumes of this collection of NES games, the first of March 2013
+- [Action 53, source](https://github.com/pinobatch/action53/tree/3b379027db2cb8eb1412925f04f2fd9acd798d6e) (Damian Yerrick): with the programs that pack the tiles
+- [NES programs by Damian Yerrick](https://pineight.com/nes/): the author's own page
 
 ## Related formats
 

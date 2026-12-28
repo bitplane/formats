@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["pabloPaint"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "specification", "original software"]
+needs: ["date", "specification"]
 ---
 
 # PabloPaint
@@ -82,7 +82,9 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Floppyshop Art 5111](https://downloads.atari-home.de/Public_Domain/Serie_Floppyshop/Floppyshop%20Art%205111%20%2819xx%29%28Floppyshop%29.st): disk image with PABLo Paint, as [AtariUpToDate](https://atariuptodate.de/en/642/pablo-paint) says, which has version 2.5, shareware, by Claude Boulanger
+
+This version can't save until it is registered. It was not opened for this page.
 
 ## Related formats
 

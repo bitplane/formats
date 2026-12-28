@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # OpenSceneGraph IVE
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [OpenSceneGraph 3.6.5](https://archive.org/details/openscenegraph-3.6.5): the source, January 2020
+- [OpenSceneGraph for Arch Linux](https://archive.org/details/archlinux_pkg_openscenegraph): packages of 3.2.0 and later versions
+- [OpenSceneGraph, stable releases](https://www.openscenegraph.com/index.php/download-section/stable-releases): the project's own page
 
 ## Related formats
 

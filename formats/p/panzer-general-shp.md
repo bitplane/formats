@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # VFX pictures (SHP and SPR)
@@ -55,11 +55,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Panzer General, demo](https://archive.org/details/PANZER_201903): files such as `DAT/A_001_1.SHP` in `PANZER.ZIP`
+- [Steel Panthers II, demo](https://archive.org/details/STEEL2): files such as `SHP/ACTMENU.SHP` in `SP2DEMO.ZIP`
 
 ## Original software
 
-None recorded yet.
+- [Panzer General, demo](https://archive.org/details/PANZER_201903) (SSI, 1994, DOS)
+- [Panzer General 1.2](https://archive.org/details/Panzer_General_-_Game_for_MS-DOS_MindscapeEng) (DOS): disc image
+- [Panzer General](https://archive.org/details/002664-PanzerGeneral) (1994, DOS): floppy disks
+- [Steel Panthers II, demo](https://archive.org/details/STEEL2) (SSI, DOS)
+- [Privateer 2: The Darkening](https://archive.org/details/Privateer2TheDarkeningEurope) (Origin, 1996), European
+- [Privateer 2, demo](https://archive.org/details/P2DEMO_201407)
+- [Starlancer](https://archive.org/details/StarLancerUSA) (2000, Windows), American
+- [Starlancer, demo](https://archive.org/details/sldemo) (2000, Windows)
 
 ## Related formats
 

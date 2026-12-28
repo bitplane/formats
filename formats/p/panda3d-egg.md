@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Panda3D egg
@@ -47,11 +47,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Models of Panda3D](https://github.com/panda3d/panda3d/tree/d1beb23cf6a1e598c19ee6ed4b4e0e87bce09c40/models): files such as [`box.egg`](https://github.com/panda3d/panda3d/blob/d1beb23cf6a1e598c19ee6ed4b4e0e87bce09c40/models/box.egg), [`environment.egg`](https://github.com/panda3d/panda3d/blob/d1beb23cf6a1e598c19ee6ed4b4e0e87bce09c40/models/environment.egg) and the font [`cmr12.egg`](https://github.com/panda3d/panda3d/blob/d1beb23cf6a1e598c19ee6ed4b4e0e87bce09c40/models/cmr12.egg)
 
 ## Original software
 
-None recorded yet.
+- [Panda3D 1.10.0](https://archive.org/details/panda3d-1.10.0.tar) (January 2019): development kit for Windows, macOS and Ubuntu
+- [Panda3D 1.10.12](https://archive.org/details/panda-3-d-sdk-1.10.12): development kit
+- [Panda3D 1.10.13](https://archive.org/details/panda3d-sdk-1.10.13): development kit
 
 ## Related formats
 

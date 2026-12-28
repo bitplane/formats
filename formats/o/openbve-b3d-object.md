@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # OpenBVE B3D object
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Signal posts of OpenBVE](https://github.com/leezer3/OpenBVE/tree/9455637f2692028d27f6015ac4ed7d453dd80547/assets/Compatibility/Signals): files such as [`DB/signal_post.b3d`](https://github.com/leezer3/OpenBVE/blob/9455637f2692028d27f6015ac4ed7d453dd80547/assets/Compatibility/Signals/DB/signal_post.b3d)
 
 ## Original software
 
-None recorded yet.
+- [OpenBVE, downloads](https://openbve-project.net/download/): the project's own page, with programs for Windows, Linux and macOS
+- [OpenBVE 1.14.1.4](https://github.com/leezer3/OpenBVE/releases/tag/1.14.1.4) (Windows, Linux, macOS)
 
 ## Related formats
 

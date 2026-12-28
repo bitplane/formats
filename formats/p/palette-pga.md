@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org were searched for the known game, Moshimo Ashita ga Harenaraba. The web archive's list for palette-soft.com has no program.
 
 ## Related formats
 

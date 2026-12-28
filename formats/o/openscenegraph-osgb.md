@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # OpenSceneGraph native formats (OSGB, OSGT, OSGX)
@@ -53,11 +53,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [OpenSceneGraph-Data](https://github.com/openscenegraph/OpenSceneGraph-Data/tree/6ac81babef49afffc1307cac130d796f56e14ba5): files in the text form, such as [`cow.osgt`](https://github.com/openscenegraph/OpenSceneGraph-Data/blob/6ac81babef49afffc1307cac130d796f56e14ba5/cow.osgt) and [`axes.osgt`](https://github.com/openscenegraph/OpenSceneGraph-Data/blob/6ac81babef49afffc1307cac130d796f56e14ba5/axes.osgt)
 
 ## Original software
 
-None recorded yet.
+- [OpenSceneGraph 3.6.5](https://archive.org/details/openscenegraph-3.6.5): the source, January 2020
+- [OpenSceneGraph for Arch Linux](https://archive.org/details/archlinux_pkg_openscenegraph): packages of 3.2.0 and later versions
+- [OpenSceneGraph, stable releases](https://www.openscenegraph.com/index.php/download-section/stable-releases): the project's own page
 
 ## Related formats
 

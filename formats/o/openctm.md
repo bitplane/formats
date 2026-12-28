@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # OpenCTM compressed triangle mesh
@@ -54,11 +54,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [js-openctm, `male02.ctm`](https://github.com/jcmellado/js-openctm/blob/6fdf13eab564ca3740203f2fb72293c419d6196a/samples/demo/male02.ctm): the file of its demo
 
 ## Original software
 
-None recorded yet.
+- [OpenCTM 1.0.3](https://sourceforge.net/projects/openctm/files/OpenCTM-1.0.3/): installer for Windows and the source
+- [OpenCTM 1.0.2](https://sourceforge.net/projects/openctm/files/OpenCTM-1.0.2/)
 
 ## Related formats
 

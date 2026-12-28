@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Pandora.box XL24 picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Elysion: Eien no Sanctuary](https://archive.org/details/elysion-eien-no-sanctuary) (Terios, 2000, Windows), a game for adults. Changed copy: runs without installation and is patched for newer Windows and for Japanese text; no unchanged copy was found
 
 ## Related formats
 

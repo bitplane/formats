@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Pax Corpus SPR pictures
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Pax Corpus](https://archive.org/details/pax-corpus-ibm-pc-france) (1998, Windows), French
+- [Pax Corpus](https://archive.org/details/pax-corpus-eu), European
+- [Pax Corpus, beta](https://archive.org/details/redump-id-134467) (15 January 1998, Windows), American
 
 ## Related formats
 

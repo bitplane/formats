@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "extension", "samples", "original software"]
+needs: ["date", "extension"]
 ---
 
 # H2O film (The Pandora Directive)
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [The Pandora Directive](https://archive.org/details/Tex_Murphy_4_-_The_Pandora_Directive_-_Access_Eng): the archives with the ending `.ap`, such as `DATA01/C10.AP` on the first CD. The films lie inside, without names
 
 ## Original software
 
-None recorded yet.
+- [The Pandora Directive](https://archive.org/details/Tex_Murphy_4_-_The_Pandora_Directive_-_Access_Eng) (Access Software, DOS): six CDs, English
+- [The Pandora Directive](https://archive.org/details/TexMurphyThePandoraDirectiveUSA) (Access Software, 1996, DOS), American
+- [The Pandora Directive, sneak preview](https://archive.org/details/ThePandoraDirectiveSneakPreviewCopy) (1996)
 
 ## Related formats
 

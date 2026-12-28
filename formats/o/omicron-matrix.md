@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation", "original software"]
 ---
 
 # Omicron MATRIX
@@ -54,14 +54,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [pyMTRX: `experiment.py`](https://github.com/ampron/pyMTRX/blob/5514083a58a99308735ea014ce2f8e6b60c6de4e/pyMTRX/experiment.py): a reader with notes on the blocks and on mirrored axes.
 - [spm-rs: `paraminfo.rs`](https://github.com/matkrin/spm-rs/blob/bef6a766a0913451bd6bca822418e352632daded/src/omicron_matrix/paraminfo.rs) and [`scanfile.rs`](https://github.com/matkrin/spm-rs/blob/bef6a766a0913451bd6bca822418e352632daded/src/omicron_matrix/scanfile.rs): a reader in Rust.
 - [ststools: `matrixFileHandling.py`](https://github.com/rafinhareis/ststools/blob/ba779c6c1926c790086b3a853a1249336a7979d4/ststools/matrixFileHandling.py): a reader for curves.
+- [MATRIX versus SCALA](https://scientaomicron.com/Downloads/Brochures/SPM/MATRIX_versus_SCALA_SO_Brochure.pdf): the maker's brochure of 2015 on version 3.2. It describes the program, not the files
 
 ## Samples
 
-None recorded yet.
+- [spm-rs, test files](https://github.com/matkrin/spm-rs/tree/bef6a766a0913451bd6bca822418e352632daded/tests/test_files): the picture `20201111--4_1.Z_mtrx` and its parameter file `20201111_0001.mtrx`
+- [pyMTRX, test data](https://github.com/ampron/pyMTRX/tree/5514083a58a99308735ea014ce2f8e6b60c6de4e/tests/test_data): pictures such as `2014Mar01-093225--7_100.Z_mtrx`, curves such as `2014Sep30-111118--1_1.I(V)_mtrx`, and parameter files
+- [ststools, examples](https://github.com/rafinhareis/ststools/tree/ba779c6c1926c790086b3a853a1249336a7979d4/Exemplos/Omicron/matrix): curves ending in `.I(V)_mtrx`, by their names of January 2024
 
 ## Original software
 
-None recorded yet.
+The program MATRIX came with the instruments. Not found: the titles on archive.org, the web archive's lists for omicron.de, omicron-instruments.com and omicron-nanotechnology.com and one web search gave no program. The maker, now Scienta Omicron, still offers [upgrades](https://www.scientaomicron.com/Services-Support/Service-Upgrades/SPM/MATRIX_SO_Flyer_2023.pdf) to owners, by its flyer of 2023.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["bmp", "pba", "pbm"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Dynamix"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the year of the demo of Starsiege: Tribes"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["pbmpPaletteImage"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # PBMP palette image
@@ -63,7 +63,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Starsiege: Tribes, demo](https://archive.org/details/tribesdemo) (Dynamix, 1998, Windows)
+- [Starsiege: Tribes](https://archive.org/details/starsiege-tribes-retail-bit-4-bit.-7z) (Dynamix, December 1998, Windows)
+- [Starsiege, promotional disc](https://archive.org/details/starsiege-atr-2.1-promotional-disc) (1998)
+- [Starsiege, demo](https://archive.org/details/Starsiege) (Dynamix, 1999, Windows)
 
 ## Related formats
 
@@ -110,7 +113,7 @@ The file starts with `PBMP` and the size of the rest (4 bytes). Parts follow, ea
 
 ## Sources
 
-- Date: no source
+- Date: the item [Starsiege: Tribes, demo](https://archive.org/details/tribesdemo), 1998
 - [dexvert: `UNSUPPORTED.md`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/UNSUPPORTED.md)
 - [Siege Studio, `BMP.md`](https://github.com/open-siege/siege-studio/blob/4dc5e31441fc33cfdcdac68f18f6e7fc5541ed3e/siege-modules/content/siege-content-3space/src/bmp/BMP.md)
 - [Siege Studio, `bitmap.cpp`](https://github.com/open-siege/siege-studio/blob/4dc5e31441fc33cfdcdac68f18f6e7fc5541ed3e/siege-modules/content/siege-content-3space/src/bmp/bitmap.cpp)

@@ -7,8 +7,8 @@ extensions: ["bmf"]
 mime_types: []
 platforms: ["Windows", "Linux"]
 developers: ["David Farrell"]
-first_released: ""
-date_basis: ""
+first_released: "<=2000"
+date_basis: "sourced limit: the date of a program that has it, on a cover disc"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["original software", "date"]
+needs: ["date"]
 ---
 
 # BMF (view3ds and OpenUniverse)
@@ -53,7 +53,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [OpenUniverse 1.0 beta 3](https://sourceforge.net/projects/openuniverse/files/openuniverse/1.0beta3/): `oubeta3.exe` for Windows and the source, on the project's own page
+- [Datormagazin, cover CD 2/2001](https://archive.org/details/dmz-cd-02-2001): the same version for Windows and Linux, in the folder `linux/OpenUniverse`, with `ouhires.zip`
 
 ## Related formats
 
@@ -96,3 +97,4 @@ Vertex numbers count from 0 and hold only for the material they stand in.
 - [bmf.h](https://paulbourke.net/dataformats/bmf_1/bmf.h)
 - [loadbmf.cpp](https://paulbourke.net/dataformats/bmf_1/loadbmf.cpp)
 - [readbmf.c](https://paulbourke.net/dataformats/bmf_1/readbmf.c)
+- Date: the file list of [Datormagazin, cover CD 2/2001](https://archive.org/details/dmz-cd-02-2001) gives 12 December 2000 for OpenUniverse 1.0 beta 3. The format may be older

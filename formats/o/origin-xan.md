@@ -7,8 +7,8 @@ extensions: ["avi"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Origin Systems"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the date of files on the disc of Crusader: No Regret"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Origin Xan film packing (Xxan)
@@ -50,11 +50,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Crusader: No Regret, German disc](https://archive.org/details/Crusader_-_No_Regret_1996_Origin_DE): AVI films such as `FLICS/01A.AVI` and `FLICS/01B.AVI`
 
 ## Original software
 
-None recorded yet.
+- [Crusader: No Regret](https://archive.org/details/Crusader_-_No_Regret_1996_Origin_DE) (Origin, 1996, DOS): German disc
+- [Crusader: No Regret 1.06](https://archive.org/details/crusader-no-regret-us-1996-dos-1.06) (Origin, 1996, DOS), American
+- [Wing Commander IV](https://archive.org/details/Wing_Commander_IV_-_The_Price_of_Freedom_1995_Electronic_Arts_-_Origin) (Origin, 1995): six CDs
+- [Wing Commander IV, DVD](https://archive.org/details/origen-wing-commander-iv-the-price-of-freedom-side-b) (Origin, 1997): side B
+- [Wing Commander IV, demo](https://archive.org/details/WingCommanderIVThePriceofFreedom_1020) (Origin)
+
+Which editions of Wing Commander IV have films of this kind isn't known.
 
 ## Related formats
 
@@ -123,6 +129,6 @@ A colour is a number of 2 bytes. Bits 6 to 10 are U, bits 11 to 15 are V, and th
 
 ## Sources
 
-- Date: no source
+- Date: the file list of [Crusader: No Regret](https://archive.org/details/Crusader_-_No_Regret_1996_Origin_DE) gives July 1996 for the films. The packing may be older
 - [`xxan.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/xxan.c)
 - [`xan.cpp`](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/image/codecs/xan.cpp)

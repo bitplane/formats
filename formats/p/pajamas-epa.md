@@ -68,7 +68,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Patissier na Nyanko, extras disc](https://archive.org/details/patissier-na-nyanko-dvd-rom-edition-bonus-accessorydisc) (Pajamas Soft, 28 March 2003, Windows): the disc that came with the DVD edition
+
+The game itself wasn't found on archive.org, and whether the extras disc has such pictures isn't known. The web archive's list for pajamas.co.jp has no program. It was not opened for this page.
 
 ## Related formats
 

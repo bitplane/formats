@@ -7,8 +7,8 @@ extensions: ["vaxl"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["Optonica"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: the date of a file on a disc"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Videostream VAXL (Optonica)
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Pandora's CD](https://archive.org/details/pandoras-cd): `EDUCATION/VIDEO/EDEye.VAXL`, `IND/VideoClips/DL1.VAXL`, `INTRO/VIDEOCLIPS/BM0.VAXL`, `POI-DEMO/COMPLETE/BradWindmill/WINDMILL.VAXL` and others
 
 ## Original software
 
-None recorded yet.
+- [Pandora's CD](https://archive.org/details/pandoras-cd) (Optonica, 1993, Commodore CDTV)
+- [Insight: Technology](https://archive.org/details/insight-technology) (Optonica, 1993)
+- [Insight: Dinosaurs](https://archive.org/details/insight-dinosaurs) (Optonica, 1994)
+
+Only the first is known from its file list to have such films.
 
 ## Related formats
 
@@ -98,5 +102,5 @@ The colour kept for the red, green and blue changes starts as black at the top l
 
 ## Sources
 
-- Date: no source
+- Date: the file list of [Pandora's CD](https://archive.org/details/pandoras-cd) gives 30 April 1992 for `WINDMILL.VAXL`
 - [NihAV EOFDEC 0.1.5, source archive](https://nihav.org/na_eofdec-0.1.5.tar.bz2)

@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. EUMETSAT's site refuses automated readers. The titles on archive.org gave nothing.
 
 ## Related formats
 

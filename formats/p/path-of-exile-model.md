@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Path of Exile model (SM, SMD, AST)
@@ -59,7 +59,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Path of Exile, closed beta](https://archive.org/details/path-of-exile-pax-2011-closed-beta) (Grinding Gear Games, August 2011, Windows): disc image, with the archive `Content.ggpk`
+- [Path of Exile 0.10.1b](https://archive.org/details/path-of-exile-0.10.1b) (2013, Windows): open beta
+- [Path of Exile](https://www.pathofexile.com/): the maker's own site; the game is free
 
 ## Related formats
 

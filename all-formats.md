@@ -1226,6 +1226,7 @@
 | <=1992 | [Ultima VII shape](formats/u/ultima-7-shape.md) | shp vga flx | raster, game graphics, sprite or bitmap font | open tool |
 | 1992 | [USGS ISIS2 cube](formats/u/usgs-isis2-cube.md) | cub qub | scientific or geospatial | open tool |
 | <=1992 | [Vector Product Format](formats/v/vector-product-format.md) | lft aft pft tft cft | vector, scientific or geospatial | open tool |
+| <=1992 | [Videostream VAXL (Optonica)](formats/o/optonica-vaxl.md) | vaxl | video | open tool |
 | 1992 | [Vidig Paint](formats/v/vidig-paint.md) | rap | raster | open tool |
 | 1992 | [Visio](formats/v/visio.md) | vsd vss vst vdx vsx vtx vsdx vssx vstx vsdm vssm vstm vsw vsl | vector | library |
 | <=1992 | [Vision* GINA interchange](formats/v/vision-gina.md) | gia | vector, scientific or geospatial | closed program only |
@@ -2063,6 +2064,7 @@
 | <=1996 | [NTitler font](formats/n/ntitler-nfont.md) | nfont | vector, font | original software |
 | <=1996 | [Object File Format (Geomview OFF)](formats/o/object-file-format-off.md) | off | 3D model or scene | open tool |
 | 1996 | [Odyssey: The Legend of Nemesis SHPS shapes](formats/o/odyssey-shps.md) | rsrc | game graphics, sprite or bitmap font | open tool |
+| <=1996 | [Origin Xan film packing (Xxan)](formats/o/origin-xan.md) | avi | video | open tool |
 | 1996 | [Ovation Pro (DPD)](formats/o/ovation-pro.md) | dpd dps | document, catalogue or container | open tool |
 | <=1996 | [Packed FLC film (Stargunner)](formats/s/stargunner-flc.md) |  | animation | open tool |
 | ~1996 | [Palm bitmap](formats/p/palm-bitmap.md) | palm | raster | library |
@@ -2457,6 +2459,7 @@
 | <=1998 | [Paco film (Cydonia)](formats/c/cydonia-paco.md) | pac | video | open tool |
 | <=1998 | [Painter 3D model (P3D)](formats/p/painter-3d-p3d.md) | p3d | 3D model or scene | closed program only |
 | ~1998 | [PaintShop Pro Browser Cache](formats/p/paintshop-pro-browser-cache.md) | jbf | raster | open tool |
+| <=1998 | [PBMP palette image](formats/p/pbmp-palette-image.md) | bmp pba pbm | raster, texture, game graphics, sprite or bitmap font | open tool |
 | <=1998 | [Pearl Soft PL4 picture](formats/p/pearl-soft-pl4.md) | pl4 | raster | open tool |
 | ?1998 | [Pegasus PIC2](formats/p/pegasus-pic2.md) | pic | raster | closed program only |
 | <=1998 | [PhotoFrame FRM](formats/p/photoframe-frm.md) | frm | raster | unproven decoder only |
@@ -2733,6 +2736,7 @@
 | <=2000 | [BeOS bitmap font](formats/b/beos-bitmap-font.md) |  | game graphics, sprite or bitmap font | open tool |
 | <=2000 | [BFL car file (Colin McRae Rally 2)](formats/c/colin-mcrae-rally-2-bfl.md) | bfl | texture, document, catalogue or container | closed program only |
 | 2000 | [BIF (byLight)](formats/b/bif-bylight.md) | bif | raster | unproven decoder only |
+| <=2000 | [BMF (view3ds and OpenUniverse)](formats/o/openuniverse-bmf.md) | bmf | 3D model or scene | open tool |
 | 2000 | [BodyPaint 3D](formats/b/bodypaint-3d.md) | b3d b2d | raster | unproven decoder only |
 | ~2000 | [Border Screen](formats/b/border-screen.md) | bsc bmc4 | raster | open tool |
 | ~2000 | [CadStd drawing](formats/c/cadstd-drawing.md) | cad | vector | original software |
@@ -5195,7 +5199,6 @@
 |  | [BlueGale BBM](formats/b/bluegale-bbm.md) | bbm | raster | open tool |
 |  | [BlueGale ZBM](formats/b/bluegale-zbm.md) | zbm | raster | open tool |
 |  | [Blurb BookSmart book (BOOK)](formats/b/blurb-booksmart.md) | book booktemplate | document, catalogue or container | open tool |
-|  | [BMF (view3ds and OpenUniverse)](formats/o/openuniverse-bmf.md) | bmf | 3D model or scene | open tool |
 |  | [BMP with other first letters](formats/m/mb-bitmap.md) | bmp gra xxx | raster | open tool |
 |  | [BMW TIS picture (ITW)](formats/b/bmw-tis-itw.md) | itw | raster | open tool |
 |  | [BobART surface (BBAS)](formats/b/bobart-bbas.md) | bbas | texture, 3D model or scene | original software |
@@ -6060,7 +6063,6 @@
 |  | [OPTPiX iMageStudio files for the Nintendo DS (5BG, 5TX, 5PL, 5PC)](formats/o/optpix-5bg-5tx.md) | 5bg 5tx 5pl 5pc | game graphics, sprite or bitmap font, texture | open tool |
 |  | [Oracle Designer database diagram (ODD)](formats/o/oracle-database-diagram.md) | odd | vector | original software |
 |  | [Origin graph window (OGG, OGGU)](formats/o/origin-graph-window.md) | ogg oggu otp otpu | vector, scientific or geospatial, document, catalogue or container | original software |
-|  | [Origin Xan film packing (Xxan)](formats/o/origin-xan.md) | avi | video | open tool |
 |  | [OS-9 image (Color Computer 3)](formats/o/os-9-coco-image.md) |  | raster | open tool |
 |  | [OS/2 bitmap font](formats/o/os2-gpi-font.md) | fnt fon dll | game graphics, sprite or bitmap font | open tool |
 |  | [OSB texture (Inti Creates)](formats/i/inti-creates-osb.md) | osb osbctr | texture | open tool |
@@ -6078,7 +6080,6 @@
 |  | [Pattern Maker cross stitch pattern (XSD)](formats/p/pattern-maker-xsd.md) | xsd | vector | open tool |
 |  | [Pattern Maker thread palette](formats/p/pattern-maker-palette.md) | master user | document, catalogue or container | open tool |
 |  | [PBA Bowling 2 TEX texture](formats/p/pba-bowling-2-tex.md) | tex | texture | open tool |
-|  | [PBMP palette image](formats/p/pbmp-palette-image.md) | bmp pba pbm | raster, texture, game graphics, sprite or bitmap font | open tool |
 |  | [PC EGA screen (.dsp)](formats/p/pc-ega-dsp.md) | dsp | raster | open tool |
 |  | [PC-98 CSR mouse cursors](formats/a/adv98-csr.md) | csr dat | raster, icon or cursor | open tool |
 |  | [PC-98 GPC (GPC, GPA)](formats/a/adv98-gpc.md) | gpc gpa | raster, animation | open tool |
@@ -6512,7 +6513,6 @@
 |  | [VGStudio volume and project](formats/v/vgstudio-volume.md) | vgi vol vgl | scientific or geospatial, 3D model or scene | library |
 |  | [VID video (Interactive Pictures)](formats/i/interactive-pictures-vid.md) | evd gvd fvd | animation | open tool |
 |  | [VideoGram (VGM, VG2)](formats/v/videogram-vgm.md) | vgm vg2 vgx | video | unproven decoder only |
-|  | [Videostream VAXL (Optonica)](formats/o/optonica-vaxl.md) | vaxl | video | open tool |
 |  | [VinylMaster document](formats/v/vinylmaster-document.md) | vdoc | vector | original software |
 |  | [Virtools composition (NMO, CMO, VMO)](formats/v/virtools-nmo.md) | nmo cmo vmo nms | 3D model or scene | open tool |
 |  | [Virtual TI skin](formats/v/virtual-ti-skin.md) | skn | raster | open tool |

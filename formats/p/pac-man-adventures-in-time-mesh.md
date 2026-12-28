@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Pac-Man: Adventures in Time mesh (MESH)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Pac-Man: Adventures in Time, demo](https://archive.org/details/PacDemo) (2000, Windows)
+- [Pac-Man: Adventures in Time](https://archive.org/details/pacman2000) (Windows): disc image
+- [Pac-Man: Adventures in Time](https://archive.org/details/PacManAdventuresInTimeUSA) (Windows), American
 
 ## Related formats
 

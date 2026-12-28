@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Grand Prix Legends picture (PBF, MIP)
@@ -45,11 +45,12 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- [Grand Prix Legends with additions](https://archive.org/details/gpl1998): `GPL.zip` has loose files such as `cars/cars67/brabham/20inlin.mip`. Changed copy: with the add-on GEM+ and more cars; the discs below are unchanged
 
 ## Original software
 
-None recorded yet.
+- [Grand Prix Legends](https://archive.org/details/Grand_Prix_Legends_-_French_Version_FR) (Papyrus, 1998, Windows): French disc
+- [Grand Prix Legends](https://archive.org/details/gpl_20260920) (Papyrus, 1998, Windows): Italian disc from a magazine
 
 ## Related formats
 

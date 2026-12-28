@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Packed Animation File (PAF)
@@ -51,11 +51,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Heart of Darkness](https://archive.org/details/heart-of-darkness-1998-eng.w): `paf/hod.paf` on the disc image `HOD_GB.iso`
 
 ## Original software
 
-None recorded yet.
+- [Heart of Darkness](https://archive.org/details/heart-of-darkness-1998-eng.w) (1998, Windows): disc image, English
+- [Heart of Darkness 1.1.04](https://archive.org/details/heart-of-darkness-us-1998-win-1.1.04us) (1998, Windows), American
+- [Heart of Darkness 1.1.03](https://archive.org/details/hod-v-1.1.03-fr) (Windows), French
+- [Heart of Darkness](https://archive.org/details/heart-of-darkness_deutsch) (Windows), German
 
 ## Related formats
 

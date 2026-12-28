@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The control programs came with the instruments. Not found: the titles on archive.org gave nothing, and the web archive's lists for omicron.de, omicron-instruments.com and omicron-nanotechnology.com have no program.
 
 ## Related formats
 

@@ -73,7 +73,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No game is linked here. The titles on archive.org were searched. The maker's site refuses automated readers.
 
 ## Related formats
 

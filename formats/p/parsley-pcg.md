@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No game is linked here. The titles on archive.org were searched. The web archive's list for parsley.co.jp could not be read.
 
 ## Related formats
 

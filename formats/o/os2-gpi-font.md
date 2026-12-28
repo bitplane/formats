@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # OS/2 bitmap font
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Microsoft OS/2 SDK 1.05](https://archive.org/details/ms-os2-sdk-1.05): development kit
+- [Microsoft OS/2 SDK 2.00](https://archive.org/details/msos2-200-sdk) (1990): development kit
+- [OS/2 Warp Toolkit](https://archive.org/details/theos2warptoolkitforsoftwaredevelopers) (IBM, 1996): development kit
+
+Whether the oldest of them already has such fonts wasn't looked at.
 
 ## Related formats
 

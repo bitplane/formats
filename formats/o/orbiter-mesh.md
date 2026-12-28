@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Orbiter mesh
@@ -47,11 +47,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Meshes of Orbiter](https://github.com/mschweiger/orbiter/tree/d25b9d8ee93114e2ea1649aac8675239ba9721d8/Meshes): files such as [`ISS.msh`](https://github.com/mschweiger/orbiter/blob/d25b9d8ee93114e2ea1649aac8675239ba9721d8/Meshes/ISS.msh) and [`Carina_cradle.msh`](https://github.com/mschweiger/orbiter/blob/d25b9d8ee93114e2ea1649aac8675239ba9721d8/Meshes/Carina_cradle.msh)
 
 ## Original software
 
-None recorded yet.
+- [Orbiter Space Flight Simulator](https://archive.org/details/Orbiter_-_Space_Flight_Simulator) (Martin Schweiger, Windows): `orbiter100830.zip`
+- [Orbiter, source](https://github.com/mschweiger/orbiter/tree/d25b9d8ee93114e2ea1649aac8675239ba9721d8): the author's repository
 
 ## Related formats
 

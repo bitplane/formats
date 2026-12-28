@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [OXDimage.py](https://github.com/silx-kit/fabio/blob/7557d5b7250953fc6db628d814c8d2e1e91d911b/src/fabio/OXDimage.py), FabIO's reader and writer, with the list of header fields
 - [FormatROD.py](https://github.com/cctbx/dxtbx/blob/4dcb1ba02900eabf953de85e5c41b044e544d29e/src/dxtbx/format/FormatROD.py), the reader of dxtbx
+- [CrysAlis Pro, user manual](https://archive.org/details/manuallib-id-2628930) (Agilent). It was not read for this page
 
 ## Samples
 
@@ -52,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program is CrysAlis Pro. It isn't open to everyone: [the maker's page](https://rigaku.com/products/crystallography/x-ray-diffraction/crysalispro), now at Rigaku, has no download. The titles on archive.org gave only a manual, and the web archive's list for oxford-diffraction.com could not be read.
 
 ## Related formats
 

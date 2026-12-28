@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Open Inventor scene
@@ -56,6 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Coin's reader for numbers and strings](https://github.com/coin3d/coin/blob/4aed145f7c3b1b5d1b39fb625695b53e3dfa9720/src/io/SoInput.cpp)
 - [TRANS2_0.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSGIINV%2FTRANS2_0.TXT): "How to Write an Open Inventor File Translator", release 2.0, February 1994, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 - [TRANS1_0.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FSGIINV%2FTRANS1_0.TXT): the text for release 1.0, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [The Inventor Mentor](https://archive.org/details/inventormentorpr0000wern): the book on programming with release 2, 1994
 
 ## Samples
 
@@ -63,7 +64,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Open Inventor 3D Toolkit 2.1.2](https://archive.org/details/SGIOpenInventor3DToolkit212) (Silicon Graphics, IRIX): CD image
+- [Open Inventor 2.1.5](https://archive.org/details/sgi_Open_Inventor_2.1.5_for_IRIX_6.2__6.3__6.4_and_6.5) (Silicon Graphics, IRIX 6.2 to 6.5): CD image
+- [Open Inventor games](https://archive.org/details/openinventor_games) (1994): games made with Open Inventor 2.0, with their source
 
 ## Related formats
 

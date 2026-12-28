@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The format comes from the modelling programs of MultiGen, such as ModelGen and Creator. The titles on archive.org gave no copy that could be linked here. The web archive's list for multigen.com has no program, the list for multigen-paradigm.com could not be read, and the site of the later owner, presagis.com, could not be reached.
 
 ## Related formats
 

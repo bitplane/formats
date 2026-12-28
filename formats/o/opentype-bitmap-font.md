@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # OpenType Bitmap Font (OTB)
@@ -56,7 +56,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [FontForge](https://fontforge.org/): writes the kinds listed above
+- [FontForge for Arch Linux](https://archive.org/details/archlinux_pkg_fontforge): packages of many versions
 
 ## Related formats
 
