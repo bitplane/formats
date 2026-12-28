@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["krisCard"]
 opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "reverse engineering", "documentation"]
+needs: ["date", "specification", "reverse engineering", "documentation"]
 ---
 
 # KrisCard COM
@@ -48,12 +48,11 @@ None found.
 ## Samples
 
 - [dexvert samples: krisCard](https://sembiance.com/fileFormatSamples/image/krisCard/)
+- Of these, by the list there: [TRIFOLD.COM](https://sembiance.com/fileFormatSamples/image/krisCard/TRIFOLD.COM) (19,836 bytes), [CLINKLAS.COM](https://sembiance.com/fileFormatSamples/image/krisCard/CLINKLAS.COM) (29,250 bytes), [US2U1994.COM](https://sembiance.com/fileFormatSamples/image/krisCard/US2U1994.COM) (31,131 bytes)
 
 ## Original software
 
 - KrisCards Jr 1.2 for DOS (1993): `KRIS_JR1.ZIP` and `KRIS_JR2.ZIP` in the folder `GRAPHICS` of [So Much Shareware 4](https://archive.org/details/So_Much_Shareware_4_Power_User_Software_1994). It makes Christmas cards that show themselves.
-
-None of them was opened for this page.
 
 ## Related formats
 

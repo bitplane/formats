@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["kompasDrawing"]
 opened_by: "closed program only"
 status: researched
-needs: ["versions", "samples"]
+needs: ["versions"]
 ---
 
 # KOMPAS drawing
@@ -56,15 +56,16 @@ This comes from the tools' own source, documentation or format list. The tools w
 
 ## Documentation
 
-- [FORMAT.md](https://github.com/turovnikoff/kompas-3d-viewer/blob/main/FORMAT.md) of the KOMPAS-3D viewer, in Russian: what its author worked out from files of versions 20, 21 and 24. Section 9 is about drawings. The rest of this page comes from files
+- [FORMAT.md](https://github.com/turovnikoff/kompas-3d-viewer/blob/ba6cbc74ebbf50db6c469baeac4154b95d56d47c/FORMAT.md) of the KOMPAS-3D viewer, in Russian: what its author worked out from files of versions 20, 21 and 24. Section 9 is about drawings. The rest of this page comes from files
 
 ## Samples
 
-- The viewer's folder [examples](https://github.com/turovnikoff/kompas-3d-viewer/tree/main/examples) has a few files of version 24
+- Of version 24, in the viewer's folder [examples](https://github.com/turovnikoff/kompas-3d-viewer/tree/ba6cbc74ebbf50db6c469baeac4154b95d56d47c/examples): [`Bolted plate drawing.cdw`](https://github.com/turovnikoff/kompas-3d-viewer/blob/ba6cbc74ebbf50db6c469baeac4154b95d56d47c/examples/bolted_plate/Bolted%20plate%20drawing.cdw) (96,763 bytes), [`Bolted plate fragment.frw`](https://github.com/turovnikoff/kompas-3d-viewer/blob/ba6cbc74ebbf50db6c469baeac4154b95d56d47c/examples/bolted_plate/Bolted%20plate%20fragment.frw) (49,612 bytes), [`Bolted plate.spw`](https://github.com/turovnikoff/kompas-3d-viewer/blob/ba6cbc74ebbf50db6c469baeac4154b95d56d47c/examples/bolted_plate/Bolted%20plate.spw) (229,914 bytes)
 
 ## Original software
 
 - KOMPAS-3D LT V8 Plus (2006, in Russian, free for learning), on a magazine disc on [DiscMaster](https://discmaster.textfiles.com/browse/45568). It reads DXF
+- [KOMPAS-3D Study, versions 20 to 22](https://archive.org/details/kompas-3-d-study-v20-and-v21), for Windows, free for learning, by the item's title
 
 ## Related formats
 

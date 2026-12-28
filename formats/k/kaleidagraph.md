@@ -58,6 +58,7 @@ None recorded yet.
 ## Original software
 
 - [KaleidaGraph](https://archive.org/details/KryoFluxDumps) by Abelbeck Software, two floppy disks for the Macintosh, 1994
+- [KaleidaGraph 4.0](https://archive.org/details/kaleida-graph-4.0) for Windows, a CD of 2005 with the manual as PDF
 
 ## Related formats
 

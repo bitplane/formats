@@ -7,8 +7,8 @@ extensions: ["ltg"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Jim Kindley"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the date of Warcraft_II.ltg, 12 March 2002, in LaserTank 4.1.2"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "MIME type"]
+needs: ["date", "MIME type"]
 ---
 
 # LaserTank graphics set
@@ -45,7 +45,7 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- The three sets that come with the game: [`Warcraft_II.ltg`](https://github.com/tobiasvl/lasertank/blob/4ee77cd48b021307b14163a8cacbee949f1cbdec/Setups/Files/Warcraft_II.ltg) (70,584 bytes), [`Eye_Saver+Grid.ltg`](https://github.com/tobiasvl/lasertank/blob/4ee77cd48b021307b14163a8cacbee949f1cbdec/Setups/Files/Eye_Saver+Grid.ltg) (192,440 bytes), [`Lasertank_Comix.ltg`](https://github.com/tobiasvl/lasertank/blob/4ee77cd48b021307b14163a8cacbee949f1cbdec/Setups/Files/Lasertank_Comix.ltg) (192,440 bytes). The first is of March 2002 by the list of [LaserTank 4.1.2](https://archive.org/details/lasertank-4-complete)
 
 ## Original software
 
@@ -75,6 +75,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: the date of `Warcraft_II.ltg`, 12 March 2002, in LaserTank 4.1.2 ([source](https://archive.org/details/lasertank-4-complete))
 - [LaserTank: `LTANK.H`](https://github.com/tobiasvl/lasertank/blob/4ee77cd48b021307b14163a8cacbee949f1cbdec/LTANK.H)
 - [LaserTank: `LTANK2.C`](https://github.com/tobiasvl/lasertank/blob/4ee77cd48b021307b14163a8cacbee949f1cbdec/LTANK2.C)

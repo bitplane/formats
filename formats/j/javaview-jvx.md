@@ -7,8 +7,8 @@ extensions: ["jvx"]
 mime_types: []
 platforms: ["Web"]
 developers: ["JavaView"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2000"
+date_basis: "sourced limit: sample.jvx of GCLC, which JavaView 2.00.a3 wrote on 17 October 2000"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # JavaView geometry (JVX)
@@ -44,7 +44,8 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- With the converter `jv2gcl` of GCLC, a program for geometric figures: [`sample.jvx`](https://github.com/janicicpredrag/gclc/blob/a2ee7bf55ee64e2ed4f1f5280a0dda8a2ec56c2c/source/Tools/jv2gcl/samples/sample.jvx) (1,084 bytes), [`sampleTorus.jvx`](https://github.com/janicicpredrag/gclc/blob/a2ee7bf55ee64e2ed4f1f5280a0dda8a2ec56c2c/source/Tools/jv2gcl/samples/sampleTorus.jvx) (14,936 bytes), [`jv1.jvx`](https://github.com/janicicpredrag/gclc/blob/a2ee7bf55ee64e2ed4f1f5280a0dda8a2ec56c2c/source/Tools/jv2gcl/samples/jv1.jvx) (28,500 bytes)
+- Surfaces of a visualisation project: [`square.jvx`](https://github.com/kashif/gangsrc/blob/e9707598fbd423036c3fd8d54bd093110ddc3e39/surfaces/iSight/surfaces/square.jvx) (822 bytes), [`hypercube.jvx`](https://github.com/kashif/gangsrc/blob/e9707598fbd423036c3fd8d54bd093110ddc3e39/surfaces/iSight/surfaces/4D/hypercube.jvx) (2,660 bytes)
 
 ## Original software
 
@@ -65,5 +66,5 @@ Words seen in files, after the [TrID list](https://mark0.net/soft-trid-deflist-j
 
 ## Sources
 
-- Date: no source
+- Date: `sample.jvx` of GCLC, which JavaView 2.00.a3 wrote on 17 October 2000 ([source](https://github.com/janicicpredrag/gclc/blob/a2ee7bf55ee64e2ed4f1f5280a0dda8a2ec56c2c/source/Tools/jv2gcl/samples/sample.jvx))
 - [JVX](https://reference.wolfram.com/language/ref/format/JVX.html)

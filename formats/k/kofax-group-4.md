@@ -52,6 +52,7 @@ None found.
 ## Samples
 
 - [dexvert samples: kofaxGroup4](https://sembiance.com/fileFormatSamples/image/kofaxGroup4/)
+- The two files there: [0.OD4](https://sembiance.com/fileFormatSamples/image/kofaxGroup4/0.OD4) (1,286 bytes) and [CHARS.IMG](https://sembiance.com/fileFormatSamples/image/kofaxGroup4/CHARS.IMG) (41,698 bytes). None with the ending `.kfx` was found
 
 ## Original software
 

@@ -52,6 +52,10 @@ No open reader was found.
 ## Original software
 
 - [KeyCAD 1.5 for the Macintosh](https://discmaster.textfiles.com/browse/34904/HolyGrail%205.zip/HolyGrail%205/Grafx%3AQT%3A3D/KeyCAD%201.5.sit/KeyCAD%201.5/KeyCAD%201.5/KeyCAD%20Macintosh%20Installer/KeyCAD%20Macintosh%20Installer), an unpacked installer
+- [KeyCAD Complete 1.0.3](https://archive.org/details/key-cad-mac) for the Macintosh, one floppy disk; the installer is of March 1994
+- [KeyCAD Complete 1.0 for Windows](https://archive.org/details/key-cad-complete-1), one floppy disk, 1994
+- [KeyCAD Complete 1.5](https://archive.org/details/softkey-key-cadcomplete-mac-win-1997) for Macintosh and Windows, a CD of 1997. The Windows files, in the folder `KYCADWIN`, are packed
+- [KeyCAD Deluxe 3.0](https://archive.org/details/KEYCADD3) for Windows, 1998
 - [KeyCAD at WinWorld](https://winworldpc.com/product/keycad/30-for-windows), version 3 for Windows (from dexvert's list)
 
 ## Related formats

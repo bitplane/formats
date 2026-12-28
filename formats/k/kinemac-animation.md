@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Kinemac animation (KMC, KMCP)
@@ -45,7 +45,7 @@ By the endings `.kmc` and `.kmcp`. No first bytes are known. `.kmcp` is a packag
 
 ## Samples
 
-None recorded yet.
+- The [gallery of the maker](https://www.softobe.com/kinemac/gallery) has a `.kmc` file, packed as ZIP, for most of its animations, such as [MovingText](https://www.softobe.com/kinemac/gallery/contents/MovingText/MovingText.kmc.zip) (126,829 bytes), [Logo](https://www.softobe.com/kinemac/gallery/contents/Logo/Logo.kmc.zip) (479,226 bytes) and [Kinkos](https://www.softobe.com/kinemac/gallery/contents/Kinkos/Kinkos.kmc.zip) (8,353,681 bytes). By the maker the demo version of the program plays them too
 
 ## Original software
 

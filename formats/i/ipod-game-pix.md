@@ -69,6 +69,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: the date of the file Vortex.raw.lcd5 in the archive of iPod games
+- Date: the date of the file `Vortex.raw.lcd5`, 7 September 2006, in [release 16 of the preservation project](https://archive.org/details/icgpp)
 - [Import and export formats](http://web.archive.org/web/20140527214439/http://www.lemkesoft.de/en/products/graphicconverter/key-features/import-and-export-formats/)
 - <https://en.wikipedia.org/wiki/IPod_game>: years and number of games

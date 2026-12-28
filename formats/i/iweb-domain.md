@@ -30,7 +30,7 @@ Usually called `Domain.sites2`, in the folder `Library/Application Support/iWeb`
 
 ## Versions and variants
 
-- `.webtheme` and `.webtemplate` are listed as the designs that come with iWeb. Nothing on them was found.
+- `.webtheme` and `.webtemplate` are the designs that come with iWeb. They are folders, not single files.
 
 ## What opens it
 
@@ -45,7 +45,7 @@ Usually called `Domain.sites2`, in the folder `Library/Application Support/iWeb`
 
 ## Samples
 
-None recorded yet.
+- The designs that come with [iWeb 3.0.4](https://archive.org/details/iWeb-3.0.4): each `.webtheme` is a folder that holds `.webtemplate` folders, one for each kind of page and language. In `Baby.webtheme`, June 2008, the template `Blank.webtemplate` has [`com.apple.iweb.widget.navbar.Blank.plist`](https://archive.org/download/iWeb-3.0.4/iWeb.zip/iWeb.app/Contents/Resources/Themes/Baby.webtheme/English.lproj/Blank.webtemplate/com.apple.iweb.widget.navbar.Blank.plist) (2,232 bytes), [`page_thumb_1-1.tiff`](https://archive.org/download/iWeb-3.0.4/iWeb.zip/iWeb.app/Contents/Resources/Themes/Baby.webtheme/English.lproj/Blank.webtemplate/thumbs/page_thumb_1-1.tiff) (1,796 bytes). No `Domain.sites2` was found
 
 ## Original software
 

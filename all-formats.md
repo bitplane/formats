@@ -2831,6 +2831,7 @@
 | <=2000 | [Innerloop LOOP texture (Project I.G.I.)](formats/i/innerloop-loop-texture.md) | tex spr pic | texture, game graphics, sprite or bitmap font | open tool |
 | ~2000 | [IVision IPM](formats/i/ivision-ipm.md) | ipm | scientific or geospatial | open tool |
 | 2000 | [J Wavelet Image Codec](formats/j/j-wavelet-image-codec.md) | wic | raster | open tool |
+| <=2000 | [JavaView geometry (JVX)](formats/j/javaview-jvx.md) | jvx | 3D model or scene | closed program only |
 | 2000 | [JBIG2](formats/j/jbig2.md) | jb2 jbig2 | raster | open tool |
 | 2000 | [JP2](formats/j/jp2.md) | jp2 | raster | library |
 | 2000 | [JPEG 2000 codestream](formats/j/jpeg-2000-codestream.md) | j2k j2c jpc | raster | library |
@@ -3171,6 +3172,7 @@
 | ~2002 | [Knight Online FTN](formats/k/knight-online-ftn.md) | ftn dxt | texture | open tool |
 | <=2002 | [Kofax Group 4](formats/k/kofax-group-4.md) | kfx | fax or scanned page | closed program only |
 | <=2002 | [LaserData LDA](formats/l/laserdata-lda.md) | lda | fax or scanned page | unproven decoder only |
+| <=2002 | [LaserTank graphics set](formats/l/lasertank-ltg.md) | ltg | game graphics, sprite or bitmap font | original software |
 | <=2002 | [Leica ADS strip image](formats/l/leica-ads-strip-image.md) | sup ads odf | raster | closed program only |
 | <=2002 | [Liddell BPA picture](formats/l/liddell-bpa.md) | bpa | raster | open tool |
 | <=2002 | [LightWork Image](formats/l/lightwork-image.md) | lwi | raster | open tool |
@@ -5802,7 +5804,6 @@
 |  | [Jane Greenoff's Cross Stitch Designer pattern (PAT)](formats/j/jane-greenoff-cross-stitch.md) | pat jgm jgg | vector | open tool |
 |  | [Japanese height map (MEM)](formats/j/japanese-dem-mem.md) | mem | scientific or geospatial | library |
 |  | [JASC palette](formats/j/jasc-palette.md) | pal | raster | open tool |
-|  | [JavaView geometry (JVX)](formats/j/javaview-jvx.md) | jvx | 3D model or scene | closed program only |
 |  | [JEOL Analysis Station files](formats/j/jeol-analysis-station.md) | asw img map pts | scientific or geospatial, document, catalogue or container | library |
 |  | [JetFax fax (JET, BK)](formats/j/jetfax.md) | jet bk | fax or scanned page | closed program only |
 |  | [JLIP album (VNA)](formats/j/jlip-album.md) | vna | document, catalogue or container, raster | original software |
@@ -5850,7 +5851,6 @@
 |  | [LABEL MATRIX label (QDF)](formats/l/label-matrix-label.md) | qdf qdw | document, catalogue or container | original software |
 |  | [Lantern Movie](formats/l/lantern-movie.md) | mov | animation | open tool |
 |  | [LaserDRW](formats/l/laserdrw-lyz.md) | lyz | vector, raster | open tool |
-|  | [LaserTank graphics set](formats/l/lasertank-ltg.md) | ltg | game graphics, sprite or bitmap font | original software |
 |  | [LAVAFLOW (Zenographics printer language)](formats/l/lavaflow.md) |  | document, catalogue or container | open tool |
 |  | [LaVision DaVis images and vector fields (IM7, VC7, IMX, IMG, VEC)](formats/l/lavision-davis.md) | im7 vc7 imx img vec ims | scientific or geospatial, raster, vector | library |
 |  | [LayoutEditor macro dump](formats/l/layouteditor-macro-dump.md) | layout | vector | original software |
