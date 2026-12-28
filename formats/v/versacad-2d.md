@@ -26,13 +26,14 @@ Drawings from VersaCAD, a CAD program.
 
 ## How to recognise it
 
-Files start with `00 08`: a word whose top five bits are the kind of the first record, 1. The database version follows at byte 2 as a 16-bit number, low byte first: 52, 54, 60, 70 or 80. The length is a multiple of 512.
+Files start with `00 08`: a word whose top five bits are the kind of the first record, 1. The database version follows at byte 2 as a 16-bit number, low byte first: 50, 52, 54, 60, 70 or 80. The length is a multiple of 512.
 
 ## Versions and variants
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| 5.2 | not found | version number 52 in the file | [vcadview](https://github.com/dbrant/vcadview/blob/master/docs/FORMAT.md) |
+| 5.0 | not found | 50; one drawing on the disks of VersaCAD Design 5.3 | [WinWorld](https://winworldpc.com/product/versacad/53) |
+| 5.2 | by 1988 | 52; the version of 13 of the 14 drawings that come with VersaCAD Design 5.3, so the program and the file have different numbers | [WinWorld](https://winworldpc.com/product/versacad/53), [vcadview](https://github.com/dbrant/vcadview/blob/master/docs/FORMAT.md) |
 | 5.4 | by 1988 | 54; the Macintosh program used it too | [the maker's Macintosh header](https://discmaster.textfiles.com/view/21171/Eagles_Nest_Mac_Collection_Disc_2.TOAST/CAD%20%26%20Drafting/VersaCadIIb/HyperCAD%20Stacks%201%20of%202/Source/segs.h/segs.h) |
 | 6.0, 7.0 | by 1995 | 60, 70; seen in samples | [DiscMaster](https://discmaster.textfiles.com/search?format=versaCAD2DDrawing) |
 | 8.0 | not found | 80; library symbols can have attributes | [the maker's DOS header](https://discmaster.textfiles.com/view/29651/ibm0330-0339/ibm0336.tar/ibm0336/FSW_CAD1.ZIP/SEGS.EXE/SEGS.H) |
@@ -54,14 +55,21 @@ vcadview was not run for this page.
 ## Samples
 
 - 51 files on [DiscMaster](https://discmaster.textfiles.com/search?format=versaCAD2DDrawing), dated 1988 to 1995
+- 14 drawings, two symbol libraries (`.2dl`) and 9 drawings from the 3D module (`.3d`) on the disks of [VersaCAD Design 5.3](https://winworldpc.com/product/versacad/53)
 
 ## Original software
 
-None recorded yet.
+- [VersaCAD Design 5.3](https://winworldpc.com/product/versacad/53) (DOS, 1988) at WinWorld, with the 2D, 3D and bill of materials modules
+- [VersaCAD Entry Level](https://winworldpc.com/product/versacad/1985) (Tandy 2000, 1985) at WinWorld, with its manual
+- [VersaCAD 2.1 and VersaCAD 3D](https://www.macintoshrepository.org/8520-versacad-2-1-3d) (Classic Mac OS, 1988, German) at Macintosh Repository
+
+None of them was run for this page.
 
 ## Related formats
 
-None recorded yet.
+- `.2dl` symbol libraries start like a drawing, with `00 08` and the version.
+- `.3d`, from the 3D module, is a different format. The 9 samples start with `01 00` and then 50 or 53 as a 16-bit number.
+- `.shd` is a shaded picture from the 3D module. Neither this nor `.3d` was worked out.
 
 ## Technical specification
 
@@ -130,6 +138,7 @@ The file holds only numbers for colours, line patterns and fonts. What they look
 
 ## Open questions and notes
 
+- WinWorld says VersaCAD first came out in 1983, from T & W Systems. The date above is older than that and has no source.
 - The date is an estimate; the oldest samples are from 1988.
 - vcadview's notes call class 7 an arrowhead. The maker's header calls it a point, with marks at its ends as for other objects.
 
@@ -139,4 +148,6 @@ The file holds only numbers for colours, line patterns and fonts. What they look
 - <https://github.com/dbrant/vcadview>
 - <https://github.com/dbrant/vcadview/blob/master/docs/FORMAT.md>
 - [`SEGS.H`](https://discmaster.textfiles.com/view/29651/ibm0330-0339/ibm0336.tar/ibm0336/FSW_CAD1.ZIP/SEGS.EXE/SEGS.H) and [`segs.h`](https://discmaster.textfiles.com/view/21171/Eagles_Nest_Mac_Collection_Disc_2.TOAST/CAD%20%26%20Drafting/VersaCadIIb/HyperCAD%20Stacks%201%20of%202/Source/segs.h/segs.h) by Versacad Corp.
+- [WinWorld: VersaCAD](https://winworldpc.com/product/versacad/53)
+- [Macintosh Repository: VersaCAD 2.1 + 3D](https://www.macintoshrepository.org/8520-versacad-2-1-3d)
 - Date limit: samples dated 1988 on [DiscMaster](https://discmaster.textfiles.com/search?format=versaCAD2DDrawing)

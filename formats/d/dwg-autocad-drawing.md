@@ -70,6 +70,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - AutoCAD, Autodesk, commercial
+- Visio IntelliCAD 98 (Windows, 1998), on the CD [WinWares Pro 98 volume 7](https://archive.org/details/wwp98-7) on archive.org, and the later [IntelliCAD 2000](https://archive.org/details/intellicad-2000). The [read-me of IntelliCAD 98](https://discmaster.textfiles.com/view/34684/wwp98-7.zip/wwp98-7/Cad/Visio%20IntelliCAD%2098/readme.txt) covers its use of DWG files. Neither was run for this page
 
 ## Related formats
 

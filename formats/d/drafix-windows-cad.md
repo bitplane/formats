@@ -69,6 +69,7 @@ None found yet.
 
 ## Related formats
 
+- [Drafix 1 drawing](drafix-1-drawing.md): the earlier program for DOS and the Atari ST, a different format
 - [AutoSketch](../a/autosketch.md): versions 5 and later have a similar header, and their version numbers carry on from these. The objects are close too: walls with a thickness on each side, openings and attributes are the same idea, stored differently
 
 ## Technical specification

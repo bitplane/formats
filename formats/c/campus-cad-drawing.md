@@ -1,9 +1,9 @@
 ---
 id: campus-cad-drawing
 name: "Campus CAD drawing"
-also_known_as: []
+also_known_as: ["Campus Draft", "ZZ-Draft"]
 kinds: ["vector"]
-extensions: ["cad", "sym"]
+extensions: ["cad", "dra", "sym"]
 mime_types: []
 platforms: ["Atari ST"]
 developers: ["digital workshop"]
@@ -26,17 +26,23 @@ Technical drawings from Campus CAD, a 2D program for the Atari ST from Bochum in
 
 ## How to recognise it
 
-- No text at the start. In the six samples the first 8 bytes are `00 00 00 00 00 00 00 10` and byte 12 on is `80 00 00 41`.
+- No text at the start. In the 6 drawings from Campus CAD and 15 from Campus Draft and ZZ-Draft the first 8 bytes are `00 00 00 00 00 00 00 10` and byte 12 on is `80 00 00 41`.
 
 ## Versions and variants
 
-The samples name version 1.1.
+| Program | Date | Extension | What is different |
+|---|---|---|---|
+| Campus CAD 1.1 | 1987 | `.cad` | drawings have layers, records of kind 30 |
+| [Campus Draft](https://stcarchiv.de/st-computer/1988/07/campus-draft), Technobox, German | by July 1988 | `.dra` | the same head and records; no layers after the first in any sample |
+| ZZ-Draft 1.0, Human Technologies, the French edition of Campus Draft | 1988 | `.dra` | none; two of its drawings are also in Campus Draft with other captions |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Campus CAD (Atari ST) | makes and opens them; not tried |
+| Campus Draft, ZZ-Draft (Atari ST) | make and open `.dra`; not tried |
+| Technobox Drafter (Atari ST) | reads drawings from both, says its own text file; not tried |
 
 ## Documentation
 
@@ -45,10 +51,13 @@ None found.
 ## Samples
 
 - 6 drawings and a file of symbols, with the demo on [a Floppyshop disc](https://discmaster.textfiles.com/browse/21221). A title block in one of them has the date 20 April 1987
+- 8 `.dra` drawings with Campus Draft and 7 with ZZ-Draft, see below
 
 ## Original software
 
-- The demo is on the same disc.
+- The Campus CAD demo is on the same disc.
+- Campus Draft, two disks: [1](https://archive.org/download/atarist-super-gau/SuperGAU.iso/ST_USER1%2FUSER_029.LZH) and [2](https://archive.org/download/atarist-super-gau/SuperGAU.iso/ST_USER1%2FUSER_030.LZH), from the [SuperGAU CD](https://archive.org/details/atarist-super-gau) on archive.org
+- ZZ-Draft 1.0 is in the [TOSEC set for the Atari ST](https://archive.org/details/Atari_ST_TOSEC_2012_04_23) of 2012 on archive.org, under Applications and again under Compilations
 
 ## Related formats
 
@@ -56,7 +65,7 @@ None recorded yet.
 
 ## Technical specification
 
-Worked out from the samples. Every record of the 6 drawings is read, to the last byte, and all look right when drawn. The symbol file has another head, and its last part wasn't read.
+Worked out from the samples. Every record of the 6 `.cad` drawings is read, to the last byte, and all look right when drawn. The 15 `.dra` drawings can be read to the last byte with the same head and records, which are of kinds 2, 3, 10 and 12 only. Those were not drawn. The symbol file has another head, and its last part wasn't read.
 
 Numbers have the high byte first. A real number has 4 bytes in the Motorola fast format: 24 bits of mantissa, then a byte with the sign in bit 7 and the exponent plus 64 in the rest. `94 00 00 48` is 148. Lengths are in millimetres on the sheet.
 
@@ -94,4 +103,6 @@ Checks: all 61 groups and 105 symbols end where another record begins or at the 
 
 ## Sources
 
+- [ST-Computer 7/1988: Campus Draft](https://stcarchiv.de/st-computer/1988/07/campus-draft)
+- [SuperGAU CD](https://archive.org/details/atarist-super-gau) and [TOSEC: Atari ST](https://archive.org/details/Atari_ST_TOSEC_2012_04_23) on archive.org
 - [DiscMaster](https://discmaster.textfiles.com/browse/21221)

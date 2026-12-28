@@ -1,6 +1,6 @@
 # All formats
 
-5806 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5807 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -278,6 +278,7 @@
 | 1986 | [DeskMate Paint](formats/d/deskmate-paint.md) | pnt | raster | open tool |
 | 1986 | [DGI (Digi-Pic)](formats/d/dgi-digi-pic.md) | dgi | raster | open tool |
 | <=1986 | [Diagraph drawing](formats/d/diagraph-drawing.md) | dia | vector | original software |
+| 1986 | [Drafix 1 drawing](formats/d/drafix-1-drawing.md) | dwg | vector | closed program only |
 | <=1986 | [Dynamix font](formats/d/dynamix-font.md) | fnt f4 f16 dat | game graphics, sprite or bitmap font | open tool |
 | ~1986 | [EasyCAD / FastCAD](formats/e/easycad-fastcad.md) | fcd fcw fct ec ecw fc7 exf | vector | closed program only |
 | 1986 | [Envision](formats/e/envision.md) | map | raster | open tool |
@@ -4426,7 +4427,7 @@
 |  | [Caimans GBA video](formats/c/caimans-gba-video.md) | gba | video | open tool |
 |  | [CalComp raster format (CCRF)](formats/c/calcomp-raster-format.md) | crf ccrf prn | raster | nothing found |
 |  | [Cameca SIMS image (IM)](formats/c/cameca-sims-im.md) | im | scientific or geospatial | open tool |
-|  | [Campus CAD drawing](formats/c/campus-cad-drawing.md) | cad sym | vector | closed program only |
+|  | [Campus CAD drawing](formats/c/campus-cad-drawing.md) | cad dra sym | vector | closed program only |
 |  | [Candy Soft BMPRLE picture](formats/c/candy-soft-bmprle.md) | bmp | raster | open tool |
 |  | [Candy Soft EPF picture](formats/c/candy-soft-epf.md) | epf | raster | open tool |
 |  | [Canon CAPT printer data](formats/c/canon-capt.md) |  | raster | open tool |
@@ -7046,6 +7047,7 @@
 - Caligari object: see [Caligari trueSpace object and scene (COB, SCN)](formats/c/caligari-truespace.md)
 - Calma stream: see [GDSII stream](formats/g/gdsii-stream.md)
 - Cameca IM: see [Cameca SIMS image (IM)](formats/c/cameca-sims-im.md)
+- Campus Draft: see [Campus CAD drawing](formats/c/campus-cad-drawing.md)
 - Camtasia codec: see [TechSmith Screen Capture Codec](formats/t/techsmith-screen-codec.md)
 - Canadian Council on Geomatics Interchange Format: see [CCOGIF](formats/c/ccogif.md)
 - Canon Advanced Printing Technology: see [Canon CAPT printer data](formats/c/canon-capt.md)
@@ -7488,6 +7490,7 @@
 - Doom Legacy skin: see [Eternity Engine Player Skin](formats/e/eternity-engine-skin.md)
 - Dot Designer's Club: see [MSX2 DD-Graph](formats/m/msx2-dd-graph.md)
 - Dr. Genius font: see [Dr. Halo font](formats/d/dr-halo-font.md)
+- Drafix: see [Drafix 1 drawing](formats/d/drafix-1-drawing.md)
 - Dragon's Lair PC scenes: see [Dragon's Lair and Space Ace scenes (ReadySoft)](formats/d/dragons-lair-space-ace-scenes.md)
 - Draw Applause: see [Applause chart](formats/a/applause-chart.md)
 - DrawCraft drawing: see [VectorCraft drawing](formats/v/vectorcraft-drawing.md)
@@ -12342,6 +12345,7 @@
 - ZX Spectrum attributes: see [ATR (ZX Spectrum)](formats/a/atr-zx-spectrum.md)
 - ZX Tape: see [ZX Spectrum tape file (TAP, TZX)](formats/z/zx-spectrum-tape.md)
 - ZXY: see [ZSK TC embroidery](formats/z/zsk-tc-embroidery.md)
+- ZZ-Draft: see [Campus CAD drawing](formats/c/campus-cad-drawing.md)
 - Zanoza Modeler Z3D: see [ZModeler scene (Z3D)](formats/z/zmodeler-z3d.md)
 - ZapFont: see [Zap font](formats/z/zap-font.md)
 - ZapRedraw UCS font: see [Zap font](formats/z/zap-font.md)
