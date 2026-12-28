@@ -7,8 +7,8 @@ extensions: ["256", "ap2", "apa", "apc", "plm"]
 mime_types: []
 platforms: ["Atari 8-bit"]
 developers: []
-first_released: "?1995"
-date_basis: "unsourced estimate"
+first_released: "<=1990"
+date_basis: "sourced limit: the year of Paint 256"
 registry_ids:
   just_solve: "AP*"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["apStar"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # AP*
@@ -50,10 +50,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: apStar](https://sembiance.com/fileFormatSamples/image/apStar/)
+- [Paint 256 Pictures](https://archive.org/details/a8b_Paint_256_Pictures_19xx_), a disk image of pictures
+- Five more disks of pictures at [atarionline.pl](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Grafika%20256), for example [256 Pictures (s1).atr](https://atarionline.pl/utils/2.%20Grafika/Grafika%20256/256%20Pictures%20%28s1%29.atr)
 
 ## Original software
 
-None recorded yet.
+- [Paint 256](https://archive.org/details/a8b_Paint_256_1990_Slaager_Arjan_PD), Arjan Slaager, 1990, public domain, Atari 8-bit, for `.256` and `.ap2`, says RECOIL
+- [Plama 256](https://atarionline.pl/utils/2.%20Grafika/Plama%20256/Plama%20256.atr), Atari 8-bit, at [atarionline.pl](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Plama%20256)
 
 ## Related formats
 
@@ -71,7 +74,7 @@ In `.256` and `.ap2` files all colour rows come first and the brightness rows st
 
 ## Sources
 
-- Date: no source
+- Date: [Paint 256](https://archive.org/details/a8b_Paint_256_1990_Slaager_Arjan_PD)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AP%2A), CC0
 - [recoil: `recoil.fu` line 17678](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17678)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `Decode256` and `DecodeApc`

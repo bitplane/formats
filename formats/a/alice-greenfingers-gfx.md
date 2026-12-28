@@ -6,7 +6,7 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["gfx"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Arcade Lab"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification", "documentation", "original software"]
+needs: ["date", "specification", "documentation"]
 ---
 
 # Alice Greenfingers GFX picture
@@ -46,11 +46,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From Alice Greenfingers 2, folder `Graphics`:
+
+- [`branding.gfx`](https://archive.org/download/alicegreenfingers2-realarcade/Alice%20Greenfingers%202%20%28RealArcade%29.zip/Graphics%2Fbranding.gfx) (20,918 bytes)
+- [`trialsprites.gfx`](https://archive.org/download/alicegreenfingers2-realarcade/Alice%20Greenfingers%202%20%28RealArcade%29.zip/Graphics%2Ftrialsprites.gfx) (102,622 bytes)
+- [`trialbg.gfx`](https://archive.org/download/alicegreenfingers2-realarcade/Alice%20Greenfingers%202%20%28RealArcade%29.zip/Graphics%2Ftrialbg.gfx) (131,992 bytes)
+- [`alice.gfx`](https://archive.org/download/alicegreenfingers2-realarcade/Alice%20Greenfingers%202%20%28RealArcade%29.zip/Graphics%2Falice.gfx) (533,052 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Alice Greenfingers](https://archive.org/details/AliceGreenfingersSetup_exe), Arcade Lab, 2007, Windows, installer
+- [Alice Greenfingers 2](https://archive.org/details/alicegreenfingers2-realarcade), Arcade Lab, 2008, Windows
 
 ## Related formats
 
@@ -84,3 +90,4 @@ Pixels go by the bits per pixel, top row first:
 
 - Date: no source
 - [Game Extractor, `Viewer_GFX_1XFG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_GFX_1XFG.java)
+- Developer: [Alice Greenfingers 2](https://archive.org/details/alicegreenfingers2-realarcade) on archive.org

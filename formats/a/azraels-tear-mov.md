@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["mov"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: "<=1996"
-date_basis: "sourced limit: the year of the game"
+developers: ["Intelligent Games"]
+first_released: "1996"
+date_basis: "sourced: the game came out in August 1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: []
 ---
 
 # MOV film (Azrael's Tear)
@@ -46,11 +46,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the demo and the game:
+
+- [`AZRAEL/INTRO.MOV`](https://archive.org/download/AzraelsTear_1020/azraeltear-cd-demo.zip/AZRAEL%2FINTRO.MOV) (195,339 bytes)
+- [`AZRAEL/MINDLOGO.MOV`](https://archive.org/download/AzraelsTear_1020/azraeltear-cd-demo.zip/AZRAEL%2FMINDLOGO.MOV) (2,101,001 bytes)
+- [`MOV/LIBEMPTY.MOV`](https://archive.org/download/azraels-tear/Azrael%27s%20Tear.iso/MOV%2FLIBEMPTY.MOV) (39,301 bytes)
+- [`MOV/COBANI.MOV`](https://archive.org/download/azraels-tear/Azrael%27s%20Tear.iso/MOV%2FCOBANI.MOV) (1,153,242 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Azrael's Tear, demo](https://archive.org/details/AzraelsTear_1020), DOS
+- [Azrael's Tear](https://archive.org/details/azraels-tear), Mindscape, 1996, DOS, disc image
+- [Azrael's Tear on Steam](https://store.steampowered.com/app/3014460/)
 
 ## Related formats
 
@@ -109,5 +116,5 @@ The tool shows 10 frames in a second.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Azrael%27s_Tear>
+- Date: [Wikipedia, "Azrael's Tear"](https://en.wikipedia.org/wiki/Azrael%27s_Tear)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

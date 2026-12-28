@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["bin"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "<=1998"
-date_basis: "sourced limit: the year of the game"
+developers: ["Razorworks"]
+first_released: "1998"
+date_basis: "sourced: the game came out in October 1998"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # Apache Havoc textures
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Apache Havoc](https://archive.org/details/Apache_Havoc_Interplay_RazorWorks_Empire_Interactive_CD-C95-1054-1_1998), Razorworks and Empire Interactive, 1998, Windows, disc image
+- [Enemy Engaged: Apache Havoc](https://archive.org/details/enemy-engaged-apache-havoc), Windows, another disc image
+- [The game on Steam](https://store.steampowered.com/app/1581150/)
 
 ## Related formats
 
@@ -83,7 +85,7 @@ An entry of kind 4 ends after the kind, at offset 132. In the kinds 1 and 2 a pi
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Enemy_Engaged:_Apache_vs_Havoc>
+- Date: [Wikipedia, "Enemy Engaged: Apache vs Havoc"](https://en.wikipedia.org/wiki/Enemy_Engaged:_Apache_vs_Havoc)
 - [`Viewer_BIN_15_BINTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BIN_15_BINTEX.java)
 - [`Plugin_BIN_15`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_BIN_15.java)
 - [`Viewer_BIN_16_BINTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BIN_16_BINTEX.java)

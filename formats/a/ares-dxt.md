@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["dxt"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["MGAME"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Ares online texture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the game. The maker's site refuses automated readers.
 
 ## Related formats
 
@@ -68,3 +68,4 @@ None recorded yet.
 
 - Date: no source
 - [Noesis plugin](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/Textures/tex_ares_dxt.py)
+- Developer: a [topic of the XeNTaX forum](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/%5BRequest%5D%20Ares_8264.md)

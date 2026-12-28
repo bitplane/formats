@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["cm5", "gfx"]
 mime_types: []
 platforms: ["Amstrad CPC"]
-developers: []
-first_released: "?2000"
-date_basis: "unsourced estimate"
+developers: ["Mauricio Muñoz Lucero"]
+first_released: "2011"
+date_basis: "sourced: the year of Mode 5 Viewer"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: ["amstradMode5"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "original software"]
+needs: ["versions"]
 ---
 
 # Amstrad CPC mode 5 (CM5 + GFX)
 
-A picture for the Amstrad CPC that uses a programmed display trick, called mode 5, to show more colours than the computer's normal modes. It is two files, one for the colours and one for the picture. The program that made them was not found.
+A picture for the Amstrad CPC that uses a programmed display trick, called mode 5, to show more colours than the computer's normal modes. It is two files, one for the colours and one for the picture. The format comes from Mode 5 Viewer, a program of 2011 by Mauricio Muñoz Lucero, known as SyX.
 
 ## How to recognise it
 
@@ -37,12 +37,14 @@ None recorded yet.
 | Program | What it does |
 |---|---|
 | RECOIL | decodes the picture: colours in .cm5, bitmap in .gfx; both files needed |
+| GrafX2 | opens and saves the picture |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCm5`
+- [GrafX2: `cpcformats.c`](https://github.com/miniupnp/grafx2/blob/94b1babf194ad681c9b7ae8e4965bcdbb25ce981/src/cpcformats.c), `Load_CM5` and `Save_CM5`: a second reader and a writer, with notes on the format
 
 ## Samples
 
@@ -50,7 +52,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Mode 5 Viewer](https://github.com/cpcsdk/cpctools/tree/112107f012dafa88dab53cc3491f19453deacf28/resources/mode5_viewer), SyX, 2011, source for the Amstrad CPC
+- [Its page at CPC-POWER](https://www.cpc-power.com/index.php?page=detail&num=12905)
 
 ## Related formats
 
@@ -66,6 +69,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [CPC-POWER, Mode 5 Viewer](https://www.cpc-power.com/index.php?page=detail&num=12905)
 - [recoil: `recoil.fu` line 6253](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L6253)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeCm5`
+- Developer: [CPC-POWER](https://www.cpc-power.com/index.php?page=detail&num=12905) and the [notes in GrafX2](https://github.com/miniupnp/grafx2/blob/94b1babf194ad681c9b7ae8e4965bcdbb25ce981/src/cpcformats.c)

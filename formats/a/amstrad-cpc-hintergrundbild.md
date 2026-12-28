@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org and the web were searched for the format and its ending.
 
 ## Related formats
 

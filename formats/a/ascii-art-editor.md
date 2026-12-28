@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["asciiArtEditor"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Ascii-Art Editor
@@ -48,10 +48,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: asciiArtEditor](https://sembiance.com/fileFormatSamples/image/asciiArtEditor/)
+At [atarionline.pl](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Ascii-Art%20Editor): [`DEBIL1.ART`](https://atarionline.pl/utils/2.%20Grafika/Ascii-Art%20Editor/DEBIL1.ART), [`PRODIGY.ART`](https://atarionline.pl/utils/2.%20Grafika/Ascii-Art%20Editor/PRODIGY.ART) and [`SIANO.ART`](https://atarionline.pl/utils/2.%20Grafika/Ascii-Art%20Editor/SIANO.ART)
 
 ## Original software
 
-None recorded yet.
+- [Ascii-Art Editor 1.0](https://atarionline.pl/utils/2.%20Grafika/Ascii-Art%20Editor/Ascii-Art%20Editor%201.0.xex), Atari 8-bit, at [atarionline.pl](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Ascii-Art%20Editor)
 
 ## Related formats
 

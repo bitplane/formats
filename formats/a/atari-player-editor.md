@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["apl"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["Paul Lay"]
 first_released: "?1990"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org and [Gury's list of Atari tools](https://gury.atari8.info/pc_tools.php) were searched. The list says that the program is by Paul "Playsoft" Lay. His old site did not answer.
 
 ## Related formats
 
@@ -80,3 +80,4 @@ None recorded yet.
 - Date: no source
 - [recoil: `recoil.fu` line 17334](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17334)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeApl`
+- Developer: [Gury's list of Atari tools](https://gury.atari8.info/pc_tools.php)

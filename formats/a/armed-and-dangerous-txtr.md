@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["txtr"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Planet Moon Studios"]
+first_released: "2003"
+date_basis: "sourced: the game came out in December 2003"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Armed and Dangerous TXTR texture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Armed and Dangerous](https://archive.org/details/aad-1), Planet Moon Studios, 2003, Windows, images of the two discs
+- [Armed and Dangerous](https://archive.org/details/Nova_ArmednDangerousUSA), Windows, American discs
 
 ## Related formats
 
@@ -84,5 +85,5 @@ Numbers are stored with the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia, "Armed and Dangerous"](https://en.wikipedia.org/wiki/Armed_and_Dangerous_%28video_game%29)
 - [Game Extractor, `Viewer_BIG_2_TXTR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BIG_2_TXTR.java)

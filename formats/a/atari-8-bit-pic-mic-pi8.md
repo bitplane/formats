@@ -7,8 +7,8 @@ extensions: ["mic", "pic", "pi8"]
 mime_types: []
 platforms: ["Atari 8-bit"]
 developers: []
-first_released: "<=1983"
-date_basis: "sourced limit: the date of the oldest description"
+first_released: "<=1982"
+date_basis: "sourced limit: the year of Micro-Painter"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Atari 8-bit screen picture (MIC, PIC, PI8)
@@ -58,11 +58,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+At [atarionline.pl](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Grafika): [`Anj_Potaterr.mic`](https://atarionline.pl/utils/2.%20Grafika/Grafika/Anj_Potaterr.mic), [`Draconus.pic`](https://atarionline.pl/utils/2.%20Grafika/Grafika/Draconus.pic), [`Dysk.pic`](https://atarionline.pl/utils/2.%20Grafika/Grafika/Dysk.pic), [`Slayer.pic`](https://atarionline.pl/utils/2.%20Grafika/Grafika/Slayer.pic)
 
 ## Original software
 
-None recorded yet.
+- [Micro-Painter](https://archive.org/details/a8b_Micro_Painter_1982_Datasoft), Datasoft, 1982, Atari 8-bit, disk image
 
 ## Related formats
 
@@ -97,7 +97,7 @@ With 5 bytes the author was not sure whether the fourth or the fifth is the back
 
 ## Sources
 
-- Date: <https://www.atarimagazines.com/analog/issue12/micropainter.php> (July/August 1983)
+- Date: [Micro-Painter](https://archive.org/details/a8b_Micro_Painter_1982_Datasoft)
 - [recoil.fu, `DecodeMic`, `DecodePi8` and `DecodeGr8`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
 - [RECOIL's list of formats](https://recoil.sourceforge.net/formats.html)
 - [ANALOG Computing 12: Micro-Painter files](https://www.atarimagazines.com/analog/issue12/micropainter.php)

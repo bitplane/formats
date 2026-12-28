@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["dds"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["11 bit studios"]
+first_released: "2014"
+date_basis: "sourced: the game came out in May 2014"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # Anomaly Defenders DDS texture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Anomaly Defenders on Steam](https://store.steampowered.com/app/294750/), 11 bit studios, 2014
 
 ## Related formats
 
@@ -78,5 +78,6 @@ The largest picture is the last in the list and in the file. The reader finds it
 
 ## Sources
 
-- Date: no source
+- Date: [Steam](https://store.steampowered.com/app/294750/)
 - [`Viewer_DAT_64_DDS`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_64_DDS.java)
+- Developer: [Steam](https://store.steampowered.com/app/294750/)

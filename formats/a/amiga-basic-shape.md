@@ -7,8 +7,8 @@ extensions: ["shp"]
 mime_types: []
 platforms: ["Amiga"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "1985"
+date_basis: "sourced: the year of Amiga BASIC 1.0"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "documentation", "original software"]
+needs: ["documentation"]
 ---
 
 # Amiga BASIC shape
@@ -51,7 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Amiga BASIC 1.0](https://archive.org/details/Amiga_BASIC_v1.0_1985_Commodore_Microsoft), Commodore and Microsoft, 1985, Amiga, image of the floppy disk
+- [Amiga Extras 1.3 with Amiga BASIC 1.2](https://archive.org/details/amiga_extras1.3_basic1.2), Commodore, 1988, Amiga, image of the floppy disk
 
 ## Related formats
 
@@ -82,6 +83,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Amiga BASIC 1.0](https://archive.org/details/Amiga_BASIC_v1.0_1985_Commodore_Microsoft)
 - [AmigaFFH: AmigaBasicShape.Rd](https://github.com/pepijn-devries/AmigaFFH/blob/22ffbbbf89ccb12f460c60649e47a56bdd7d2ab2/man/AmigaBasicShape.Rd)
 - [AmigaFFH: basic.r](https://github.com/pepijn-devries/AmigaFFH/blob/22ffbbbf89ccb12f460c60649e47a56bdd7d2ab2/R/basic.r)

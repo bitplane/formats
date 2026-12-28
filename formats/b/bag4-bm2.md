@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["bm2"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: []
 first_released: "?1995"
 date_basis: "unsourced estimate"
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [GameExtractor: `BAG_4_BM2_BM.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/BAG_4_BM2_BM.java), a reader with notes on the layout
+- [GameExtractor: `Viewer_BAG_4_BM2_BM.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BAG_4_BM2_BM.java), a reader with notes on the layout
 
 ## Samples
 
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. GameExtractor says only that the game is called Austerlitz and runs on a PC, and several games have that name. One of them for Windows is [La Grande Armee at Austerlitz](https://archive.org/details/grande-armee-at-austerlitz-la-usa-en-fr) (Matrix Games, 2001, disc image). Not checked that it is the right one.
 
 ## Related formats
 

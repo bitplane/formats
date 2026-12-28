@@ -5,8 +5,8 @@ also_known_as: ["SPMxFormat"]
 kinds: ["scientific or geospatial"]
 extensions: ["spm"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Advanced Technologies Center"]
 first_released: "<=2014"
 date_basis: "sourced limit: Gwyddion's news list, which says when the reader was added"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # SPMx (ATC)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [FemtoScan Online, trial versions](http://www.femtoscan.ru/software/demo-version/), Windows, the maker's own page in Russian with eleven versions from 2.2.184 to 2.4.26; for example [2.2.184](http://www.femtoscan.ru/upload/files/femtoscan.2.2.184.zip) and [2.4.25](http://www.femtoscan.ru/upload/files/femtoscan.2.4.25.zip)
 
 ## Related formats
 
@@ -82,3 +82,4 @@ None recorded yet.
 - Date: [Gwyddion's news list](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/NEWS), version 2.39 (2014)
 - [Gwyddion's list of formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
 - [spmxfile.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/spmxfile.c)
+- Developer: [FemtoScan Online](http://www.femtoscan.ru/software/femtoscan_online/)

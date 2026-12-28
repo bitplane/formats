@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The program is not known. The list of Atari graphics programs at [atarionline.pl](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika) was looked through.
 
 ## Related formats
 

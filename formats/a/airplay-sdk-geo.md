@@ -6,7 +6,7 @@ kinds: ["3D model or scene"]
 extensions: ["geo", "mtl"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Marmalade Technologies Limited"]
 first_released: "<=2011"
 date_basis: "sourced limit: version 4.60 of 3D Object Converter, March 2011"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # Airplay SDK model (GEO, MTL)
@@ -55,7 +55,12 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+The kit under its later name, for Windows, both from the item [Marmalade SDK collection](https://archive.org/details/marmalade-sdk-collection) on archive.org:
+
+- [Marmalade SDK 5.0.1](https://archive.org/download/marmalade-sdk-collection/marmalade-sdk-5.0.1-278131-windows.exe) (152,828,168 bytes)
+- [Marmalade SDK 8.6.0](https://archive.org/download/marmalade-sdk-collection/marmalade-sdk-8.6.0-480999-windows.exe) (1,257,516,648 bytes)
+
+No version with the old name was found.
 
 ## Related formats
 
@@ -77,3 +82,4 @@ The name was searched for by itself on archive.org, the code on GitHub and the w
 - [the classes that write the files](https://github.com/marmalade/bsp4Airplay/tree/fe5106fdd2c79bd6d679f33af9a69aca1a5ceb20/trunk/tools/AirplaySDKFileFormats)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)
+- Developer: the [Marmalade SDK collection](https://archive.org/details/marmalade-sdk-collection) on archive.org

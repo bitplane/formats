@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Awesome Animated Monster Maker PIXL picture
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Awesome Animated Monster Maker](https://archive.org/details/Awesome_Animated_Monster_Maker_Houghton_Mifflin_Interactive_AMM631BE-CD_1995), Houghton Mifflin Interactive, disc image. Its files are dated up to June 1996
+- [Awesome Animated Monster Maker Ultra Edition](https://archive.org/details/awesome-animated-monster-maker-ultra-edition), ImaginEngine, 1997, disc image. It holds a resource file `ULTRA.IEF`
+- [Awesome Animated Monster Maker Math](https://archive.org/details/awesome-animated-monster-maker-math), ImaginEngine, 1998
 
 ## Related formats
 

@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["bin"]
 mime_types: []
 platforms: ["Sega CD"]
-developers: []
-first_released: "<=1994"
-date_basis: "sourced limit: the year of the game"
+developers: ["Genki"]
+first_released: "1994"
+date_basis: "sourced: the game came out in 1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # A/X-101 film
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [A/X-101](https://archive.org/download/noaen-redump-sega-mega-cd-sega-cd/A-X-101%20%28USA%29%20%28RE%29.7z), 1994, Sega CD, American disc, in a [collection of discs](https://archive.org/details/noaen-redump-sega-mega-cd-sega-cd) that asks for a free account
+- [AX-101](https://archive.org/download/noaen-redump-sega-mega-cd-sega-cd/AX-101%20%28Japan%29.7z), Japanese disc, in the same collection
+- [A/X-101](https://archive.org/download/SEGA_CD_VELHO_BX/A-X-101%20%28USA%29%20%28RE%29.chd), American disc as a CHD file, in [another collection](https://archive.org/details/SEGA_CD_VELHO_BX)
 
 ## Related formats
 
@@ -80,5 +82,5 @@ There are files without sound. In them the frames end after the palette. Nothing
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/A/X-101>
+- Date: [Wikipedia, "A/X-101"](https://en.wikipedia.org/wiki/A/X-101)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["an"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Trecision"]
+first_released: "1997"
+date_basis: "sourced: the game came out in March 1997"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # AN animation (Ark of Time)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ark of Time](https://archive.org/details/Ark_of_Time_1997_Dice_NL_M4), Trecision, 1997, DOS, disc image
+- [Ark of Time](https://archive.org/details/msdos_Ark_of_Time_1997), 1997, DOS, as a ZIP file
 
 ## Related formats
 
@@ -86,5 +87,5 @@ The reader shows 10 frames in a second.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia, "Ark of Time"](https://en.wikipedia.org/wiki/Ark_of_Time)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

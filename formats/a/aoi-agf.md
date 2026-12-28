@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for games that GARbro names, among them Mamono Daitai, Planet Dragon and Level Justice.
 
 ## Related formats
 

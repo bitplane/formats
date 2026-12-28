@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["gtx", "bmb"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Ganymede Technologies"]
+first_released: "<=2003"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Armobiles textures
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Armobiles](https://archive.org/details/Armobiles-DE-trgf), Ganymede Technologies, 2003, Windows, German disc image
 
 ## Related formats
 
@@ -98,8 +98,9 @@ In the archive, the number of files is at offset 24 and the place of the list at
 
 ## Sources
 
-- Date: no source
+- Date: [Armobiles](https://archive.org/details/Armobiles-DE-trgf)
 - [`Viewer_BMB_MAGIC_BMBTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BMB_MAGIC_BMBTEX.java)
 - [`Plugin_BMB_MAGIC`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_BMB_MAGIC.java)
 - [`Viewer_GTX_TEXT_GTXTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_GTX_TEXT_GTXTEX.java)
 - [`Plugin_GTX_TEXT`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_GTX_TEXT.java)
+- Developer: [Armobiles](https://archive.org/details/Armobiles-DE-trgf) on archive.org

@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["set"]
 mime_types: []
 platforms: ["Apple II"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Apple"]
+first_released: "1980"
+date_basis: "sourced: the year of the DOS Tool Kit"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "developer"]
+needs: []
 ---
 
 # Apple II character set (HRCG)
@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+On the disk of the DOS Tool Kit: `MAX.SET`, `FROGS1.SET` and `FROGS2.SET`. The [item](https://archive.org/details/a2_DOS_Tool_Kit_v1.0_1980_Apple) shows the list of files.
 
 ## Original software
 
-None recorded yet.
+- [DOS Tool Kit 1.0](https://archive.org/details/a2_DOS_Tool_Kit_v1.0_1980_Apple), Apple, 1980, Apple II, disk image. It holds the character generator as `HRCG`
 
 ## Related formats
 
@@ -71,5 +71,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [DOS Tool Kit 1.0](https://archive.org/details/a2_DOS_Tool_Kit_v1.0_1980_Apple)
 - [Bits'N'Picas: `HRCGBitmapFontImporter.java`](https://github.com/kreativekorp/bitsnpicas/blob/21622abd6d6f4617cec528fd8a8126180219c325/main/java/BitsNPicas/src/com/kreative/bitsnpicas/importer/HRCGBitmapFontImporter.java)
+- Developer: [DOS Tool Kit 1.0](https://archive.org/details/a2_DOS_Tool_Kit_v1.0_1980_Apple)

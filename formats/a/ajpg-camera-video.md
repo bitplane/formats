@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. The maker's decoder for Windows is `aoxdxipl.ax`, "Aox Video Decompressor", says the description linked above. archive.org was searched for it and for the name AJPG.
 
 ## Related formats
 

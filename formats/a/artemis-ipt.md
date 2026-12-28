@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Artemis IPT
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Memory's Dogma CODE:01 on Steam](https://store.steampowered.com/app/386970/), 2016, Windows, with a free demo. GARbro names it as a game with this engine. Not checked that it has this format.
 
 ## Related formats
 

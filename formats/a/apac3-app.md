@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["app", "aps", "ils"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["Maciej Szczesniak"]
 first_released: "?1996"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["apac3App"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Apac3 APP
@@ -51,10 +51,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: apac3App](https://sembiance.com/fileFormatSamples/image/apac3App/)
+Six disks of APP pictures at [atarionline.pl](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Grafika%20APP), for example [APP Pictures (s1).atr](https://atarionline.pl/utils/2.%20Grafika/Grafika%20APP/APP%20Pictures%20%28s1%29.atr)
 
 ## Original software
 
-None recorded yet.
+From atarionline.pl, all for the Atari 8-bit computers and from the 1990s:
+
+- Apac3 Linker-Viewer by Maciej Szczesniak: [1.1](https://atarionline.pl/utils/2.%20Grafika/Apac3%20Linker-Viewer/Apac3%20Linker-Viewer%20v1.1%20%28199x%29%28Szczesniak%2C%20Maciej%29%28PL%29%28en%29.xex), [1.4](https://atarionline.pl/utils/2.%20Grafika/Apac3%20Linker-Viewer/Apac3%20Linker-Viewer%20v1.4%20%28199x%29%28Szczesniak%2C%20Maciej%29%28PL%29%28en%29.xex) and [1.6](https://atarionline.pl/utils/2.%20Grafika/Apac3%20Linker-Viewer/Apac3%20Linker-Viewer%20v1.6%20%28199x%29%28Szczesniak%2C%20Maciej%29%28PL%29%28en%29.xex)
+- [APP View 1.0](https://atarionline.pl/utils/2.%20Grafika/APP%20View/APP%20View%20v1.0%20%28199x%29%28Szczesniak%2C%20Maciej%29%28PL%29.xex), also by him, with a [manual](https://atarionline.pl/utils/2.%20Grafika/APP%20View/APP%20View%20v1.0%20User%20Manual%20%28199x%29%28Szczesniak%2C%20Maciej%29%28PL%29.doc) in Polish
 
 ## Related formats
 
@@ -81,3 +85,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Apac3_APP), CC0
 - [recoil: `recoil.fu` line 17848](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17848)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu), `DecodeApp`, `DecodeAps`, `SfdnStream`
+- Developer: [atarionline.pl](https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Apac3%20Linker-Viewer)

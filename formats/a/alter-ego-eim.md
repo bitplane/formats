@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["eim"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Future Games"]
+first_released: "2010"
+date_basis: "sourced: the game came out in February 2010"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Alter Ego EIM texture
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Alter Ego](https://archive.org/details/alter-ego), Future Games, 2010, Windows, disc image, English
+- [Alter Ego](https://archive.org/details/AlterEgo_NoviyDisk), Windows, disc image, Russian
+- [Alter Ego on Steam](https://store.steampowered.com/app/63110/)
 
 ## Related formats
 
@@ -74,5 +76,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia, "Alter Ego (2010 video game)"](https://en.wikipedia.org/wiki/Alter_Ego_%282010_video_game%29)
 - [Game Extractor, `Viewer_ERP_EIM_EIM.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_ERP_EIM_EIM.java)

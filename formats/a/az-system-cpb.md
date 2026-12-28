@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # AZSystem CPB
@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Triptych, trial version](https://archive.org/details/figumate), ALcot, March 2006, Windows, for adults. GARbro names it as a game with this engine. Not checked that it has this format.
 
 ## Related formats
 

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org has only a copy with changed program files and a translation into Portuguese, not linked here.
 
 ## Related formats
 

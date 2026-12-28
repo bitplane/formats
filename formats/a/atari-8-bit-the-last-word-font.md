@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Atari 8-bit The Last Word font
@@ -46,11 +46,21 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+Polish letters, from a [font pack of 2011](https://atarionline.pl/v01/index.php?ct=utils&sub=1.%20Biuro%2FLast%20Word%2C%20The&tg=Polish%20Fonts%20%282011_11_25%29) at atarionline.pl:
+
+- [`PRegular.f80`](https://atarionline.pl/utils/1.%20Biuro/Last%20Word%2C%20The/Polish%20Fonts%20%282011_11_25%29/PRegular.f80)
+- [`PCurve.f80`](https://atarionline.pl/utils/1.%20Biuro/Last%20Word%2C%20The/Polish%20Fonts%20%282011_11_25%29/PCurve.f80)
+- [`PSquare.f80`](https://atarionline.pl/utils/1.%20Biuro/Last%20Word%2C%20The/Polish%20Fonts%20%282011_11_25%29/PSquare.f80)
+- [`PHard.f80`](https://atarionline.pl/utils/1.%20Biuro/Last%20Word%2C%20The/Polish%20Fonts%20%282011_11_25%29/PHard.f80)
+
+More fonts are on the font disks of the program: [3.1](https://atarionline.pl/utils/1.%20Biuro/Last%20Word%2C%20The/Last%20Word%2C%20The%203.1/Last%20Word%20Fonts%2C%20The.atr), [3.21b](https://atarionline.pl/utils/1.%20Biuro/Last%20Word%2C%20The/Last%20Word%2C%20The%203.21b/LW_FONTS.atr).
 
 ## Original software
 
-None recorded yet.
+At atarionline.pl, for the Atari 8-bit computers:
+
+- [The Last Word 3.1](https://atarionline.pl/utils/1.%20Biuro/Last%20Word%2C%20The/Last%20Word%2C%20The%203.1/Last%20Word%2C%20The%203.1.atr), with a [manual](https://atarionline.pl/utils/1.%20Biuro/Last%20Word%2C%20The/Last%20Word%2C%20The%203.1/The%20Last%20Word%203.1%20Manual.pdf) and a [font catalogue](https://atarionline.pl/utils/1.%20Biuro/Last%20Word%2C%20The/Last%20Word%2C%20The%203.1/Last%20Word%2C%20The%203.0%20Font%20Catalogue.pdf)
+- [The Last Word 3.21b](https://atarionline.pl/utils/1.%20Biuro/Last%20Word%2C%20The/Last%20Word%2C%20The%203.21b/LW_3.21b_DOS2_DISK1.atr), with a [manual](https://atarionline.pl/utils/1.%20Biuro/Last%20Word%2C%20The/Last%20Word%2C%20The%203.21b/The%20Last%20Word%203.21%20Manual.pdf)
 
 ## Related formats
 

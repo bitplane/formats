@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["0", "1", "2", "3", "4", "5"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Blitz Games"]
+first_released: "<=2004"
+date_basis: "sourced limit: the year of the Russian edition of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Bad Boys 2 texture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Bad Boys II](https://archive.org/details/2-1_20260116), Blitz Games and Empire Interactive, 2004, Windows, Russian disc
 
 ## Related formats
 
@@ -72,5 +72,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Bad Boys II](https://archive.org/details/2-1_20260116)
 - [Game Extractor, `Viewer_PC_2_BMP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PC_2_BMP.java)
+- Developer: [Bad Boys II](https://archive.org/details/2-1_20260116) on archive.org

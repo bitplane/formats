@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["ski"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "<=2011"
-date_basis: "sourced limit: the year of Forsaken World; other games with this format may be older"
+developers: ["Beijing Perfect World"]
+first_released: "<=2006"
+date_basis: "sourced limit: the year of the game Perfect World, which has such files"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Angelica model with bones (SKI)
@@ -48,11 +48,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`6451_SKI.zip`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/6451_SKI.zip) (16,733 bytes), from Saint Seiya Online, out of a [topic of the XeNTaX forum](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Perfect%20world%20%20Saint%20Seiya%20.SKI%20format%20How%20to%20convert%20model_10493.md)
 
 ## Original software
 
-None recorded yet.
+- [Perfect World 1.2.6](https://archive.org/details/pwbr-instalador-1.2.6-build-2261-v-7-chave-20), 2008, Windows, installer of the Brazilian publisher Level Up! Games
 
 ## Related formats
 
@@ -95,7 +95,7 @@ A mesh has its name, the number of its texture and of its material, in the secon
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Forsaken_World>
+- Date: [Wikipedia, "Perfect World"](https://en.wikipedia.org/wiki/Perfect_World_%28video_game%29) and a [topic of the XeNTaX forum](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Perfect%20World%20Extracting%20And%20Viewing%203D%20Models_5126.md)
 - [`ski.hexpat`](https://github.com/EtherSagaDB/data-structures/blob/d396b8434469e343bf9e7096889204189e61a6fa/imhex/ski.hexpat)
 - [`pw_ski.hsl`](https://github.com/EtherSagaDB/data-structures/blob/d396b8434469e343bf9e7096889204189e61a6fa/hexworkshop/pw_ski.hsl)
 - [`fmt_ForsakenWorld_ski.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_ForsakenWorld_ski.py)

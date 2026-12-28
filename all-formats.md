@@ -37,6 +37,7 @@
 | ~1979 | [Medusa 2D drawing](formats/m/medusa-2d-drawing.md) | she | vector | original software |
 | 1979 | [Metafont source](formats/m/metafont-source.md) | mf | font | open tool |
 | 1979 | [Prestel and CEPT-3 videotex frame](formats/p/prestel-frame.md) | vtx bin pst cpt car | text or character art | closed program only |
+| 1980 | [Apple II character set (HRCG)](formats/a/apple-ii-hrcg-font.md) | set | game graphics, sprite or bitmap font | open tool |
 | 1980 | [CCITT Group 3](formats/c/ccitt-group-3.md) | g3 gp3 | fax or scanned page | library |
 | ~1980 | [ELAS raster (NASA Earth Resources Laboratory)](formats/e/elas-raster.md) | elas | scientific or geospatial | open tool |
 | 1980 | [Epson Printer Bitmaps](formats/e/epson-printer-bitmaps.md) |  | raster | open tool |
@@ -61,6 +62,7 @@
 | 1981 | [ZX81 screen in .P program](formats/z/zx81-screen-in-p-program.md) | p | raster | open tool |
 | ?1982 | [Apple II sprites](formats/a/apple-ii-sprites.md) | spr | game graphics, sprite or bitmap font | open tool |
 | >=1982 | [Arc/Info coverage](formats/a/arc-info-coverage.md) | adf | vector, scientific or geospatial | library |
+| <=1982 | [Atari 8-bit screen picture (MIC, PIC, PI8)](formats/a/atari-8-bit-pic-mic-pi8.md) | mic pic pi8 | raster | open tool |
 | ~1982 | [C64 bitmap font (8x8)](formats/c/c64-bitmap-font.md) | 64c | game graphics, sprite or bitmap font | open tool |
 | 1982 | [DWG (AutoCAD Drawing)](formats/d/dwg-autocad-drawing.md) | dwg dwt | vector | open tool |
 | 1982 | [DXF (Drawing Interchange Format)](formats/d/dxf-drawing-interchange-format.md) | dxf | vector | open tool |
@@ -78,7 +80,6 @@
 | >=1983 | [Agat FIL picture](formats/a/agat-fil-picture.md) | fil | raster, text or character art | open tool |
 | 1983 | [Apple II double hi-res screen dump](formats/a/apple-ii-double-hi-res-screen-dump.md) | dhgr dhr | raster | open tool |
 | <=1983 | [Apple Lisa font library](formats/l/lisa-font-library.md) | bin | game graphics, sprite or bitmap font | open tool |
-| <=1983 | [Atari 8-bit screen picture (MIC, PIC, PI8)](formats/a/atari-8-bit-pic-mic-pi8.md) | mic pic pi8 | raster | open tool |
 | ~1983 | [AutoCAD Slide](formats/a/autocad-slide.md) | sld | vector | library |
 | <=1983 | [BBN BitGraph graphics](formats/b/bbn-bitgraph-graphics.md) | bg | raster | original software |
 | ~1983 | [Commodore VIC-20 Picasso](formats/c/commodore-vic-20-picasso.md) | pic0 pic1 | raster | open tool |
@@ -172,6 +173,7 @@
 | 1985 | [ACR-NEMA 1.0 / 2.0](formats/a/acr-nema-1-0-2-0.md) | acr ima | scientific or geospatial | open tool |
 | 1985 | [Advanced Art Studio](formats/a/advanced-art-studio.md) | ocp scr win pal | raster | open tool |
 | 1985 | [Aegis Draw (Amiga)](formats/a/aegis-draw.md) | draw1 drawing | vector | original software |
+| 1985 | [Amiga BASIC shape](formats/a/amiga-basic-shape.md) | shp | raster, game graphics, sprite or bitmap font | open tool |
 | ~1985 | [Amiga bitmap font (strike)](formats/a/amiga-bitmap-font.md) | font | game graphics, sprite or bitmap font | open tool |
 | 1985 | [Amiga Workbench icon](formats/a/amiga-workbench-icon.md) | info | icon or cursor | library |
 | ~1985 | [ANSI Art](formats/a/ansi-art.md) | ans vt | text or character art | open tool |
@@ -708,6 +710,7 @@
 | 1990 | [AMOS Icon Bank](formats/a/amos-icon-bank.md) | abk | game graphics, sprite or bitmap font | library |
 | 1990 | [AMOS Picture Bank](formats/a/amos-picture-bank.md) | abk bin | game graphics, sprite or bitmap font | library |
 | >=1990 | [AMOS Sprite Bank](formats/a/amos-sprite-bank.md) | abk | raster, game graphics, sprite or bitmap font | library |
+| <=1990 | [AP*](formats/a/ap.md) | 256 ap2 apa apc plm | raster | open tool |
 | <=1990 | [Apple IIGS 3200-colour (3201 / SH3)](formats/a/apple-iigs-3200-colour.md) | 3201 sh3 3200 | raster | open tool |
 | ~1990 | [Arabesque Professional vector drawing](formats/a/arabesque-professional-vector-drawing.md) | aob | vector | original software |
 | 1990 | [Artline font (AF4)](formats/a/artline-af4-font.md) | af4 | vector | original software |
@@ -1464,7 +1467,7 @@
 | 1994 | [3D Landscape plan (LND)](formats/0-9/3d-landscape-plan.md) | lnd | vector, 3D model or scene | original software |
 | ~1994 | [3D Systems SLC](formats/0-9/3d-systems-slc.md) | slc | vector | closed program only |
 | <=1994 | [3DO cel and image files](formats/0-9/3do-cel.md) | cel anim imag img | raster, animation, game graphics, sprite or bitmap font | open tool |
-| <=1994 | [A/X-101 film](formats/a/ax-101-film.md) | bin | animation | open tool |
+| 1994 | [A/X-101 film](formats/a/ax-101-film.md) | bin | animation | open tool |
 | ~1994 | [ABC SnapGraphics graph](formats/a/abc-snapgraphics-graph.md) | sg sgp sgw | vector | original software |
 | <=1994 | [Actor98 PIC picture](formats/a/actor98-pic.md) | pic | raster | open tool |
 | 1994 | [AFNI BRIK / HEAD](formats/a/afni-brik-head.md) | BRIK HEAD | scientific or geospatial | open tool |
@@ -1664,7 +1667,6 @@
 | 1995 | [AmigaStart logo](formats/a/amigastart-logo.md) | as org | raster | open tool |
 | ~1995 | [Andor SIF](formats/a/andor-sif.md) | sif | scientific or geospatial | open tool |
 | <=1995 | [Animation Magic ANI](formats/a/animation-magic-ani.md) | ani | animation | original software |
-| ?1995 | [AP*](formats/a/ap.md) | 256 ap2 apa apc plm | raster | open tool |
 | <=1995 | [Apple Video (RPZA)](formats/a/apple-video-rpza.md) | pdv | video | open tool |
 | <=1995 | [Aquanaut's Holiday map](formats/a/aquanauts-holiday-map.md) |  | raster, game graphics, sprite or bitmap font | closed program only |
 | <=1995 | [ARENA Design model (SDA)](formats/a/arena-design-sda.md) | sda | 3D model or scene | closed program only |
@@ -2053,7 +2055,7 @@
 | 1996 | [MIX (Picture It!)](formats/m/mix-picture-it.md) | mix php | raster | original software |
 | <=1996 | [MMFW resource file](formats/m/mmfw-resource-file.md) | mmp pic mma mms snd | raster, game graphics, sprite or bitmap font | open tool |
 | <=1996 | [Motion Pixels film (MVI)](formats/m/motion-pixels-mvi.md) | mvi | video | open tool |
-| <=1996 | [MOV film (Azrael's Tear)](formats/a/azraels-tear-mov.md) | mov | animation | open tool |
+| 1996 | [MOV film (Azrael's Tear)](formats/a/azraels-tear-mov.md) | mov | animation | open tool |
 | ~1996 | [MrSID](formats/m/mrsid.md) | sid | scientific or geospatial | unproven decoder only |
 | 1996 | [Multi-Lace Editor](formats/m/multi-lace-editor.md) | mle | raster | open tool |
 | <=1996 | [Muppet Treasure Island SPR picture](formats/m/muppet-treasure-island-spr.md) | spr | raster, game graphics, sprite or bitmap font | open tool |
@@ -2163,6 +2165,7 @@
 | 1997 | [Age of Empires Graphics File](formats/a/age-of-empires-graphics-file.md) | slp | game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Altair HyperView results (H3D)](formats/a/altair-h3d.md) | h3d | 3D model or scene, scientific or geospatial | closed program only |
 | 1997 | [Amiga Metafile](formats/a/amiga-metafile.md) | amf | vector | open tool |
+| 1997 | [AN animation (Ark of Time)](formats/a/ark-of-time-an.md) | an | animation | open tool |
 | <=1997 | [Ascon animation (AN15)](formats/a/ascon-animation.md) |  | animation | open tool |
 | <=1997 | [Atari Lynx packed sprite](formats/a/atari-lynx-packed-sprite.md) | spr |  | open tool |
 | 1997 | [Atomic Bomberman animation (ANI)](formats/a/atomic-bomberman-animation.md) | ani | animation, game graphics, sprite or bitmap font | open tool |
@@ -2351,7 +2354,7 @@
 | 1998 | [Airline Tycoon GLI picture](formats/a/airline-tycoon-gli.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 | <=1998 | [Alps MD printer raster](formats/a/alps-md.md) |  | raster | nothing found |
 | <=1998 | [Analyze AVW](formats/a/analyze-avw.md) | avw | scientific or geospatial | closed program only |
-| <=1998 | [Apache Havoc textures](formats/a/apache-havoc-textures.md) | bin | texture | open tool |
+| 1998 | [Apache Havoc textures](formats/a/apache-havoc-textures.md) | bin | texture | open tool |
 | <=1998 | [Arachne icon](formats/a/arachne-ikn.md) | ikn | raster, icon or cursor | open tool |
 | ?1998 | [ARF (Axon Raw Format)](formats/a/arf-axon-raw-format.md) | arf | scientific or geospatial | open tool |
 | <=1998 | [Assault Wing font](formats/a/assault-wing-font.md) | fnt | game graphics, sprite or bitmap font | original software |
@@ -2738,7 +2741,6 @@
 | 2000 | [Ability Photopaint APX](formats/a/ability-photopaint-apx.md) | apx | raster | unproven decoder only |
 | <=2000 | [ADVIZ BIZ2 picture](formats/a/adviz-biz2.md) | biz anm | raster, animation | open tool |
 | ?2000 | [AFS WE00](formats/a/afs-we00.md) |  | texture | open tool |
-| ?2000 | [Amstrad CPC mode 5 (CM5 + GFX)](formats/a/amstrad-cpc-mode-5.md) | cm5 gfx | raster | open tool |
 | <=2000 | [Angel Studios TEX texture](formats/a/angel-studios-tex.md) | tex | texture | open tool |
 | 2000 | [Animated File Format (BART AFF)](formats/b/bart-animated-file-format.md) | aff | 3D model or scene | open tool |
 | 2000 | [Anime 4ever slideshow](formats/a/anime-4ever-slideshow.md) | a4r | raster | open tool |
@@ -2913,7 +2915,7 @@
 | 2001 | [ACE texture (Microsoft Train Simulator)](formats/a/ace-texture.md) | ace | texture | open tool |
 | <=2001 | [AirZip Accelerator image](formats/a/airzip-accelerator-azv.md) | azv | raster | original software |
 | ~2001 | [Apple volume label image](formats/a/apple-volume-label-image.md) |  | raster | open tool |
-| <=2001 | [Arcanum ART sprite](formats/a/arcanum-art.md) | art | animation, game graphics, sprite or bitmap font | open tool |
+| 2001 | [Arcanum ART sprite](formats/a/arcanum-art.md) | art | animation, game graphics, sprite or bitmap font | open tool |
 | 2001 | [ArmA PAA](formats/a/arma-paa.md) | paa | texture | open tool |
 | <=2001 | [ART (Advanced Rendering Tools, Fuji Xerox)](formats/x/xerox-art.md) |  | document, catalogue or container | original software |
 | ~2001 | [Aseprite](formats/a/aseprite.md) | ase aseprite | animation | library |
@@ -3270,6 +3272,8 @@
 | 2003 | [Apple Pixlet](formats/a/apple-pixlet.md) | mov | video | open tool |
 | <=2003 | [Arcade Lines graphics (ALS)](formats/a/arcade-lines.md) | als | game graphics, sprite or bitmap font | original software |
 | <=2003 | [Ark CMP picture](formats/a/ark-cmp.md) | cmp | raster | open tool |
+| 2003 | [Armed and Dangerous TXTR texture](formats/a/armed-and-dangerous-txtr.md) | txtr | raster, texture | open tool |
+| <=2003 | [Armobiles textures](formats/a/armobiles-textures.md) | gtx bmb | texture | open tool |
 | ~2003 | [Atari 8-bit Atari FontMaker FN2](formats/a/atari-8-bit-atari-fontmaker-fn2.md) | fn2 | game graphics, sprite or bitmap font | open tool |
 | <=2003 | [ATC and AVP animations (SimCity 4)](formats/s/simcity-4-atc.md) | atc avp | texture, animation | original software |
 | <=2003 | [ATI NormalMapper mesh (NMF)](formats/a/ati-nmf.md) | nmf | 3D model or scene | open tool |
@@ -3435,6 +3439,7 @@
 | 2004 | [Asymptote drawing](formats/a/asymptote.md) | asy | vector | open tool |
 | <=2004 | [AVSnap project and symbol library](formats/a/avsnap-library.md) | alb amt | vector, document, catalogue or container | original software |
 | <=2004 | [Babya Color Collection (BBC)](formats/b/babya-color-collection.md) | bbc | document, catalogue or container | original software |
+| <=2004 | [Bad Boys 2 texture](formats/b/bad-boys-2-texture.md) | 0 1 2 3 4 5 | raster, texture | open tool |
 | 2004 | [BigTIFF](formats/b/bigtiff.md) | tif tiff btf tf8 | raster | library |
 | <=2004 | [BrilliantPhoto database (BPTHUMBDATA)](formats/b/brilliantphoto-thumbnails.md) | bpthumbdata | document, catalogue or container | closed program only |
 | <=2004 | [Brother PEL and PEM Design Center files](formats/b/brother-pel-pem-design-center.md) | pel pem | raster, vector | original software |
@@ -3699,7 +3704,9 @@
 | <=2005 | [WSxM data](formats/n/nanotec-wsxm.md) | stp top tom cur | scientific or geospatial | open tool |
 | ~2005 | [Zeiss XRM / TXRM](formats/z/zeiss-xrm-txrm.md) | txm txrm | scientific or geospatial | open tool |
 | <=2006 | [8088 Corruption film (TMV)](formats/0-9/8088-corruption-tmv.md) | tmv | video, text or character art | open tool |
+| <=2006 | [Angelica model with bones (SKI)](formats/a/angelica-ski.md) | ski | 3D model or scene | open tool |
 | <=2006 | [Art Text document](formats/a/art-text-document.md) | artx | vector | original software |
+| <=2006 | [Asda 2 model (JBM)](formats/a/asda-2-jbm.md) | jbm | 3D model or scene | open tool |
 | <=2006 | [Aston 3PIC](formats/a/aston-3pic.md) | 3pic | raster | original software |
 | <=2006 | [Aston ANK animated object](formats/a/aston-ank.md) | ank ankz | animation | original software |
 | <=2006 | [Aston theme](formats/a/aston-theme.md) | atz | document, catalogue or container | original software |
@@ -4141,6 +4148,7 @@
 | <=2010 | [Allods Online geometry](formats/a/allods-online-geometry.md) | bin | 3D model or scene | open tool |
 | <=2010 | [Allods Online texture](formats/a/allods-online-texture.md) | bin | texture | open tool |
 | <=2010 | [AlpineQuest map (AQM)](formats/a/alpinequest-map.md) | aqm | scientific or geospatial, document, catalogue or container | open tool |
+| 2010 | [Alter Ego EIM texture](formats/a/alter-ego-eim.md) | eim | raster, texture | open tool |
 | <=2010 | [Anfatec microscope data](formats/a/anfatec.md) | txt par int | scientific or geospatial | open tool |
 | <=2010 | [Arcania: Gothic 4 static model (BAKEDGEOM)](formats/a/arcania-bakedgeom.md) | bakedgeom | 3D model or scene | open tool |
 | >=2010 | [Art and Stitch design (ANS)](formats/a/art-and-stitch-ans.md) | ans | vector | closed program only |
@@ -4256,7 +4264,7 @@
 | <=2011 | [AFM Workshop WSF](formats/a/afm-workshop-wsf.md) | wsf csv | scientific or geospatial | open tool |
 | <=2011 | [Airplay SDK model (GEO, MTL)](formats/a/airplay-sdk-geo.md) | geo mtl | 3D model or scene | open tool |
 | 2011 | [Alembic](formats/a/alembic.md) | abc | 3D model or scene, animation | open tool |
-| <=2011 | [Angelica model with bones (SKI)](formats/a/angelica-ski.md) | ski | 3D model or scene | open tool |
+| 2011 | [Amstrad CPC mode 5 (CM5 + GFX)](formats/a/amstrad-cpc-mode-5.md) | cm5 gfx | raster | open tool |
 | <=2011 | [ANIM GAX picture](formats/a/anim-gax.md) | gax | raster | open tool |
 | <=2011 | [Anno model and animation (RDM)](formats/a/anno-rdm.md) | rdm | 3D model or scene, animation | open tool |
 | 2011 | [Atari 8-bit Interlace Character Editor](formats/a/atari-8-bit-interlace-character-editor.md) | ice | game graphics, sprite or bitmap font | open tool |
@@ -4534,6 +4542,7 @@
 | 2014 | [Affinity documents](formats/a/affinity.md) | af afdesign afphoto afpub aftemplate afpackage | raster, vector | open tool |
 | <=2014 | [Alias quad model (QUAD)](formats/a/alias-quad.md) | quad | 3D model or scene | closed program only |
 | 2014 | [Android VectorDrawable](formats/a/android-vectordrawable.md) | xml | vector | open tool |
+| 2014 | [Anomaly Defenders DDS texture](formats/a/anomaly-defenders-dds.md) | dds | texture | open tool |
 | <=2014 | [Autodesk ReCap RCS and RCP](formats/a/autodesk-recap.md) | rcs rcp | 3D model or scene | open tool |
 | 2014 | [BPG](formats/b/bpg.md) | bpg | raster | library |
 | ~2014 | [C64 PETSCII Editor screen](formats/c/c64-petscii-editor.md) | pet scr col | text or character art | open tool |
@@ -5081,14 +5090,12 @@
 |  | [AllyCAD drawing](formats/a/allycad-drawing.md) | drg | vector | original software |
 |  | [Alparysoft Lossless (ASLC)](formats/a/alparysoft-lossless.md) | avi | video | open tool |
 |  | [Alpha System SFG picture](formats/a/alpha-system-sfg.md) | sfg | raster | open tool |
-|  | [Alter Ego EIM texture](formats/a/alter-ego-eim.md) | eim | raster, texture | open tool |
 |  | [Amazfit Bip font (NEZK)](formats/a/amazfit-bip-font.md) | ft | game graphics, sprite or bitmap font | open tool |
 |  | [Amazfit Bip resource file](formats/a/amazfit-bip-resource.md) | res | raster, document, catalogue or container | open tool |
 |  | [Ambios AMB](formats/a/ambios-amb.md) | amb | scientific or geospatial | open tool |
 |  | [Ameco NEW embroidery](formats/a/ameco-new-embroidery.md) | new | vector | open tool |
 |  | [Ami Pro bitmap](formats/a/ami-pro-bitmap.md) | bmt | raster | closed program only |
 |  | [AmiBlitz3 font](formats/a/amiblitz3-font.md) | fns | game graphics, sprite or bitmap font | original software |
-|  | [Amiga BASIC shape](formats/a/amiga-basic-shape.md) | shp | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Amiga game picture (RF1)](formats/a/amiga-game-rf1.md) | rf1 | raster | closed program only |
 |  | [Amiga OSX3 (BRU)](formats/a/amiga-osx3.md) | bru | raster | closed program only |
 |  | [Amiga outline font (OTAG)](formats/a/amiga-outline-font.md) | otag font | vector, document, catalogue or container | open tool |
@@ -5097,7 +5104,6 @@
 |  | [Amstrad CPC snapshot (SNA)](formats/a/amstrad-cpc-snapshot.md) | sna | document, catalogue or container | open tool |
 |  | [aMule Skin](formats/a/amule-skin.md) | zip | icon or cursor, document, catalogue or container | open tool |
 |  | [AMV](formats/a/actions-amv.md) | amv | video | open tool |
-|  | [AN animation (Ark of Time)](formats/a/ark-of-time-an.md) | an | animation | open tool |
 |  | [An*tique GPD](formats/a/antique-gpd.md) | gpd | raster | open tool |
 |  | [Android Motion Photo](formats/a/android-motion-photo.md) | jpg heic avif | raster, video | open tool |
 |  | [Android NinePatch](formats/a/android-ninepatch.md) | 9.png png | raster | open tool |
@@ -5107,7 +5113,6 @@
 |  | [Animator Pro tween (TWE)](formats/a/animator-tween.md) | twe | vector, animation | original software |
 |  | [Anime Game System CG](formats/a/anime-game-system-cg.md) | cg | raster, animation | open tool |
 |  | [Ankh GPD and MSK](formats/a/ankh-gpd.md) | gpd msk | raster | open tool |
-|  | [Anomaly Defenders DDS texture](formats/a/anomaly-defenders-dds.md) | dds | texture | open tool |
 |  | [AnotherRoom GR1 picture](formats/a/anotherroom-gr1.md) | gr1 | raster | open tool |
 |  | [Anycubic Photon Workshop archive (PWSZ)](formats/a/anycubic-pwsz.md) | pwsz pm7 pm7m pm4u | raster, vector | open tool |
 |  | [Anycubic Photon Workshop slice file](formats/a/anycubic-photon-workshop.md) | pws pw0 pwx dlp dl2p pwmx pmx2 pwmb px6s pwmo pm3n pm4n pwms pwma pmsq pm3 pm3m pm3r pm5 pm5s m5sp pwc pw0img | raster | open tool |
@@ -5117,7 +5122,6 @@
 |  | [Apex Sketch floor plan (AX2, AX3, AX4)](formats/a/apex-sketch.md) | ax2 ax3 ax4 axf | vector | closed program only |
 |  | [APEXX image (SNP)](formats/a/apexx-image.md) | snp | raster | closed program only |
 |  | [AppFace skin (URF)](formats/a/appface-skin.md) | urf | document, catalogue or container, raster | original software |
-|  | [Apple II character set (HRCG)](formats/a/apple-ii-hrcg-font.md) | set | game graphics, sprite or bitmap font | open tool |
 |  | [Apple ImageWriter printer graphics](formats/a/apple-imagewriter.md) |  | raster | open tool |
 |  | [Apple Pie GT picture](formats/a/apple-pie-gt.md) | gt | raster | open tool |
 |  | [Apple ProRes RAW](formats/p/prores-raw.md) | mov | video, camera raw | open tool |
@@ -5140,8 +5144,6 @@
 |  | [ArgusLab molecule (AGL)](formats/a/arguslab-molecule.md) | agl | 3D model or scene, scientific or geospatial | open tool |
 |  | [ARK painting](formats/a/ark-painting.md) | pnt | raster | open tool |
 |  | [ArmadilloMedia vignettes (VIG)](formats/a/armadillomedia-vignettes.md) | vig | document, catalogue or container | closed program only |
-|  | [Armed and Dangerous TXTR texture](formats/a/armed-and-dangerous-txtr.md) | txtr | raster, texture | open tool |
-|  | [Armobiles textures](formats/a/armobiles-textures.md) | gtx bmb | texture | open tool |
 |  | [Arsenal Extended Power RGBRLE picture](formats/a/arsenal-rgbrle.md) | rgbrle | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Artdink FAC](formats/a/artdink-fac.md) | fac | raster | open tool |
 |  | [Artdink TAG](formats/a/artdink-tag.md) | tag | raster | open tool |
@@ -5151,7 +5153,6 @@
 |  | [Artemis IPT](formats/a/artemis-ipt.md) | ipt | raster, document, catalogue or container | open tool |
 |  | [Artisan skin](formats/a/artisan-skin.md) | skinx | document, catalogue or container | original software |
 |  | [ASCII and Binary Color Format](formats/a/ascii-binary-color-format.md) | acf bcf | vector | open tool |
-|  | [Asda 2 model (JBM)](formats/a/asda-2-jbm.md) | jbm | 3D model or scene | open tool |
 |  | [Asura MTG picture](formats/a/asura-mtg.md) | mtg | raster | open tool |
 |  | [Atari 8-bit HR picture](formats/a/atari-8-bit-hr.md) | hr |  | open tool |
 |  | [Atari ST system font (FNT)](formats/a/atari-st-system-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
@@ -5176,7 +5177,6 @@
 |  | [Awesome Animated Monster Maker PIXL picture](formats/a/animated-monster-maker-pixl.md) | pixl | raster, game graphics, sprite or bitmap font | open tool |
 |  | [AzPainter picture (APD)](formats/a/azpainter-apd.md) | apd | raster | open tool |
 |  | [AZSystem CPB](formats/a/az-system-cpb.md) | cpb | raster | open tool |
-|  | [Bad Boys 2 texture](formats/b/bad-boys-2-texture.md) | 0 1 2 3 4 5 | raster, texture | open tool |
 |  | [BAG 2.0 extract (Dutch addresses and buildings)](formats/l/lv-bag-extract.md) | xml zip | vector, scientific or geospatial | library |
 |  | [Bakemonogatari Portable model (AMO)](formats/b/bakemonogatari-portable-amo.md) | amo | 3D model or scene | open tool |
 |  | [Ballad of Solar ZIMG texture](formats/b/ballad-of-solar-zimg.md) | zimg | raster, texture | open tool |

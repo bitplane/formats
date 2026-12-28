@@ -7,8 +7,8 @@ extensions: ["jbm"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: ""
+first_released: "<=2006"
+date_basis: "sourced limit: the date of model files in a copy of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "date"]
+needs: ["developer", "date"]
 ---
 
 # Asda 2 model (JBM)
@@ -46,11 +46,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the Arabic edition:
+
+- [`Itm1_n_00_bow_01_00.jbm`](https://archive.org/download/asda-2-arabic/Asda2%20Arabic.zip/Asda2%20Arabic%2Fdata%2FItem%2FModel%2FItm1_n_00_bow_01_00.jbm) (12,212 bytes)
+- [`Itm1_n_00_bow_00_00.jbm`](https://archive.org/download/asda-2-arabic/Asda2%20Arabic.zip/Asda2%20Arabic%2Fdata%2FItem%2FModel%2FItm1_n_00_bow_00_00.jbm) (15,776 bytes)
+- [`ch1_m_00_hair039_00_00_0.jbm`](https://archive.org/download/asda-2-arabic/Asda2%20Arabic.zip/Asda2%20Arabic%2Fdata%2FCharacter%2FModel%2Fmodel%2Fch1_m_00_hair039_00_00_0.jbm) (10,576 bytes)
+- [`ch1_f_00_hair040_00_00_0.jbm`](https://archive.org/download/asda-2-arabic/Asda2%20Arabic.zip/Asda2%20Arabic%2Fdata%2FCharacter%2FModel%2Fmodel%2Fch1_f_00_hair040_00_00_0.jbm) (37,750 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Asda 2](https://archive.org/details/asda2client20110728), GamesCampus, July 2011, Windows, installer, English
+- [Asda 2](https://archive.org/details/asda-2-arabic), Windows, Arabic
 
 ## Related formats
 
@@ -93,3 +99,4 @@ After the headers stand the data of the meshes. For each mesh: the indices, 2 by
 ## Sources
 
 - [`fmt_Asda2_jbm.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_Asda2_jbm.py)
+- Date: [Asda 2, Arabic](https://archive.org/details/asda-2-arabic)

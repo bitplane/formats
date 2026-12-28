@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["bin"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Allods Team"]
 first_released: "<=2010"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Allods Online texture
@@ -50,11 +50,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`5125_ElfFemaleLowpoly.(Texture).7z`](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/5125_ElfFemaleLowpoly.%28Texture%29.7z) (139,174 bytes), from a [topic of the XeNTaX forum](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Allods%20Online_8438.md) about the game
 
 ## Original software
 
-None recorded yet.
+- [Allods Online RU on Steam](https://store.steampowered.com/app/381640/), Windows. Not checked that today's version has this format.
 
 ## Related formats
 
@@ -84,3 +84,4 @@ The exporter for version 1.1.02.0 takes the rest from the game's database. There
 - [`Viewer_BIN_AllodsOnline_UITexture`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BIN_AllodsOnline_UITexture.java)
 - [`textures.py`](https://github.com/enoly/allods-resource-exporter/blob/9348eedcdf5a89b38d95381cdf5d586fb38db949/src/allods_exporter/textures.py)
 - [`texture.rs`](https://github.com/DarkyAndSparky/allods-data-viewer/blob/022d0621bf3a063131f4e61aa911d172c31b9c63/crates/core/src/texture.rs)
+- Developer: [Wikipedia, "Allods Online"](https://en.wikipedia.org/wiki/Allods_Online)

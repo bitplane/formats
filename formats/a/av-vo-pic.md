@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The program is not known, so there was no name to look for.
 
 ## Related formats
 

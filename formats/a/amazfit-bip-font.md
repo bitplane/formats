@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # Amazfit Bip font (NEZK)
@@ -48,11 +48,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+Two Korean fonts from the repository of a font maker for the watch. Both start with `NEZK`:
+
+- [`hogamm_kr.ft`](https://github.com/jacegem/amazfit-bip/blob/ef43dcc5e7a5a44645c6d7b312bcf1f7bfbaeb8b/font/ft/hogamm_kr.ft) (1,363,240 bytes)
+- [`pack_malgunsl.ft`](https://github.com/jacegem/amazfit-bip/blob/ef43dcc5e7a5a44645c6d7b312bcf1f7bfbaeb8b/font/ft/pack_malgunsl.ft) (417,208 bytes)
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched for the watch, its fonts and its firmware.
 
 ## Related formats
 

@@ -6,9 +6,9 @@ kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: ["art"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "<=2001"
-date_basis: "sourced limit: the year of the game"
+developers: ["Troika Games"]
+first_released: "2001"
+date_basis: "sourced: the game came out in August 2001"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # Arcanum ART sprite
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Arcanum, beta for the press](https://archive.org/details/arcanum-beta), Troika Games, October 2000, Windows, disc image
+- [Arcanum](https://archive.org/details/Nova_ArcanumRerelease2006_EUR), Windows, European edition of 2006, disc images
+- [Arcanum on Steam](https://store.steampowered.com/app/500810/)
 
 ## Related formats
 
@@ -90,6 +92,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Arcanum:_Of_Steamworks_and_Magick_Obscura>
+- Date: [Wikipedia, "Arcanum: Of Steamworks and Magick Obscura"](https://en.wikipedia.org/wiki/Arcanum:_Of_Steamworks_and_Magick_Obscura)
 - [`art.c`](https://github.com/alexbatalov/arcanum-ce/blob/a7ff41b300ef712f0e7d088183a3d08957110cdd/first_party/tig/src/art.c)
 - [`artconverter.cpp`](https://github.com/AxelStrem/ArtConverter/blob/0a7572480066c7d15a88cf51c075c250b9e49ee6/artconverter.cpp)

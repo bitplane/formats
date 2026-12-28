@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "developer", "samples"]
 ---
 
 # Atari ST system font (FNT)
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DEGAS Elite 1.1](https://archive.org/details/degas-elite-v1.1), Tom Hudson, 1986, Atari ST, disk image. It is one of the programs that use such fonts, says the Atari-Forum Wiki
 
 ## Related formats
 
