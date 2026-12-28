@@ -64,7 +64,7 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (titles and full text) and the web. Nothing found is known to be the original program or a sample
+- Searched for this name: archive.org (titles and full text), GitHub and the web. Nothing found is known to be the original program or a sample
 - Two programs by fCoder are on archive.org: [2JPEG](https://archive.org/details/2jpeg21_zip) and [2GIF](https://archive.org/details/2gif21_zip). No source ties the ending to them.
 
 ## Sources

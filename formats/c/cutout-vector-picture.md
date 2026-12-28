@@ -65,7 +65,7 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (titles and full text) and the web. Nothing found is known to be the original program or a sample
+- Searched for this name: archive.org (titles and full text), GitHub and the web. Nothing found is known to be the original program or a sample
 - A Mac program called [Cutout](https://archive.org/details/tucows_205537_Cutout), for planning rooms, was offered by Tucows in 2002. Nothing but the name points to it
 
 ## Sources
