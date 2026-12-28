@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Big Mutha Truckers ARC texture
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Big Mutha Truckers](https://archive.org/details/big-mutha-truckers_202402), Eutechnyx, a disc image
+- [Big Mutha Truckers, test version](https://archive.org/details/BigMuthaTruckersApr292003prototype), 29 April 2003, for the Xbox
+- [Street Racing Syndicate](https://archive.org/details/street-racing-syndicate-disc-1), 2004, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

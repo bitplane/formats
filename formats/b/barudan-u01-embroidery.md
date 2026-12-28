@@ -61,7 +61,7 @@ One search found no layout from Barudan. The source of two readers is used here:
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Barudan and had only manuals. The web was searched for the maker's software as well. The [software page of Barudan America](https://www.barudanamerica.com/software/) has no download, and www.barudan.com did not answer.
 
 ## Related formats
 

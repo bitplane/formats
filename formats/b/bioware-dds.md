@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # BioWare DDS texture (Neverwinter Nights)
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Neverwinter Nights](https://archive.org/details/Nova_NeverwinterNightsRev1_USA), BioWare, three discs, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

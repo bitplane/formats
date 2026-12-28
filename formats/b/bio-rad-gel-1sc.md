@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Quantity One and had only manuals. The web was searched for the program too. The maker's site, www.bio-rad.com, refuses automated readers, so it was not looked at.
 
 ## Related formats
 

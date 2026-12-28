@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # BioWare TPC textures
@@ -54,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Star Wars: Knights of the Old Republic](https://archive.org/details/Nova_StarWarsKOTORUSA), BioWare, four discs, for Windows
+- [Star Wars: Knights of the Old Republic for the Mac](https://archive.org/details/Star_Wars_Knights_of_the_Old_Republic), Aspyr, 2004
+- [Star Wars: Knights of the Old Republic II](https://archive.org/details/Nova_KOTOR2_Asia), for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

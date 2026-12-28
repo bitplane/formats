@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Black Cyc DWQ
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MinDeaD BlooD, complete edition](https://archive.org/details/mindeadbloodcompleteeditiondisc1), Black Cyc, first sold in 2004, for Windows, a visual novel for adults
+- [Gun-Katana, extra disc](https://archive.org/details/gungaku), Black Cyc, August 2007, for Windows, with a game of its own
+
+None of them was opened for this page.
 
 ## Related formats
 

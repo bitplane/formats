@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["beagleWorksImage"]
 opened_by: "open tool"
 status: researched
-needs: ["versions", "samples", "original software"]
+needs: ["versions", "samples"]
 ---
 
 # BeagleWorks / WordPerfect Works drawing and painting
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [WordPerfect Works 1.0, German](https://archive.org/details/WordPerfectWorks1.0German), November 1992, for Classic Mac OS
+- [WordPerfect Works 2.0](https://archive.org/details/word-perfect-works-2.0-2.0-1994-08-english-3.5-1.44-mb), August 1994
+- [Arkose Works 3.0](https://archive.org/details/arkose-works-3.0-1997-07-english-cd), July 1997, the later form of the program
+
+None of them was opened for this page.
 
 ## Related formats
 

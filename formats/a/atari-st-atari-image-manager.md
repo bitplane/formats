@@ -7,8 +7,8 @@ extensions: ["im", "col"]
 mime_types: []
 platforms: ["Atari ST", "Atari STE"]
 developers: ["Delft University of Technology"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=1988"
+date_basis: "sourced limit: [Atarimania](https://www.atarimania.com/games/atari-st-utilities-atari-image-manager-38874) gives this year for version 2.51"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["atariImageManager"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Atari ST Atari Image Manager
@@ -55,7 +55,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [AIM 2.51](https://www.atarimania.com/games/atari-st-utilities-atari-image-manager-38874), 1988, for the Atari ST, with a download of the disk
+- [AIM 2.52](https://www.atarimania.com/games/atari-st-utilities-atari-image-manager-45276), 1988
+- [AIM 3.1b](https://www.atarimania.com/games/atari-st-utilities-atari-image-manager-45277), 1992
+- [AIM 1.0](https://www.atarimania.com/games/atari-st-utilities-atari-image-manager-45275), without a year
+
+None of them was opened for this page.
 
 ## Related formats
 

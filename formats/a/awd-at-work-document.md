@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["versions", "specification", "samples", "original software"]
+needs: ["versions", "specification", "samples"]
 ---
 
 # AWD (At Work Document)
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Windows for Workgroups 3.11](https://archive.org/details/media-disk-06-1), Microsoft, November 1993, upgrade in English
+- [Windows for Workgroups 3.11, German](https://archive.org/details/MicrosoftWindowsForWorkgroups311German), November 1993
+
+None of them was opened for this page.
 
 ## Related formats
 

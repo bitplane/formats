@@ -67,7 +67,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for LaserSharp and Confocal Assistant and had neither. The maker's site, www.bio-rad.com, refuses automated readers, so it was not looked at.
 
 ## Related formats
 

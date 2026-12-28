@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. The reader used here doesn't name the games. In December 2026 archive.org was searched for Sword Art Online games of the maker for the PlayStation Vita, but the file list of the one found shows no `.txp` file.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # BeBox screen dump
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [BeOS 1.1d7.1](https://archive.org/details/be-os-1-1d-7-1), Be, 1996, for the BeBox
+- [BeOS 5 Personal Edition](https://archive.org/details/beospe), 2000, for PCs. Whether it still writes this form was not checked
+
+None of them was opened for this page.
 
 ## Related formats
 

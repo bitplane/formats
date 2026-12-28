@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker, and the web too. The address bitsandvolts.com is for sale today.
 
 ## Related formats
 

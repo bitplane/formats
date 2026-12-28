@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Bishop BSG
@@ -60,7 +60,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Shinshoku, download version](https://archive.org/details/shinshyoku_dl_20231112), Bishop, September 2023, for Windows, a visual novel for adults. Its pictures are inside `.bsa` archives
+
+It was not opened for this page.
 
 ## Related formats
 

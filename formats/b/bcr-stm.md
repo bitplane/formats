@@ -57,7 +57,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [MountainsSPIP](https://www.digitalsurf.com/spip-has-evolved-into-mountainsspip/), the successor of SPIP by Digital Surf, for Windows, with a [trial on request](https://www.digitalsurf.com/free-trial/). Whether it writes this format was not checked
+
+SPIP itself was not found. In December 2026 archive.org was searched for the program and its maker.
 
 ## Related formats
 

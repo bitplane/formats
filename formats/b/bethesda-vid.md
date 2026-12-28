@@ -7,8 +7,8 @@ extensions: ["vid"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Bethesda Softworks", "Access Software", "Flashpoint Productions"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1994"
+date_basis: "sourced limit: the file `TITL.VID` in the [demo of Noctropolis](https://archive.org/details/Noctropolis_demo_big), 4 January 1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Bethesda Softworks film (VID)
@@ -51,11 +51,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Demo of Noctropolis](https://archive.org/details/Noctropolis_demo_big): `DEMO1/DEMO/TITL.VID` of 4 January 1994 and the folder `DEMO1/VID` of August 1994 in `Noctropolis_demo.iso` (not opened)
+- [Demo of Future Shock](https://archive.org/details/TheTerminatorFutureShock_1020): `GAMEDATA/LOGO.VID` of 29 November 1995 in `fsdemo.zip` (not opened)
+- [Daggerfall](https://archive.org/details/daggerfall_202001): `DAGGER/ARENA2/ANIM0000.VID` to `ANIM0015.VID` and `DAG2.VID` on the disc (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Noctropolis, demo](https://archive.org/details/Noctropolis_demo_big), Flashpoint Productions, 1994, for DOS
+- [Noctropolis](https://archive.org/details/noctropolis_usa), October 1994
+- [The Terminator: Future Shock, demo](https://archive.org/details/TheTerminatorFutureShock_1020), Bethesda Softworks, 1995, for DOS
+- [The Elder Scrolls II: Daggerfall](https://archive.org/details/daggerfall_202001), 1996, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -124,7 +131,7 @@ In version 1 the last run can be longer than the pixels that are left. Then only
 
 ## Sources
 
-- Date: no source
+- Date: the file `TITL.VID` in the [demo of Noctropolis](https://archive.org/details/Noctropolis_demo_big), 4 January 1994
 - [`bethsoftvid.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/bethsoftvid.c)
 - [`bethsoftvideo.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/bethsoftvideo.c)
 - [`bethsoftvideo.h`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/bethsoftvideo.h)

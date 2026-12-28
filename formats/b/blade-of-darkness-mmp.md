@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Blade of Darkness MMP textures
@@ -48,11 +48,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Severance: Blade of Darkness](https://archive.org/details/severance-blade-of-darkness_202302): `3DChars/Actors.mmp` of 11 January 2001 in the ZIP file, an installed copy of the game to which files of 2020 and 2022 were added (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Blade of Darkness](https://archive.org/details/blade-of-darkness), January 2001, the disc published by Codemasters, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

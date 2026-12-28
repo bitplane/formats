@@ -5,7 +5,7 @@ also_known_as: ["BSI"]
 kinds: ["texture"]
 extensions: ["bsi"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: ["Bethesda Softworks"]
 first_released: "1996"
 date_basis: "sourced limit: the year of the game"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["bethesdaBSITexture"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Bethesda BSI texture
@@ -55,7 +55,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [The Elder Scrolls Adventures: Redguard, demo](https://archive.org/details/REDGUARDDemo), Bethesda Softworks, 1998, for DOS
+- [The Elder Scrolls Adventures: Redguard](https://archive.org/details/TheElderScrollsAdventuresRedguardUSA), November 1998, two discs
+- [The Elder Scrolls II: Daggerfall](https://archive.org/details/daggerfall_202001), 1996, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

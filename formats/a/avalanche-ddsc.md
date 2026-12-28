@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Avalanche DDSC texture
@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Just Cause 3 at Steam](https://store.steampowered.com/app/225540/Just_Cause_3/), for Windows, for sale
+- [theHunter: Call of the Wild at Steam](https://store.steampowered.com/app/518790/), for Windows, for sale
+
+None of them was opened for this page.
 
 ## Related formats
 

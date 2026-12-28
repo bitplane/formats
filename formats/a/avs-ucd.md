@@ -5,7 +5,7 @@ also_known_as: ["Unstructured Cell Data", "AVS UCD mesh"]
 kinds: ["3D model or scene", "scientific or geospatial"]
 extensions: ["inp", "ucd", "avs"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Advanced Visual Systems"]
 first_released: ""
 date_basis: ""
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # AVS UCD (unstructured cell data)
@@ -56,7 +56,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [AVS/Express 7.1.1, demo](https://web.archive.org/web/20111130035940/http://download.avs.com/AVSExpress/xprsdemo/xp711_pc.exe), for Windows, 98 MB, saved in 2011
+- [AVS/Express 7.1.1, 64-bit](https://web.archive.org/web/20070802043619/http://download.avs.com/AVSExpress/xp711_download/xp711_pc_64.exe), for Windows, 74 MB, saved in 2007
+
+None of them was opened for this page.
 
 ## Related formats
 

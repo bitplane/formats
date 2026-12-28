@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker and the web for its program Daisy. The [maker's site](https://www.attocube.com/en/ressources/services-and-support) offers no download on the pages looked at.
 
 ## Related formats
 

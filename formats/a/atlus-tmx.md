@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # TMX texture (Atlus)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Persona 3, demo for shops](https://archive.org/details/ShinMegamiTenseiPersona3USATradeDemoSLUS28067), May 2007, for the PlayStation 2
+- [Persona 4](https://archive.org/details/2008-atlus-shin-megami-tensei-persona-4-usa), 2008, for the PlayStation 2
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -61,7 +61,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for BFLI, and Aminet and the [graphics folder](http://www.zimmers.net/anonftp/pub/cbm/c64/graphics/index.html) at zimmers.net were looked through, without finding a program that writes it.
 
 ## Related formats
 

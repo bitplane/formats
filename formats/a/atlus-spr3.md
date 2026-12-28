@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Atlus SPR3 sprite file
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Persona Q2: New Cinema Labyrinth](https://archive.org/details/persona-q-2-new-cinema-labyrinth-usa_20210524), for the Nintendo 3DS
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["beamSoftwareSIFFImage"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Beam Software SIFF image
@@ -54,7 +54,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [KKND: Krush Kill 'n Destroy, demo](https://archive.org/details/kknd-demo), Beam Software, 1997
+- [KKND Xtreme, demo](https://archive.org/details/KKNDXT), 1997
+- [Dethkarz, demo](https://archive.org/details/DETHKARZ), 1998
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -449,6 +449,7 @@
 | 1988 | [AnimBrush](formats/a/animbrush.md) | anmb anbr | animation | open tool |
 | <=1988 | [Applause chart](formats/a/applause-chart.md) | g w | vector | original software |
 | <=1988 | [Apple IIgs Object Oriented Graphic](formats/a/apple-iigs-object-oriented-graphic.md) |  | vector | original software |
+| <=1988 | [Atari ST Atari Image Manager](formats/a/atari-st-atari-image-manager.md) | im col | raster | open tool |
 | ?1988 | [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md) | bil obj | raster | open tool |
 | 1988 | [AVATAR](formats/a/avatar.md) | avt | text or character art | open tool |
 | <=1988 | [Bakutoushi Patton-kun packed tiles](formats/p/patton-kun-rle-tiles.md) |  | raster, game graphics, sprite or bitmap font | original software |
@@ -711,7 +712,6 @@
 | ?1990 | [Atari 8-bit Zoom-4](formats/a/atari-8-bit-zoom-4.md) | zm4 | raster | open tool |
 | ?1990 | [Atari Player Editor](formats/a/atari-player-editor.md) | apl | game graphics, sprite or bitmap font | open tool |
 | ~1990 | [Atari ST Arabesque](formats/a/atari-st-arabesque.md) | abm puf | raster | open tool |
-| ~1990 | [Atari ST Atari Image Manager](formats/a/atari-st-atari-image-manager.md) | im col | raster | open tool |
 | ?1990 | [AtariTools-800](formats/a/ataritools-800.md) | agp acs pla 4pl mis 4pm 4mi | raster | open tool |
 | ?1990 | [ATR (ZX Spectrum)](formats/a/atr-zx-spectrum.md) | atr | raster | open tool |
 | ~1990 | [AutoSketch icon library](formats/a/autosketch-icon-library.md) | icn | icon or cursor | nothing found |
@@ -1456,6 +1456,7 @@
 | <=1994 | [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md) | yal | vector | original software |
 | <=1994 | [Atari ST GEMView MGF](formats/a/atari-st-gemview-mgf.md) | mgf | raster | original software |
 | <=1994 | [Before Dawn animation](formats/b/before-dawn-animation.md) | bdi bds 16 img | animation | closed program only |
+| <=1994 | [Bethesda Softworks film (VID)](formats/b/bethesda-vid.md) | vid | video, animation | open tool |
 | <=1994 | [BIN graphics and films (7th Level)](formats/0-9/7th-level-bin.md) | bin | game graphics, sprite or bitmap font, animation, document, catalogue or container | open tool |
 | <=1994 | [Blender file](formats/b/blender-blend.md) | blend blend1 | 3D model or scene, animation, document, catalogue or container | open tool |
 | ~1994 | [Brother / Embrid PES](formats/b/brother-embrid-pes.md) | pes | vector | library |
@@ -2479,6 +2480,7 @@
 | <=1999 | [AVS X image](formats/a/avs-x-image.md) | x avs mbfavs | raster | library |
 | ~1999 | [Axialis ScreenSaver Producer](formats/a/axialis-screensaver-producer.md) | ssp | document, catalogue or container | original software |
 | <=1999 | [Bernina ART and ARX embroidery](formats/b/bernina-art-embroidery.md) | art art42 arx | vector | closed program only |
+| <=1999 | [Bink Video](formats/b/bink-video.md) | bik bik2 bk2 tgr | video | open tool |
 | ~1999 | [Blue Scan drawing](formats/b/blue-scan-drawing.md) | blsc | vector | nothing found |
 | <=1999 | [Brilliant Digital b3d movie (B3D)](formats/b/brilliant-digital-b3d.md) | b3d | 3D model or scene, animation | closed program only |
 | <=1999 | [BRLE greyscale picture (Amiga)](formats/a/amiga-brle-bitmap.md) | brle | raster | original software |
@@ -5008,12 +5010,10 @@
 |  | [BERNINA Q-matic quilting path (BQM)](formats/b/bernina-q-matic-bqm.md) | bqm | vector | closed program only |
 |  | [Bernina WCN thumbnail](formats/b/bernina-wcn-thumbnail.md) | wcn | raster | closed program only |
 |  | [bestIMAGE design (LYR)](formats/b/bestimage-design.md) | lyr lyc | raster, vector | original software |
-|  | [Bethesda Softworks film (VID)](formats/b/bethesda-vid.md) | vid | video, animation | open tool |
 |  | [BF_Movie frame sequence](formats/e/ethornell-bf-movie.md) | bm | animation | open tool |
 |  | [BFRES textures (FTEX)](formats/n/nintendo-bfres.md) | bfres | texture, 3D model or scene, document, catalogue or container | open tool |
 |  | [BigWorld model in World of Tanks (VISUAL, PRIMITIVES)](formats/b/bigworld-visual-primitives.md) | visual visual_processed primitives primitives_processed | 3D model or scene | open tool |
 |  | [BImageQuantize image](formats/b/bimagequantize.md) | biq | raster | original software |
-|  | [Bink Video](formats/b/bink-video.md) | bik bik2 bk2 tgr | video | open tool |
 |  | [Bioptigen OCT file](formats/b/bioptigen-oct.md) | oct | scientific or geospatial | library |
 |  | [BioWare TPC textures](formats/b/bioware-tpc.md) | tpc | raster, texture, animation | open tool |
 |  | [BioWare TXB textures](formats/b/bioware-txb.md) | txb | raster, texture | open tool |

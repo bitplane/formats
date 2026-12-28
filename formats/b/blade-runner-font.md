@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Blade Runner font (FON)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Blade Runner, European edition](https://archive.org/details/blade-2_202512), Westwood Studios, November 1997, four discs, for Windows
+- [Blade Runner](https://archive.org/details/bladeruncdrom), 1997
+
+None of them was opened for this page.
 
 ## Related formats
 

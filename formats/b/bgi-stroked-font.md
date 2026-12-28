@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Borland BGI stroked font
@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Turbo Pascal 5.5](https://archive.org/details/TurboPascal55), Borland, May 1989, for DOS. The file `Disk2/BGI.ARC` in `tp55.zip` is the archive for the graphics library
+- [Turbo C 2.0, Italian](https://archive.org/details/disk_20220522_20220522_1820), 1988, for DOS
+- [Turbo C++ 3.0](https://archive.org/details/turbo-c-v-3.0-borland-1992), 1992, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

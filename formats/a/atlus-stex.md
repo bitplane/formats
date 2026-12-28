@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # STEX texture (Atlus)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Etrian Odyssey IV: Legends of the Titan](https://archive.org/details/etrian-odyssey-iv-legends-of-the-titan-usa), for the Nintendo 3DS
+- [Shin Megami Tensei IV](https://archive.org/details/3ds-shin-megami-tensei-iv-usa-with-update-dlc), for the Nintendo 3DS
+
+None of them was opened for this page.
 
 ## Related formats
 

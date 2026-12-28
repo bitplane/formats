@@ -5,7 +5,7 @@ also_known_as: ["GFS0", "GMD animation"]
 kinds: ["animation"]
 extensions: ["gap"]
 mime_types: []
-platforms: []
+platforms: ["PlayStation 3", "PlayStation Vita"]
 developers: ["Atlus"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "platform", "original software", "versions"]
+needs: ["date", "samples", "versions"]
 ---
 
 # GAP animation (Atlus)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Persona 5, test version](https://archive.org/details/Persona5-Dec4th2015-ZeroSectorErrors), 4 December 2015, for the PlayStation 3
+- [Persona 4: Dancing All Night, test version](https://archive.org/details/persona-4-dancing-all-night-prototype-vci), June 2015, for the PlayStation Vita
+
+None of them was opened for this page.
 
 ## Related formats
 

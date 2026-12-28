@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for ReCap. Autodesk's own [product page](https://www.autodesk.com/products/recap/overview) could not be looked at (not checked: the site refuses automated readers).
 
 ## Related formats
 

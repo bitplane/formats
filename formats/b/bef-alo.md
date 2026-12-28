@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker and had no game of it. The web was searched for the site of the maker, without a result.
 
 ## Related formats
 

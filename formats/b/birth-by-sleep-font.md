@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Kingdom Hearts Birth by Sleep font
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Kingdom Hearts Birth by Sleep](https://archive.org/details/kingdom-hearts-birth-by-sleep-usa-en-fr-es), Square Enix, September 2010, for the PlayStation Portable
+
+It was not opened for this page.
 
 ## Related formats
 

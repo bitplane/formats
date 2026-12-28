@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Beyond Good & Evil mesh (MDL)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Beyond Good & Evil](https://archive.org/details/BeyondGoodEvilCanadaEnFrDeEsItNlRerelease), Ubisoft, new edition of 2008, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

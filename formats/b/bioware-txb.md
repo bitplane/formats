@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Star Wars: Knights of the Old Republic](https://archive.org/details/Nova_StarWarsKOTORUSA), BioWare, four discs, for Windows
+- [Jade Empire Special Edition](https://archive.org/details/jade-empire_202510), 2007, for Windows
+
+The source used here doesn't name the games, and the file list of Jade Empire shows no `.txb` file outside its archives. So these two games by BioWare are only leads.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["bik", "bik2", "bk2", "tgr"]
 mime_types: []
 platforms: ["DOS", "Windows", "Classic Mac OS", "macOS", "game consoles"]
 developers: ["RAD Game Tools"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the maker's [list of changes](https://web.archive.org/web/20011212073836/http://radgametools.com/down/bink/changes.html), which begins with version 0.8a of 22 March 1999"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Bink Video
@@ -55,7 +55,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://www.radgametools.com/bnkdown.htm), the present RAD Video Tools for Windows, and players for macOS and Linux
+- [RAD Video Tools of 2000](https://web.archive.org/web/20000818034711/http://www.radgametools.com:80/down/bink/radtools.exe), for Windows, 1 MB, saved on 18 August 2000
+- [Bink player for Classic Mac OS](https://web.archive.org/web/20000818034741/http://www.radgametools.com:80/down/bink/BinkMac.HQX), saved in 2000
+- [Bink SDK 1.9c](https://archive.org/details/binksdk-1.9c), 2008
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -204,7 +209,7 @@ The tables of factors are worked out from other numbers, see `binkb_calc_quant` 
 
 ## Sources
 
-- Date: no source
+- Date: the maker's [list of changes](https://web.archive.org/web/20011212073836/http://radgametools.com/down/bink/changes.html), which begins with version 0.8a of 22 March 1999
 - Name and maker: <https://en.wikipedia.org/wiki/Bink_Video>
 - [`bink.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/bink.c)
 - [`bink.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/bink.c)

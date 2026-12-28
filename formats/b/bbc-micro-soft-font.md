@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for fonts of the BBC Micro and nothing fitting was found. No single program belongs to this form: any BASIC program could write it.
 
 ## Related formats
 

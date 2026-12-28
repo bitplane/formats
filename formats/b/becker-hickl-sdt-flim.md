@@ -5,7 +5,7 @@ also_known_as: ["SDT", "SPCImage"]
 kinds: ["scientific or geospatial"]
 extensions: ["sdt"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Becker & Hickl"]
 first_released: "~2000"
 date_basis: "estimate, with a sourced limit of <=2006"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "samples", "original software", "specification"]
+needs: ["date", "versions", "samples", "specification"]
 ---
 
 # Becker & Hickl SDT FLIM
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [SPCM](https://www.becker-hickl.com/products/spcm-data-acquisition-software/), the program of the maker that records the data, for Windows. The download asks for a registration
+- [SPCImage NG 9.1](https://www.becker-hickl.com/products/spcimage/), the program of the maker that evaluates them, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

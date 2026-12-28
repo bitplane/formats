@@ -59,7 +59,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Structures of Opus](https://archive.org/details/OSTRUCT_ZIP), 1987, part of the source of Opus, the mailbox program of Wynn Wagner III
+- [RemoteAccess 2.62.1](https://archive.org/details/ra_262sw), 2000, a mailbox program. Whether it writes AVATAR was not checked
+
+Opus itself was not found. In December 2026 archive.org was searched for it.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # BELL-DA packed bitmap
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Karin: Tsukiiro no Yubiwa](https://archive.org/details/BELLDA), BELL-DA, 24 October 1997, a visual novel for adults. Whether it has pictures of this kind was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker. Its [site](http://www.spm.com.cn/) and a [copy of 2010](https://web.archive.org/web/20100211192121/http://www.spm.com.cn:80/) have brochures but no program on the front page.
 
 ## Related formats
 

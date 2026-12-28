@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Avalanche pictures (AVD)
@@ -63,11 +63,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [The authors' source](https://github.com/marnanel/avalot/tree/0e047b0ec2b97a8423e13f2b114a198f645bb00f/dist): the folder `dist` holds the `.AVD` files of the game, such as `ABOUT.AVD` and `ALSO1.AVD` (not opened)
+- [Lord Avalot d'Argent](https://archive.org/details/LordAvalotDArgent_1020): the same kind of files in `avalot.zip` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Lord Avalot d'Argent](https://archive.org/details/LordAvalotDArgent_1020), 1995, for DOS
+- [Lord Avalot d'Argent](https://archive.org/details/msdos_Lord_Avalot_1994), 1994, for DOS
+- [The game in the source of its authors](https://github.com/marnanel/avalot/tree/0e047b0ec2b97a8423e13f2b114a198f645bb00f/dist), with `AVALOT.EXE`
+
+None of them was opened for this page.
 
 ## Related formats
 

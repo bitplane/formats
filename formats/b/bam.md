@@ -5,7 +5,7 @@ also_known_as: ["BAMC"]
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["bam"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["BioWare"]
 first_released: "1998"
 date_basis: "sourced limit: the year of the game"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # BAM
@@ -53,11 +53,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Demo of Baldur's Gate II](https://archive.org/details/ComputerGamingWorldCDBaldursGateIIShadowsOfAmnDisc1BG2DEMONovember2000): `Extra/override/Floattxt.BAM` on the disc, 16,049 bytes, 9 August 2000 (not opened). Most files of this kind are inside the `.bif` archives
 
 ## Original software
 
-None recorded yet.
+- [Baldur's Gate II: Shadows of Amn, demo](https://archive.org/details/ComputerGamingWorldCDBaldursGateIIShadowsOfAmnDisc1BG2DEMONovember2000), November 2000, for Windows
+- [Baldur's Gate, disc 1](https://archive.org/details/bg-disc-1_202401), 1998, for Windows
+- [Planescape: Torment](https://archive.org/details/planescape-torment-us-1999-win-1.0.0-goty), 1999, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

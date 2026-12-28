@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Bitmap Brothers film (JV)
@@ -47,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Z](https://archive.org/details/z_20240718): the folder `CUTS` of `Z.ISO` holds films of this kind, such as `E_ALOST1.JV` of 26 March 1996 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Z](https://archive.org/details/z_20240718), The Bitmap Brothers, 1996, for DOS
+- [Z, demo](https://archive.org/details/Z_1020), 1996
+
+None of them was opened for this page.
 
 ## Related formats
 

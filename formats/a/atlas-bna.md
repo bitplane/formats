@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+None found. In December 2026 archive.org was searched for Atlas GIS, and the web too, without finding the program. The [tutorial for Atlas GIS for Windows](https://downloads.esri.com/support/whitepapers/other_/76278_AtlasTut-2.pdf) (copyright 1993 and 1994) is at Esri, which took the program over.
 
 ## Related formats
 
