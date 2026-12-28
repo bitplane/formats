@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # The Great Escape PlayStation 2 texture
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Great Escape, Europe](https://archive.org/details/the-great-escape-ps-2-pal): for the PlayStation 2, RAR file (1,895,351,933 bytes)
+
+The files are not visible in the file lists.
 
 ## Related formats
 

@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Atari 8-bit"]
 developers: ["Adam Bienias"]
 first_released: "?1985"
-date_basis: "unsourced estimate"
+date_basis: "estimate: no source names the year"
 registry_ids:
   just_solve: "Graph"
   pronom: []
@@ -51,7 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+Not found. The titles of archive.org were searched for "Adam Bienias" and "GRAPH.COM". No site of the maker is known.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Haydee models (MESH, SKEL, SKIN, MOTION)
@@ -62,7 +62,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Haydee, demo](https://archive.org/details/haydee-demo): August 2016, `Haydee Demo.rar` (80,376,251 bytes); the figures are in `Haydee/Packs/Actors.pack` (109,317,971 bytes)
+- [Haydee on Steam](https://store.steampowered.com/app/530890/): sold for Windows, 26 September 2016
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Granny 3D file (GR2)
@@ -67,7 +67,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ragnarok Online 4.0, international](https://archive.org/details/iRO_ver4.0): 7 November 2004, ZIP file (673,947,665 bytes)
+- [Ragnarok Online, Oceania](https://archive.org/details/new_20250217): September 2004, disc image
+- [Ragnarok Online, India](https://archive.org/details/india-ragnarok-cd): 2005
+- [Ragnarok Online, Europe](https://archive.org/details/install-ragnarok-eu-13)
+- [Divinity: Original Sin on Steam](https://store.steampowered.com/app/230230/): sold for Windows
+
+These are games that use the format. The toolkit itself was sold to makers of games only; the [maker's page](https://www.radgametools.com/granny.html) describes it.
+
+The files are not visible in the file lists.
 
 ## Related formats
 

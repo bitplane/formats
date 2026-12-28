@@ -5,10 +5,10 @@ also_known_as: ["Artform", "Harro Media VDO"]
 kinds: ["animation"]
 extensions: ["vdo", "vd"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: ["Harrow Media"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the films on the disc of the game are dated January 1997, [archive.org](https://archive.org/details/MILOGAME)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date"]
 ---
 
 # VDO video (Harrow Media)
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The disc of the game, linked below, has `CREDITS.VDO` (15,369,218 bytes), `FINAL.VDO` (27,644,775 bytes), `FREEZER.VDO` (7,004,401 bytes), `FUTURE1.VDO` (2,129,646 bytes), `FUTURE2.VDO` (4,532,968 bytes), `GAMEOVR.VDO` (687,535 bytes) and `INTRO.VDO` (10,746,777 bytes)
 
 ## Original software
 
-None recorded yet.
+- [The Fuel Run, disc](https://archive.org/details/MILOGAME): 1997, a game to advertise the drink Milo, disc image (102,019,072 bytes)
+- [Milo: The Fuel Run](https://archive.org/details/msdos_Milo_the_Fuel_Run_1997): 1997, for DOS, ZIP file (46,242,850 bytes)
 
 ## Related formats
 
@@ -101,5 +102,5 @@ A row ends when it is full or when its data end. The tool shows 10 frames in a s
 
 ## Sources
 
-- Date: no source
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
+- [Disc of The Fuel Run](https://archive.org/details/MILOGAME)

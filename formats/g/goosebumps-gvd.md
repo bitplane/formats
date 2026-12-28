@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["specification", "original software", "second reader"]
+needs: ["specification", "second reader"]
 ---
 
 # Goosebumps film (GVD)
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Goosebumps: Escape from Horrorland](https://archive.org/details/goosebumps-escape-from-horrorland-0mhz): 1996, both discs as images, prepared for the MiSTer: `gbhland_cd1.chd` (487,813,641 bytes) and `gbhland_cd2.chd` (498,271,342 bytes)
+
+The files are not visible in the file lists.
 
 ## Related formats
 

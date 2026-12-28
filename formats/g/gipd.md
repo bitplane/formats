@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Dell 1125" and "Lexmark X500".
 
 ## Related formats
 

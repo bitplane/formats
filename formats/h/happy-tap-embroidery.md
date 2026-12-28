@@ -69,7 +69,7 @@ One search found no layout from Happy. The source of two readers is used here:
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Happy" together with "embroidery". The maker's site, happyjpn.com, shows no program on its embroidery page. A search of the web names a program HappyLink; archive.org has no title with that name.
 
 ## Related formats
 

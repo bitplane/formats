@@ -2006,6 +2006,7 @@
 | <=1996 | [FMV film (Network Q RAC Rally Championship)](formats/n/network-q-rac-rally-fmv.md) |  | animation | open tool |
 | <=1996 | [FST film (FutureVision, Harvester)](formats/f/futurevision-fst.md) | fst | video | open tool |
 | <=1996 | [FutureTense Layout (FTL)](formats/f/futuretense-texture.md) | ftl | document, catalogue or container | original software |
+| <=1996 | [GAV film (GTE Vantage)](formats/g/gte-vantage-gav.md) | gav | animation | open tool |
 | <=1996 | [GE CT Pace and MR Max image](formats/g/ge-ct-pace-mr-max.md) |  | scientific or geospatial | library |
 | <=1996 | [GE CT Sytec image](formats/g/ge-ct-sytec.md) |  | scientific or geospatial | library |
 | ~1996 | [Gigascreen](formats/g/gigascreen.md) | img | raster | open tool |
@@ -2014,6 +2015,7 @@
 | <=1996 | [GrafEq document](formats/g/grafeq.md) | gqf gqs | vector, scientific or geospatial | original software |
 | 1996 | [Grand Prix 2 picture (JAM)](formats/g/grand-prix-2-jam.md) | jam | game graphics, sprite or bitmap font, texture | open tool |
 | 1996 | [Grass' Slideshow](formats/g/grass-slideshow.md) | hpm | raster | open tool |
+| <=1996 | [Gremlin Digital Video (GDV)](formats/g/gremlin-gdv.md) | gdv | video | open tool |
 | ~1996 | [GXA (Bethesda Softworks)](formats/g/gxa-bethesda-softworks.md) | gxa rmp bmp | game graphics, sprite or bitmap font | open tool |
 | 1996 | [H.263](formats/h/h263-video.md) | h263 | video | open tool |
 | <=1996 | [H2O film (The Pandora Directive)](formats/p/pandora-directive-h2o.md) |  | animation | open tool |
@@ -2352,6 +2354,7 @@
 | <=1997 | [Uran NCL picture](formats/u/uran-ncl.md) | ncl | raster, document, catalogue or container | open tool |
 | <=1997 | [USGS DOQ](formats/u/usgs-doq.md) | doq | scientific or geospatial | open tool |
 | <=1997 | [Varkon job](formats/v/varkon-job.md) | res mbo job rit mbs | vector, 3D model or scene | original software |
+| <=1997 | [VDO video (Harrow Media)](formats/h/harrow-media-vdo.md) | vdo vd | animation | open tool |
 | <=1997 | [VID film (Klondike Moon)](formats/k/klondike-moon-vid.md) | vid | animation | open tool |
 | 1997 | [View3DX object and scene (3DX, SCN)](formats/v/view3dx-3dx.md) | 3dx scn | 3D model or scene | original software |
 | <=1997 | [Visual Labels and Visual Business Cards (VL, VBC)](formats/v/visual-labels.md) | vl vbc | document, catalogue or container | original software |
@@ -3518,6 +3521,7 @@
 | <=2004 | [Glest model (G3D)](formats/g/glest-g3d.md) | g3d | 3D model or scene | open tool |
 | <=2004 | [GPC polygon file (GPF)](formats/g/gpc-polygon-file.md) | gpf | vector | library |
 | <=2004 | [Great Notions GNC embroidery](formats/g/great-notions-gnc-embroidery.md) | gnc | vector | closed program only |
+| <=2004 | [Halo font tag](formats/h/halo-1-font.md) | font | game graphics, sprite or bitmap font | open tool |
 | <=2004 | [HP-49 OpenFire GRO2 / GRO4](formats/h/hp-49-openfire-gro2-gro4.md) | gro2 gro4 | raster | closed program only |
 | <=2004 | [ICE-land font (CSF)](formats/i/ice-land-csf.md) | csf | game graphics, sprite or bitmap font | original software |
 | 2004 | [IconLover project (ICPR)](formats/a/aha-soft-icon-project.md) | icpr | icon or cursor, raster | closed program only |
@@ -3665,6 +3669,7 @@
 | ~2005 | [FREE!ship model](formats/f/freeship-model.md) | fbm ftm | 3D model or scene | open tool |
 | 2005 | [Free42 skin (LAYOUT)](formats/f/free42-skin.md) | layout gif | raster | original software |
 | <=2005 | [FRT MicroProf](formats/f/frt-microprof.md) | frt txt | scientific or geospatial | open tool |
+| <=2005 | [Gamebryo keyframe manager (KFM)](formats/g/gamebryo-kfm.md) | kfm | animation | open tool |
 | <=2005 | [GeoRSS](formats/g/georss.md) | xml | vector, scientific or geospatial | library |
 | <=2005 | [GIL3 texture (Utopia City)](formats/g/gil3-texture.md) | tcgil | raster, texture | open tool |
 | <=2005 | [GPS TrackMaker file (GTM)](formats/g/gps-trackmaker-gtm.md) | gtm | scientific or geospatial | open tool |
@@ -3782,6 +3787,7 @@
 | <=2006 | [GIPD (Granite Image Printer Driver)](formats/g/gipd.md) |  | raster | open tool |
 | 2006 | [Gliffy diagram](formats/g/gliffy.md) | gliffy | vector | open tool |
 | 2006 | [GMLJP2](formats/g/gmljp2.md) | jpf jpx | scientific or geospatial | library |
+| <=2006 | [Gothic 3 and Risen XIMG texture](formats/g/genome-ximg.md) | ximg _ximg | texture | open tool |
 | 2006 | [Haiku Vector Icon Format](formats/h/haiku-vector-icon-format.md) | hvif | vector | open tool |
 | ~2006 | [Hasselblad 3FR](formats/h/hasselblad-3fr.md) | 3fr | camera raw | library |
 | <=2006 | [Hiper-C (Oki)](formats/h/hiper-c.md) |  | raster | open tool |
@@ -5616,11 +5622,9 @@
 |  | [GAMBIT database (DBS)](formats/g/gambit-database.md) | dbs | 3D model or scene, scientific or geospatial | original software |
 |  | [Game Boy Camera save memory](formats/g/game-boy-camera-save.md) | sav srm | raster | open tool |
 |  | [Game System pictures](formats/g/game-system-pictures.md) | alp bgd cgd crgb chr texb | raster, game graphics, sprite or bitmap font | open tool |
-|  | [Gamebryo keyframe manager (KFM)](formats/g/gamebryo-kfm.md) | kfm | animation | open tool |
 |  | [Gamma Mesh Format (MESH, MESHB)](formats/g/gamma-mesh-format.md) | mesh meshb sol solb | 3D model or scene, scientific or geospatial | open tool |
 |  | [GAP animation (Atlus)](formats/a/atlus-gap.md) | gap | animation | open tool |
 |  | [Gaussian cube file](formats/g/gaussian-cube.md) | cube cub | scientific or geospatial | open tool |
-|  | [GAV film (GTE Vantage)](formats/g/gte-vantage-gav.md) |  | animation | open tool |
 |  | [GCT texture (GCNT, GameCube)](formats/g/gamecube-gcnt.md) | gct | texture | open tool |
 |  | [GDAL virtual format for vector data](formats/g/gdal-vrt-vector.md) | vrt | vector, scientific or geospatial | library |
 |  | [GDB Text Export (GTE)](formats/p/pci-gte.md) | gte | vector, scientific or geospatial | original software |
@@ -5665,7 +5669,6 @@
 |  | [GoDot font (Commodore 64)](formats/g/godot-c64-font.md) |  | game graphics, sprite or bitmap font | nothing found |
 |  | [GoLabel label (EZPX)](formats/g/golabel-ezpx.md) | ezpx | vector | open tool |
 |  | [Gold Thread embroidery](formats/g/gold-thread-gt-embroidery.md) | gt | vector | open tool |
-|  | [Gothic 3 and Risen XIMG texture](formats/g/genome-ximg.md) | ximg _ximg | texture | open tool |
 |  | [GPK2 GFB picture](formats/g/gpk2-gfb.md) | gfb | raster | open tool |
 |  | [GR-MUI (MBR)](formats/g/gr-mui-mbr.md) | mbr | raster | closed program only |
 |  | [Graal animation (GANI)](formats/g/graal-gani.md) | gani | animation | open tool |
@@ -5683,7 +5686,6 @@
 |  | [Greebles GSIF picture](formats/g/greebles-gsif.md) | rsrc | game graphics, sprite or bitmap font, raster | open tool |
 |  | [Greenfish Icon Editor Pro document](formats/g/greenfish-icon-editor.md) | gfi gfie | icon or cursor, raster | open tool |
 |  | [Greeting Card Factory project (FSN)](formats/g/greeting-card-factory.md) | fsn fsg fan feg | document, catalogue or container | original software |
-|  | [Gremlin Digital Video (GDV)](formats/g/gremlin-gdv.md) | gdv | video | open tool |
 |  | [GRF graphics file of grit and BlocksDS](formats/n/nds-homebrew-grf.md) | grf | game graphics, sprite or bitmap font, texture | open tool |
 |  | [Grigon texture (TEX)](formats/g/grigon-texture.md) | tex | texture | nothing found |
 |  | [GSC Geogrid](formats/g/gsc-geogrid.md) |  | scientific or geospatial | library |
@@ -5695,7 +5697,6 @@
 |  | [HaftiX cross stitch pattern (HFT)](formats/h/haftix-pattern.md) | hft | vector | original software |
 |  | [Hald CLUT](formats/h/hald-clut.md) |  | raster | open tool |
 |  | [Halo bitmap tag](formats/h/halo-1-bitmap.md) | bitmap | texture | open tool |
-|  | [Halo font tag](formats/h/halo-1-font.md) | font | game graphics, sprite or bitmap font | open tool |
 |  | [Hancom Show presentation (SHOW)](formats/h/hancom-show.md) | show hsdt htheme hpt | document, catalogue or container | original software |
 |  | [Happy TAP embroidery](formats/h/happy-tap-embroidery.md) | tap mon hp1 | vector | open tool |
 |  | [Hardcopy (HPC)](formats/h/hardcopy-hpc.md) | hpc | raster | closed program only |
@@ -6508,7 +6509,6 @@
 |  | [Valve Map Format (VMF)](formats/v/valve-map-format-vmf.md) | vmf vmx | 3D model or scene | open tool |
 |  | [VC-1 test stream](formats/v/vc1-test-stream.md) | rcv | video | open tool |
 |  | [VDatum transformation grid (GTX)](formats/v/vdatum-gtx.md) | gtx | scientific or geospatial | library |
-|  | [VDO video (Harrow Media)](formats/h/harrow-media-vdo.md) | vdo vd | animation | open tool |
 |  | [Vectric VCarve and Aspire job (CRV, CRV3D)](formats/v/vectric-crv.md) | crv crv3d 3dclip | vector, 3D model or scene | open tool |
 |  | [Vertex (VTREE)](formats/v/vertex-vtree.md) | vtree | video | closed program only |
 |  | [VFK (Czech cadastral exchange format)](formats/v/vfk-czech-cadastre.md) | vfk | vector, scientific or geospatial | library |

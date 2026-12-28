@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["dcimg"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Hamamatsu"]
 first_released: "~2012"
-date_basis: "unsourced estimate"
+date_basis: "estimate: no source names the year"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Hamamatsu DCIMG
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The [page of Bio-Formats](https://bio-formats.readthedocs.io/en/stable/formats/hamamatsu-dcimg.html) names public samples at <https://downloads.openmicroscopy.org/images/DCIMG/>. That server did not answer on 28 December 2026, so the files were not seen
 
 ## Original software
 
-None found yet.
+- [DCIMG-SDK](https://www.hamamatsu.com/jp/en/product/cameras/software/driver-software/dcimg-sdk.html): Hamamatsu's own kit for reading the files, for Windows, with examples for C, C++ and Python; the download is under a licence agreement
+
+The files are written by the camera programs of Hamamatsu.
 
 ## Related formats
 
@@ -66,6 +68,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
-- [Bio-Formats: DCIMGReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/DCIMGReader.java)
+- [Bio-Formats: DCIMGReader.java](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/DCIMGReader.java)
 - [Bio-Formats: Hamamatsu DCIMG](https://bio-formats.readthedocs.io/en/stable/formats/hamamatsu-dcimg.html)
+- [DCIMG-SDK of Hamamatsu](https://www.hamamatsu.com/jp/en/product/cameras/software/driver-software/dcimg-sdk.html)

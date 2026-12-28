@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The detector and its computer write the files. The titles of archive.org were searched for "General Electric", "GE Medical" and "amorphous silicon", for programs only.
 
 ## Related formats
 

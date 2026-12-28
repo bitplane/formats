@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # GameCube disc banner (BNR1, BNR2)
@@ -52,11 +52,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Test file of fillyfoal](https://github.com/tibordp/fillyfoal/blob/871ea91c148e1e3a0359e65cd876be4d893e6067/tests/fixtures/synthetic/gc-banner/opening.bnr): `opening.bnr` (6,496 bytes), made up for a test, not from a game
 
 ## Original software
 
-None recorded yet.
+- [P.N.03, European demo disc](https://archive.org/details/dpnp-08): 5 August 2003, `DPNP08.iso` (1,459,978,240 bytes)
+
+Every disc has its own banner; the maker's tool for it was not found.
 
 ## Related formats
 

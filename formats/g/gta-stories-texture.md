@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Grand Theft Auto Stories texture archive
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Grand Theft Auto: Liberty City Stories](https://archive.org/details/grand_theft_auto_-_liberty_city_stories_freeroms): for the PlayStation Portable, disc image (1,255,243,776 bytes)
+
+The files are not visible in the file lists.
 
 ## Related formats
 

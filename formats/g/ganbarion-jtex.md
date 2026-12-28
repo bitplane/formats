@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Unlimited World Red" together with "3DS" or "CIA", and for "Dragon Ball" together with "Ganbarion". Only versions of the first game for other consoles were found.
 
 ## Related formats
 

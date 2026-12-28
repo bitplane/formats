@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["his"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Hamamatsu"]
 first_released: "~1995"
-date_basis: "unsourced estimate"
+date_basis: "estimate: no source names the year"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+No copy of HPD-TA was found; the titles of archive.org were searched for "Hamamatsu" together with the names of its programs. The [data sheet of HPD-TA](https://www.hamamatsu.com/resources/pdf/sys/SHSS0020E_HPD_TA.pdf) says that it runs on Windows and keeps series of pictures in a "HIS container".
+
+- [TOKUSTREAK](https://www.hamamatsu.com/eu/en/support/service-and-support/software/tokustreak.html): Hamamatsu's newer program for streak cameras; its page leads to a form for the download. Whether it reads these files is not said there
 
 ## Related formats
 
@@ -67,6 +69,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
-- [Bio-Formats: HISReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/HISReader.java)
+- [Bio-Formats: HISReader.java](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/HISReader.java)
 - [Bio-Formats: Hamamatsu HIS](https://bio-formats.readthedocs.io/en/stable/formats/hamamatsu-his.html)
+- [Data sheet of HPD-TA](https://www.hamamatsu.com/resources/pdf/sys/SHSS0020E_HPD_TA.pdf)

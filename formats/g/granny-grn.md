@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Granny 3D model, version 1 (GRN)
@@ -53,11 +53,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Ultima Online: Third Dawn 2.0.7 beta](https://archive.org/details/UltimaOnlineTMThirdDawn2.0.7BETAPatch53): disc image; folder `uotd/Models/Animals` has for example `Gorillas_silverback_run.grn` (30,488 bytes), `Gorillas_silverback_walk.grn` (30,416 bytes), `Lizards_alligator_brown_idle.grn` (22,172 bytes) and `Llamas_Llama_attack1.grn` (34,312 bytes), dated January and February 2001
 
 ## Original software
 
-None recorded yet.
+- [Ultima Online: Third Dawn, public beta test](https://archive.org/details/ultima-online-third-dawn-public-beta-test-cd-usa): 12 January 2001
+- [Ultima Online: Third Dawn, Europe](https://archive.org/details/ultimaonlinethirddawneurope): 27 March 2001
+- [Age of Mythology, German](https://archive.org/details/aom-d-2_202407): 2002; the models are in `AOM/MODELS/MODELS.BAR` (279,419,350 bytes)
+- [Duke Nukem: Manhattan Project, demo](https://archive.org/details/DukeNukemManhattanProject_1020): 2002, `dnmpdemo.zip` (51,098,207 bytes)
+
+These are games that use the format; the toolkit itself was sold to makers of games only.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["kfm"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Numerical Design Limited", "Emergent Game Technologies"]
-first_released: ""
-date_basis: ""
+first_released: "<=2005"
+date_basis: "sourced limit: Civilization IV, which NifTools names for the format, came out on 25 October 2005, [Steam](https://store.steampowered.com/app/3900/)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples", "date"]
 ---
 
 # Gamebryo keyframe manager (KFM)
@@ -53,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Gamebryo Tech Demos](https://archive.org/details/EGTGB3DMO): by Emergent Game Technologies, for Windows, `GbEmergeExtractSetup.exe` (279,718,912 bytes)
+- [Civilization IV](https://archive.org/details/sid-meiers-civilization-iv-europe-australia-enfrdeesit): 2005, European disc image
+- [Civilization IV on Steam](https://store.steampowered.com/app/3900/): sold for Windows
+- [Oblivion on Steam](https://store.steampowered.com/app/22330/): sold for Windows
+
+The files are not visible in the file lists.
 
 ## Related formats
 
@@ -95,3 +100,4 @@ Version 2.2.0.1b has more names and floats at the end of each animation. What th
 
 - [NifTools: description of the format in XML](https://github.com/niftools/kfmxml/blob/91eff92daf197f0c5376740ed4b000d064138ec2/kfm.xml)
 - [NifTools, PyFFI: the reader](https://github.com/niftools/pyffi/blob/7f4404dbb8cf832dadd4b3150819340b8764f9b0/pyffi/formats/kfm/__init__.py)
+- [Civilization IV on Steam](https://store.steampowered.com/app/3900/)

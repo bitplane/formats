@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Grim Fandango font (LAF)
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Grim Fandango, demo](https://archive.org/details/Grim_demo_big): `Grim_demo.zip` (103,507,439 bytes) with `Grim_demo/GDEMO001.LAB` (46,615,911 bytes) and the program, dated April 1998
+- [Grim Fandango, demo 1.0](https://archive.org/details/grim_fandango_demo_v1.0): `CD_DIC.rar` (302,507,991 bytes)
+- [Grim Fandango, Europe](https://archive.org/details/grim-a): 1998, images of both discs; `GRIMDATA/DATA000.LAB` (29,197,049 bytes) is one of the archives
+- [Grim Fandango Remastered on Steam](https://store.steampowered.com/app/316790/): the new version of 2015, sold for Windows
+
+The files are inside the `.LAB` archives and not visible in the file lists.
 
 ## Related formats
 

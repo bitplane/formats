@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date", "platform", "original software"]
 ---
 
 # GLF 3D font
@@ -47,11 +47,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`arial1.glf`](https://github.com/brettbode/wxmacmolplt/blob/8370a855e2cf5aa13b55af467fd599f3d4be954a/resources/fonts/arial1.glf) (28,623 bytes), in the source of wxMacMolPlt
 
 ## Original software
 
-None recorded yet.
+Not found. The author's library, which draws the fonts, is linked under Sources. The program that makes them was not found; the titles of archive.org were searched for "GLF" together with "font" or "library".
 
 ## Related formats
 

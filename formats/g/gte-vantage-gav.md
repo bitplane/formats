@@ -3,12 +3,12 @@ id: gte-vantage-gav
 name: "GAV film (GTE Vantage)"
 also_known_as: []
 kinds: ["animation"]
-extensions: []
+extensions: ["gav"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: ["GTE Vantage"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the films on a demo disc of the maker are dated January to July 1996, [archive.org](https://archive.org/details/PC_CD-ROM_Demo_Disc_Titanic_NCAA_Championship_Basketball_Timelapse_GTE_Vantage_1)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "extension", "samples", "original software"]
+needs: ["date"]
 ---
 
 # GAV film (GTE Vantage)
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The demo disc with Titanic, linked below, has `NCAA/FTHROW/KENTFREE.GAV` (1,291,203 bytes), `NCAA/FTHROW/UCLAFREE.GAV` (1,338,220 bytes), and in `NCAA/GAV` `CELEBR8.GAV` (6,272,271 bytes), `CREDIT1.GAV` (919,179 bytes), `CREDIT2.GAV` (919,178 bytes), `CREDIT3.GAV` (869,882 bytes) and `GTEO.GAV` (6,107,331 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Demo disc with Titanic, NCAA Championship Basketball and Timelapse](https://archive.org/details/PC_CD-ROM_Demo_Disc_Titanic_NCAA_Championship_Basketball_Timelapse_GTE_Vantage_1): 1996, GTE; the demo of the basketball game is `NCAA/BBDEMO.EXE` (799,303 bytes)
+- [Game Demo Pack](https://archive.org/details/PC_CD-ROM_Demo_Disc_3-Game_Demo_Pack_GTE_Entertainment_1996): 1996, GTE Entertainment, disc image
+- [NCAA Championship Basketball, demo](https://archive.org/details/NCAA_demo_zip): `NCAA_demo.zip` (4,809,614 bytes), files of December 1995; its list has no `.GAV` file
 
 ## Related formats
 
@@ -86,5 +88,5 @@ Numbers have the low byte first.
 
 ## Sources
 
-- Date: no source
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
+- [Demo disc of GTE](https://archive.org/details/PC_CD-ROM_Demo_Disc_Titanic_NCAA_Championship_Basketball_Timelapse_GTE_Vantage_1): names, sizes and dates of the films

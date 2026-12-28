@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Hamamatsu"]
 first_released: "~1998"
-date_basis: "unsourced estimate"
+date_basis: "estimate: no source names the year"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The titles of archive.org were searched for "Aquacosmos" and for "Hamamatsu" together with the names of its programs. The [page of HCImage](https://hcimage.com/hcimage-overview/hcimage-live/), a later program of Hamamatsu, names other formats.
 
 ## Related formats
 
@@ -67,5 +67,5 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- [Bio-Formats: NAFReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/NAFReader.java)
+- [Bio-Formats: NAFReader.java](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/NAFReader.java)
 - [Bio-Formats: Hamamatsu Aquacosmos NAF](https://bio-formats.readthedocs.io/en/stable/formats/hamamatsu-aquacosmos-naf.html)

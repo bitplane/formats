@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["DOS", "Amiga"]
 developers: ["Doug Wolfgram", "John Bridges"]
 first_released: "~1986"
-date_basis: "estimate, with a sourced limit of <=1986"
+date_basis: "estimate: the only sourced limit is <=1986"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["grasp"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # GRASP GL
@@ -56,11 +56,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [GRASP animations](https://archive.org/details/Grasp_Animation): examples from the early 1990s; `GV.zip` (4,575,882 bytes) has for example `3DROTAT1.GL` (229,570 bytes), `AMDEK.GL` (600,552 bytes), `BLUELAKE.GL` (45,568 bytes), `DUCK.GL` (26,616 bytes) and `GOBLET4.GL` (105,972 bytes)
+- [VGA Spectrum disc](http://cd.textfiles.com/vgaspectrum/animate/gl/): single files, for example [`amdek.gl`](http://cd.textfiles.com/vgaspectrum/animate/gl/amdek.gl), [`duck.gl`](http://cd.textfiles.com/vgaspectrum/animate/gl/duck.gl), [`v7vga.gl`](http://cd.textfiles.com/vgaspectrum/animate/gl/v7vga.gl) and [`xmascard.gl`](http://cd.textfiles.com/vgaspectrum/animate/gl/xmascard.gl)
 
 ## Original software
 
-None recorded yet.
+- [GRASP editor](http://cd.textfiles.com/californiacollect/his030/graspedt.zip): for DOS, 503,969 bytes, dated 20 July 1991 in the list of the disc, which calls it "GRASP animation editor"
+- [Player for GL files](http://cd.textfiles.com/vgaspectrum/animate/gl/grasprt.exe): `grasprt.exe`, on the VGA Spectrum disc
 
 ## Related formats
 

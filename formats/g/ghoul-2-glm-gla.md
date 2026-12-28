@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Ghoul 2 model and animation (GLM, GLA)
@@ -55,7 +55,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Jedi Academy, demo and tools](https://archive.org/details/jedi-academy): `JediAcademyDemo.exe` (195,892,094 bytes) and `ja_modelsandanimation.zip` (18,728,866 bytes) with ModView, a viewer for the models
+- [Soldier of Fortune II, single player demo](https://archive.org/details/so-f-2-sp-demo): `SoF2 SP Demo.exe` (143,531,627 bytes)
+- [Soldier of Fortune II, multiplayer test](https://archive.org/details/sof2test): 5 April 2002, `Sof2MPTest.exe` (53,558,934 bytes)
+- [Soldier of Fortune II](https://archive.org/details/soldier-of-fortune-II-double-helix-2x-cd): 2002, two discs
+- [Jedi Academy on Steam](https://store.steampowered.com/app/6020/): sold for Windows
+- [Jedi Outcast on Steam](https://store.steampowered.com/app/6030/): sold for Windows
+
+The files are not visible in the file lists.
 
 ## Related formats
 

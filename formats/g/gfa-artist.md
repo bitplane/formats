@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Atari ST"]
 developers: ["Dirk van Assche"]
 first_released: "1987"
-date_basis: "sourced"
+date_basis: "sourced: Atarimania gives 1987 for the edition of MichTron, [page of the program](https://www.atarimania.com/utility-atari-st-gfa-artist_28321.html)"
 registry_ids:
   just_solve: "GFA Artist"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["gfaArtist"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # GFA Artist
@@ -55,7 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [GFA Artist, MichTron](https://www.atarimania.com/st/dumps/gfa_artist_michtron.zip): 1987, two disks for the Atari ST, from its [page at Atarimania](https://www.atarimania.com/utility-atari-st-gfa-artist_28321.html)
 
 ## Related formats
 

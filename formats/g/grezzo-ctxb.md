@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # CTXB texture (Grezzo)
@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Majora's Mask 3D, European demo](https://archive.org/details/LNZ-CTR-AJRP-EUR): 1 November 2014, cartridge for shops, `.3ds` file (268,435,456 bytes)
+- [Ocarina of Time 3D, USA](https://archive.org/details/the-legend-of-zelda-ocarina-of-time-3-d-usa-ntsc): `.cia` file (477,205,504 bytes)
+- [Majora's Mask 3D, USA, revision 1](https://archive.org/details/legend-of-zelda-the-majoras-mask-3-d-usa-en-fr-es-rev-1)
+
+The files are not visible in the file lists.
 
 ## Related formats
 

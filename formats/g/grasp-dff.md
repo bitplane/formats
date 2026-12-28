@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # GRASP difference file (DFF)
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker. The maker's site was looked at in the web archive, where no file of the program is listed.
+- [GRASP editor](http://cd.textfiles.com/californiacollect/his030/graspedt.zip): for DOS, 503,969 bytes, dated 20 July 1991 in the list of the disc, which calls it "GRASP animation editor". Not checked that it writes this kind of file
 
 ## Related formats
 

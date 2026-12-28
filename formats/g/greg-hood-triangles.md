@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "IVCON". The format was made for Greg Hood's own use, and no program of his is known.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # GIFTI surface
@@ -53,11 +53,11 @@ The format has its home at NITRC, https://www.nitrc.org/projects/gifti/. That si
 
 ## Samples
 
-None recorded yet.
+- Test files of nibabel: [`ascii.gii`](https://github.com/nipy/nibabel/blob/9e67220d3bbd5f63edd84d24423a2154708f8fbb/nibabel/gifti/tests/data/ascii.gii) (2,878 bytes), [`base64bin.gii`](https://github.com/nipy/nibabel/blob/9e67220d3bbd5f63edd84d24423a2154708f8fbb/nibabel/gifti/tests/data/base64bin.gii) (2,049 bytes), [`external.gii`](https://github.com/nipy/nibabel/blob/9e67220d3bbd5f63edd84d24423a2154708f8fbb/nibabel/gifti/tests/data/external.gii) (1,498 bytes), [`gzipbase64.gii`](https://github.com/nipy/nibabel/blob/9e67220d3bbd5f63edd84d24423a2154708f8fbb/nibabel/gifti/tests/data/gzipbase64.gii) (712,631 bytes), [`label.gii`](https://github.com/nipy/nibabel/blob/9e67220d3bbd5f63edd84d24423a2154708f8fbb/nibabel/gifti/tests/data/label.gii) (862,335 bytes), [`rh.aparc.annot.gii`](https://github.com/nipy/nibabel/blob/9e67220d3bbd5f63edd84d24423a2154708f8fbb/nibabel/gifti/tests/data/rh.aparc.annot.gii) (47,942 bytes), [`rh.shape.curv.gii`](https://github.com/nipy/nibabel/blob/9e67220d3bbd5f63edd84d24423a2154708f8fbb/nibabel/gifti/tests/data/rh.shape.curv.gii) (641,433 bytes), [`task.func.gii`](https://github.com/nipy/nibabel/blob/9e67220d3bbd5f63edd84d24423a2154708f8fbb/nibabel/gifti/tests/data/task.func.gii) (36,622 bytes)
 
 ## Original software
 
-None recorded yet.
+- [gifti_clib](https://github.com/NIFTI-Imaging/gifti_clib/tree/d3e873d8539d9b469daf7db04093da1d7e73d4f7): the C library of the NIfTI group with the program `gifti_tool`, which shows, checks and writes such files; open source
 
 ## Related formats
 

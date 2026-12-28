@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Glacier engine texture (Hitman: Codename 47)
@@ -67,7 +67,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Hitman: Codename 47, USA](https://archive.org/details/HitmanCodename47USAEnFrDeEsIt): 19 November 2000, disc image (347,736,144 bytes)
+- [Hitman: Codename 47](https://archive.org/details/hitmancn47cd): 2001, `Hitman.bin` (346,560,144 bytes)
+- [Hitman: Codename 47 on Steam](https://store.steampowered.com/app/6900/): sold for Windows
+- [Freedom Fighters on Steam](https://store.steampowered.com/app/1347780/): sold for Windows
+
+The files are not visible in the file lists.
 
 ## Related formats
 

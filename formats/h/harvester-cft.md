@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Harvester font (CFT)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Harvester, USA](https://archive.org/details/harvester-us-1996-dos-1.0): 1996, for DOS, images of the three discs
+
+The files are not visible in the file lists.
 
 ## Related formats
 

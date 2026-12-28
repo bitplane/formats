@@ -8,7 +8,7 @@ mime_types: []
 platforms: []
 developers: ["Hamamatsu"]
 first_released: "~2003"
-date_basis: "unsourced estimate"
+date_basis: "estimate: no source names the year"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -51,11 +51,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The [page of Bio-Formats](https://bio-formats.readthedocs.io/en/stable/formats/hamamatsu-vms.html) names public samples at <https://downloads.openmicroscopy.org/images/Hamamatsu-VMS/>. That server did not answer on 28 December 2026, so the files were not seen
 
 ## Original software
 
-None found yet.
+Not found. The slide scanner writes the files. The titles of archive.org were searched for "Hamamatsu" together with "NDP" and "NanoZoomer".
 
 ## Related formats
 
@@ -109,4 +109,4 @@ None recorded yet.
 - Date: no source
 - [OpenSlide's reader](https://github.com/openslide/openslide/blob/d2236a83cd4bffcab49cc0b8a95b5e4597656a93/src/openslide-vendor-hamamatsu.c)
 - [OpenSlide: Hamamatsu format](https://openslide.org/formats/hamamatsu/)
-- [Bio-Formats: HamamatsuVMSReader.java](https://github.com/ome/bioformats/blob/develop/components/formats-gpl/src/loci/formats/in/HamamatsuVMSReader.java)
+- [Bio-Formats: HamamatsuVMSReader.java](https://github.com/ome/bioformats/blob/06a96f3988b0c99b3846853006e34b5617c2b92b/components/formats-gpl/src/loci/formats/in/HamamatsuVMSReader.java)

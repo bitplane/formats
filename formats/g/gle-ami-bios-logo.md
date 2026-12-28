@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The picture is part of the BIOS of a board. The titles of archive.org were searched for "AMI" and "AMIBIOS"; only a [collection of update programs of American Megatrends](https://archive.org/details/amibios-and-aptio-ami-firmware-update-utility) was found. Whether any of its files has the logo is not known.
 
 ## Related formats
 

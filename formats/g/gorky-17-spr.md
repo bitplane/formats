@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Gorky 17 SPR sprites
@@ -50,7 +50,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Gorky 17, Polish](https://archive.org/details/gorky-17-poland): 1999, disc image
+- [Odium, USA](https://archive.org/details/Odium_USA): `ODIUM.mdf` (592,934,496 bytes)
+- [Gorky 17, Spanish](https://archive.org/details/gorky_202006): `gorky.iso` (731,826,176 bytes); archives such as `dat/01__port_barge/sprite.dat` (787,424 bytes) are on it
+- [Gorky 17, German](https://archive.org/details/gorky-17-germany)
+- [Gorky 17, Portuguese](https://archive.org/details/gorky-17-portugal)
+
+That the pictures are in the files named `sprite.dat` is likely by the name, but not proven.
 
 ## Related formats
 

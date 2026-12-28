@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # Glyph Bitmap Distribution Format (BDF)
@@ -55,11 +55,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [GNU/X11R5 CD-ROM](https://archive.org/details/gnux11r5cdrom): 19 November 1991, Walnut Creek, disc image (600,305,664 bytes); it has for example `CONTRIB/COURR18.BDF` (30,642 bytes), `CONTRIB/COURB18.BDF` (31,894 bytes), `CONTRIB/FIXED.BDF` (30,720 bytes) and, for Chinese, `CONTRIB/MLX/CSONG16.BDF` (1,349,584 bytes)
 
 ## Original software
 
-None recorded yet.
+The disc under Samples has version 11, release 5 of the X Window System, which uses the format for its own fonts. The first program of Adobe for the format was not found.
 
 ## Related formats
 

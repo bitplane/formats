@@ -7,8 +7,8 @@ extensions: ["gdv"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Gremlin Interactive"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the films on the disc of Normality are dated March and April 1996, [archive.org](https://archive.org/details/NormalityNLDOS)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Gremlin Digital Video (GDV)
@@ -47,11 +47,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The disc of Normality, linked below, has films in `GDV/INTRO`: `CREDITS.GDV` (4,012,647 bytes), `GREMPRES.GDV` (1,783,607 bytes), `INTRO1.GDV` (2,471,599 bytes), `INTRO2.GDV` (9,327,586 bytes) and `INTRO3.GDV` (8,492,740 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Normality, Dutch](https://archive.org/details/NormalityNLDOS): 1996, for DOS, disc image
+- [Realms of the Haunting, USA](https://archive.org/details/RealmsOfTheHauntingUSA): 1997, images of the four discs
+- [Realms of the Haunting](https://archive.org/details/msdos_Realms_of_the_Haunting_1997): 1997, for DOS
 
 ## Related formats
 
@@ -177,6 +179,6 @@ This rests on one reader. No search for a second one was made.
 
 ## Sources
 
-- Date: no source
 - FFmpeg, [`gdv.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/gdv.c): the name of the format
 - [`gdv.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/gdv.c)
+- [Disc of Normality](https://archive.org/details/NormalityNLDOS)

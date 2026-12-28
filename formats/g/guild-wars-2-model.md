@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Guild Wars 2 model (MODL)
@@ -54,7 +54,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Guild Wars 2, English and French](https://archive.org/details/NCSoft_ArenaNet_Guild_Wars_2_WinXP_SP2_2012_Eng_Fre): 2012, for Windows, images of the two DVDs
+- [Guild Wars 2, German](https://archive.org/details/guild-wars-2-germany): 28 August 2012
+- [Guild Wars 2 for macOS](https://archive.org/details/gw-2_20230210_final): 2017
+- [Guild Wars 2 on Steam](https://store.steampowered.com/app/1284210/): free to begin with
+
+The files are not visible in the file lists.
 
 ## Related formats
 

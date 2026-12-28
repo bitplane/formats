@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Unix", "DOS", "any"]
 developers: ["Man-Chi Pong", "Nelson Chin", "Ross Paterson"]
 first_released: "1993"
-date_basis: "sourced"
+date_basis: "sourced: the history in the HBF 1.1 document gives 17 February 1993 for the first draft"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Hanzi Bitmap Font (HBF)
@@ -52,11 +52,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Fonts in the GB code](https://www.ibiblio.org/pub/packages/ccic/software/fonts/gb/hbf/): for example `Beijing16.hbf` and `cc48k.hbf`, with their pictures beside them
+- [Fonts in the Big5 code](https://www.ibiblio.org/pub/packages/ccic/software/fonts/big5/hbf/): for example `chinese16.hbf` and `cmex24m.hbf`
+- Microwindows: [`chinese16.hbf`](https://github.com/ghaerr/microwindows/blob/41ffa1454309d94358deadbb792ffd39fa7667c3/src/fonts/chinese/chinese16.hbf) (1,697 bytes) and its pictures, [`chinese.16`](https://github.com/ghaerr/microwindows/blob/41ffa1454309d94358deadbb792ffd39fa7667c3/src/fonts/chinese/chinese.16) (442,432 bytes)
+- jmcce: [`han15.hbf`](https://github.com/descent/jmcce/blob/1287a844e5c1a1949efae5a67bd9058691d3d06c/fonts/han15.hbf) (2,225 bytes)
 
 ## Original software
 
-None recorded yet.
+- [cxterm 5.0, patch level 3](https://www.ibiblio.org/pub/packages/ccic/software/x-win/cxterm/cxterm5.0.p3.tar.gz): 9 August 1995, a Chinese terminal for the X Window System, source code
+- [Font tools](https://www.ibiblio.org/pub/packages/ccic/software/fonts/utils/): among them `cai_hbfapi2.c`, code for reading the files
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation", "original software"]
 ---
 
 # game.com cartridge icon
@@ -47,11 +47,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Hopman, homebrew game by Inufuto](https://archive.org/details/hopman_tgc): 3 November 2024, a whole cartridge, `hopman.bin` (262,144 bytes). That its header names an icon was not checked
+- [Cracky, by the same author](https://archive.org/details/cracky_tgc): 2024
 
 ## Original software
 
-None recorded yet.
+No program of Tiger for making the cartridges is known here. The games above were made by a private author.
 
 ## Related formats
 

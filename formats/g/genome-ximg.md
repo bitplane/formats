@@ -7,8 +7,8 @@ extensions: ["ximg", "_ximg"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Piranha Bytes"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2006"
+date_basis: "sourced limit: Gothic 3 came out on 13 October 2006, [Steam](https://store.steampowered.com/app/39500/)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Gothic 3 and Risen XIMG texture
@@ -60,7 +60,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Gothic 3, demo](https://archive.org/details/DemosGothic3): 2006, `Demos - Gothic 3.exe` (1,104,498,475 bytes)
+- [Gothic 3, Russian](https://archive.org/details/RusGothic3): 2006, disc image
+- [Risen, German](https://archive.org/details/risen-germany): 2009, disc image
+- [Gothic 3 Classic on Steam](https://store.steampowered.com/app/39500/): sold for Windows
+- [Risen on Steam](https://store.steampowered.com/app/40300/): sold for Windows
+- [Risen 2 on Steam](https://store.steampowered.com/app/40390/): sold for Windows
+
+The files are not visible in the file lists.
 
 ## Related formats
 
@@ -121,9 +128,9 @@ The properties have names: `Width`, `Height`, `SkipMips` and `PixelFormat`. Each
 
 ## Sources
 
-- Date: no source
 - [gothic3-impexp, `g3_write.rs`](https://github.com/UniLinkIF/gothic3-impexp/blob/0b630d3a696749d6f577e7ae54fe0fd6966833e0/core/src/g3_write.rs)
 - [rmtools, `ximghandler.cpp`](https://github.com/Baltram/rmtools/blob/5525421bf4b22636259bdc0d250ee96a5abcae66/QImageIOPlugin/source/ximgplugin/ximghandler.cpp)
 - [risen-impexp, `ximg.rs`](https://github.com/UniLinkIF/risen-impexp/blob/d296adbffa70588b7ac2b185b9fa1d5dd9cf7a30/core/formats/src/ximg.rs)
 - [RisenEditor, `ximg.cs`](https://github.com/hhergeth/RisenEditor/blob/511c4cecf7d9fa83d76ce0db44886af788a6b8ae/Code/Risen%20FileSystem/ximg.cs)
 - [Game Extractor, `Viewer_PAK_G3V0_2_XIMG_GR01IM04.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PAK_G3V0_2_XIMG_GR01IM04.java)
+- [Gothic 3 Classic on Steam](https://store.steampowered.com/app/39500/)

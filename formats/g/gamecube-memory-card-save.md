@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date"]
 ---
 
 # GameCube memory card save (GCI)
@@ -48,11 +48,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [GameCube 100% saves](https://archive.org/details/gamecube-100-saves-verified): 2025, many ZIP files with saves, for example `Super Mario Sunshine (Gamecube)(Verified).zip` with `super_mario_sunshine_usa.gci` (57,408 bytes) and `Pokemon XD Gale Of Darkness (Gamecube)(Verified).zip` with `pokemon_xd_gale_of_darkness_usa.gci` (352,320 bytes)
+- [Test file of fillyfoal](https://github.com/tibordp/fillyfoal/blob/871ea91c148e1e3a0359e65cd876be4d893e6067/tests/fixtures/synthetic/gci/melee.gci): `melee.gci` (8,256 bytes), made up for a test
 
 ## Original software
 
-None recorded yet.
+The games of the console write the saves themselves; an example is this demo disc:
+
+- [P.N.03, European demo disc](https://archive.org/details/dpnp-08): 5 August 2003, `DPNP08.iso` (1,459,978,240 bytes)
 
 ## Related formats
 
@@ -96,3 +99,4 @@ The notes of retro-image say that an older description, "Yet Another GameCube Do
 - Date: <https://en.wikipedia.org/wiki/GameCube>
 - [ROM Properties: gcn_card.h](https://github.com/GerbilSoft/rom-properties/blob/238f54b984ccf4128ee83c81f7a99be1a9b98a22/src/libromdata/Console/gcn_card.h)
 - [retro-image: banner.rs](https://github.com/emoon/retro-image/blob/b6fa515f35c55508a1593f64953b8b8807c6d462/crates/retro-image/src/platform/gamecube/banner.rs)
+- [Nintendo GameCube Memory Card Guidelines, version 2.1](https://archive.org/details/gamecube-memory-card-guidelines), dated 17 January 2002: rules of Nintendo for the makers of games

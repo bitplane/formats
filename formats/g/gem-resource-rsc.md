@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # GEM resource file (RSC)
@@ -50,11 +50,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Gemini 1.2.2](https://archive.org/details/gemini-v.1.2.2-atari-st-desktop): a desktop for the Atari ST by Gereon Steffens and Stefan Eissing; the ZIP file has for example `gemini-main/GEMINIIC.RSC` (39,408 bytes), `gemini-main/NEWICONS.RSC` (39,280 bytes), `gemini-main/VENUS/HELLO.RSC` (1,290 bytes) and `gemini-main/VENUS/VENUS.RSC` (23,788 bytes)
 
 ## Original software
 
-None recorded yet.
+- [GEM 2.2](https://archive.org/details/digital-research-gem-release-2.2-2.2-1987-05-english-5.25-360-kb): May 1987, Digital Research, for DOS, five disk images
+- [GEM/3](https://archive.org/details/digital-research-gem3): 1989, Digital Research, for DOS, two disk images
+- [GEM collection](https://archive.org/details/GEMCOLLECTION): 1988, Swedish, with Desktop, Paint and Write
+- [WERCS 1.09](https://archive.org/details/wimp-environment-resource-construction-set-wercs): 16 January 1989, HiSoft, for the Atari ST: an editor for resource files by another company
+
+The first three use such files. Digital Research's own editor, the Resource Construction Set, was not found by its name among the titles of archive.org.
 
 ## Related formats
 
@@ -124,3 +129,6 @@ The pixels of a colour version are stored plane by plane: the whole first plane,
 - Date: <https://en.wikipedia.org/wiki/Graphics_Environment_Manager>
 - [The documentation for TOS, structures of the AES](https://freemint.github.io/tos.hyp/en/aes_structures.html)
 - [deark, `rsc.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/rsc.c)
+- [GEM Resource Construction Set, manual](https://archive.org/details/GEM_Resource_Construction_Set_undated), without a date
+- [GEM Programmer's Toolkit 2.0, volume 3](https://archive.org/details/bitsavers_digitalResToolkit50742024201GEMVersion2.0Vol3GEMRe_4999924), Digital Research, June 1986
+- [Atari ST/E/TT toolkit: GEM Resource Construction Set](https://archive.org/details/rearc_atari-st-e-tt-toolkit-b-2-20-gem-resource-construction-set-19xx)

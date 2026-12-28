@@ -7,8 +7,8 @@ extensions: ["font"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Bungie"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: the Halo Editing Kit, which uses these files, is dated 23 August 2004, [Halo Maps](https://halomaps.org/hce/detail.cfm?fid=411)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Halo font tag
@@ -54,7 +54,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Halo Editing Kit](https://halomaps.org/hce/detail.cfm?fid=411): by Gearbox Software, for Halo Custom Edition, 23 August 2004, about 277 MB, at Halo Maps
+- [Halo Custom Edition 1.0.10](https://archive.org/details/halo_custom_edition_v1.0.10_EN): ZIP file (201,114,361 bytes)
+- [Halo Custom Edition 1.10](https://archive.org/details/halo-custom-edition-v-1.10): 7z file (97,046,282 bytes)
+- [Halo, trial version](https://archive.org/details/halo-trial-setup): `HaloTrialSetup.exe` (137,398,872 bytes)
+
+The kit works on single tags. The games hold them packed together in their maps.
 
 ## Related formats
 
@@ -119,9 +124,9 @@ The game shifts all text right by the space at the left, and up by the space at 
 
 ## Sources
 
-- Date: no source
 - [c20: font tag](https://c20.reclaimers.net/h1/tags/font/)
 - invader, [`font.json`](https://github.com/SnowyMouse/invader/blob/20a23018f34cecb2fa33f046a6b2c29cd8341f34/src/tag/hek/definition/font.json), [`font.cpp`](https://github.com/SnowyMouse/invader/blob/20a23018f34cecb2fa33f046a6b2c29cd8341f34/src/tag/parser/compile/font.cpp)
 - Reclaimer, [`font.py`](https://github.com/Sigmmma/reclaimer/blob/a0a56ca7e95957e4cef165f606ae6ab6b659113a/reclaimer/hek/defs/font.py)
 - [common header](https://github.com/SnowyMouse/invader/blob/20a23018f34cecb2fa33f046a6b2c29cd8341f34/include/invader/tag/hek/header.hpp)
 - [`common_descs.py`](https://github.com/Sigmmma/reclaimer/blob/a0a56ca7e95957e4cef165f606ae6ab6b659113a/reclaimer/common_descs.py)
+- [Halo Editing Kit at Halo Maps](https://halomaps.org/hce/detail.cfm?fid=411)

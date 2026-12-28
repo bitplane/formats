@@ -5,7 +5,7 @@ also_known_as: ["HiPic", "ITEX", "IMG"]
 kinds: ["scientific or geospatial"]
 extensions: ["img", "tif"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Hamamatsu"]
 first_released: "<=2007"
 date_basis: "sourced limit: the date in the reader for this format in the source code of d*TREK"
@@ -54,11 +54,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of HiPic or HPD-TA was found; the titles of archive.org were searched for "Hamamatsu" together with "HiPic" and other names. The [data sheet of HPD-TA](https://www.hamamatsu.com/resources/pdf/sys/SHSS0020E_HPD_TA.pdf) says that it runs on Windows, and that IMG is its usual format.
+
+- [TOKUSTREAK](https://www.hamamatsu.com/eu/en/support/service-and-support/software/tokustreak.html): Hamamatsu's newer program for streak cameras; its page leads to a form for the download. Whether it reads these files is not said there
 
 ## Related formats
 
-- [Imaging Technology IMG](../i/imaging-technology-img.md): files of the library ITEX, which has the same name, a comment and a packed form too. They are probably related, but no source says so
+- [Imaging Technology IMG](../i/imaging-technology-img.md): files of the library ITEX, which has the same name, a comment and a packed form too. A manual of Hamamatsu calls its own files ITEX as well, so they are probably related
 
 ## Technical specification
 
@@ -93,3 +95,5 @@ The comment is text with sections, `[Section],key=value,...`. A scale that is no
 - Date: [hipic.cpp](https://github.com/RigakuOxfordDiffraction/d-star-trek/blob/733c2433ba815203747b8cfea10b148cdf769b49/DTTREK/hipic.cpp)
 - [_api.py](https://github.com/hyperspy/rosettasciio/blob/ca69d3588af72aaefbac4373204925fbc4239466/rsciio/hamamatsu/_api.py)
 - [HiPiCimage.py](https://github.com/silx-kit/fabio/blob/7557d5b7250953fc6db628d814c8d2e1e91d911b/src/fabio/HiPiCimage.py)
+- [Data sheet of HPD-TA](https://www.hamamatsu.com/resources/pdf/sys/SHSS0020E_HPD_TA.pdf)
+- [Manual of HPD-TA 6.3 and 6.4 and HiPic](https://archive.org/details/manualzilla-id-5653838), on controlling the programs from other programs under Windows 95 to 2000; it calls the usual form of the files ITEX
