@@ -1,6 +1,6 @@
 # All formats
 
-5598 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5597 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1421,7 +1421,6 @@
 | <=1994 | [FAR picture](formats/f/far-picture.md) | far | raster | original software |
 | 1994 | [File Format for the Interchange of Virtual Worlds (FFIVW)](formats/f/ffivw.md) |  | 3D model or scene | documentation only |
 | <=1994 | [FM Towns TownsPaint II](formats/f/fm-towns-townspaint-ii.md) | pii | raster | original software |
-| <=1994 | [Fractal Design preview bitmap](formats/f/fractal-design-preview-bitmap.md) | pix | raster | open tool |
 | 1994 | [FSH (EA Sports)](formats/f/fsh-ea-sports.md) | fsh qfs ssh msh xsh psh gsh cmb | raster, texture | open tool |
 | ~1994 | [GD image format](formats/g/gd-image-format.md) | gd | raster | library |
 | <=1994 | [GE scanner image (IMGF)](formats/g/ge-scanner-image.md) | MR CT pd t1 t2 fre | raster, scientific or geospatial | library |
@@ -9864,7 +9863,6 @@
 - PRD: see [SoftMaker Presentations document](formats/s/softmaker-presentations.md)
 - PRDX: see [SoftMaker Presentations document](formats/s/softmaker-presentations.md)
 - PRESCRIBE II: see [PRESCRIBE (Kyocera page description language)](formats/p/prescribe-kyocera.md)
-- PREVIEW.PIX: see [Fractal Design preview bitmap](formats/f/fractal-design-preview-bitmap.md)
 - PREVIEW.PIX: see [Painter PIX](formats/p/painter-pix.md)
 - PRG: see [Regrips PRG and BRG picture](formats/r/regrips-prg.md)
 - PRGB: see [Overflow plain pictures](formats/o/overflow-plain-picture.md)
@@ -9983,7 +9981,6 @@
 - Pagesetter graphic: see [Pagesetter (Plus/4)](formats/p/pagesetter-plus4.md)
 - Paint Shop Pro: see [PaintShop Pro](formats/p/paintshop-pro.md)
 - Paint Shop Pro palette: see [JASC palette](formats/j/jasc-palette.md)
-- Painter PIX: see [Fractal Design preview bitmap](formats/f/fractal-design-preview-bitmap.md)
 - Paintpro: see [Paintpro (DOS)](formats/p/paintpro-dos.md)
 - Paintutils image: see [Nitrogen Fingers Paint](formats/n/nitrogen-fingers-paint.md)
 - Pak: see [Presage PPSS pictures (Macintosh)](formats/p/presage-ppss.md)

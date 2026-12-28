@@ -43,7 +43,8 @@ This comes from the source of deark and the ArchiveTeam wiki. It was not tried.
 
 ## Documentation
 
-None found yet.
+- [Painter PIX](https://fileformats.archiveteam.org/wiki/Painter_PIX) at the ArchiveTeam wiki
+- [Macintosh resource file](https://fileformats.archiveteam.org/wiki/Macintosh_resource_file) at the ArchiveTeam wiki: the outer layout
 
 ## Samples
 
@@ -58,7 +59,6 @@ None found yet.
 
 ## Related formats
 
-- [Fractal Design preview bitmap](../f/fractal-design-preview-bitmap.md): the same format, under the name that TrID uses
 - [Painter RIFF](../p/painter-riff.md): the pictures the thumbnails stand for
 - [PICT](../p/pict.md): how each thumbnail is stored
 
