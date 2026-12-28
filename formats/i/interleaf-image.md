@@ -60,7 +60,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Related formats
 
-None recorded yet.
+- [Interleaf and QuickSilver document](../q/quicksilver-document.md): documents of the same program
 
 ## Technical specification
 

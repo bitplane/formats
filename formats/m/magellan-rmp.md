@@ -59,6 +59,7 @@ None recorded yet.
 ## Related formats
 
 - [Magellan BLX](../m/magellan-blx.md): heights of the ground for Magellan maps
+- [Magellan map (IMI)](../m/magellan-imi.md): vector maps for the same devices
 
 ## Technical specification
 

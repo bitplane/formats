@@ -45,6 +45,7 @@ None recorded.
 - [Exporting Navico AT5 maps](https://reefmaster.com.au/reference/topics/idh-topic460.htm): what the format can do
 - [Tutorials: AT5 satellite charts](https://twoatsea.com/tutorials-at5-satellite-chart-creation-for-navico-chartplotters-simrad-lowarnce-bg/)
 - [AT5 Map Builder](https://github.com/tocoma0201/at5-map-builder/blob/d7b56f6c423a07e215477b5f7ec10bfe92634507/README.md): in Japanese, with an English version beside it
+- [Navico AT5 Format](https://www.memotech.franken.de/FileFormats/Navico_AT5_Format.pdf) by Herbert Oppmann (not checked: the site refuses automated readers)
 
 ## Samples
 
@@ -60,7 +61,7 @@ None recorded yet.
 
 ## Technical specification
 
-No description was found. Only the devices and the maker's own program are known to read the file.
+Herbert Oppmann's description, linked above, could not be checked. Only the devices and the maker's own program are known to read the file.
 
 ## Open questions and notes
 

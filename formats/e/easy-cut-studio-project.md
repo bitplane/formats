@@ -3,7 +3,7 @@ id: easy-cut-studio-project
 name: "Easy Cut Studio project"
 also_known_as: ["Sure Cuts A Lot project"]
 kinds: ["vector"]
-extensions: ["scut"]
+extensions: ["scut", "ecs5"]
 mime_types: []
 platforms: ["Windows", "macOS"]
 developers: []
@@ -28,9 +28,12 @@ Project file of Easy Cut Studio, a program that makes signs and drives vinyl cut
 
 The file is text that starts with `<xml version="1.0">`, without the question marks that XML should have. The word `SURE_CUTS_ALOT` with a version number follows. This is from the TrID definition, which was made from 12 files. The extension is `.scut`.
 
+Files of version 5 have the extension `.ecs5`. They start with `<xml version="1.0" encoding="UTF-8">`, then a new line and `<sure_cuts_alot version_major="5"`. TrID made this definition from 4 files.
+
 ## Versions and variants
 
-None recorded.
+- `.scut`
+- `.ecs5`: Easy Cut Studio 5
 
 ## What opens it
 
@@ -42,6 +45,8 @@ None recorded.
 
 - [Easy Cut Studio](http://www.easycutstudio.com/): what the program does and where it runs
 - [TrID: Easy Cut Studio project](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/scut.trid.xml): the first bytes and words in the file
+- [Easy Cut Studio 5 manual](https://www.easycutstudio.com/EasyCutStudioHelp.pdf): projects are saved as `.ecs5`
+- [TrID: Easy Cut Studio 5 project](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/e/ecs5.trid.xml): the first bytes
 
 ## Samples
 
@@ -68,3 +73,5 @@ The program was not opened for this page.
 - Date: no source
 - [Easy Cut Studio](http://www.easycutstudio.com/)
 - [TrID: Easy Cut Studio project](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/scut.trid.xml)
+- [Easy Cut Studio 5 manual](https://www.easycutstudio.com/EasyCutStudioHelp.pdf)
+- [TrID: Easy Cut Studio 5 project](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/e/ecs5.trid.xml)

@@ -54,6 +54,7 @@ A device looks for a file called `gmapsupp.img`. Beside the maps on a computer l
 - [Exploring Garmin's IMG format](https://www.pinns.co.uk/osm/docs/expl_img2015.pdf) by N. Willink, 2015
 - [RGN header](https://www.pinns.co.uk/osm/RGN.html)
 - [Garmin IMG in depth](https://osm2cdr.com/en/blog/format-garmin-img-deep-dive/): history and tools
+- [Garmin IMG Subfiles Format](https://www.memotech.franken.de/FileFormats/Garmin_IMG_Subfiles_Format.pdf) by Herbert Oppmann (not checked: the site refuses automated readers)
 
 ## Samples
 

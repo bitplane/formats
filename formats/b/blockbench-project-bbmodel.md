@@ -68,6 +68,7 @@ None recorded yet.
 ## Related formats
 
 - [Mine-imator project, object and model](../m/mine-imator-files.md) – block models of an animation program
+- [Techne model](../t/techne-model.md): a plug-in imports it
 
 ## Technical specification
 

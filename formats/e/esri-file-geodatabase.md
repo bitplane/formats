@@ -52,6 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - GDAL, [filegdbtable.cpp](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/ogr/ogrsf_frmts/openfilegdb/filegdbtable.cpp): code of the reader for tables
 - GDAL, [gdalopenfilegdbrasterband.cpp](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/ogr/ogrsf_frmts/openfilegdb/gdalopenfilegdbrasterband.cpp): code of the reader for pictures
 - GDAL, [openfilegdb.rst](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/vector/openfilegdb.rst): what its driver can do, with the index of a column (`.atx`) and of places on the map (`.spx`)
+- Esri, [a geodatabase that appears as a folder](https://support.esri.com/en-us/knowledge-base/problem-a-file-geodatabase-appears-as-a-folder-in-arcgi-000028278): a geodatabase that has lost its files `gdb` or `timestamps` is no longer recognised
 
 ## Samples
 
@@ -170,3 +171,4 @@ A 0 (1), the number of index grids (4) and an 8-byte float for each grid end it.
 - [filegdbtable.cpp](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/ogr/ogrsf_frmts/openfilegdb/filegdbtable.cpp)
 - [gdalopenfilegdbrasterband.cpp](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/ogr/ogrsf_frmts/openfilegdb/gdalopenfilegdbrasterband.cpp)
 - [openfilegdb.rst](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/vector/openfilegdb.rst)
+- <https://support.esri.com/en-us/knowledge-base/problem-a-file-geodatabase-appears-as-a-folder-in-arcgi-000028278>

@@ -1,0 +1,71 @@
+---
+id: subsurface-viewer-project
+name: "SubsurfaceViewer project (SVP)"
+also_known_as: []
+kinds: ["3D model or scene", "scientific or geospatial"]
+extensions: ["svp", "svps"]
+mime_types: []
+platforms: ["Windows"]
+developers: ["INSIGHT Geologische Software Systeme GmbH"]
+first_released: ""
+date_basis: "no source"
+registry_ids:
+  just_solve: ""
+  pronom: []
+  wikidata: []
+  loc: []
+  dexvert: []
+opened_by: "original software"
+status: researched
+needs: ["date", "samples", "specification", "original software"]
+---
+
+# SubsurfaceViewer project (SVP)
+
+A model of the ground in layers for SubsurfaceViewer, a program that shows maps, borehole logs, cross sections and 3D views. Geological services in the Netherlands and Flanders hand out their models this way.
+
+## How to recognise it
+
+A compressed file. A manual says that its content can be seen after the ending is changed to `.zip`, so it should start like a ZIP file. No sample was looked at.
+
+## Versions and variants
+
+- SVP: the model.
+- SVPS: a profile saved from the program.
+
+## What opens it
+
+| Program | What it does |
+|---|---|
+| SubsurfaceViewer | the original program; TNO gives it out free of charge |
+
+## Documentation
+
+- [Manual for SubsurfaceViewer 6](https://www.dov.vlaanderen.be/sites/default/files/pfiles_files/handleiding_subsurfaceviewer_6.pdf), in Dutch, from the Flemish service DOV
+- [SubsurfaceViewer at DINOloket](https://www.dinoloket.nl/en/subsurfaceviewer): what the program shows
+
+## Samples
+
+The Dutch models DGM, REGIS II, GeoTOP and DGMdeep can be [asked for at DINOloket](https://www.dinoloket.nl/en/subsurfaceviewer).
+
+## Original software
+
+None recorded yet.
+
+## Related formats
+
+None known.
+
+## Technical specification
+
+The files inside are not described.
+
+## Open questions and notes
+
+None recorded yet.
+
+## Sources
+
+- Date: no source
+- [Manual for SubsurfaceViewer 6](https://www.dov.vlaanderen.be/sites/default/files/pfiles_files/handleiding_subsurfaceviewer_6.pdf)
+- [SubsurfaceViewer at DINOloket](https://www.dinoloket.nl/en/subsurfaceviewer)
