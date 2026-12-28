@@ -5,7 +5,7 @@ also_known_as: ["Nanosurf easyScan data"]
 kinds: ["scientific or geospatial"]
 extensions: ["nid", "ezd"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Nanosurf"]
 first_released: "<=2005"
 date_basis: "sourced limit: the copyright year in Gwyddion's reader"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Nanosurf NID and EZD
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Software page of Nanosurf](https://www.nanosurf.com/en/support/software), control program Easyscan 2 (`Setup_Easyscan2_v3100.exe`) and updates of Nanosurf Report 5 and 6, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

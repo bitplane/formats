@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Sketchpad](https://sketch.io/sketchpad/), the web page itself
+
+It was not opened for this page.
 
 ## Related formats
 

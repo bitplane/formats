@@ -5,7 +5,7 @@ also_known_as: ["EasyCutPro project"]
 kinds: ["vector"]
 extensions: ["esc4", "ecs4", "esc"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS"]
 developers: []
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "platform", "samples", "specification"]
+needs: ["date", "developer", "samples", "specification"]
 ---
 
 # EasySignCut Pro project (ESC4)
@@ -48,7 +48,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://www.easycutpro.com/download.html), the program is now called EasyCut Pro; version 6 and older installers, for Windows and macOS
+
+It was not opened for this page.
 
 ## Related formats
 

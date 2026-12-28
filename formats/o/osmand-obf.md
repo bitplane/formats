@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [OsmAnd 3.6.3](https://archive.org/details/net.osmand.plus_363), 2020, for Android, with the source code
+- [Free releases of OsmAnd](https://osmand.net/docs/versions/free-versions/), from the makers: many versions for Android
+
+None of them was opened for this page.
 
 ## Related formats
 

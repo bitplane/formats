@@ -7,8 +7,8 @@ extensions: ["ddp", "dti"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Borland"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the `.dti` files on the [disc of Delphi 5](https://archive.org/details/delphi-5), 10 August 1999"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "reverse engineering"]
+needs: ["date", "reverse engineering"]
 ---
 
 # Delphi diagram portfolio
@@ -47,11 +47,16 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- [Delphi 6 Enterprise](https://archive.org/details/delphi-6): seven `.dti` files of May 2001 in `Install/program files/Borland/Delphi6/Demos` of `Delphi 6.iso`, such as `Db/IBMastApp/datamod.dti` (not opened)
+- [Delphi 5](https://archive.org/details/delphi-5): four `.dti` files of August 1999, such as `Runimage/Delphi50/Demos/Db/IbMastApp/DATAMOD.DTI` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Delphi 5](https://archive.org/details/delphi-5), Borland, 1999, for Windows
+- [Delphi 6 Enterprise](https://archive.org/details/delphi-6), Borland, 2001, for Windows
+- [Borland Delphi 6](https://archive.org/details/borland-delphi-6), 2001, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -63,7 +68,7 @@ The layout isn't known beyond the first bytes.
 
 ## Open questions and notes
 
-- No drawing of this kind and no older `.dti` file was found to look at.
+- The `.dti` files on the discs of Delphi 5 and 6 were found by their ending; none was opened. No `.ddp` file was found.
 
 ## Sources
 

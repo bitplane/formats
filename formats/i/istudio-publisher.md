@@ -48,7 +48,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://www.istudiopublisher.com/downloads/), iStudio Publisher 2.0.0, December 2026, for macOS
+
+It was not opened for this page.
 
 ## Related formats
 

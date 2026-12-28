@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Swift Publisher](https://www.belightsoft.com/swift-publisher/), BeLight, for macOS
+
+It was not opened for this page.
 
 ## Related formats
 

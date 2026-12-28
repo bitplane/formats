@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Automate](https://llamalab.com/automate/), LlamaLab, for Android
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Wolfram Player](https://www.wolfram.com/player/), Wolfram Research: the free viewer
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["whiteboard"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Microsoft"]
 first_released: ">=2018"
 date_basis: "sourced limit: [Wikipedia on Microsoft Whiteboard](https://en.wikipedia.org/wiki/Microsoft_Whiteboard), release of the program"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "platform", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Microsoft Whiteboard file
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Microsoft Whiteboard, an older version](https://archive.org/details/microsoft-whiteboard-uwp-old-version), for Windows 10 and 11
+
+It was not opened for this page.
 
 ## Related formats
 

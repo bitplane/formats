@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [FlexiSIGN-Pro 10.5](https://archive.org/details/flexi-sign-pro-10.5), for Windows. Changed copy: beside the installer the archive has a folder `Crack` with one more program; what was changed is not said, and no unchanged copy was found
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -61,6 +63,7 @@ None recorded yet.
 
 ## Open questions and notes
 
+- A collection of [fonts and clip art for FlexiSIGN-Pro](https://archive.org/details/lxi-font-installer) has 1,805 drawings with the ending `.pd` in `LXi Clipart.zip`. Its description calls `.pd` the format of FlexiSIGN 5. How it is related to `.fs` was not checked.
 - The same page names `.scv`, the "very old" files of CASmate, a sign program. Flexi imports them.
 
 ## Sources

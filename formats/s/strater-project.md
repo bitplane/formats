@@ -50,7 +50,7 @@ None at an open address. The user's guide says that the program puts sample `.sd
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "Strater" with Golden Software.
 
 ## Related formats
 

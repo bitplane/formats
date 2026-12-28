@@ -998,7 +998,6 @@
 | <=1991 | [Scitex DIGIT](formats/s/scitex-digit.md) |  | vector | nothing found |
 | ~1991 | [Serif PagePlus document (PPP, PPX, PPB)](formats/s/serif-pageplus.md) | ppp ppx ppb | document, catalogue or container | original software |
 | <=1991 | [Server Normal Format (SNF)](formats/s/server-normal-format.md) | snf | game graphics, sprite or bitmap font | open tool |
-| ~1991 | [Shapefile](formats/s/shapefile.md) | shp shx sbn sbx | vector | open tool |
 | <=1991 | [Sharp X68000 user fonts (Hibiya, Dennou, TC/IOCS)](formats/x/x68000-user-fonts.md) |  | game graphics, sprite or bitmap font | closed program only |
 | <=1991 | [Soft-Logik font (PageStream)](formats/s/soft-logik-font.md) | dmf fm | vector, game graphics, sprite or bitmap font | original software |
 | <=1991 | [Solitaire film recorder (SIR)](formats/s/solitaire-film-recorder.md) | sir | raster | library |
@@ -1782,6 +1781,7 @@
 | <=1995 | [SGI radiosity geometry](formats/s/sgi-gfo.md) | gfo | 3D model or scene | closed program only |
 | 1995 | [SGX](formats/s/sgx.md) | svg sgx | vector | open tool |
 | <=1995 | [Shadow of the Horned Rat sprite (.bop, .fol, .pal)](formats/h/horned-rat-bop.md) | bop fol pal | raster, game graphics, sprite or bitmap font | open tool |
+| <=1995 | [Shapefile](formats/s/shapefile.md) | shp shx sbn sbx | vector | open tool |
 | <=1995 | [Silicon Graphics BIN object](formats/s/sgi-powerflip-bin.md) | bin | 3D model or scene | original software |
 | <=1995 | [Silicon Graphics polyhedron (PHD)](formats/p/performer-phd.md) | phd | 3D model or scene | original software |
 | <=1995 | [SIMNET S1000 control file (S1K)](formats/s/simnet-s1000-control.md) | s1k | 3D model or scene | closed program only |
@@ -1951,6 +1951,7 @@
 | <=1996 | [MetalMan part](formats/m/metalman-part.md) | mmo | 3D model or scene, vector | original software |
 | 1996 | [Micrografx QuickSilver (QSF)](formats/m/micrografx-quicksilver-qsf.md) | qsf | vector, animation | original software |
 | <=1996 | [Microsoft border art](formats/m/microsoft-border-art.md) | bdr | icon or cursor | original software |
+| <=1996 | [Microsoft Clip Gallery package and catalogue (CIL, CAG)](formats/m/microsoft-clip-gallery.md) | cil cag mgc pcs sbd mpf | document, catalogue or container | original software |
 | 1996 | [Microsoft Comic Chat](formats/m/microsoft-comic-chat.md) | avb bgb | vector | open tool |
 | 1996 | [Microsoft Image Composer](formats/m/microsoft-image-composer.md) | mic | raster | library |
 | 1996 | [Microsoft Office Drawing](formats/m/microsoft-office-drawing.md) | msod | vector | open tool |
@@ -2437,6 +2438,7 @@
 | <=1999 | [CP8 256 gray scale](formats/c/cp8-256-gray-scale.md) | cp8 | raster | closed program only |
 | <=1999 | [Crystal Dynamics PlayStation texture file (.crm, .vrm)](formats/c/crystal-dynamics-psx-textures.md) | crm vrm | raster, texture | open tool |
 | ~1999 | [CUPS Raster](formats/c/cups-raster.md) |  | raster | open tool |
+| <=1999 | [Delphi diagram portfolio](formats/d/delphi-diagram-portfolio.md) | ddp dti | vector | original software |
 | <=1999 | [Descent 3 polygon model (OOF)](formats/d/descent-3-oof.md) | oof | 3D model or scene, animation | open tool |
 | <=1999 | [Descent 3 room](formats/d/descent-3-room.md) | orf | 3D model or scene | open tool |
 | <=1999 | [Descent 3 texture (OGF)](formats/d/descent-3-ogf.md) | ogf oaf | texture, animation | open tool |
@@ -5129,7 +5131,6 @@
 |  | [DeleD map (DMF)](formats/d/deled-map.md) | dmf dxs dpf | 3D model or scene | library |
 |  | [DeLorme map file](formats/d/delorme-map-file.md) | saf tpx dmt | scientific or geospatial, document, catalogue or container | original software |
 |  | [DeLorme symbol set](formats/d/delorme-symbol-set.md) | dim sym | icon or cursor, raster, vector | original software |
-|  | [Delphi diagram portfolio](formats/d/delphi-diagram-portfolio.md) | ddp dti | vector | original software |
 |  | [Delphine Software film (CIN)](formats/d/delphine-cin.md) | cin | video | open tool |
 |  | [Deluxe Game Animator files](formats/d/deluxe-game-animator.md) |  | animation, game graphics, sprite or bitmap font | original software |
 |  | [DeluxePaint gallery](formats/d/deluxepaint-gallery.md) | gal | document, catalogue or container | original software |
@@ -5702,7 +5703,6 @@
 |  | [Mets Images files](formats/m/mets-images.md) | mbt m3t md2 mpl | raster, document, catalogue or container | nothing found |
 |  | [MGUI font (MFN)](formats/m/mgui-font.md) | mfn | game graphics, sprite or bitmap font | open tool |
 |  | [Microcosm (Mczm)](formats/m/microcosm-mczm.md) | mov | video | open tool |
-|  | [Microsoft Clip Gallery package and catalogue (CIL, CAG)](formats/m/microsoft-clip-gallery.md) | cil cag mgc pcs sbd mpf | document, catalogue or container | original software |
 |  | [Microsoft ICE stitch project](formats/m/microsoft-ice-spj.md) | spj | document, catalogue or container | original software |
 |  | [Microsoft MPEG-4 and Windows Media Video 7 and 8](formats/m/ms-mpeg4-video.md) |  | video | open tool |
 |  | [Microsoft RIFF Palette](formats/m/microsoft-riff-palette.md) | pal | raster | open tool |

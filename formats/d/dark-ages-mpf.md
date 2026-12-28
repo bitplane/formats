@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Dark Ages MPF creature
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dark Ages 7.39, 7.40 and 7.41](https://archive.org/details/DarkAgesKruSetups), installers of the game, Kru Interactive, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

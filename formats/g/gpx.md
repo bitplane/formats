@@ -56,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [EasyGPS](https://www.easygps.com/), TopoGrafix: the free program by the makers of the format
+
+It was not opened for this page.
 
 ## Related formats
 

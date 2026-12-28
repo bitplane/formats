@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [HOOPS Visualize](https://www.techsoft3d.com/products/hoops/visualize), Tech Soft 3D: trial of the present library. Whether it still reads HSF was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

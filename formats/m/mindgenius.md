@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://www.mindgenius.com/download/), trial for 14 days, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

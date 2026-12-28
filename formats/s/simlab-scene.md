@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["sim", "zim", "vrsim", "vrzim"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["SimLab Soft"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "platform", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # SimLab scene (SIM, ZIM)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [SimLab Composer](https://www.simlab-soft.com/3d-products/simlab-composer-main.aspx), SimLab Soft: trial for 21 days; version 17, for Windows, macOS and Linux
+
+It was not opened for this page.
 
 ## Related formats
 

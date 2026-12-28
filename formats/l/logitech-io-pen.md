@@ -49,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "Logitech io" and "digital pen".
 
 ## Related formats
 

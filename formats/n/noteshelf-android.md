@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "samples", "original software", "specification"]
 ---
 
 # Noteshelf notebook for Android (NSA)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "Noteshelf"; only versions for iOS turned up.
 
 ## Related formats
 

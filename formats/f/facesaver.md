@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["faceSaver"]
 opened_by: "library"
 status: researched
-needs: []
+needs: ["original software"]
 ---
 
 # FaceSaver
@@ -69,7 +69,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "FaceSaver".
 
 ## Related formats
 

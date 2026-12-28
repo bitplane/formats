@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples"]
+needs: ["samples", "original software"]
 ---
 
 # WWF document that cannot be printed (WWF)
@@ -49,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "Save as WWF".
 
 ## Related formats
 

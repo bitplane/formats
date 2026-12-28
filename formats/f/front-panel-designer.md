@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["fpd"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["Schaeffer AG"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "platform"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Front Panel Designer panel (FPD)
@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Page of the program](https://www.schaeffer-ag.de/en/front-panel-designer), Schaeffer: Front Panel Designer 6.6.1, free, for Windows, macOS and Linux
+
+It was not opened for this page.
 
 ## Related formats
 

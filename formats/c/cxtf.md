@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "second reader"]
+needs: ["date", "samples", "original software", "second reader"]
 ---
 
 # Coordinates Exchange Text-Format (CXTF, CXzip)
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "CX editor".
 
 ## Related formats
 

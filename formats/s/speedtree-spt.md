@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples"]
+needs: ["date", "samples", "original software"]
 ---
 
 # SpeedTree tree (SPT)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "SpeedTree".
 
 ## Related formats
 

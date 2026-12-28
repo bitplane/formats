@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of JOSM](https://josm.openstreetmap.de/wiki/Download), the present version
+- [JOSM 18646](https://archive.org/details/josm-18646-setup-win), for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

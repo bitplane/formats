@@ -7,8 +7,8 @@ extensions: ["shp", "shx", "sbn", "sbx"]
 mime_types: ["application/vnd.shp"]
 platforms: []
 developers: ["Esri"]
-first_released: "~1991"
-date_basis: "unsourced estimate"
+first_released: "<=1995"
+date_basis: "sourced limit: the oldest `.shp` file on the [ArcView GIS tutorial disc](https://archive.org/details/ArcView_GS_Tutorial_Disc_for_Windows_76002_GIS_by_ESRI_1997), 16 May 1995; our estimate without a source: about 1991"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["esriShape"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Shapefile
@@ -72,10 +72,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: esriShape](https://sembiance.com/fileFormatSamples/image/esriShape/)
+- [ArcView GIS tutorial disc](https://archive.org/details/ArcView_GS_Tutorial_Disc_for_Windows_76002_GIS_by_ESRI_1997), 1997: 84 `.shp` files in folders of `INTROAV/DATA`, such as `CH07/CITIES.SHP` of October 1995 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [ArcView GIS 3.0](https://archive.org/details/1996-arcview-gis-30), Esri, September 1996, for Windows NT and 3.x
+- [ArcView GIS tutorial disc](https://archive.org/details/ArcView_GS_Tutorial_Disc_for_Windows_76002_GIS_by_ESRI_1997), Esri, 1997, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

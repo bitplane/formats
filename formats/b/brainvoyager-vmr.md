@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # BrainVoyager volume (VMR and V16)
@@ -61,7 +61,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [BrainVoyager](https://www.brainvoyager.com/), Brain Innovation: the present version, for Windows, macOS and Linux
+- [Support page of BrainVoyager](https://support.brainvoyager.com/), leads to links for older versions
+
+None of them was opened for this page.
 
 ## Related formats
 

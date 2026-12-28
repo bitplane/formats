@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "original software"]
+needs: ["date", "platform"]
 ---
 
 # Leapfrog Viewer scene (LFVIEW)
@@ -55,7 +55,9 @@ The versions 3.0, 11.0, 14.0, 18.0 and 21.0 are known, from files of 2011 to 202
 
 ## Original software
 
-None recorded yet.
+- [Leapfrog Viewer](https://www.seequent.com/products-solutions/leapfrog-viewer/), Seequent: the free viewer
+
+It was not opened for this page.
 
 ## Related formats
 

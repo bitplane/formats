@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "samples", "original software", "specification"]
 ---
 
 # Blurb BookSmart book (BOOK)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "BookSmart" with Blurb.
 
 ## Related formats
 

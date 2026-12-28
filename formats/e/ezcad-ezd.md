@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "versions"]
+needs: ["date", "samples", "original software", "versions"]
 ---
 
 # EzCad laser marking job (EZD)
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "EzCad".
 
 ## Related formats
 

@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [CHITUBOX 1.7.0](https://archive.org/details/chitubox-1.7.0), September 2020, for Windows, macOS and Linux
+- [CHITUBOX 1.9.5 and 2.3.1](https://archive.org/details/chitubox-basic-linux-installer-2.3.1), for Linux
+
+None of them was opened for this page.
 
 ## Related formats
 

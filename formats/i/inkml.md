@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None: this is a standard of the W3C, not the format of one program.
 
 ## Related formats
 

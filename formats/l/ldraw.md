@@ -56,7 +56,10 @@ LDraw.org offers the whole library of parts at [library.ldraw.org](https://libra
 
 ## Original software
 
-None recorded yet.
+- [Power Tools CD-ROM](https://archive.org/details/lego_power_tools_cd), Syngress, 2002, for Windows: a disc to a book, with LDraw, MLCad, LPub and other programs
+- [LDraw.org](https://www.ldraw.org/), the present parts and an installer for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

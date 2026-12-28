@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "platform", "samples", "specification"]
+needs: ["date", "platform", "samples", "original software", "specification"]
 ---
 
 # Promethean Whiteboard file (PWB)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "Promethean" with ActivStudio, ActivPrimary and ActivInspire; only these older programs turned up.
 
 ## Related formats
 

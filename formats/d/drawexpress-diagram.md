@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # DrawExpress diagram (DE)
@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DrawExpress Lite](https://archive.org/details/draw-express-lite), for Android
+
+It was not opened for this page.
 
 ## Related formats
 

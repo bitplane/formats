@@ -5,7 +5,7 @@ also_known_as: ["iGO map", "NNG map"]
 kinds: ["scientific or geospatial"]
 extensions: ["fbl", "fpa", "hnr", "3dl", "3dc"]
 mime_types: []
-platforms: []
+platforms: ["Android", "iOS"]
 developers: ["NNG"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "platform", "samples", "second reader"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # iGO and NNG map (FBL)
@@ -56,7 +56,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [iGO Primo 9.6.29](https://archive.org/details/igo_20261017), for Android
+- [iGO Primo 8.5.9.142948, Israel](https://archive.org/details/navngoigoprimov8.5.9.142948israel), for iOS
+
+None of them was opened for this page.
 
 ## Related formats
 

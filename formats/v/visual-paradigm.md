@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Visual Paradigm](https://archive.org/details/tucows_359268_Visual_Paradigm), April 2004, from the Tucows collection
+- [Visual Paradigm 11.1](https://archive.org/details/visual-paradigm-windows-11-1-20140502), May 2014, for Windows
+- [Download page of the maker](https://www.visual-paradigm.com/download/), trial of the present version
+
+None of them was opened for this page.
 
 ## Related formats
 

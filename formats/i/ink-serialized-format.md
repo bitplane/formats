@@ -49,7 +49,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Tablet PC Platform SDK, beta of February 2002](https://archive.org/details/xp.tablet.pc.sdk.beta1refresh), Microsoft, for Windows
+- [Tablet PC Platform SDK 1.5](https://archive.org/details/microsoft-tablet-pc-platform-sdk-1.5.3010-beta), beta of 2003
+- [Windows XP Tablet PC Edition SDK 1.7](https://archive.org/details/microsoft-windows-xp-tablet-pc-edition-sdk-1.7-english), January 2006
+
+None of them was opened for this page.
 
 ## Related formats
 

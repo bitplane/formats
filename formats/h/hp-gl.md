@@ -79,7 +79,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+None: the files are commands for a plotter, and many programs wrote them.
 
 ## Related formats
 

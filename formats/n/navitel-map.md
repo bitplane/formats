@@ -5,7 +5,7 @@ also_known_as: ["Navitel Navigator map"]
 kinds: ["scientific or geospatial"]
 extensions: ["nm2", "nm3", "nm7"]
 mime_types: []
-platforms: []
+platforms: ["Android", "iOS"]
 developers: ["Navitel"]
 first_released: "<=2011"
 date_basis: "sourced limit: [a thread in the OpenStreetMap forum](https://forum.openstreetmap.org/viewtopic.php?id=13096), which discusses both `.nm2` and `.nm3`, July 2011"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "platform"]
+needs: ["date", "specification", "samples"]
 ---
 
 # Navitel map (NM2, NM3, NM7)
@@ -55,7 +55,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://navitel.su/en/downloads/distributions), Navitel Navigator 12.6.1552, for Android
+- [Navitel (World) 5.0.3.222](https://archive.org/details/Navitel__World__5.0.3.222_ios_3.1.3), for iOS
+
+None of them was opened for this page.
 
 ## Related formats
 

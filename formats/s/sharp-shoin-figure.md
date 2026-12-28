@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "extension", "samples", "documentation", "reverse engineering"]
+needs: ["date", "extension", "samples", "original software", "documentation", "reverse engineering"]
 ---
 
 # Sharp Shoin figure
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "Shoin", also in Japanese.
 
 ## Related formats
 

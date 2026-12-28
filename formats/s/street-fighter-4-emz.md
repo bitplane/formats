@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Street Fighter IV, Argentine release](https://archive.org/details/sfiv_argentine_release_dump), Capcom, 2009, for Windows. The game files are packed in `.cab` files, so `.emz` files do not show in the file list
+
+It was not opened for this page.
 
 ## Related formats
 

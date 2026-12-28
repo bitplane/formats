@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "specification", "platform"]
+needs: ["date", "specification", "platform", "original software"]
 ---
 
 # Wacom Inkling sketch (WPI)
@@ -52,7 +52,7 @@ None recorded.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "Inkling" with Wacom and "Inkling Sketch Manager".
 
 ## Related formats
 

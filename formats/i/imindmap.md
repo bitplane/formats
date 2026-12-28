@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [iMindMap Ultimate 10.1.1](https://archive.org/details/iMindMap_Ultimate_10.1.1_Multilingual), for Windows. Changed copy: beside the installer of 2018 the archive has a folder `Crack`; no unchanged copy was found
+
+It was not opened for this page.
 
 ## Related formats
 

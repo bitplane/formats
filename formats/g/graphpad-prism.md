@@ -61,7 +61,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Prism updates](https://www.graphpad.com/updates/), from the maker: installers of Prism 11 for Windows and macOS
+- [Free trial](https://www.graphpad.com/free-trial), from the maker
+
+None of them was opened for this page.
 
 ## Related formats
 

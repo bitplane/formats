@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "samples", "original software", "specification"]
 ---
 
 # Sure Cuts A Lot project (SCUT4, SCUT5)
@@ -63,7 +63,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "Sure Cuts A Lot".
 
 ## Related formats
 

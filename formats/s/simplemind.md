@@ -58,7 +58,9 @@ TrID made these from 21 and 46 files.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://simplemind.eu/download/), full, free and trial editions
+
+It was not opened for this page.
 
 ## Related formats
 

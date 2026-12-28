@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "specification", "date"]
+needs: ["samples", "original software", "specification", "date"]
 ---
 
 # ArcGIS Explorer map (NMF, NMC)
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "ArcGIS Explorer".
 
 ## Related formats
 

@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Office Enterprise 2007](https://archive.org/details/X13-54098FI), Microsoft, 2006, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

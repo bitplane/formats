@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of Obsidian](https://obsidian.md/download), the present version
+
+It was not opened for this page.
 
 ## Related formats
 

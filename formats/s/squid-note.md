@@ -6,7 +6,7 @@ kinds: ["vector", "document, catalogue or container"]
 extensions: ["squidnote", "page"]
 mime_types: []
 platforms: ["Android"]
-developers: []
+developers: ["Steadfast Innovation"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Squid note (SQUIDNOTE)
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Squid](https://play.google.com/store/apps/details?id=com.steadfastinnovation.android.projectpapyrus), Steadfast Innovation, for Android
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -51,7 +51,12 @@ Two kinds exist. XML starts with `<` (`3C`) or with the byte `EF` of a text mark
 
 ## Original software
 
-None recorded yet.
+- [Polytoria Creator, build of 2020](https://archive.org/details/polytoria-creator), for macOS
+- [Polytoria Creator 1.4.155](https://archive.org/details/polytoria-creator-windows-1.4.155.7z), February 2026, for Windows
+- [Polytoria Creator 1.5.6](https://archive.org/details/polytoria-creator-windows-1.5.6), March 2026, for Windows; the last one before 2.0
+- [Polytoria Creator 2.0.0 beta 83](https://archive.org/details/2.0.0-beta-83-creator), April 2026
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -48,7 +48,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [NAVIGON 1.4](https://archive.org/details/NAVIGON_1.4_ios_3.0), for iOS
+- [NAVIGON 1.7](https://archive.org/details/NAVIGON_1.7_ios_3.0), for iOS
+- [Disc of the Navigon 8310](https://archive.org/details/HERAREFRESH), 2009, for Windows: the program NAVIGON Fresh, which keeps the device up to date
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -73,6 +77,7 @@ Each part starts with the bytes `17 0D D3 05`. It is stored as it is (kind 0) or
 
 ## Open questions and notes
 
+- Whether the versions for iOS keep their maps in the same container was not checked.
 - The tables inside a `.map` have the endings `.tbi`, `.nbx` and `.idx`; the description calls them not understood.
 - The [TrID list](https://mark0.net/soft-trid-deflist-m.html) has the same start for Navigon maps from 15 files.
 

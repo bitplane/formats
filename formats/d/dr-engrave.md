@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["ded"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Roland"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "platform"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Dr. Engrave plate design (DED)
@@ -48,7 +48,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Roland Modela software disc](https://archive.org/details/roland_modela_software_disk_mdx-40a), Roland, for the milling machine MDX-40A, for Windows: Dr. Engrave is in the folder `RSP065AV13A/Software/DrEngrav` of `cd.zip`, its manual of September 2000 in `RSP065AV13A/Document/Software/DrEngrav/EngraveE.pdf`
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["cil", "cag", "mgc", "pcs", "sbd", "mpf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the `.cag` files on the [disc of Publisher 97](https://archive.org/details/PUB40CD), 6 August 1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Microsoft Clip Gallery package and catalogue (CIL, CAG)
@@ -56,11 +56,17 @@ Files of the clip art collection in Microsoft Office. A package (`.cil`) brings 
 
 ## Samples
 
-None recorded yet.
+- [Office 97 Professional](https://archive.org/details/microsoft-office-97-professional-edition-90846): seven `.cag` files of November 1996, such as `Clipart/Popular/pop97.cag` and `Clipart/Office/office.cag` (not opened)
+- [Publisher 97 CD Deluxe](https://archive.org/details/PUB40CD): `PUB40_3.CAG` to `PUB40_5.CAG` of August 1996 in the folder `CLIPART` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Publisher 97 CD Deluxe](https://archive.org/details/PUB40CD), Microsoft, 1996, for Windows
+- [Office 97 Professional](https://archive.org/details/microsoft-office-97-professional-edition-90846), 1996, for Windows
+- [Office 2000 Professional](https://archive.org/details/office-2000-professional), for Windows
+- [Works 2002, disc of Picture It!](https://archive.org/details/pi-cd-1), with Clip Gallery 5.0, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

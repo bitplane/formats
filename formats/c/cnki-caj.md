@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "versions"]
+needs: ["samples", "original software", "date", "versions"]
 ---
 
 # CNKI papers (CAJ, KDH, NH)
@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "CAJViewer".
 
 ## Related formats
 

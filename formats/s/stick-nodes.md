@@ -55,7 +55,9 @@ Animations with stick figures, made with the app Stick Nodes.
 
 ## Original software
 
-None recorded yet.
+- [Stick Nodes](https://sticknodes.com/), for Android and iOS
+
+It was not opened for this page.
 
 ## Related formats
 

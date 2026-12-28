@@ -64,7 +64,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Maps.me 4.2.2](https://archive.org/details/maps.me-4.2.2-preinstall), February 2015, for Android
+- [Maps.me 4.0.1](https://archive.org/details/maps.me_4.0.1_ios_5.0), for iOS
+- [Site of Organic Maps](https://organicmaps.app/), the present program for Android and iOS
+
+None of them was opened for this page.
 
 ## Related formats
 

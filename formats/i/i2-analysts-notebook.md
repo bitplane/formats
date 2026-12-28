@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "versions"]
+needs: ["date", "samples", "original software", "specification", "versions"]
 ---
 
 # i2 Analyst's Notebook chart (ANB)
@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "Analyst's Notebook" and "Chart Reader".
 
 ## Related formats
 

@@ -62,7 +62,9 @@ No description was found.
 
 ## Original software
 
-None recorded yet.
+- [STELLA 9.1.3](https://archive.org/details/stella-9.1.3), isee systems, March 2010, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 
