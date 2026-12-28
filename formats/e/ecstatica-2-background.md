@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["raw"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Andrew Spencer Studios"]
+first_released: "<=1996"
+date_basis: "sourced limit: the year of the demo"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Ecstatica II packed background
@@ -48,11 +48,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The [demo](https://archive.org/details/EcstaticaII_1020) has many `.RAW` files, by its list, for example `e2demo/HIRES/0439.RAW`. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [Ecstatica II Demo](https://archive.org/details/EcstaticaII_1020) (DOS, 1996)
+- [Ecstatica 2](https://archive.org/details/msdos_Ecstatica_2_1996) (DOS)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -96,7 +99,8 @@ The last value is 0 at the start and is kept from one piece to the next.
 
 ## Sources
 
-- Date: no source
+- Date: [Ecstatica II Demo](https://archive.org/details/EcstaticaII_1020)
 - [ecstatica, `packed-background.md`](https://github.com/xesf/ecstatica/blob/90d01291319aaa0b909fc91aa3a15ce020b3f0de/docs/formats/packed-background.md)
 - [ecstatica, `asm_f.c`](https://github.com/xesf/ecstatica/blob/90d01291319aaa0b909fc91aa3a15ce020b3f0de/src/asm_f.c)
 - [ecstatica, `palette-files.md`](https://github.com/xesf/ecstatica/blob/90d01291319aaa0b909fc91aa3a15ce020b3f0de/docs/formats/palette-files.md)
+- Maker: <https://en.wikipedia.org/wiki/Ecstatica_II>

@@ -6,7 +6,7 @@ kinds: ["3D model or scene"]
 extensions: ["xac"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["MysticGD"]
 first_released: "<=2012"
 date_basis: "sourced limit: the plug-in for Noesis is dated December 2012"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # EMotion FX actor (XAC)
@@ -50,11 +50,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Western_Heavy_Infantry.zip](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/5781_Western_Heavy_Infantry.zip), put in a [thread at XeNTaX about these files](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/DK%20Online%20%28XAC%29_7613.md) when a sample was asked for. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+The program EMotion FX itself was not found. Games that use the files:
+
+- [Crusader Kings II](https://store.steampowered.com/app/203770) at Steam (Windows, 2012)
+- [Yulgang 10.40](https://archive.org/details/YulgangFULLSETUP10.40) (Windows, Thai edition). The plug-in names Yulgang 2; whether this earlier game has such files is not known.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -115,3 +120,4 @@ Then come the parts, one after the other: number of indices, of corner points, t
 - [`ActorFileFormat.h`](https://github.com/o3de/o3de/blob/0d92ef7779ab6fbe6c5346636ed92a4ede04d77d/Gems/EMotionFX/Code/EMotionFX/Source/Importer/ActorFileFormat.h)
 - [`SharedFileFormatStructs.h`](https://github.com/o3de/o3de/blob/0d92ef7779ab6fbe6c5346636ed92a4ede04d77d/Gems/EMotionFX/Code/EMotionFX/Source/Importer/SharedFileFormatStructs.h)
 - [lexy-efx](https://github.com/Spartan322/lexy-efx)
+- Maker: <https://mcvuk.com/development-news/mysticgd-releases-emotion-fx-v3-9/>

@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tex"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Eurocom Entertainment Software"]
 first_released: "<=1999"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Disney's Tarzan TEX textures
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Disney's Tarzan Action Game](https://archive.org/details/tarzanag_202211) (Windows, 1999)
+- [Disneyn Tarzan](https://archive.org/details/image_20220227) (Windows, Finnish edition, 1999)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -94,3 +97,4 @@ So the real width is 4 times the number for 4-bit pictures and twice the number 
 - Date: <https://en.wikipedia.org/wiki/Tarzan_(video_game)>
 - [`Viewer_TEX_8_IMAGE`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_8_IMAGE.java)
 - [`Plugin_TEX_8`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_TEX_8.java)
+- Maker: <https://en.wikipedia.org/wiki/Disney%27s_Tarzan_(video_game)>

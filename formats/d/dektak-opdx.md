@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["opdx", "xml"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Bruker"]
 first_released: "<=2016"
 date_basis: "sourced limit: Gwyddion's news list, which says when the reader for the XML form was added"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Dektak OPDx
@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [dektakvca.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/dektakvca.c), Gwyddion's reader for OPDx, in a copy of its source on GitHub
 - [dektakxml.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/dektakxml.c), its reader for the XML form
 - [OPDx.py](https://github.com/ContactEngineering/SurfaceTopography/blob/893f322c7539f19dafd3c945a9ffc853fc05a83a/SurfaceTopography/IO/OPDx.py), the reader of SurfaceTopography
+- [Dektak XT Surface Profiler](https://archive.org/details/manualzilla-id-5828489): short instructions for the instrument. They show Vision64, the program of the Dektak XT, saving a measurement under a name that ends in `.OPDx`.
 
 ## Samples
 
@@ -53,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program is Vision64 by Bruker. No copy was found. The Internet Archive was searched by title and maker, and a web search was made.
 
 ## Related formats
 
@@ -99,3 +100,4 @@ None recorded yet.
 - [dektakvca.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/dektakvca.c)
 - [dektakxml.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/dektakxml.c)
 - [OPDx.py](https://github.com/ContactEngineering/SurfaceTopography/blob/893f322c7539f19dafd3c945a9ffc853fc05a83a/SurfaceTopography/IO/OPDx.py)
+- Maker and program: [Dektak XT Surface Profiler](https://archive.org/details/manualzilla-id-5828489)

@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["txfl", "tgq"]
 mime_types: []
 platforms: ["Xbox", "GameCube", "PlayStation 2", "Windows", "Wii"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Edge of Reality", "Maxis"]
+first_released: "<=2004"
+date_basis: "sourced limit: the year of the first two games"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # TXFL/LFXT texture (The Urbz, The Sims 2, Pitfall)
@@ -60,7 +60,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Pitfall: The Lost Expedition: [PlayStation 2](https://archive.org/details/pitfall-the-lost-expedition_202304) (2004), [Windows](https://archive.org/details/PitfallTheLostExpeditionPC2004) (2004)
+- The Urbz: Sims in the City: [PlayStation 2](https://archive.org/details/urbzsimsps2roms), [GameCube](https://archive.org/details/urbzsimsgcroms) (2004)
+- The Sims 2: [Xbox](https://archive.org/details/thesims2xboxroms), [PlayStation 2](https://archive.org/details/thesims2ps2usa), [GameCube](https://archive.org/details/thesims2gcroms) (2005)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -163,7 +167,7 @@ On the GameCube and Wii the palette stands at the end of the pixel data, after a
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Pitfall:_The_Lost_Expedition> and <https://en.wikipedia.org/wiki/The_Urbz:_Sims_in_the_City>
 - <https://en.wikipedia.org/wiki/Pitfall:_The_Lost_Expedition>
 - <https://en.wikipedia.org/wiki/The_Urbz:_Sims_in_the_City>
 - [Pitfall tools, `TextureHeader.cs`](https://github.com/Helco/Pitfall/blob/5f1b9412d760bb99e2ab48410e8f9b52932e1025/TexConvert/TextureHeader.cs)

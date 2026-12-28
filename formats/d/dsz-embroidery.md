@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program or machine that first wrote these files was not found. [Embird 7.20](https://archive.org/details/tucows_250854_Embird_Plus) (Windows, 2002) is a later program by another maker. It was not opened for this page.
 
 ## Related formats
 

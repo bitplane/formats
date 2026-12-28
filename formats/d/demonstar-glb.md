@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["glb"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Mountain King Studios"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # DemonStar GLB picture
@@ -50,11 +50,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The ZIP file of [version 1.1](https://archive.org/details/DS-Retail-11version) has `DS/GAME.GLB` and `DS/GAME2.GLB` of December 1997, by its list. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [DemonStar 1.1](https://archive.org/details/DS-Retail-11version) (Windows, the full game, 1997)
+- [DemonStar 4.04](https://archive.org/details/demonstar-registered) with Secret Missions 1 and 2 (1998), full and shareware
+- [DemonStar](https://archive.org/details/DemonStar) (shareware, 1998)
+- [DemonStar](https://store.steampowered.com/app/2577180) at Steam (2023)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -95,3 +100,4 @@ Pixels without a piece are clear.
 - [`Plugin_GLB_GLB2`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_GLB_GLB2.java)
 - [`extractor.py`](https://github.com/Initial-Dot/DemonStar-Glb-Extractor/blob/fd58a9f767d97c72cef0f5bc959a14f083b621aa/extractor.py)
 - [`main.c`](https://github.com/vs49688/extract-glb/blob/3e74b9bba7a5119c7400e0c74cda223687346f2f/main.c)
+- Maker: <https://en.wikipedia.org/wiki/DemonStar>

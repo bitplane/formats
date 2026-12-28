@@ -62,7 +62,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+No copy was found. The items of the Internet Archive were searched by title.
 
 ## Related formats
 

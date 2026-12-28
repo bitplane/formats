@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["tex"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Puraguru", "Multiterm", "SoftGear"]
+first_released: "<=2012"
+date_basis: "sourced limit: the date of the thread at XeNTaX"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # IMG0 texture package (Fantasy Earth Zero)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Fantasy Earth Zero.7z](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/5076_Fantasy%20Earth%20Zero.7z), from a [thread at XeNTaX](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Fantasy%20Earth%20Zero_8312.md) about the models and textures. The thread does not say what is in it. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [Fantasy Earth Zero](https://archive.org/details/dat_0bea267c) (Windows, the installed Japanese game, 2022)
+- [Another copy](https://archive.org/details/fantasy-earth-zero_202607)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -74,5 +77,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [thread at XeNTaX](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Fantasy%20Earth%20Zero_8312.md), 17 February 2012
 - [Noesis plugin](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/Textures/tex_FantasyEarthZero_tex.py)
+- Maker: <https://en.wikipedia.org/wiki/Fantasy_Earth_Zero>

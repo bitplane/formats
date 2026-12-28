@@ -1358,6 +1358,7 @@
 | <=1993 | [Lemmings 2 graphics](formats/l/lemmings-2-graphics.md) | dat iff anm | game graphics, sprite or bitmap font, document, catalogue or container, animation | open tool |
 | ~1993 | [LIFF](formats/l/liff.md) | liff | scientific or geospatial | open tool |
 | <=1993 | [Lightscape LSB](formats/l/lightscape-lsb.md) | lsb | 3D model or scene | open tool |
+| <=1993 | [LMS video (Ecco the Dolphin)](formats/e/ecco-lms.md) | lms | animation | open tool |
 | <=1993 | [LucasArts LFD](formats/l/lucasarts-lfd.md) | lfd pnl | animation, game graphics, sprite or bitmap font, raster | open tool |
 | <=1993 | [LucasArts SMUSH film (ANM, SAN, SNM)](formats/l/lucasarts-smush.md) | anm san snm | animation, video | open tool |
 | ~1993 | [Magic Desk icon](formats/m/magic-desk-icon.md) | icn tbi | icon or cursor | open tool |
@@ -1974,6 +1975,7 @@
 | <=1996 | [DVM movie still](formats/d/dvm-movie-still.md) | dvm | raster | open tool |
 | ~1996 | [EA Seattle picture (UNCP)](formats/e/ea-seattle-picture.md) | pic | game graphics, sprite or bitmap font | nothing found |
 | <=1996 | [EasyPhoto DesignWorks document (EZD)](formats/e/easyphoto-designworks.md) | ezd | document, catalogue or container | original software |
+| <=1996 | [Ecstatica II packed background](formats/e/ecstatica-2-background.md) | raw | raster, game graphics, sprite or bitmap font | open tool |
 | <=1996 | [EDGE Diagrammer](formats/e/edge-diagrammer.md) | edg | vector | original software |
 | ~1996 | [EFax](formats/e/efax.md) | efx | fax or scanned page | original software |
 | <=1996 | [ERDAS MapSheets map](formats/m/mapsheets-map.md) | mmp | document, catalogue or container | original software |
@@ -2750,6 +2752,7 @@
 | <=2000 | [Diablo II DT1 tiles](formats/d/diablo-ii-dt1.md) | dt1 | game graphics, sprite or bitmap font | open tool |
 | <=2000 | [DiamondBOX BrightMap](formats/d/diamondbox-brightmap.md) | bump | raster | open tool |
 | <=2000 | [DiceSystem RBP picture](formats/d/dicesystem-rbp.md) | rbp | raster | open tool |
+| <=2000 | [Die Hard Trilogy 2 DHB picture](formats/d/die-hard-trilogy-2-dhb.md) | dhb | raster, game graphics, sprite or bitmap font | open tool |
 | <=2000 | [Die Hard Trilogy 2 TB textures](formats/d/die-hard-trilogy-2-tb.md) | tb | texture | open tool |
 | <=2000 | [Digital Almanac surface map](formats/d/digital-almanac-map.md) | map map24 | texture | original software |
 | <=2000 | [Digital F/X TDIM](formats/d/digital-f-x-tdim.md) | tdim | raster | unproven decoder only |
@@ -2905,6 +2908,7 @@
 | <=2001 | [Colobot model (MOD, TXT)](formats/c/colobot-model.md) | mod txt | 3D model or scene | open tool |
 | <=2001 | [Crash Bandicoot: The Wrath of Cortex texture](formats/w/wrath-of-cortex-txm0.md) | hgo gsc nus | raster, texture | open tool |
 | <=2001 | [Crystal Dynamics !WAR picture](formats/c/crystal-dynamics-war.md) | war | raster, texture | open tool |
+| <=2001 | [D3D mesh (Europe Racer)](formats/e/europe-racer-d3d.md) | d3d | 3D model or scene | open tool |
 | 2001 | [DataDiagrammingML](formats/d/datadiagrammingml.md) | vdx vsx vtx | vector | open tool |
 | <=2001 | [DosStart font](formats/d/dosstart-font.md) | dsf | vector, game graphics, sprite or bitmap font | open tool |
 | <=2001 | [Edgebreaker mesh files (OV table and BEB)](formats/e/edgebreaker-ovtable.md) | ov beb | 3D model or scene | open tool |
@@ -2914,6 +2918,7 @@
 | <=2001 | [EnVideo movie (EVO)](formats/e/envideo-evo.md) | evo | video | closed program only |
 | <=2001 | [EPL (Eltron Programming Language)](formats/e/epl-eltron-programming-language.md) |  | document, catalogue or container | original software |
 | <=2001 | [ERocket Skin](formats/e/erocket-skin.md) | skn | raster | open tool |
+| <=2001 | [Europe Racer IMG picture](formats/e/europe-racer-img.md) | img ind | texture | open tool |
 | <=2001 | [FazeX FGP picture](formats/f/fazex-fgp.md) | fgp | raster | open tool |
 | <=2001 | [FloorPlan 3D plan](formats/f/floorplan-3d-plan.md) | bmf | vector, 3D model or scene | original software |
 | <=2001 | [Fly3D model (F3D)](formats/f/fly3d-f3d.md) | f3d | 3D model or scene | closed program only |
@@ -3070,6 +3075,8 @@
 | <=2002 | [CrazyTalk model (TJM)](formats/c/crazytalk-model.md) | tjm | raster | closed program only |
 | <=2002 | [Data Stitch STX embroidery](formats/d/data-stitch-stx-embroidery.md) | stx | vector | open tool |
 | <=2002 | [DEXIS X-ray image (DEX)](formats/d/dexis-dex.md) | dex | raster | original software |
+| <=2002 | [Dino Crisis 2 DAT and DBS graphics](formats/d/dino-crisis-2-dat.md) | dat dbs tex | raster, game graphics, sprite or bitmap font, texture, document, catalogue or container | open tool |
+| <=2002 | [Dino Crisis 2 PXL picture](formats/d/dino-crisis-2-pxl.md) | pxl | raster, game graphics, sprite or bitmap font | open tool |
 | <=2002 | [Dirt to Daytona textures](formats/d/dirt-to-daytona-textures.md) | img tex | raster, texture | open tool |
 | <=2002 | [Discorp CMP](formats/d/discorp-cmp.md) | cmp | raster | closed program only |
 | <=2002 | [Drome Racers model (MD2)](formats/d/drome-racers-md2.md) | md2 | 3D model or scene | open tool |
@@ -3258,6 +3265,7 @@
 | <=2003 | [Drawing for Children symbol (TXT)](formats/d/drawing-for-children-symbol.md) | txt | 3D model or scene | closed program only |
 | <=2003 | [EDAX SPD and SPC](formats/e/edax-spd.md) | spd ipr lsd spc | scientific or geospatial | open tool |
 | <=2003 | [Embird Studio project (EOF)](formats/e/embird-eof-embroidery.md) | eof | vector | original software |
+| <=2003 | [ESPN NHL Hockey texture](formats/e/espn-nhl-hockey-txtr.md) | iff dat | raster, texture | open tool |
 | <=2003 | [ExHIBIT GYU picture](formats/e/exhibit-gyu.md) | gyu lvg | raster | open tool |
 | <=2003 | [exPressit SE design (EXP)](formats/e/expressit-exp.md) | exp | document, catalogue or container | original software |
 | <=2003 | [eZediaMX project (ZOI, XOI)](formats/e/ezedia-mx.md) | zoi xoi wel | animation, document, catalogue or container | original software |
@@ -3281,6 +3289,7 @@
 | ~2003 | [HGT](formats/h/hgt.md) | hgt | scientific or geospatial | open tool |
 | 2003 | [Homeworld 2 ROT](formats/h/homeworld-2-rot.md) | rot | texture | open tool |
 | ~2003 | [ICER (NASA)](formats/i/icer-nasa.md) | icr | scientific or geospatial | open tool |
+| <=2003 | [Indiana Jones and the Emperor's Tomb MT2 texture](formats/e/emperors-tomb-mt2.md) | mt2 | raster, texture | open tool |
 | 2003 | [Infinity Ward IWI](formats/i/infinity-ward-iwi.md) | iwi | texture | open tool |
 | <=2003 | [Jade engine texture](formats/j/jade-engine-texture.md) | tex pal | texture | open tool |
 | <=2003 | [jetAudio Skin](formats/j/jetaudio-skin.md) | jsk jsc jcsk uib | raster, document, catalogue or container | original software |
@@ -3528,6 +3537,7 @@
 | <=2004 | [To Heart 2 BM2](formats/t/to-heart-2-bm2.md) | bm2 | game graphics, sprite or bitmap font | open tool |
 | <=2004 | [Twinkle Bulbs bulb set (BLB)](formats/t/twinkle-bulbs.md) | blb | icon or cursor, animation | closed program only |
 | <=2004 | [TX2 and TXP textures (Nippon Ichi Software)](formats/n/nippon-ichi-tx2.md) | tx2 txp | texture | open tool |
+| <=2004 | [TXFL/LFXT texture (The Urbz, The Sims 2, Pitfall)](formats/e/edge-of-reality-texture.md) | txfl tgq | raster, texture | open tool |
 | 2004 | [Unified Font Object (UFO)](formats/u/unified-font-object.md) | ufo ufoz glif | vector, document, catalogue or container | library |
 | <=2004 | [Unreal Text File (T3D)](formats/u/unreal-text-t3d.md) | t3d | 3D model or scene | closed program only |
 | 2004 | [Valve Texture Format](formats/v/valve-texture-format.md) | vtf | texture | open tool |
@@ -4020,6 +4030,7 @@
 | 2009 | [Enhanced Image Package (EIP)](formats/e/enhanced-image-package.md) | eip | camera raw | open tool |
 | <=2009 | [ESRF data format (EDF)](formats/e/esrf-data-format.md) | edf | scientific or geospatial | open tool |
 | <=2009 | [FaceFX actors and animation sets](formats/f/facefx-files.md) | facefx animset facefx_ingame animset_ingame fxa fxe fxs fxm fxt | animation, 3D model or scene | open tool |
+| <=2009 | [Farm Mania BIT picture](formats/f/farm-mania-bit.md) | bit | raster, game graphics, sprite or bitmap font | open tool |
 | <=2009 | [Fit2D spreadsheet](formats/f/fit2d-spreadsheet.md) | spr | scientific or geospatial | open tool |
 | <=2009 | [Foster C24 and C25 pictures](formats/f/foster-c24-c25.md) | c24 c25 | raster | open tool |
 | <=2009 | [Game Maker sprite and background files (GMSPR, GMBCK)](formats/g/game-maker-gmspr-gmbck.md) | gmspr gmbck | game graphics, sprite or bitmap font | original software |
@@ -4352,6 +4363,7 @@
 | ~2012 | [IHO S-102 bathymetric surface](formats/i/iho-s-102-bathymetric-surface.md) | h5 | scientific or geospatial | open tool |
 | ~2012 | [ImageZero](formats/i/imagezero.md) |  | raster | open tool |
 | <=2012 | [IMG0 texture (Lone Survivor)](formats/l/lone-survivor-img0.md) | tex | texture | open tool |
+| <=2012 | [IMG0 texture package (Fantasy Earth Zero)](formats/f/fantasy-earth-zero-img0.md) | tex | texture | open tool |
 | <=2012 | [Infinity Engine Enhanced Edition font (FNT)](formats/i/infinity-engine-ee-fnt.md) | fnt | game graphics, sprite or bitmap font | original software |
 | <=2012 | [Inspiration document (ISF)](formats/i/inspiration-document.md) | isf | vector, document, catalogue or container | original software |
 | <=2012 | [KG-Chart cross stitch chart (STH)](formats/k/kg-chart-sth-pattern.md) | sth sthbw sthmb | vector | closed program only |
@@ -5326,7 +5338,6 @@
 |  | [D.O. GGS and GGA pictures](formats/d/d-o-ggs.md) | ggs gga | raster | open tool |
 |  | [D.O. TAN animation](formats/d/d-o-tan.md) | tan | animation, raster | open tool |
 |  | [D.O. VRS picture](formats/d/d-o-vrs.md) | vrs | raster | open tool |
-|  | [D3D mesh (Europe Racer)](formats/e/europe-racer-d3d.md) | d3d | 3D model or scene | open tool |
 |  | [Dahao DHE embroidery](formats/d/dahao-dhe-embroidery.md) | dhe | vector | original software |
 |  | [Dahua DAV](formats/d/dahua-dav.md) | dav | video | open tool |
 |  | [DALiM LiTHO vector page](formats/d/dalim-litho-page.md) | pgs | vector, document, catalogue or container | original software |
@@ -5367,7 +5378,6 @@
 |  | [DiagTransfer chess diagram (DTR)](formats/d/diagtransfer-diagram.md) | dtr | document, catalogue or container | original software |
 |  | [DiaSlide picture and effect (DSP, DSE)](formats/d/diaslide-picture.md) | dsp dse | raster, animation | original software |
 |  | [DICOM resources (RES)](formats/d/dicom-resources.md) | res | document, catalogue or container | closed program only |
-|  | [Die Hard Trilogy 2 DHB picture](formats/d/die-hard-trilogy-2-dhb.md) | dhb | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Digifax G3 page](formats/d/digifax-g3.md) | fax | fax or scanned page | open tool |
 |  | [Digimix CPX](formats/d/digimix-cpx.md) |  | game graphics, sprite or bitmap font | open tool |
 |  | [Digistar II VLA](formats/d/digistar-vla.md) | vla | 3D model or scene, vector | open tool |
@@ -5375,8 +5385,6 @@
 |  | [Digital Pictures film (SGA)](formats/d/digital-pictures-sga.md) | sga | video, game graphics, sprite or bitmap font | open tool |
 |  | [Digital Works TX texture](formats/d/digital-works-tx.md) | tx tmx | raster, texture | open tool |
 |  | [DigitalPro (CMP)](formats/d/digitalpro-cmp.md) | cmp | raster | closed program only |
-|  | [Dino Crisis 2 DAT and DBS graphics](formats/d/dino-crisis-2-dat.md) | dat dbs tex | raster, game graphics, sprite or bitmap font, texture, document, catalogue or container | open tool |
-|  | [Dino Crisis 2 PXL picture](formats/d/dino-crisis-2-pxl.md) | pxl | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Dirac and VC-2](formats/d/dirac-vc2.md) | drc vc2 | video | open tool |
 |  | [DirectX Tool Kit SpriteFont](formats/d/directxtk-spritefont.md) | spritefont | game graphics, sprite or bitmap font | library |
 |  | [Discovery PR1 and AN1 picture](formats/d/discovery-pr1.md) | pr1 an1 | raster, animation | open tool |
@@ -5415,7 +5423,6 @@
 |  | [EasyWorship schedule (EWS, EWSX)](formats/e/easyworship-schedule.md) | ews ewsx | document, catalogue or container | open tool |
 |  | [Eclipse picture file (FRT)](formats/e/eclipse-frt.md) | frt | game graphics, sprite or bitmap font, animation | open tool |
 |  | [Eclipse UML2 Tools diagram](formats/e/eclipse-uml2-tools-diagram.md) | umlclass_diagram umlstatemachine_diagram | vector | open tool |
-|  | [Ecstatica II packed background](formats/e/ecstatica-2-background.md) | raw | raster, game graphics, sprite or bitmap font | open tool |
 |  | [EdgeWise point cloud (C3DB, C3PTX)](formats/e/edgewise-c3db.md) | c3db c3ptx | 3D model or scene, scientific or geospatial | library |
 |  | [EDIGéO](formats/e/edigeo.md) | thf gen geo dic scd qal vec | vector, scientific or geospatial | open tool |
 |  | [Edje theme](formats/e/edje-theme.md) | edj | document, catalogue or container, raster, vector | open tool |
@@ -5471,7 +5478,6 @@
 |  | [Eschalon compressed font (ECMP)](formats/e/eschalon-compressed-font.md) | ecmp | font | original software |
 |  | [ESO-MIDAS image](formats/e/eso-midas-bdf.md) | bdf | raster, scientific or geospatial | original software |
 |  | [ESPN National Hockey Night texture](formats/e/espn-national-hockey-night-texture.md) | bin | texture | open tool |
-|  | [ESPN NHL Hockey texture](formats/e/espn-nhl-hockey-txtr.md) | iff dat | raster, texture | open tool |
 |  | [Esri file geodatabase (GDB)](formats/e/esri-file-geodatabase.md) | gdb gdbtable gdbtablx gdbindexes atx spx | scientific or geospatial, vector, raster | library |
 |  | [Essential FTIR plot layout](formats/e/essential-ftir-plot-layout.md) | eftir_layout | vector, scientific or geospatial | original software |
 |  | [Eternal Lands model (E3D)](formats/e/eternal-lands-e3d.md) | e3d | 3D model or scene | open tool |
@@ -5479,7 +5485,6 @@
 |  | [Eternity SGF picture](formats/e/eternity-sgf.md) | sgf | raster | open tool |
 |  | [Ethornell BGI raw picture](formats/e/ethornell-bgi.md) | bgi bg _bg | raster | open tool |
 |  | [ETILABEL label (ETT)](formats/e/etilabel-label.md) | ett | vector, document, catalogue or container | original software |
-|  | [Europe Racer IMG picture](formats/e/europe-racer-img.md) | img ind | texture | open tool |
 |  | [Eurotherm Review QuickChart (URQ)](formats/e/eurotherm-review-quickchart.md) | urq | document, catalogue or container | original software |
 |  | [Eushully GP picture](formats/e/eushully-gp.md) |  | raster | open tool |
 |  | [Event Horizons MOV film](formats/e/event-horizons-mov.md) | mov | animation | open tool |
@@ -5503,7 +5508,6 @@
 |  | [Fallout Tactics tile](formats/f/fallout-tactics-til.md) | til | game graphics, sprite or bitmap font | open tool |
 |  | [Family Historian diagram type (FHD, FHDX)](formats/f/family-historian-diagram.md) | fhd fhdx | vector | original software |
 |  | [Fan Screen Demo (FAN)](formats/f/fan-screen-demo.md) | fan | raster | closed program only |
-|  | [Farm Mania BIT picture](formats/f/farm-mania-bit.md) | bit | raster, game graphics, sprite or bitmap font | open tool |
 |  | [FARSITE landscape file (LCP)](formats/f/farsite-lcp.md) | lcp | scientific or geospatial | library |
 |  | [fCoder film (FLM)](formats/f/fcoder-film.md) | flm | document, catalogue or container | closed program only |
 |  | [FEZ font (FEZFONT)](formats/f/fezfont.md) | json png | game graphics, sprite or bitmap font | open tool |
@@ -5703,7 +5707,6 @@
 |  | [ImageLab pixel attributes map (PCMP)](formats/i/imagelab-pcmp.md) | pcmp | scientific or geospatial | original software |
 |  | [Imagerie Personnelle (SKN)](formats/i/imagerie-personnelle-skn.md) | skn | raster | closed program only |
 |  | [Imagination Pilots Matte Animation](formats/i/imagination-pilots-matte.md) | avi | video, game graphics, sprite or bitmap font | open tool |
-|  | [IMG0 texture package (Fantasy Earth Zero)](formats/f/fantasy-earth-zero-img0.md) | tex | texture | open tool |
 |  | [iMindMap map (IMX)](formats/i/imindmap.md) | imx imm imtx | vector, document, catalogue or container | closed program only |
 |  | [IMP animation (Amstrad CPC)](formats/c/cpc-imp-animation.md) | imp | raster, animation, game graphics, sprite or bitmap font | open tool |
 |  | [ImpDraw v2 screen (Amstrad CPC)](formats/i/impdraw-screen.md) | scr | raster | open tool |
@@ -5712,7 +5715,6 @@
 |  | [IncrediFlash animation](formats/i/incrediflash-animation.md) | ifl | animation | nothing found |
 |  | [IncrediMail notifier](formats/i/incredimail-notifier.md) | imn | animation, document, catalogue or container | original software |
 |  | [InDesign Markup Language (IDML)](formats/i/indesign-idml.md) | idml idms icml icmt icma icap idap | document, catalogue or container, vector | library |
-|  | [Indiana Jones and the Emperor's Tomb MT2 texture](formats/e/emperors-tomb-mt2.md) | mt2 | raster, texture | open tool |
 |  | [Indigo Image (IGI)](formats/i/indigo-image-igi.md) | igi | raster | open tool |
 |  | [IndigoVision 8000 recording (IV8)](formats/i/indigovision-iv8.md) | mpg | video | open tool |
 |  | [InfiRay thermal image (IRG)](formats/i/infiray-irg.md) | irg | raster, scientific or geospatial | library |
@@ -5845,7 +5847,6 @@
 |  | [Living Scenes (LPS, SAW)](formats/l/living-scenes.md) | lps saw | raster | closed program only |
 |  | [Lixel CyberColor (LCC, LCC2)](formats/l/lcc-xgrids-gaussian-splats.md) | lcc lcc2 lci bin | 3D model or scene | open tool |
 |  | [LMLM4](formats/l/lmlm4.md) | lml | video | open tool |
-|  | [LMS video (Ecco the Dolphin)](formats/e/ecco-lms.md) | lms | animation | open tool |
 |  | [Loksim3D object (L3DOBJ)](formats/l/loksim3d-object.md) | l3dobj l3dgrp | 3D model or scene | open tool |
 |  | [Longer Orange sliced model (LGS)](formats/l/longer-orange-lgs.md) | lgs lgs30 lgs120 lgs4k | raster | library |
 |  | [Loopy model (LOOPY)](formats/l/loopy.md) | loopy | vector | open tool |
@@ -6480,7 +6481,6 @@
 |  | [Turbo Cross design (TBX)](formats/t/turbo-cross-pattern.md) | tbx | vector | closed program only |
 |  | [Twixl article and publication](formats/t/twixl-article-publication.md) | article publication | document, catalogue or container | original software |
 |  | [TWS picture or icon (MetaGraphics)](formats/t/tws-icon.md) | icn | icon or cursor | nothing found |
-|  | [TXFL/LFXT texture (The Urbz, The Sims 2, Pitfall)](formats/e/edge-of-reality-texture.md) | txfl tgq | raster, texture | open tool |
 |  | [TXG, XGTL and CBG textures (PlayStation Portable)](formats/p/psp-txg.md) | txg | texture | open tool |
 |  | [TXP texture set (Hatsune Miku: Project Diva)](formats/p/project-diva-txd.md) | txd txi bin | texture | open tool |
 |  | [U-Me Soft ike bitmap](formats/u/u-me-soft-ike-bitmap.md) | bmp | raster | open tool |

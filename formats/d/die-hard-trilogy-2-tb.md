@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tb"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["n-Space"]
 first_released: "<=2000"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Die Hard Trilogy 2 TB textures
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Perhaps a changed copy: [Die Hard Trilogy 2](https://archive.org/details/die-hard-trilogy-2-pc-game-ri-p) (Windows, 2000). It is called a "rip", which often means that parts were left out.
+- Changed copy: [Die Hard Trilogy 2: Viva Las Vegas](https://archive.org/details/1-5_20260513) (Windows, 2000), a Russian and English edition by 7th Wolf Multimedia
+
+No unchanged copy was found. None of them was opened for this page.
 
 ## Related formats
 
@@ -97,3 +100,4 @@ A pixel has 2 bytes, RGB565, the low byte first. In a picture with several sizes
 - Date: <https://en.wikipedia.org/wiki/Die_Hard_Trilogy_2:_Viva_Las_Vegas>
 - [`Viewer_TB_TBTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TB_TBTEX.java)
 - [`Plugin_TB`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_TB.java)
+- Maker: <https://en.wikipedia.org/wiki/Die_Hard_Trilogy_2:_Viva_Las_Vegas>

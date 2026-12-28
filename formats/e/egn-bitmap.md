@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The games and the engine are not known, so there was no program to look for.
 
 ## Related formats
 

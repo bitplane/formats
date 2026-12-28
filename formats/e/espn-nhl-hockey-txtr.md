@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["iff", "dat"]
 mime_types: []
 platforms: ["PlayStation 2", "Xbox"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Kush Games"]
+first_released: "<=2003"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # ESPN NHL Hockey texture
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ESPN NHL Hockey](https://archive.org/details/espn-nhl-hockey-.-xbox) (Xbox)
+- [Copy for reviewers](https://archive.org/details/ESPNNHLHockeyAug212003prototype) (PlayStation 2, August 2003)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -85,7 +88,7 @@ The palette is in the last 1,024 bytes of the block: 256 colours of red, green, 
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/ESPN_NHL_Hockey>
 - [Game Extractor, `Plugin_DAT_96.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_DAT_96.java)
 - [Game Extractor, `Viewer_DAT_96_DATTEX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_96_DATTEX.java)
 - [Game Extractor, `Viewer_DAT_DAT_IFF_TXTR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_DAT_IFF_TXTR.java)

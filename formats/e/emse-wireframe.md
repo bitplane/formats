@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+No copy was found. The items of the Internet Archive were searched by title. The old address of the maker, sourcesignal.com, no longer exists, and the pages about EMSE at NITRC refuse automated readers.
 
 ## Related formats
 

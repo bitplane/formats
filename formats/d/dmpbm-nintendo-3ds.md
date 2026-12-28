@@ -6,7 +6,7 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["dmpbm"]
 mime_types: []
 platforms: ["Nintendo 3DS"]
-developers: []
+developers: ["Atlus"]
 first_released: ">=2011"
 date_basis: "sourced limit: the year the console came out"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # DMPBM (Nintendo 3DS)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Devil Survivor Overclocked](https://archive.org/details/LNA-CTR-AMTE-USA_Rev1) (Nintendo 3DS, American edition, revision 1). It was not opened for this page.
 
 ## Related formats
 

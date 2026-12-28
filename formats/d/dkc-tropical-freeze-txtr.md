@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["txtr"]
 mime_types: []
 platforms: ["Wii U", "Nintendo Switch"]
-developers: []
+developers: ["Retro Studios"]
 first_released: "<=2014"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # TXTR (Donkey Kong Country: Tropical Freeze)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Donkey Kong Country: Tropical Freeze](https://archive.org/details/donkey-kong-country-tropical-freeze-0005000010137-f-00) (Wii U). Its page calls it uncompressed. It was not opened for this page.
 
 ## Related formats
 
@@ -99,3 +99,4 @@ LZSS works in units of 1, 2 or 4 bytes for methods 1, 2 and 3. A byte with 8 fla
 - [`TXTR.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/DKCTF/FileData/TXTR.cs)
 - [`CTexture.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/DKCTF/CTexture.cs)
 - [`IOFileExtension.cs`](https://github.com/KillzXGaming/Switch-Toolbox/blob/70aae263da606733e720c97c7dd0e0ae24131594/File_Format_Library/FileFormats/DKCTF/FileData/IOFileExtension.cs)
+- Maker: <https://en.wikipedia.org/wiki/Donkey_Kong_Country:_Tropical_Freeze>

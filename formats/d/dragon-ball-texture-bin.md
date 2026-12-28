@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The reader does not name the game, so there was no program to look for.
 
 ## Related formats
 

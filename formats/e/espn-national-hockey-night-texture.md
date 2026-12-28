@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of the game was found. The items of the Internet Archive were searched by title. It has a [manual](https://archive.org/details/ps2_ESPN_National_Hockey_Night_USA) of the version for the PlayStation 2.
 
 ## Related formats
 

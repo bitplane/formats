@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+It is not known which game is meant. The Internet Archive was searched for the games of the series, and no file list shows such a file.
 
 ## Related formats
 

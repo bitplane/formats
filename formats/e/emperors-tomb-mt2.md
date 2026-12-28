@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["mt2"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["The Collective"]
+first_released: "<=2003"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification", "documentation", "original software"]
+needs: ["date", "samples", "specification", "documentation"]
 ---
 
 # Indiana Jones and the Emperor's Tomb MT2 texture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Changed copy: [the PlayStation 2 version](https://archive.org/details/indiana-jones-and-the-emperors-tomb-1_202608), an unofficial edition translated into Russian. No unchanged copy of this version was found.
+- [Windows version](https://archive.org/details/indiana-jones-and-the-emperors-tomb-europe-en-fr-de-es-it) (European edition, 2003), also at [Steam](https://store.steampowered.com/app/560430) and [GOG](https://www.gog.com/en/game/indiana_jones_and_the_emperors_tomb)
+
+None of them was opened for this page. Whether the Windows version has files of this kind is not known.
 
 ## Related formats
 
@@ -89,5 +92,5 @@ Numbers have the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Emperor%27s_Tomb>
 - [Game Extractor, `Viewer_PAK_73_MT2.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PAK_73_MT2.java)

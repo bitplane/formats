@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["ftc"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Falcon True Color
@@ -64,7 +64,7 @@ None found yet.
 
 ## Original software
 
-None found yet.
+The program that first used the format is not known. A program that comes with such pictures is Photo Show Pro for the Atari Falcon: a [demo](http://cd.textfiles.com/atarilibrary/atari_cd06/TRYB4BUY/P_SHO_FA/) (`PSP_DEMO.PRG`) is on an Atari CD, and there is a [French manual](https://archive.org/details/atari-photo-show-pro-manuel-francais). None of them was opened for this page.
 
 ## Related formats
 

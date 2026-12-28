@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["lms"]
 mime_types: []
 platforms: ["Sega CD"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Novotrade International"]
+first_released: "<=1993"
+date_basis: "sourced limit: the year of the CD"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # LMS video (Ecco the Dolphin)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ecco the Dolphin](https://archive.org/details/ecco-the-dolphin-eu-1993-action-adventure-sega-cd-mega-cd) (Sega CD, European, Japanese and American editions, 1993). It was not opened for this page.
 
 ## Related formats
 
@@ -80,5 +80,6 @@ The file has no header. It is a row of groups with 12 frames each:
 
 ## Sources
 
-- Date: no source
+- Date: [Ecco the Dolphin](https://archive.org/details/ecco-the-dolphin-eu-1993-action-adventure-sega-cd-mega-cd)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
+- Maker: <https://en.wikipedia.org/wiki/Ecco_the_Dolphin_(video_game)>

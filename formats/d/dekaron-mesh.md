@@ -63,7 +63,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+The game is still offered by [Papaya Play](https://www.papayaplay.com/dekaron.do). The page for its download could not be reached, and the items of the Internet Archive, searched by title, have no copy.
 
 ## Related formats
 

@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font", "document, catalogue or containe
 extensions: ["pgf"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Sierra On-Line"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # The Time Warp of Dr. Brain PGF pictures
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Time Warp of Dr. Brain](https://archive.org/details/the-time-warp-of-dr-brain) (CD, 1996)
+- [Revision 1](https://archive.org/details/the-time-warp-of-dr.-brain-rev-1-pc-and-mac.-7z) (CD for Windows and Mac, 1997)
+- [Mac version](https://archive.org/details/the-time-warp-of-dr-brain_mac)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -74,3 +78,4 @@ Numbers have the low byte first.
 - Date: <https://en.wikipedia.org/wiki/The_Time_Warp_of_Dr._Brain>
 - [`Viewer_PGF_PGFTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PGF_PGFTEX.java)
 - [`Plugin_PGF`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_PGF.java)
+- Maker: <https://en.wikipedia.org/wiki/The_Time_Warp_of_Dr._Brain>

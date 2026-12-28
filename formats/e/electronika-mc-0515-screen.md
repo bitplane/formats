@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+It is not known which program wrote these files. A [collection of software](https://github.com/vvv104/ms0515-software/blob/4556afc2a529dd5a107c19575c19ad15ab63d8f7/README.md) for the computer has a paint program, [Art Studio](https://github.com/vvv104/ms0515-software/blob/4556afc2a529dd5a107c19575c19ad15ab63d8f7/software/apps/ART.SAV), but whether it wrote this format is not known. It was not opened for this page.
 
 ## Related formats
 
@@ -62,7 +62,7 @@ From RECOIL: 640 by 200 pixels, one bit each. No compression.
 
 ## Open questions and notes
 
-None recorded yet.
+- The [same collection](https://github.com/vvv104/ms0515-software/blob/4556afc2a529dd5a107c19575c19ad15ab63d8f7/CATALOG.md) has screen copies with the same ending and another size: 16,384 bytes, 320 by 200 in colour. They are not this format.
 
 ## Sources
 

@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["dxt"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Milestone"]
 first_released: "<=2006"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Evolution GT DXT texture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Evolution GT](https://archive.org/details/evolution-gt_202308) (Windows, DVD)
+- [Another copy](https://archive.org/details/EvolutionGTISO) (2006)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -78,3 +81,4 @@ Numbers have the low byte first.
 
 - Date: <https://en.wikipedia.org/wiki/Evolution_GT>
 - [`Viewer_PARTIMAGES_DXT_DXT`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PARTIMAGES_DXT_DXT.java)
+- Maker: <https://en.wikipedia.org/wiki/Evolution_GT>

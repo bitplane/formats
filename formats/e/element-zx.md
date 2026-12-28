@@ -58,7 +58,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+No program was found. The items of the Internet Archive were searched by the name of the computer. The forum of Spectrum Computing, which has a thread about the format, refuses automated readers.
 
 ## Related formats
 

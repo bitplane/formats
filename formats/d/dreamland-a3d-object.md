@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software"]
+needs: ["developer", "samples"]
 ---
 
 # Dreamland object (A3D)
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dreamland](https://archive.org/details/dreamland_202510) (Windows, Big Fish Games, 2011). It is probably the game: by its list it has an archive called `AGameEngine.pak`. It was not opened for this page.
 
 ## Related formats
 

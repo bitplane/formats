@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The reader does not name the program or game. The lists of four DOS games by Event Horizon Software (DarkSpyre, Dusk of the Gods, The Summoning and Veil of Darkness) show no `.MOV` file.
 
 ## Related formats
 

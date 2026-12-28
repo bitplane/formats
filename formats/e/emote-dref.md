@@ -6,7 +6,7 @@ kinds: ["raster", "document, catalogue or container"]
 extensions: ["dref"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["M2"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The maker of E-mote, M2, offers the free edition of its tool, [E-mote Free Movie Maker](https://emote.mtwo.co.jp/download/), with templates, in Japanese. It was not opened for this page. Whether it writes files of this kind is not known. No game was found; the format was only looked for under the name of the engine.
 
 ## Related formats
 

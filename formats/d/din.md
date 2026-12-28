@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+The program that wrote these files is not known. The list of graphics programs at [Atari Online](<https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Envision>), in Polish, has no entry with this name.
 
 ## Related formats
 

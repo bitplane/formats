@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font", "texture", "document, 
 extensions: ["dat", "dbs", "tex"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Capcom"]
+first_released: "<=2002"
+date_basis: "sourced limit: the year of the Windows version"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Dino Crisis 2 DAT and DBS graphics
@@ -59,7 +59,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dino Crisis 2](https://store.steampowered.com/app/4249140) at Steam (Windows, 2026) and at [GOG](https://www.gog.com/en/game/dino_crisis_2)
+- [Dino Crisis 2 PC](https://archive.org/details/dino-crisis-2-pc_202506)
+
+None of them was opened for this page. Whether the new editions keep the old files is not known.
 
 ## Related formats
 
@@ -107,7 +110,7 @@ In kind 6 the unpacked picture is a series of tiles of 32 × 32 cells, 2,048 byt
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Dino_Crisis_2>
 - [Game Extractor, `Plugin_TEX_5.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_TEX_5.java)
 - [Game Extractor, `Viewer_TEX_5_PXL.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX_5_PXL.java)
 - [`dc2dat.py`](https://github.com/andruxaster/dino-crisis2-pc-recomp/blob/ef8ec9ef45f89ebfff65f7e34979396c4247f555/tools/dc2dat.py)

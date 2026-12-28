@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["gfb"]
 mime_types: []
 platforms: ["Atari ST", "Atari STE"]
-developers: []
+developers: ["Computer Fenestrations"]
 first_released: "?1991"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["gfb"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # DeskPic
@@ -52,7 +52,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Desk_Pic](https://atariuptodate.de/en/10905/desk-pic) at AtariUpToDate, with links to two disks of public domain software that hold it
+- [GEMFrac 2.2](https://atariuptodate.de/en/3547/gemfrac) (1989) at the same place, a program for fractals. It is probably the GemFrac for which the format was first made.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -83,7 +86,7 @@ The following data can be found in this image format:
 
 ## Open questions and notes
 
-The page about DeskPic 1.05 on Atariuptodate, linked by the ArchiveTeam wiki, is gone. No year was found.
+The [page about Desk_Pic](https://atariuptodate.de/en/10905/desk-pic) on AtariUpToDate gives neither a version nor a year.
 
 ## Sources
 
@@ -91,3 +94,4 @@ The page about DeskPic 1.05 on Atariuptodate, linked by the ArchiveTeam wiki, is
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DeskPic), CC0
 - [recoil: `recoil.fu` line 13228](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L13228)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DeskPic Bitmap)
+- Maker: <https://atariuptodate.de/en/10905/desk-pic>

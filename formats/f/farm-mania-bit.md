@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["bit"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Realore Studios"]
+first_released: "<=2009"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Farm Mania BIT picture
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Farm Mania](https://archive.org/details/reflexive_farmmania) (Windows)
+- [Farm Mania Collection](https://archive.org/details/farm-mania-collection) (Windows, German edition, 2009)
+- [Farm Mania 2](https://archive.org/details/ab_farmmania2), also at [Steam](https://store.steampowered.com/app/573710) (2018)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -86,5 +90,5 @@ Numbers have the low byte first. The top row comes first, and nothing is packed.
 
 ## Sources
 
-- Date: no source
+- Date: [Farm Mania Collection](https://archive.org/details/farm-mania-collection)
 - [Game Extractor, `Viewer_PAK_41_BIT_BIT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PAK_41_BIT_BIT.java)

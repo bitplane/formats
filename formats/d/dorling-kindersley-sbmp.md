@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["sbm"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Dorling Kindersley"]
 first_released: "~1994"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["dorlingKindersleySBMP"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Dorling Kindersley SBMP
@@ -49,10 +49,11 @@ None found yet.
 ## Samples
 
 - [dexvert samples: dorlingKindersleySBMP](https://sembiance.com/fileFormatSamples/image/dorlingKindersleySBMP/)
+- The CD of the [World Reference Atlas](https://archive.org/details/dorling-kindersley-world-reference-atlas) has many `.SBM` files of May 1995, by its list, for example `AF2CO/AFGH/AFGH2M.SBM`. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [Dorling Kindersley World Reference Atlas](https://archive.org/details/dorling-kindersley-world-reference-atlas) (CD, 1995). It was not opened for this page.
 
 ## Related formats
 

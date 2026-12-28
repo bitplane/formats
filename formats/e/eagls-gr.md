@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No game or copy of the engine was found. The items of the Internet Archive were searched by the name of the engine.
 
 ## Related formats
 

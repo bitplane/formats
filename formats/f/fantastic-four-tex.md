@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tex"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
+developers: ["7 Studios"]
 first_released: "<=2005"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Fantastic Four TEX texture
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [data_x1.fs.zip](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/485_data_x1.fs.zip), from a [thread at XeNTaX](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/GRAF%20for%20Fantastic%20Four_1610.md): from an archive of Fantastic 4. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [Fantastic 4](https://archive.org/details/Fantastic4May142005prototype) (PlayStation 2, a prototype of 2005). Its page says it is almost the same as the American game. It was not opened for this page.
+
+The Sopranos: Road to Respect was not found.
 
 ## Related formats
 
@@ -84,3 +86,4 @@ Without a palette, the pixels are red, green, blue and opacity. With a palette t
 
 - Date: <https://en.wikipedia.org/wiki/Fantastic_Four_(2005_video_game)>
 - [`Viewer_TEX2_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TEX2_TEX.java)
+- Maker: <https://en.wikipedia.org/wiki/Fantastic_Four_(2005_video_game)> and <https://en.wikipedia.org/wiki/The_Sopranos:_Road_to_Respect>

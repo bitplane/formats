@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["dpg"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["BAP Interactive"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # DPEG film (Bloodwings)
@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The [CD of the game](https://archive.org/details/bloodwings-pumpkinheads-revenge) has the films, by its list, for example `1TO2.DPG`. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [Bloodwings: Pumpkinhead's Revenge](https://archive.org/details/bloodwings-pumpkinheads-revenge) (DOS, CD, 1995). It was not opened for this page.
 
 ## Related formats
 
@@ -121,3 +121,4 @@ With flag 2 the picture is a palette (768 bytes as above) and all pixels. With f
 
 - Date: <https://en.wikipedia.org/wiki/Bloodwings:_Pumpkinhead%27s_Revenge>
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
+- Maker: <https://en.wikipedia.org/wiki/Bloodwings:_Pumpkinhead%27s_Revenge>

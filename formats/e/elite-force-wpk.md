@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The game was not found. A [thread at XeNTaX](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/MMOFPS%20Elite%20Force%20Model%20Format_9704.md) calls it an online shooting game from China and Taiwan. The items of the Internet Archive were searched by title, and a web search was made.
 
 ## Related formats
 

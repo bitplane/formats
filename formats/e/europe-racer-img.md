@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["img", "ind"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Davilex"]
+first_released: "<=2001"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Europe Racer IMG picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Europe Racer 1.0.0.31](https://archive.org/details/Davilex_Europe_Racer_Xposiv) (Windows, British edition by Xplosiv, 2003). It was not opened for this page.
 
 ## Related formats
 
@@ -75,6 +75,6 @@ The palette isn't in the picture. Where it is isn't known.
 
 ## Sources
 
-- Date: no source
+- Date: <https://psxdatacenter.com/games/P/E/SLES-03415.html>
 - [`Viewer_IMG_9_IMGTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_IMG_9_IMGTEX.java)
 - [`Plugin_IMG_9`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_IMG_9.java)

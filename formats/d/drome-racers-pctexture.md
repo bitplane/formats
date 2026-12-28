@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["pctexture", "xbxtexture"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Attention to Detail"]
 first_released: "<=2002"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Drome Racers PCTEXTURE
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Drome Racers](https://archive.org/details/DromeRacers041572002) (Windows, CD, 2002)
+- [Xbox version](https://archive.org/details/lego-drome-racers-xbox), never sold, of 11 July 2003
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -92,3 +95,4 @@ The bottom row comes first.
 
 - Date: <https://en.wikipedia.org/wiki/Drome_Racers>
 - [`Viewer_GTC_PCTEXTURE_2TCP`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_GTC_PCTEXTURE_2TCP.java)
+- Maker: <https://en.wikipedia.org/wiki/Drome_Racers>

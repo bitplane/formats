@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fnt"]
 mime_types: []
 platforms: ["PlayStation"]
-developers: []
+developers: ["Teeny Weeny Games", "Perfect 10 Productions"]
 first_released: ""
 date_basis: "no source for the Japanese version"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Discworld Japanese font (MULTIBYT.FNT)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The Japanese version for the PlayStation was not found. The Internet Archive, searched by title and maker, has the [American version](https://archive.org/details/psx_discwrld) (PlayStation, 1995), which may not have this file. It was not opened for this page.
 
 ## Related formats
 
@@ -74,3 +74,4 @@ Pixel 1 is black and pixel 2 is white. Everything else is clear. Which character
 ## Sources
 
 - [`psx_japan_font.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/tinsel/psx_japan_font.cpp)
+- Maker: <https://en.wikipedia.org/wiki/Discworld_(video_game)>

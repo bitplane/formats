@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["map"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
+developers: ["Darren Schebek"]
 first_released: "1986"
 date_basis: "sourced"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["envision"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Envision
@@ -47,10 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: envision](https://sembiance.com/fileFormatSamples/image/envision/)
+- [AP0185 Envision Tools](https://archive.org/details/atr_AP0185-Envision-Tools), a disk with `ISLAND.MAP`, `PRYLL.MAP` and `NCC1701.MAP`. It was not opened for this page.
 
 ## Original software
 
-None found yet.
+- [Envision with its source code](https://archive.org/details/AtariEnvisionSourceCode) (Atari 8-bit, 1986)
+- [Envision](<https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Envision>) at Atari Online, in Polish: a disk with two sides
+
+None of them was opened for this page.
 
 ## Related formats
 

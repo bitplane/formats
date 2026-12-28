@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Gearbox Software", "3D Realms"]
 first_released: "<=2011"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Duke Nukem Forever texture
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [TextureDirectory.zip](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/4288_TextureDirectory.zip), from a [thread at XeNTaX](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Duke%20Nukem%20Forever%20.dat_6719.md): the list of the textures. It was not opened for this page.
+- The [demo](https://archive.org/details/DukeForeverDemo) has the pictures, by its list, for example `Textures/Compiled/CompTextures000.dat`.
 
 ## Original software
 
-None recorded yet.
+- [Duke Nukem Forever Demo](https://archive.org/details/DukeForeverDemo) (Windows, June 2011)
+- [Duke Nukem Forever](https://store.steampowered.com/app/57900) at Steam (2011)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -98,3 +102,4 @@ At the place of the pixels comes their length as a short number and then the pix
 - Date: <https://en.wikipedia.org/wiki/Duke_Nukem_Forever>
 - [`Viewer_DAT_RIDT_DXTMIPMAP`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_RIDT_DXTMIPMAP.java)
 - [`Plugin_DAT_RIDT`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_DAT_RIDT.java)
+- Makers: <https://en.wikipedia.org/wiki/Duke_Nukem_Forever> and [the demo](https://archive.org/details/DukeForeverDemo)
