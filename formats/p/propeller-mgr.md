@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Bullet Butlers](https://archive.org/details/bullet-butlers-juudan-no-kanata) (Boost On, 2012, PlayStation Portable)
+- [Ayakashibito](https://archive.org/details/ayakashibito-genyou-ibunroku-portable) (HuneX, 2009, PlayStation Portable)
+
+These are versions of propeller's games by other makers. Whether they have files of this kind isn't known.
 
 ## Related formats
 

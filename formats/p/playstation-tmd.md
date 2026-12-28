@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # PlayStation TMD model
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [TMD (PlayStation), at Just Solve the File Format Problem](http://fileformats.archiveteam.org/wiki/TMD_(PlayStation)): a description of the layout, taken from the ReWiki
 - [TMDParser.cs](https://github.com/rickomax/psxprev/blob/6de12c342933c24fdf544f49efe1b641d7f8dc2b/Common/Parsers/TMDParser.cs) and [TMDHelper.cs](https://github.com/rickomax/psxprev/blob/6de12c342933c24fdf544f49efe1b641d7f8dc2b/Common/Parsers/TMDHelper.cs) of PSXPrev: the reader of the headers and of the drawing packets
+- [Net Yaroze, documentation](https://archive.org/details/NetYarozeDocumentation): user guide and library reference by Sony
 
 ## Samples
 
@@ -51,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PlayStation SDK 4.4](https://archive.org/details/playstation-sdk_202301) (Sony, Japan)
+- [PSY-Q for the PlayStation](https://archive.org/details/disc-2.7z_202504) (1995)
+- [PsyQ SDK 4.6](https://archive.org/details/psyq-sdk) (Sony). Changed copy: "altered and messy", by its description; no unchanged copy of this version was found
 
 ## Related formats
 

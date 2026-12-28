@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples"]
 ---
 
 # PicoQuant PicoHarp T3 data (PT3)
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [pt3file.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/pt3file.c), Gwyddion's reader, in a copy of its source on GitHub
+- [PicoHarp 300, manual](https://downloads.picoquant.com/manuals/discontinued/PicoHarp300_Manual.pdf) by PicoQuant
 
 ## Samples
 
@@ -50,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PicoHarp 300 software 3.0.0.3](https://downloads.picoquant.com/software/PicoHarp300/PicoHarp300_SW_and_DLL_v3_0_0_3.zip): the program of the instrument, for Windows
+- [SymPhoTime 64 2.11](https://downloads.picoquant.com/software/SPT64/SymPhoTime64_v2_11.zip): the maker's program for evaluation
+- [PicoQuant, downloads](https://www.picoquant.com/downloads/): the maker's page
 
 ## Related formats
 

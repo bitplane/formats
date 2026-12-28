@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Penguin Works PXL picture
@@ -51,7 +51,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ryouki no Ori: Chapter 4](https://archive.org/details/ryouki-no-ori-4) (Penguin Works, 2002, Windows). Changed copy: patched in December 2023, by its description; no unchanged copy was found
+- [Aoki Shinjuku](https://archive.org/details/aoki-shinjuku) (Penguin Works, published by Nihon Plantech, 25 August 1999, Windows)
 
 ## Related formats
 

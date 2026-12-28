@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org have none of the games that are known to use it (Gin no Hebi Kuro no Tsuki, 2003, and a game by Lakshmi, 2004), and the web archive's list for project-myu.com is empty.
 
 ## Related formats
 

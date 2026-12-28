@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Playdate font (PFT, FNT)
@@ -54,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Playdate SDK](https://play.date/dev/): the maker's page, with the kit for Windows, macOS and Linux
+- [Playdate SDK 2.5.0](https://archive.org/details/playdate-sdk-2.5.0) (Panic, Windows)
+- [Playdate SDK 2.0.0](https://archive.org/details/playdate-sdk-2.0.0) (Panic, July 2023, Windows)
+- [Playdate SDK 1.13.2](https://archive.org/details/playdate-sdk-1.13.2) (Panic)
+- [Playdate SDK 1.12.3](https://archive.org/details/playdate-sdk-1.12.3) (Panic)
 
 ## Related formats
 

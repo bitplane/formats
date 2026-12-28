@@ -2032,6 +2032,7 @@
 | 1996 | [LBX graphics and fonts (Master of Orion II)](formats/m/master-of-orion-2-lbx.md) | lbx | animation, game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | <=1996 | [Lightning Strike](formats/l/lightning-strike.md) | cod | raster | original software |
 | ~1996 | [Little Draw](formats/l/little-draw.md) | ldw | raster | nothing found |
+| <=1996 | [LMF film (PowerSlave)](formats/p/powerslave-lmf.md) | mov | animation | open tool |
 | <=1996 | [LogoArt drawing](formats/l/logoart-drawing.md) | art | vector | original software |
 | 1996 | [LONI triangle model](formats/l/loni-triangle-model.md) | tm | 3D model or scene | documentation only |
 | <=1996 | [Lynxx CCD image](formats/l/lynxx-ccd.md) | ccd | raster, scientific or geospatial | nothing found |
@@ -2247,7 +2248,6 @@
 | <=1997 | [KKnD map (MAPD)](formats/k/kknd-mapd.md) | mapd | game graphics, sprite or bitmap font, raster | open tool |
 | <=1997 | [Kodak Photo-Enhancer (TOL)](formats/p/photoenhancer-tol.md) | tol | raster | original software |
 | <=1997 | [Liberty IM](formats/l/liberty-im.md) | im | raster | original software |
-| <=1997 | [LMF film (PowerSlave)](formats/p/powerslave-lmf.md) | mov | animation | open tool |
 | <=1997 | [Lucasfilm picture](formats/l/lucasfilm-picture.md) | lff | raster | open tool |
 | <=1997 | [LuraWave](formats/l/lurawave.md) | lwf | raster | closed program only |
 | <=1997 | [LZANIM animation](formats/l/lzanim-lza.md) | lza | animation | unproven decoder only |

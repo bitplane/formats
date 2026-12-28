@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # PlayStation All-Stars Battle Royale model (CSKN)
@@ -51,7 +51,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PlayStation All-Stars Battle Royale, American disc](https://archive.org/details/play-station-all-stars-battle-royale-bcus-98472) (2012, PlayStation 3)
+- [PlayStation All-Stars Battle Royale, European version](https://archive.org/details/play-station-all-stars-battle-royale-europe-ps3) (SuperBot Entertainment and Sony, 20 November 2012, PlayStation 3)
 
 ## Related formats
 

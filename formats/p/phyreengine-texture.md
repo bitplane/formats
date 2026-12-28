@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "versions", "original software"]
+needs: ["date", "samples", "documentation", "versions"]
 ---
 
 # PhyreEngine texture (.phyre, .ryhp)
@@ -56,7 +56,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Trails of Cold Steel](https://archive.org/details/trails-of-cold-steel-ps3) (Falcom, 2013, PlayStation 3)
+- [Dragon Quest Builders](https://archive.org/details/dragon-quest-builders-pcsb-00981-eur) (Square Enix, 2016, PlayStation Vita)
+
+The engine itself was not found on archive.org.
 
 ## Related formats
 

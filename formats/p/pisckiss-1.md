@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Pisckiss .1 picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Schrei-Ten](https://archive.org/details/SchreiTen) (Pisckiss, 20 February 2004, Windows)
 
 ## Related formats
 

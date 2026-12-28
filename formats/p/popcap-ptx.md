@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # PopCap PTX texture
@@ -56,7 +56,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Plants vs. Zombies 2, version 8.6.1](https://archive.org/details/plants-vs-zombies-2-v-8.6.1) (Android)
+- [Plants vs. Zombies 2, version 8.1.1](https://archive.org/details/plants-vs-zombies-2-v-8.1.1_202006) (Android)
+- [Bejeweled 3](https://archive.org/details/Bejeweled3Setup) (2010, Windows)
+- [Zuma's Revenge](https://archive.org/details/ZumasRevengeMacWindows) (2009, Windows and Mac): CD image
+- [Zuma's Revenge HD 1.2](https://archive.org/details/com_popcap_ios_zumahd_1.2) (iOS)
 
 ## Related formats
 

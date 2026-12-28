@@ -7,8 +7,8 @@ extensions: ["mov"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Lobotomy Software"]
-first_released: "<=1997"
-date_basis: "sourced limit: the year of the game"
+first_released: "<=1996"
+date_basis: "sourced limit: the date of a file in the demo"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # LMF film (PowerSlave)
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [PowerSlave, demo](https://archive.org/details/PowerslaveDemo): `BOOK.MOV` in `pwrslave.zip`
 
 ## Original software
 
-None recorded yet.
+- [PowerSlave, demo](https://archive.org/details/PowerslaveDemo): `pwrslave.zip`, which has `BOOK.MOV`
+- [PowerSlave](https://archive.org/details/msdos_Powerslave_1996) (DOS)
+- [PowerSlave, beta version](https://archive.org/details/pwrslave) (1995, DOS)
 
 ## Related formats
 
@@ -84,5 +86,6 @@ The tool shows 10 frames in a second.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/PowerSlave>
+- Date: the file list of the [demo](https://archive.org/details/PowerslaveDemo) gives 21 August 1996 for `BOOK.MOV`
+- [PowerSlave at Wikipedia](https://en.wikipedia.org/wiki/PowerSlave): the names and the year of the game
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

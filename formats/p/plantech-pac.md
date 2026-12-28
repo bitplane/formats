@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Aoki Shinjuku](https://archive.org/details/aoki-shinjuku) (Penguin Works, published by Nihon Plantech, 25 August 1999, Windows)
+
+This is a game of the publisher Nihon Plantech. Whether it has files of this kind isn't known.
 
 ## Related formats
 

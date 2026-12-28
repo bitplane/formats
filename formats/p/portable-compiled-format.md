@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Portable Compiled Format (PCF)
@@ -50,11 +50,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [X11R5 and GNU, November 1991](https://archive.org/details/gnux11r5cdrom): the folder `CONTRIB/XVWFNTSD/75DPI/` has files such as `LUBB08.PCF`
 
 ## Original software
 
-None recorded yet.
+- [X11R5 and GNU, November 1991](https://archive.org/details/gnux11r5cdrom) (Walnut Creek): the source of the X Window System, release 5
+- [X11R5 and GNU, January 1992](https://archive.org/details/X11R5_GNU_CD-ROM_Walnut_Creek_January_1992) (Walnut Creek)
+- [X11R6, July 1994](https://archive.org/details/X11R6_CD-ROM_Walnut_Creek_July_1994) (Walnut Creek): release 6
+- [X11R6, October 1995](https://archive.org/details/X11R6_CD-ROM_Walnut_Creek_October_1995) (Walnut Creek)
 
 ## Related formats
 

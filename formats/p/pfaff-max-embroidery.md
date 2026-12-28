@@ -55,7 +55,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PC-Designer 3.0a](https://archive.org/details/pfaff-pc-designer-software-3.0a) (Pfaff, 1994, DOS)
+- [PC-Designer 2.2](https://archive.org/details/pfaff_pc_designer_2.2) (Pfaff, 1998, Windows)
+- [Pfaff demo CD](https://archive.org/details/PFAFF_DEMO_CD) (VSM Group, 2003)
+
+These are Pfaff's own programs of the time. Whether they have files of this kind isn't known.
 
 ## Related formats
 

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org have no game of Powerd, such as Fight! Makoto, and the web archive's list for powerd.co.jp is empty.
 
 ## Related formats
 

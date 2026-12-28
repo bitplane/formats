@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Poisson Surface Reconstruction points
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`horse.npts`](https://www.cs.jhu.edu/~misha/Code/PoissonRecon/horse.npts), from the author's page
 
 ## Original software
 
-None recorded yet.
+- [PoissonRecon 18.75](https://www.cs.jhu.edu/~misha/Code/PoissonRecon/Version18.75/): the author's page, with programs for Windows and the source
+- [PoissonRecon, repository](https://github.com/mkazhdan/PoissonRecon/tree/e4e4698bdb7085147cfbb8aadc3e74d1d3dbc888)
 
 ## Related formats
 
@@ -73,5 +74,5 @@ The manual doesn't name the byte order of the binary form. It also doesn't name 
 
 ## Sources
 
-- [3D Converter: list of formats](http://3dconverter.synology.me/3doc/formats-f.htm)
+- [3D Converter: list of formats](http://3dconverter.synology.me/3doc/formats-f.html)
 - [PoissonRecon: the manual](https://github.com/mkazhdan/PoissonRecon/blob/e4e4698bdb7085147cfbb8aadc3e74d1d3dbc888/README.md)

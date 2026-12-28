@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Netscape Communicator 4](https://archive.org/details/Netscape_Communicator-4) (Windows): versions 4.01 and 4.61 of the browser
+
+Only a browser of the time is linked. Bitstream's own program for making the files was not found: the titles on archive.org gave nothing, and the web archive's list for truedoc.com could not be read.
 
 ## Related formats
 

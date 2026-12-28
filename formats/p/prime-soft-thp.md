@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org gave no game of Prime Soft, and the web archive's list for primesoft.co.jp is empty.
 
 ## Related formats
 

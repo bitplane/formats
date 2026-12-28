@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["printfox"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Printfox bitmap
@@ -81,7 +81,10 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Printfox 1.1](https://archive.org/details/d64_Printfox_v1.1_1986_Scanntronik_de_o) (Scanntronik, 1986): German
+- [Printfox 1.2, first file](https://archive.org/details/d64_Printfox_v1.2_1987_Scanntronik_de_File_1_of_2) and [second file](https://archive.org/details/d64_Printfox_v1.2_1987_Scanntronik_de_File_2_of_2) (Scanntronik, 1987): German
+- [Printfox 1.2, side A](https://archive.org/details/d64_Printfox_v1.2_1987_Scanntronik_cs_Side_A) and [side B](https://archive.org/details/d64_Printfox_v1.2_1987_Scanntronik_cs_Side_B) (1987): Czech
+- [Printfox](https://archive.org/details/d64_Printfox_PL_1986_Scanntronik_pl) (1986): Polish
 
 ## Related formats
 

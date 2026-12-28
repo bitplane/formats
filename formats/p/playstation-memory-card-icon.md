@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # PlayStation memory card icon
@@ -54,14 +54,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Martin Korth, "Nocash PSX specifications"](https://problemkaputt.de/psx-spx.htm): the chapters "Memory Card Data Format", "Memory Card Images" and "Pocketstation File Header/Icons"
 - [ROM Properties: ps1_structs.h](https://github.com/GerbilSoft/rom-properties/blob/238f54b984ccf4128ee83c81f7a99be1a9b98a22/src/libromdata/Console/ps1_structs.h): the headers of single saves and of `.psv`
 - [The chapter "Memory Card Data Format"](https://problemkaputt.de/psxspx-memory-card-data-format.htm) of the same text on a page of its own: directory, list of broken sectors, first frame of a save
+- [Net Yaroze, documentation](https://archive.org/details/NetYarozeDocumentation): user guide and library reference by Sony
 
 ## Samples
 
-None recorded yet.
+- [Saves from a used PocketStation](https://archive.org/details/pocketstation-save-rips): `memory_card.zip` and `raw.zip`, with a list of the games
 
 ## Original software
 
-None recorded yet.
+- [PlayStation SDK 4.4](https://archive.org/details/playstation-sdk_202301) (Sony, Japan)
+- [PSY-Q for the PlayStation](https://archive.org/details/disc-2.7z_202504) (1995)
+- [PsyQ SDK 4.6](https://archive.org/details/psyq-sdk) (Sony). Changed copy: "altered and messy", by its description; no unchanged copy of this version was found
+- [PocketStation collection](https://archive.org/details/Sony_Pocketstation_TOSEC_2012_04_23): games and saves for the PocketStation
 
 ## Related formats
 

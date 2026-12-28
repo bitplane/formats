@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # WTEX texture (Perfect World)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Perfect World Brasil 1.2.6](https://archive.org/details/pwbr-instalador-1.2.6-build-2261-v-7-chave-20) (Level Up! Games, 2008): installer for Windows
+- [Perfect World Brasil 1.3.9](https://archive.org/details/pwbr-instalador-1.3.9-build-2265-v-22-chave-53) (June 2009)
+- [Perfect World Brasil 1.6.6](https://archive.org/details/pwbr-instalador-1.6.6-build-2677-v-268-chave-392) (2021)
+- [Perfect World Brasil 1.7.0](https://archive.org/details/pwbr-instalador-1.7.0-build-2688-v-303-chave-401) (2021)
 
 ## Related formats
 

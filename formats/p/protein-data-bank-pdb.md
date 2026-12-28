@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Protein Data Bank format (PDB)
@@ -59,7 +59,10 @@ The [Protein Data Bank](https://www.rcsb.org/) is the collection for which the f
 
 ## Original software
 
-None recorded yet.
+- [Protein Data Bank](https://www.rcsb.org/): the collection itself; it offers every entry in this format that fits it
+- [PyMOL for Arch Linux](https://archive.org/details/archlinux_pkg_pymol): a program that shows the files, packages of many versions
+
+The format was made for a collection, not for one program.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Point Cloud Data (PCD)
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Point Cloud Library, test data: [`model.pcd`](https://github.com/PointCloudLibrary/data/blob/5c26bdd0591ba150b91858b5c9fe5e91cb39ae86/biwi_face_database/model.pcd), [`learn0.pcd`](https://github.com/PointCloudLibrary/data/blob/5c26bdd0591ba150b91858b5c9fe5e91cb39ae86/segmentation/mOSD/learn/learn0.pcd)
 
 ## Original software
 
-None recorded yet.
+- [Point Cloud Library, releases](https://github.com/PointCloudLibrary/pcl/releases): installers for Windows and the source
+- [Point Cloud Library, downloads](https://pointcloudlibrary.github.io/downloads/): the project's own page
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # OpenFlight scene
@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-Not found. The format comes from the modelling programs of MultiGen, such as ModelGen and Creator. The titles on archive.org gave no copy that could be linked here. The web archive's list for multigen.com has no program, the list for multigen-paradigm.com could not be read, and the site of the later owner, presagis.com, could not be reached.
+- [ModelGen 2 and Vega](https://archive.org/details/model-gen-2-vega-cd) (MultiGen-Paradigm, 1994, IRIX): CD image. Changed copy: files that the maker did not supply lie beside the program; no unchanged copy was found
 
 ## Related formats
 

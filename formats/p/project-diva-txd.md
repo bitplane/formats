@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # TXP texture set (Hatsune Miku: Project Diva)
@@ -53,7 +53,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Hatsune Miku: Project Diva F 2nd](https://archive.org/details/hatsunemikupjdf2ndntscps3) (Sega, 18 November 2014, PlayStation 3): the American version
+- [Hatsune Miku: Project Diva F 2nd, another copy](https://archive.org/details/hatsune-miku-project-diva-f-2nd.-play-station-3) (PlayStation 3)
 
 ## Related formats
 

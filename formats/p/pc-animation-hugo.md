@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # PC-Animation (Hugo)
@@ -52,7 +52,12 @@ The files are part of the games.
 
 ## Original software
 
-None recorded yet.
+- [Hugo](https://archive.org/details/hugo_20220902_202209) (ITE, 1995, DOS): the Danish CD
+- [Hugo 4](https://archive.org/details/hugo-classic-2-hugo-4) (ITE, 1997, Windows): the Norwegian version
+- [Hugo Gold](https://archive.org/details/hugoldk) (ITE, 1999, Windows): the Danish version
+- [Hugo Gold, demo](https://archive.org/details/hugo-gold-demo) (1999, Windows)
+
+The file lists show no loose `.ani` files.
 
 ## Related formats
 

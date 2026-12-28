@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Presage PPSS pictures (Macintosh)
@@ -58,7 +58,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Flashback](https://archive.org/details/flashback-usa-mac) (Macintosh): the American version
+- [Mario Teaches Typing](https://archive.org/details/marioteachestyping_v10_dlmap025x) (Interplay, 1993, Macintosh): version 1.0 on three floppy disks
 
 ## Related formats
 

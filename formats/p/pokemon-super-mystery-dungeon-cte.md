@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # CTE texture (Pokémon Super Mystery Dungeon)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Pokémon Super Mystery Dungeon](https://archive.org/details/pokemon-super-mystery-dungeon-usa-decrypted) (Nintendo 3DS): the American version. Changed copy: decrypted, by its title; no unchanged copy was found
 
 ## Related formats
 

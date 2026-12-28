@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples"]
 ---
 
 # PlayStation 2 IPU video
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - FFmpeg, [`ipudec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/ipudec.c), [`ipu_parser.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/ipu_parser.c) and [`mpeg12dec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/mpeg12dec.c) (`ipu_decode_frame`): reader
 - Reverse Engineering Wiki, [PS2 IPU Video](https://rewiki.miraheze.org/wiki/PS2_IPU_Video): description
 - The codes are those of the standards ISO/IEC 11172-2 (MPEG-1 video) and ISO/IEC 13818-2 (MPEG-2 video)
+- [PlayStation 2 SDK, CDs](https://archive.org/details/PS2_SDK_CD-ROM_DUMPS): `sce/doc/ee/libref/libipu.txt` in `DTL-S12000_1.0.iso`, Sony's text on the library for the chip
 
 ## Samples
 
@@ -52,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PlayStation 2 SDK, CDs](https://archive.org/details/PS2_SDK_CD-ROM_DUMPS): `DTL-S12000_1.0.iso` has examples for the chip in the folder `sce/ee/sample/ipu`
+- [The Getaway](https://archive.org/details/the-getaway_20230721) (Team Soho)
+- [The Getaway: Black Monday, preview](https://archive.org/details/the-getaway-black-monday-preview-sep-2004) (Team Soho, September 2004)
+- [SingStar Party](https://archive.org/details/SingStar_Party_SCES-52830_PlayStation_2) (2004)
+- [EyeToy: Play 2, review copy](https://archive.org/details/eyetoy-play-2-sces-52748-review) (September 2004)
 
 ## Related formats
 

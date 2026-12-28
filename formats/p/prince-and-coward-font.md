@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found as a free copy: the titles on archive.org and one web search gave no demo and no disc. The game is [on sale at GOG](https://www.gog.com/en/game/galador_the_prince_and_the_coward) with the title Galador: The Prince and the Coward.
 
 ## Related formats
 

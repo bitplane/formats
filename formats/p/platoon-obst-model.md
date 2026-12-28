@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Platoon model (OBST, DUMY)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Platoon](https://archive.org/details/img-platoon) (Windows): CD image
 
 ## Related formats
 
@@ -77,5 +77,5 @@ A corner point begins with its position, 3 floating-point numbers.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/"Platoon_(2002_video_game)">
+- Date: [Platoon at Wikipedia](https://en.wikipedia.org/wiki/Platoon_%282002_video_game%29)
 - [Viewer_BMOD_OMOD_OBST.java](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_BMOD_OMOD_OBST.java)

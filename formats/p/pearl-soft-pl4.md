@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Watashi, floppy disks](https://archive.org/details/watashi-pc9801) (Pearl Soft, 10 January 1997, NEC PC-98)
+- [Watashi, CD](https://archive.org/details/watashi-pc98) (Pearl Soft, 1997, NEC PC-98)
+
+The Windows version of 1998, which the date above comes from, was not found on archive.org. Whether they have files of this kind isn't known.
 
 ## Related formats
 

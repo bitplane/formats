@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org have no game of Project-μ, and the web archive's list for project-myu.com is empty.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "original software", "specification"]
 ---
 
 # PolyPrint font
@@ -47,11 +47,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [PolyPrint fonts at Seasip](https://www.seasip.info/Unix/PSF/Amstrad/PolyPrint/): files such as [`002.fnt`](https://www.seasip.info/Unix/PSF/Amstrad/PolyPrint/002.fnt) and [`006.fnt`](https://www.seasip.info/Unix/PSF/Amstrad/PolyPrint/006.fnt)
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org have no copy of PolyPrint.
 
 ## Related formats
 

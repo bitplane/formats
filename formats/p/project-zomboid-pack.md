@@ -5,7 +5,7 @@ also_known_as: ["PZPK"]
 kinds: ["texture", "document, catalogue or container"]
 extensions: ["pack"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Linux"]
 developers: ["The Indie Stone"]
 first_released: "<=2013"
 date_basis: "sourced limit: the year of the game's first release"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "platform", "original software"]
+needs: ["date"]
 ---
 
 # Project Zomboid texture pack
@@ -50,11 +50,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Project Zomboid 38.30](https://archive.org/details/project-zomboid-v-38.30_202512): the folder `media/texturepacks/` has `ApComUI.pack`, `Characters.pack` and others
 
 ## Original software
 
-None recorded yet.
+- [Project Zomboid 38.30](https://archive.org/details/project-zomboid-v-38.30_202512)
+- [Project Zomboid 41.78.16](https://archive.org/details/projectzomboid_202603)
+- [Project Zomboid 42.22.2](https://archive.org/details/project-zomboid-linux-gog) (Linux)
 
 ## Related formats
 

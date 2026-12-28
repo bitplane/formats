@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # PlayStation 2 save icon
@@ -50,11 +50,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Apollo Save Tool, sample saves](https://archive.org/details/apollosavemanagerps2): `apollo-save-ps2-sample-save-pack.zip`, saved games of the PlayStation 2
+- [A save of Power Rangers: Super Legends](https://archive.org/details/baslus-21679): `BASLUS-21679.PSV`, a saved game in one file
 
 ## Original software
 
-None recorded yet.
+- [PlayStation 2 SDK 2.4](https://archive.org/details/sce_ps2_sdk_24.7z) (Sony, 2001)
+- [PlayStation 2 SDK 3.0.2](https://archive.org/details/ps2-sdk-3.0.2) (Sony, July 2004)
+- [PlayStation 2 SDK, CDs](https://archive.org/details/PS2_SDK_CD-ROM_DUMPS): four discs of the kit
 
 ## Related formats
 

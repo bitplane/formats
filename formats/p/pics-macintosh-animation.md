@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - Erik Neumann and Daniel Sadowski, MacroMind: [PICS File Format](https://imagej.net/nih-image/download/documents/pics_format.txt)
 - NIH Image: [`File1.p`](https://imagej.net/nih-image/download/source/File1.p.html), a reader and a writer
 - [PICS<->QuickTime Stack](https://imagej.net/nih-image/download/programs/PICS%3C-%3EQuickTime%20Stack.html), a HyperCard stack that changes PICS to QuickTime and back; its scripts can be read as text
+- [The Complete SuperCard Handbook](https://archive.org/details/completesupercar0000gook), 1989, a book on one of the first programs with PICS
 
 ## Samples
 
@@ -52,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org have no copy of the Macintosh programs of that time, such as Director or SuperCard.
 
 ## Related formats
 

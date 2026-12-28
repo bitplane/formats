@@ -60,7 +60,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Air](https://archive.org/details/air-japan) (Prototype, 2007, PlayStation Portable)
+- [Clannad: Hikari Mimamoru Sakamichi de, second part](https://archive.org/details/clannad-hikari-mimamoru-sakamichi-de-gekan) (Prototype, 2010, PlayStation Portable)
+- [Tomoyo After](https://archive.org/details/its-a-wonderful-life-tomoyo-after-its-a-wonderful-life) (Prototype, 2010, Xbox 360)
+
+These are console versions by Prototype. Whether they have files of this kind isn't known.
 
 ## Related formats
 

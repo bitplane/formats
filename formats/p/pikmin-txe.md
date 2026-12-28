@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # TXE texture (Pikmin)
@@ -52,7 +52,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Pikmin](https://archive.org/details/pikmin-usa) (Nintendo, GameCube): the American disc
+- [Pikmin for Windows](https://archive.org/details/pikmin-windows-exe.-7z): a Windows version with developer tools that was left on the disc by mistake, by the item's description
 
 ## Related formats
 

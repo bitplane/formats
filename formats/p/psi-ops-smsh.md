@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Psi-Ops: The Mindgate Conspiracy mesh (SMSH)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Psi-Ops: The Mindgate Conspiracy](https://archive.org/details/psi-ops-pc) (Midway, 2004, Windows)
+- [Psi-Ops, another copy](https://archive.org/details/psi-ops-the-mindgate-conspiracy.-7z) (Windows)
+- [Psi-Ops, prototype of 30 January 2004](https://archive.org/details/PsiOpsTheMindgateConspiracyJan302004prototype) (PlayStation 2)
 
 ## Related formats
 

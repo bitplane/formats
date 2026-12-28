@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Ponytail Soft NMI picture
@@ -54,7 +54,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Yougen Doumu](https://archive.org/details/yougen-doumu) (Ponytail Soft, 13 April 1993, NEC PC-98)
+- [Ginga Yuukyou Densetsu RC Tobacker](https://archive.org/details/rc-tobacker-pc98) (Ponytail Soft, 10 August 1995, NEC PC-98)
 
 ## Related formats
 

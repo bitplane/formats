@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles on archive.org gave nothing, the maker's site pixirad.com no longer exists, and the web archive's list of it has no program.
 
 ## Related formats
 

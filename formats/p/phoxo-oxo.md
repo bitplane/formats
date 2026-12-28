@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "second reader"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # PhoXo picture (oXo)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PhoXo Classic](https://www.phoxo.com/Download.html) (Windows): the maker's page; version 8.4.0 in December 2026
+- [PhoXo of 2019](https://archive.org/details/phoxowww.bramjfreee.com): `phoxo.exe` of 14 May 2019
+- [PhoXo, source](https://github.com/atphoxo/PhoXo/tree/8a5f6b877fb48df6ab9c2a31fff9b52b238e5eeb): the author's repository
 
 ## Related formats
 
