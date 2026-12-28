@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The name was looked for in the titles and the full text of archive.org. A disc called Fractured Fairy Tales is there, but it is a different program. No site of the maker is known.
 
 ## Related formats
 

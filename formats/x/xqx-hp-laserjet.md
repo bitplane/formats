@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["printers"]
-developers: []
+developers: ["HP"]
 first_released: "<=2015"
 date_basis: "sourced limit: the last copyright year in HP's driver that writes it"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # XQX (HP LaserJet)
@@ -53,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The files are written by HP's printer drivers:
+
+- [Driver for the HP LaserJet M1005](https://archive.org/details/ljm-1005-full-solution): Windows, `LJM1005_Full_Solution.exe`
+- [HP LaserJet M1005 MFP, disc](https://archive.org/details/cd_20241118_202411): drivers for Windows and Mac
+
+None of them was opened for this page.
 
 ## Related formats
 

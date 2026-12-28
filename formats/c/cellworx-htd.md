@@ -51,7 +51,7 @@ The Bio-Formats page above links public sample recordings.
 
 ## Original software
 
-None recorded yet.
+Not found. The microscope's name was looked for in the titles and the full text of archive.org, which has only papers and a book that name it. The web archive's index has no copy of it from appliedprecision.com.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Adobe Texture Format
@@ -60,7 +60,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Adobe AIR SDK 32.0](https://archive.org/details/airsdk-32): March 2019; its folder `atftools` has `png2atf.exe`, `dds2atf.exe`, `pvr2atf.exe`, `atfinfo.exe` and `ATFViewer.exe`
+- [png2atf 1.0.1](https://archive.org/details/png2atf): 2013, by pol2095; a program by somebody else that writes the format
+
+None of them was opened for this page.
 
 ## Related formats
 

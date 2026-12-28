@@ -6,7 +6,7 @@ kinds: ["3D model or scene"]
 extensions: ["skin"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["KRG Soft"]
 first_released: "<=2004"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # SKIN mesh (Yulgang, Scions of Fate)
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The version of 2016 linked below has thousands of files in its folder `datas/Mesh`, for example `ACFA00050.skin` (37,721 bytes) and `ACFA00060.skin` (38,833 bytes).
 
 ## Original software
 
-None recorded yet.
+- [Yulgang, version 1969](https://archive.org/details/yulgang_v1969): Korean, with the unpacked game and its updates
+- [Yulgang, Thai version 10.40](https://archive.org/details/YulgangFULLSETUP10.40): 2014, an installer
+- [Yulgang, Thai disc](https://archive.org/details/Yulgang): 2006, disc image
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -81,3 +85,4 @@ The 16 bytes of a point from 12 on aren't used by the reader. The file doesn't n
 
 - Date: <https://en.wikipedia.org/wiki/Scions_of_Fate>
 - [Noesis plugin `fmt_Yulgang_skin.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_Yulgang_skin.py)
+- Date and maker: <https://en.wikipedia.org/wiki/Scions_of_Fate>

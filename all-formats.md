@@ -1773,6 +1773,7 @@
 | <=1995 | [Lightscape LSA](formats/l/lightscape-lsa.md) | lsa | 3D model or scene | original software |
 | <=1995 | [LivePix and Live Picture project (LPI, FITS)](formats/l/livepix-lpi.md) | lpi fit | document, catalogue or container, raster | original software |
 | 1995 | [Logitech Fotoman PXN](formats/l/logitech-fotoman-pxn.md) | pxn | camera raw | open tool |
+| <=1995 | [LSD film (Whale's Voyage II)](formats/w/whales-voyage-2-lsd.md) | lsd | animation | open tool |
 | <=1995 | [LucasArts NUT font](formats/l/lucasarts-nut-font.md) | nut | game graphics, sprite or bitmap font | open tool |
 | <=1995 | [M4 engine graphics (M4SS)](formats/m/m4-engine-graphics.md) | tt fnt cod ss ssb ssc hag | raster, game graphics, sprite or bitmap font | open tool |
 | <=1995 | [M95 video (Interplay)](formats/i/interplay-m95.md) | m95 | animation | open tool |
@@ -2703,6 +2704,7 @@
 | <=1999 | [WIPO ST.33 facsimile file](formats/w/wipo-st33.md) | pat | fax or scanned page | closed program only |
 | <=1999 | [X-Stitch pattern (XSW)](formats/x/x-stitch-pattern.md) | xsw | vector | original software |
 | <=1999 | [X2D](formats/x/x2d-stanford.md) | x2d | vector, animation | nothing found |
+| <=1999 | [XGL model](formats/x/xgl.md) | xgl zgl | 3D model or scene | open tool |
 | <=1999 | [Zipper Interactive game world (gamez.zbd)](formats/z/zipper-gamez-zbd.md) | zbd | 3D model or scene | open tool |
 | <=1999 | [Zone BM_ picture](formats/z/zone-bm.md) | bm_ | raster | open tool |
 | 2000 | ["I Want To Be Machine" demo object (OBJ)](formats/i/i-want-to-be-machine-obj.md) | obj | 3D model or scene | closed program only |
@@ -2896,6 +2898,7 @@
 | <=2001 | [Cisco IP Phone image](formats/c/cisco-ip-phone-image.md) | cip | raster | closed program only |
 | <=2001 | [Click'N Design 3D label](formats/c/clickn-design-3d.md) | cd2 cdn tpl | document, catalogue or container, vector | original software |
 | <=2001 | [Colobot model (MOD, TXT)](formats/c/colobot-model.md) | mod txt | 3D model or scene | open tool |
+| <=2001 | [Crash Bandicoot: The Wrath of Cortex texture](formats/w/wrath-of-cortex-txm0.md) | hgo gsc nus | raster, texture | open tool |
 | <=2001 | [Crystal Dynamics !WAR picture](formats/c/crystal-dynamics-war.md) | war | raster, texture | open tool |
 | 2001 | [DataDiagrammingML](formats/d/datadiagrammingml.md) | vdx vsx vtx | vector | open tool |
 | <=2001 | [DosStart font](formats/d/dosstart-font.md) | dsf | vector, game graphics, sprite or bitmap font | open tool |
@@ -3361,6 +3364,7 @@
 | ~2003 | [Volocity](formats/v/volocity.md) | mvd2 acff | scientific or geospatial | library |
 | <=2003 | [Wing GEM picture](formats/w/wing-gem.md) | gem | raster | open tool |
 | <=2003 | [With Your Destiny mesh (MSH)](formats/w/with-your-destiny-msh.md) | msh | 3D model or scene | open tool |
+| <=2003 | [WYS texture (With Your Destiny)](formats/w/with-your-destiny-wys.md) | wys | texture | open tool |
 | <=2003 | [Xara Webstyle graphic (XWS)](formats/x/xara-webstyle.md) | xws | vector | original software |
 | <=2003 | [Zelda Classic graphics pack](formats/z/zelda-classic-zgp.md) | zgp | game graphics, sprite or bitmap font | original software |
 | <=2003 | [Zenographics ZjStream](formats/z/zjstream.md) | zjs | raster | open tool |
@@ -4456,6 +4460,7 @@
 | <=2013 | [Vimage Vector Plot Assembler (VPA)](formats/v/vimage-vpa.md) | vpa | vector | original software |
 | 2013 | [VP9](formats/v/vp9-video.md) |  | video | open tool |
 | 2013 | [Windows panorama (PANO)](formats/w/windows-pano.md) | pano | raster, document, catalogue or container | open tool |
+| <=2013 | [X Motor Racing texture pack](formats/x/x-motor-racing-trc.md) | trc pnt shd | texture, document, catalogue or container | open tool |
 | <=2013 | [XGT texture (Exient XGS)](formats/e/exient-xgt.md) | xgt | texture | unproven decoder only |
 | <=2013 | [Zemax grid sag](formats/z/zemax-grid-sag.md) | dat | scientific or geospatial | open tool |
 | <=2014 | [3D Object Viewer Screen Saver model (3D)](formats/0-9/3d-object-viewer-screen-saver.md) | 3d | 3D model or scene | closed program only |
@@ -5278,7 +5283,6 @@
 |  | [CoStar and Dymo LabelWriter raster](formats/c/costar-labelwriter.md) |  | raster | nothing found |
 |  | [CoverFactory project](formats/c/coverfactory-project.md) | cfp | raster | original software |
 |  | [CPix photo formats (EJPG, DualPhoto, PL, EPL, EMPO)](formats/c/cpix-photolist-encrypted-jpeg.md) | ejpg empo epl pl | raster, document, catalogue or container | original software |
-|  | [Crash Bandicoot: The Wrath of Cortex texture](formats/w/wrath-of-cortex-txm0.md) | hgo gsc nus | raster, texture | open tool |
 |  | [Crazy Machines archive (FST)](formats/c/crazy-machines-fst.md) | fst | document, catalogue or container, 3D model or scene, texture, game graphics, sprite or bitmap font | open tool |
 |  | [Creality CXDLP sliced model](formats/c/creality-cxdlp.md) | cxdlp | raster | open tool |
 |  | [Creation Workshop and NovaMaker sliced model (CWS)](formats/c/creation-workshop-cws.md) | cws | raster | library |
@@ -5837,7 +5841,6 @@
 |  | [Loksim3D object (L3DOBJ)](formats/l/loksim3d-object.md) | l3dobj l3dgrp | 3D model or scene | open tool |
 |  | [Longer Orange sliced model (LGS)](formats/l/longer-orange-lgs.md) | lgs lgs30 lgs120 lgs4k | raster | library |
 |  | [Loopy model (LOOPY)](formats/l/loopy.md) | loopy | vector | open tool |
-|  | [LSD film (Whale's Voyage II)](formats/w/whales-voyage-2-lsd.md) | lsd | animation | open tool |
 |  | [Lucifen ELG picture](formats/l/lucifen-elg.md) | elg | raster | open tool |
 |  | [LVF recording](formats/l/lvf-video.md) | lvf | video | open tool |
 |  | [LZS packed bitmap](formats/l/lzs-lzss-bitmap.md) | lzs moo | raster | open tool |
@@ -6575,8 +6578,6 @@
 |  | [Woolz object file](formats/w/woolz.md) | wlz | scientific or geospatial, raster, vector | library |
 |  | [WorldPainter world](formats/w/worldpainter-world.md) | world | scientific or geospatial, game graphics, sprite or bitmap font | open tool |
 |  | [WTEX texture (Perfect World)](formats/p/perfect-world-wtex.md) | wtex | texture | open tool |
-|  | [WYS texture (With Your Destiny)](formats/w/with-your-destiny-wys.md) | wys | texture | open tool |
-|  | [X Motor Racing texture pack](formats/x/x-motor-racing-trc.md) | trc pnt shd | texture, document, catalogue or container | open tool |
 |  | [X-Finder theme](formats/x/x-finder-theme.md) | lzh | icon or cursor, document, catalogue or container | original software |
 |  | [X-Plane object (OBJ8)](formats/x/x-plane-obj.md) | obj | 3D model or scene | open tool |
 |  | [Xaos Tools bitmap image](formats/x/xaos-tools-xos.md) | xos | raster | original software |
@@ -6587,7 +6588,6 @@
 |  | [XenoDream parameters](formats/x/xenodream.md) | xep | 3D model or scene | original software |
 |  | [XFL film (introduction of Golem)](formats/g/golem-intro-xfl.md) | xfl | animation | open tool |
 |  | [Xfrog model](formats/x/xfrog-model.md) | xfr | 3D model or scene | original software |
-|  | [XGL model](formats/x/xgl.md) | xgl zgl | 3D model or scene | open tool |
 |  | [XISF (Extensible Image Serialization Format)](formats/x/xisf.md) | xisf | scientific or geospatial, raster | library |
 |  | [XMPlay skin](formats/x/xmplay-skin.md) | xmpskin | raster, document, catalogue or container | open tool |
 |  | [XNALara model](formats/x/xnalara-mesh.md) | mesh ascii xps | 3D model or scene | open tool |

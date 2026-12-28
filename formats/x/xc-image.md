@@ -64,7 +64,7 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (titles and full text) and GitHub. Nothing found is known to be the original program or a sample. The web has not been searched for this name alone yet
+- Searched for this name: archive.org (titles and full text) and GitHub. Nothing found is known to be the original program or a sample. A search of the web on 28 December 2026 found nothing more
 - Perhaps no file at all is meant. [ImageMagick](https://github.com/ImageMagick/ImageMagick6/blob/e8b8e8331fd26b07225602235b1222aa6c6c7d7a/coders/xc.c) has a built-in "XC", also called the "XC image format" in its source: a plain area of one colour, given as `xc:red` and the like, with nothing read from disk. Whether the author of Konvertor took the name from there is not known.
 
 ## Sources

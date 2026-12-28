@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # CCITT Group 4
@@ -59,7 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+There is no original program: the method was written as a standard for fax machines.
 
 ## Related formats
 

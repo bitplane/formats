@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Formula One Grand Prix pictures (f1pcanim)
@@ -49,11 +49,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The full game, linked first below, has the files in its folder `MPS/GPRIX`, for example `BACKDROP.DAT` (539,821 bytes), `CHAMP.DAT` (298,132 bytes), `CRASH1.DAT` (325,608 bytes) and `HELMETS.DAT` (53,703 bytes).
 
 ## Original software
 
-None recorded yet.
+- [World Circuit](https://archive.org/details/msdos_World_Circuit_1992): 1992, the American name of the game, for DOS
+- [World Circuit, disk images](https://archive.org/details/000729-WorldCircuitTheGrandPrixRaceSimulation): 1992
+- [World Circuit, demo](https://archive.org/details/WorldCircuit_1020): 1992
+
+None of them was opened for this page.
 
 ## Related formats
 

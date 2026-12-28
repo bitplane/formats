@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "developer", "samples"]
 ---
 
 # WonderSwan Color packed tile
@@ -55,7 +55,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The tiles are data for the console, and no single program wrote them. Qute's WonderWitch was a kit with which owners of the console could write programs for it:
+
+- [WonderWitch Magical CD-ROM 112](https://archive.org/details/magical-cdrom-112): 18 February 2001, disc image; it also has entries of a contest, with fonts and pictures
+- [WonderWitch SDK, update](https://archive.org/details/wonderwitch-wwupdate-20020713): 13 July 2002, with the tool bmpsaver 2.03
+
+Whether the kit writes this packed kind of tile was not checked.
+
+None of them was opened for this page.
 
 ## Related formats
 

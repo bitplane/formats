@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "documentation", "original software", "versions"]
+needs: ["date", "samples", "documentation", "versions"]
 ---
 
 # ATX texture (Apple iOS)
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+There is no separate program for these files: iOS writes them itself.
 
 ## Related formats
 

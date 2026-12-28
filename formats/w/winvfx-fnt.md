@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "developer", "samples", "specification"]
 ---
 
 # WinVFX font
@@ -50,7 +50,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [StarLancer demo](https://archive.org/details/sldemo): 2000
+- [StarLancer](https://archive.org/details/starlancer_202511): the full game; its data are in archives such as `RESOURCE.HOG` (57,404,789 bytes)
+- [StarLancer, USA](https://archive.org/details/StarLancerUSA): images of both discs
+
+The fonts are not visible in the file lists; they are probably inside the `.HOG` archives.
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "XRay" together with "C64", and the full text for the name together with "FLI" and "Commodore 64". No site of the maker is known.
 
 ## Related formats
 

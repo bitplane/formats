@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. GARbro names games with the engine. Four of them, Aozora no Mieru Oka, HoneyComing, PriministAr and Semiramis no Tenbin, were looked for in the titles of archive.org, which has only the music of the first. The web archive's index has no trial from the makers' sites feng.jp and hook-net.jp.
 
 ## Related formats
 

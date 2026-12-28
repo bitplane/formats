@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["pck", "tab"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Mythos Games", "MicroProse"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # PCK sprites (UFO: Enemy Unknown)
@@ -49,11 +49,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- UFO: Enemy Unknown, linked below: `GEOGRAPH/BASEBITS.PCK` (26,596 bytes), `GEOGRAPH/INTICON.PCK` (6,043 bytes) and in `TERRAIN` for example `BARN.PCK` (11,281 bytes) and `BRAIN.PCK` (5,294 bytes)
+- Demo of Terror from the Deep, linked below: in `TERRAIN` for example `ATLANTIS.PCK` (35,281 bytes), `SAND.PCK` (9,730 bytes) and `TRITON.PCK` (34,188 bytes)
 
 ## Original software
 
-None recorded yet.
+- [UFO: Enemy Unknown](https://archive.org/details/ufo-enemy-unknown): 1994, version 1
+- [X-COM: UFO Defense](https://archive.org/details/XCOMUFOD): the American edition of the same game
+- [X-COM: Terror from the Deep, demo](https://archive.org/details/XCOMTerrorfromtheDeep_1020): 1995
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -85,3 +90,4 @@ The runs of clear pixels go on over the end of a row. What comes after 0xFF is c
 - [`PckSprite.cs`](https://github.com/kevL/OpenXCOM.Tools/blob/7858bcb452dfe1632d00437eaba353d48f1868a2/XCom/Sprites/Types/PckSprite.cs)
 - [`Spriteset.cs`](https://github.com/kevL/OpenXCOM.Tools/blob/7858bcb452dfe1632d00437eaba353d48f1868a2/XCom/Sprites/Spriteset.cs)
 - [UFOpaedia: Image Formats](https://www.ufopaedia.org/index.php/Image_Formats)
+- Date and maker: <https://en.wikipedia.org/wiki/UFO:_Enemy_Unknown>

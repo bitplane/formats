@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["faxGroup3"]
 opened_by: "library"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # CCITT Group 3
@@ -75,7 +75,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+There is no original program: the method was written as a standard for fax machines.
 
 ## Related formats
 

@@ -5,7 +5,7 @@ also_known_as: ["Erdas Imagine Raw", "EIR", "ERDAS RAW"]
 kinds: ["raster", "scientific or geospatial"]
 extensions: ["raw", "bl", "bqw", "blw", "bpw"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["ERDAS"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # ERDAS IMAGINE raw header
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ERDAS IMAGINE 8.4](https://archive.org/details/1999-erdas-imagine-8-4): 1999
+
+It was not opened for this page.
 
 ## Related formats
 

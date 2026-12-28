@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # YU-RIS YCG picture
@@ -58,7 +58,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [YU-RIS, all current downloads](https://yu-ris.net/download/index.html): on the maker's page, with version 0.495 and older ones down to 0.292 of May 2010
+- [YU-RIS 0.458](https://archive.org/details/yuris-sdk-0458-010-lzh): 24 January 2012
+- [YU-RIS 0.460](https://archive.org/details/yuris-sdk-0460-012-lzh): 12 February 2012
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -98,3 +102,4 @@ With method 1 the two zlib streams follow each other, and together they give the
 - [yuris-kernel, `ycg.rs`](https://github.com/NotFaceGUI/yuris-kernel/blob/c7bac2ef231fdec8e0d2b7bdab0431a046457832/crates/yu-format/src/ycg.rs)
 - [GARbro, `ImageYCG.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/YuRis/ImageYCG.cs)
 - [arc_unpacker, `ycg_image_decoder.cc`](https://github.com/vn-tools/arc_unpacker/blob/215154430ec138e7228b138c57940538017520a0/src/dec/yuris/ycg_image_decoder.cc)
+- Versions of the engine: [YU-RIS, downloads](https://yu-ris.net/download/index.html) and [history](https://yu-ris.net/history/index.html), in Japanese

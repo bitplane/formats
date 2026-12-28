@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org and the names of projects on GitHub were searched for the name of the department. The web archive's index did not answer for the department's site, nanometrologia.pwr.wroc.pl.
 
 ## Related formats
 

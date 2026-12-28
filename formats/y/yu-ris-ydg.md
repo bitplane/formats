@@ -54,7 +54,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Version 0.500 of the engine is not offered on the maker's page. These are older:
+
+- [YU-RIS, all current downloads](https://yu-ris.net/download/index.html): on the maker's page, with version 0.495 and older ones down to 0.292 of May 2010
+- [YU-RIS 0.458](https://archive.org/details/yuris-sdk-0458-010-lzh): 24 January 2012
+- [YU-RIS 0.460](https://archive.org/details/yuris-sdk-0460-012-lzh): 12 February 2012
+
+That any of them writes this format is not proven.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -90,3 +98,4 @@ A strip has its place in the file and its length (4 bytes each), a byte with the
 - [yuris-kernel, `ydg.rs`](https://github.com/NotFaceGUI/yuris-kernel/blob/c7bac2ef231fdec8e0d2b7bdab0431a046457832/crates/yu-format/src/ydg.rs)
 - [GARbro, `ImageYDG.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/YuRis/ImageYDG.cs)
 - [msg-tool, `ydg.rs`](https://github.com/lifegpc/msg-tool/blob/a0e131cf0d9642fdd5d59c9edc4cd013a4b842a0/src/scripts/yuris/img/ydg.rs)
+- Versions of the engine: [YU-RIS, downloads](https://yu-ris.net/download/index.html), in Japanese

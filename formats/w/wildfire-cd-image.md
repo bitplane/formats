@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Wildfire". Several games have the word in their name, but none could be tied to these pictures. No site of the maker is known.
 
 ## Related formats
 

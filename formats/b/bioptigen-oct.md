@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for the maker's name. The web archive's index of bioptigen.com has no saved program either.
 
 ## Related formats
 

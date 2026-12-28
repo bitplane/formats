@@ -5,7 +5,7 @@ also_known_as: ["ATEX"]
 kinds: ["texture"]
 extensions: ["tex", "atex"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Square Enix"]
 first_released: "<=2013"
 date_basis: "sourced limit: the year of the game"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "platform", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # TEX and ATEX textures (Final Fantasy XIV)
@@ -53,7 +53,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Final Fantasy XIV benchmarks](https://archive.org/details/ffxiv-benchmarks): for Windows, 2013 and later: free test programs with parts of the game
+- [Final Fantasy XIV: Dawntrail benchmark](https://archive.org/details/ffxiv-dawntrail-bench): 2024
+- [Benchmark of today](http://na.finalfantasyxiv.com/benchmark/): the maker's page
+
+The textures are packed in the folder `game/sqpack` and are not visible by name.
+
+None of them was opened for this page.
 
 ## Related formats
 

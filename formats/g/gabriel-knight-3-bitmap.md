@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Gabriel Knight 3 bitmap
@@ -55,7 +55,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Gabriel Knight 3](https://archive.org/details/gabkni3): 1999, images of the three discs, with the archives `Data/ambient.brn`, `common.brn`, `core.brn` and others
+- [Gabriel Knight 3, another copy](https://archive.org/details/gk-31): images of the three discs
+
+The pictures are not visible in the file lists; they are inside the `.brn` archives.
+
+None of them was opened for this page.
 
 ## Related formats
 

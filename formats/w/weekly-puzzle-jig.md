@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Weekly Puzzle", for "weekly" together with "jigsaw", and for jigsaw programs of 1995 to 2009. None of the programs there could be tied to this file. No site of the maker is known.
 
 ## Related formats
 

@@ -5,7 +5,7 @@ also_known_as: ["CIN"]
 kinds: ["raster"]
 extensions: ["cin"]
 mime_types: []
-platforms: []
+platforms: ["IRIX"]
 developers: ["Kodak"]
 first_released: "1990"
 date_basis: "sourced"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["cin"]
 opened_by: "library"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Cineon
@@ -65,7 +65,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Kodak Cineon 4.1.1 for IRIX](https://archive.org/details/cineon-4.1.1.7z): Perhaps a changed copy: beside the disc image and a description of the file format lies a tool that has to do with the licence. No unchanged copy was found
+
+It was not opened for this page.
 
 ## Related formats
 

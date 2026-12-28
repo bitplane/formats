@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. ALKIS is an exchange standard of the German land offices. No single program behind it is known. The titles of archive.org were searched for "ALKIS" and "ATKIS". The web archive's index has no sample file from the offices' common site, adv-online.de.
 
 ## Related formats
 

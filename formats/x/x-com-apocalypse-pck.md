@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["pck", "tab"]
 mime_types: []
 platforms: ["DOS", "Windows"]
-developers: []
+developers: ["Mythos Games"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # PCK sprites (X-COM: Apocalypse)
@@ -47,11 +47,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Demo, linked below: `XCOM3/SCENARIO/ANIMATE.PCK`, `FEATURE.PCK`, `GROUND.PCK`, `LEFT.PCK`, `RIGHT.PCK`, `SFEATURE.PCK` and `SGROUND.PCK`, of April 1997
+- Full game, linked below: for example `XCOM3/MAPS/01SENATE/MAPUNITS/FEATURE.PCK` (503,212 bytes) and `GROUND.PCK` (163,084 bytes); the other maps have such a folder too
 
 ## Original software
 
-None recorded yet.
+- [X-COM: Apocalypse, demo](https://archive.org/details/XcomapocDemo): 1997
+- [X-COM: Apocalypse](https://archive.org/details/xcomapocalypse): 1997, image of the CD
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -89,3 +93,4 @@ All pixel places count in a picture of 640 pixels in a row, so place 1283 is col
 - Date: <https://en.wikipedia.org/wiki/X-COM:_Apocalypse>
 - [`pck.cpp`](https://github.com/OpenApoc/OpenApoc/blob/f2c6c5e7e23b0d5d6b43435540fa43216ec1e8b5/framework/apocresources/pck.cpp)
 - [UFOpaedia: Image Formats (Apocalypse)](https://www.ufopaedia.org/index.php/Image_Formats_%28Apocalypse%29)
+- Date and maker: <https://en.wikipedia.org/wiki/X-COM:_Apocalypse>

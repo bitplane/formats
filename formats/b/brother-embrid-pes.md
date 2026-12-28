@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["pes"]
 opened_by: "library"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Brother / Embrid PES
@@ -59,7 +59,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [PE-DESIGN 1.0](https://archive.org/details/brother-pe-design-ver-1.0-disk-1): images of both disks
+- [PE-DESIGN 2.0, Dutch](https://archive.org/details/pe-desig20nl)
+- [PE-DESIGN 4, upgrade](https://archive.org/details/pe-design-ver4-upgrade): disc image
+- [Embird Plus 7.20](https://archive.org/details/tucows_250854_Embird_Plus): 2002, for Windows, by another maker; converts between embroidery formats
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The files were written by the scanners themselves. The titles of archive.org were searched for "Signa" and "GE".
 
 ## Related formats
 

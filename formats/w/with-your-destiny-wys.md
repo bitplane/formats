@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["wys"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["JoyImpact"]
+first_released: "<=2003"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # WYS texture (With Your Destiny)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for the full name and for "WYD". The web archive's index has no saved program from joyimpact.com.
 
 ## Related formats
 
@@ -66,5 +66,5 @@ The file begins with 5 bytes in place of the 4 of a DDS file. After them all fie
 
 ## Sources
 
-- Date: no source
 - [Noesis plugin](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/Textures/tex_WithYourDestiny_wys.py)
+- Date and maker: <https://en.wikipedia.org/wiki/With_Your_Destiny>

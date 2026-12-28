@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tex"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Reality Pump"]
 first_released: "<=2001"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # World War III: Black Gold TEX texture
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [World War III: Black Gold, demo](https://archive.org/details/win-ini-plus-2001-09-slovenian): on the disc of the Slovenian magazine Win.ini 9/2001, as `DemoIgre/WW3Demo.EXE` (137,175,352 bytes)
+- [World War III: Black Gold, USA](https://archive.org/details/Nova_WorldWar3BlackGoldUSA): the full game, disc image
+- [Once Upon a Knight, USA](https://archive.org/details/once-upon-a-knight-usa): 2003, images of both discs
+- [KnightShift, USA](https://archive.org/details/knight-shift-usa): 2006, by the same maker
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -83,3 +88,4 @@ If the number at 12 is from 1 to 64, another 16 bytes come after it before the w
 
 - Date: <https://en.wikipedia.org/wiki/World_War_III:_Black_Gold>
 - [`Viewer_WD_TEX_TEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_WD_TEX_TEX.java)
+- Date and maker: <https://en.wikipedia.org/wiki/World_War_III:_Black_Gold>

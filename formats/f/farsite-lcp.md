@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program for Windows was not found. Its text on GitHub says that an installer was on firelab.org, but that site didn't answer. The titles of archive.org have only a report on FlamMap, a program from the same office.
+
+- [FARSITE for Linux, source](https://github.com/mbedward/farsite/tree/4537d60ab013fa91d0b49d8efb385ffb1b3ddd13): a version made from the program, by its description behind the one for Windows
 
 ## Related formats
 

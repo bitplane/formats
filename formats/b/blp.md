@@ -5,7 +5,7 @@ also_known_as: ["Blizzard Picture"]
 kinds: ["texture"]
 extensions: ["blp"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Blizzard Entertainment"]
 first_released: "2002"
 date_basis: "sourced limit: the year of the game"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["blizzardPicture"]
 opened_by: "library"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # BLP
@@ -64,7 +64,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Warcraft III beta, version 3684](https://archive.org/details/2002-wiii-beta-3684-2231): February 2002, an installer
+- [Warcraft III beta, USA](https://archive.org/details/greyfalken-redump-warcraft-iii-reign-of-chaos-usa-beta): January 2002, disc image
+- [Warcraft III: Reign of Chaos, demo](https://archive.org/details/WarcraftIiiReignOfChaosDemo): 2002
+- [World of Warcraft, trial, USA](https://archive.org/details/WorldOfWarCraftTrialEditionUSADemo): files of June 2006, disc image
+
+The pictures are not visible in the file lists.
+
+None of them was opened for this page.
 
 ## Related formats
 

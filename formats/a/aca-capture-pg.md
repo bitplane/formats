@@ -64,7 +64,7 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (titles and full text) and GitHub. The program and its manual were found, but no sample. The web has not been searched for this name alone yet
+- Searched for this name: archive.org (titles and full text) and GitHub. The program and its manual were found, but no sample. A search of the web on 28 December 2026 found nothing more
 
 ## Sources
 

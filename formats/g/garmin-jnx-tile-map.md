@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [Garmin BaseCamp](https://www.garmin.com/en-US/software/basecamp/): the maker's page of its map program, free. That it writes these files is not said there
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -67,4 +69,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- [ImageMagick: `coders/jnx.c`](https://github.com/ImageMagick/ImageMagick/blob/main/coders/jnx.c)
+- [ImageMagick: `coders/jnx.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/jnx.c)

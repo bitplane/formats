@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for the maker's name, for the engine's name and for two of the games that GARbro names with it, Osen Byoutou and Machina no Kiseki. The web archive's index has only a page of 2024 under west-vision.com, and no program.
 
 ## Related formats
 

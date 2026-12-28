@@ -6,7 +6,7 @@ kinds: ["fax or scanned page"]
 extensions: ["fax"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["ZyXEL"]
 first_released: "~1991"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["zyxelFAX"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Zyxel
@@ -51,6 +51,14 @@ None found. The layout comes from wuimg.
 ## Original software
 
 None found.
+Zfax is the fax program for ZyXEL modems under DOS. That it writes exactly this file is likely, but not proven:
+
+- [Zfax 2.23](https://archive.org/details/ZFAX223_ZIP): March 1993
+- [Zfax 3.26](https://archive.org/details/zyxel-zfax-v3.26): files up to November 1995
+- [Zfax 4.02](https://archive.org/details/zfax-402): files up to September 1995
+- [ReFax 1.00](https://archive.org/details/REFAX10_ZIP): March 1993, by somebody else, receives faxes with a ZyXEL modem
+
+None of them was opened for this page.
 
 ## Related formats
 

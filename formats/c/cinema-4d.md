@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Cinema 4D scene
@@ -54,11 +54,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- XL 5.10, linked below: for example `cinema4d/Mat/Basic.c4d` (187,839 bytes) and `cinema4d/PLUGIN/MODELING/BUNNYSHO.C4D` (802,571 bytes)
+- Version 4 for the Amiga, linked below: for example `CINEMA_4D_SE/Szenen/Delphine/Delphine.c4d` and `CINEMA_4D_SE/Tutorial/Beispiel1-1.c4d`
 
 ## Original software
 
-None recorded yet.
+- [Cinema 4D 4, Amiga Plus](https://archive.org/details/cinema_202201): 1998, disc of a German magazine
+- [Cinema 4D XL 5.10](https://archive.org/details/1997-cinema-4d-xl-v-5.10): files of 1998, disc image
+- [Cinema 4D R12, demo](https://archive.org/details/C4D-R12.043-DEMO): March 2011
+- [Cinema 4D, today](https://www.maxon.net/en/downloads): the maker's page for downloads
+
+None of them was opened for this page.
 
 ## Related formats
 

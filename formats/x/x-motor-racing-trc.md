@@ -5,10 +5,10 @@ also_known_as: ["TexturePack4", "TexturePackDDS2"]
 kinds: ["texture", "document, catalogue or container"]
 extensions: ["trc", "pnt", "shd"]
 mime_types: []
-platforms: ["PC"]
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["Windows"]
+developers: ["Exotypos"]
+first_released: "<=2013"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # X Motor Racing texture pack
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [X Motor Racing, demo 1.48](https://xmotorracing.com/download.html): the maker's page for downloads, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -73,6 +75,6 @@ In the first kind the bottom row comes first.
 
 ## Sources
 
-- Date: no source
 - [`Viewer_TRC_TEXTUREPACK4_TGA`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TRC_TEXTUREPACK4_TGA.java)
 - [`Plugin_TRC_TEXTUREPACK4`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_TRC_TEXTUREPACK4.java)
+- Date and maker: <https://en.wikipedia.org/wiki/X_Motor_Racing>

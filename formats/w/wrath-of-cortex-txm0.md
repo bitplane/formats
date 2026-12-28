@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["hgo", "gsc", "nus"]
 mime_types: []
 platforms: ["PlayStation 2", "Xbox", "GameCube"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Traveller's Tales"]
+first_released: "<=2001"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Crash Bandicoot: The Wrath of Cortex texture
@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Crash Bandicoot: The Wrath of Cortex, 21 September 2001](https://archive.org/details/CrashBandicootTheWrathOfCortex20010921): PlayStation 2, a disc from shortly before the release
+- [Crash Bandicoot: The Wrath of Cortex, Europe](https://archive.org/details/crash-bandicoot-the-wrath-of-cortex-1): PlayStation 2, 2001, disc image
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -112,8 +115,8 @@ The opacity in the palette is a signed byte. The reader doubles it, so that 127 
 
 ## Sources
 
-- Date: no source
 - [Traveler's Toolkit, `texture.cpp`](https://github.com/Open-Travelers/travelers-toolkit/blob/c22ef369c1c7d29b010d7c6096958639547167c2/src/nu/texture.cpp)
 - [Traveler's Toolkit, `scene.cpp`](https://github.com/Open-Travelers/travelers-toolkit/blob/c22ef369c1c7d29b010d7c6096958639547167c2/src/nu/scene.cpp)
 - [Game Extractor, `Viewer_HGO_HGOF_TXM0_TXM0.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_HGO_HGOF_TXM0_TXM0.java)
 - [XeNTaX forum backup, "HGO 3d file model help"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/HGO%203d%20file%20model%20help_24751.md)
+- Date and maker: <https://en.wikipedia.org/wiki/Crash_Bandicoot:_The_Wrath_of_Cortex>

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for the names of the games: Cloud Nine, Argo Online and Argos. No site of the maker is known.
 
 ## Related formats
 

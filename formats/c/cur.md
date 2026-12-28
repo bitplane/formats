@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["cur"]
 opened_by: "library"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # CUR
@@ -69,7 +69,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Windows 3.0 SDK](https://archive.org/details/win30sdk): 1 June 1990; `disk1/RESTOOLS/SDKPAINT.EXE` is the program that draws cursors, and `disk5/CURSOR/BULLSEYE.CUR` (326 bytes) is an example
+- [Windows 3.0 SDK, disk images](https://archive.org/details/microsoft-windows-3.0-sdk-1990-3.5-720k): 1990
+
+None of them was opened for this page.
 
 ## Related formats
 

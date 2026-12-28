@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program itself was not found as a download. Natural Resources Canada offers its height program on the web:
+
+- [GPS·H](https://webapp.csrs-scrs.nrcan-rncan.gc.ca/geod/tools-outils/gpsh.php): computes heights with the geoid models of the office
+
+That page was opened, and the titles of archive.org were searched.
 
 ## Related formats
 

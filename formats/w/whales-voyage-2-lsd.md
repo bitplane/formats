@@ -5,10 +5,10 @@ also_known_as: ["LSDF"]
 kinds: ["animation"]
 extensions: ["lsd"]
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["DOS"]
+developers: ["neo Software"]
+first_released: "<=1995"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "samples", "original software"]
+needs: ["date"]
 ---
 
 # LSD film (Whale's Voyage II)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The full game, linked first below, has both films in its folder `WV2/ANIMS`: `INTRO1.LSD` (31,843,574 bytes) and `OUTRO.LSD` (2,458,154 bytes).
 
 ## Original software
 
-None recorded yet.
+- [Whale's Voyage II](https://archive.org/details/msdos_Whales_Voyage_II_1995): 1995, the game for DOS
+- [Whale's Voyage 2, for MiSTer](https://archive.org/details/whales-voyage-2-0mz): the same game, made ready for a rebuilt PC
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -97,5 +100,5 @@ The tool shows 10 frames in a second.
 
 ## Sources
 
-- Date: no source
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
+- Date and maker: [Whale's Voyage II on archive.org](https://archive.org/details/msdos_Whales_Voyage_II_1995)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Arc/Info export file (E00)
@@ -63,7 +63,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ARC/INFO 7.0.2 for the DECstation](https://archive.org/details/esri-arcinfo-702-for-the-decstation): disc images, also with PC ARC/INFO 3.4.2, the documentation and sample data
+- [ArcView GIS 3.0](https://archive.org/details/1996-arcview-gis-30): 1996, for Windows; a program of the same maker
+
+None of them was opened for this page.
 
 ## Related formats
 
