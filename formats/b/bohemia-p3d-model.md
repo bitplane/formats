@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Bohemia Interactive model (P3D)
@@ -56,7 +56,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Operation Flashpoint: Cold War Crisis, demo](https://archive.org/details/opflashdemo), Bohemia Interactive, 2001, for Windows. Whether it already used this format was not checked
+- [ArmA: Combat Operations, demo](https://archive.org/details/ArmADemoUS), 2007, for Windows
+- [ArmA](https://archive.org/details/arm-a), February 2007, with the archives of the game in `Arma/Addons`
+
+None of them was opened for this page.
 
 ## Related formats
 

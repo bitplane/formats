@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Brownie NGW bitmap
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [On Air](https://archive.org/details/brownie-on-air), Brownie, 1999, for Windows, a visual novel for adults. Changed copy: its description says that it was patched to run without its CD and without being installed, on newer versions of Windows and with some menus in English; no unchanged copy was found. Whether it holds files of this kind was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

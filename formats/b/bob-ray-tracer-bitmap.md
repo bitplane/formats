@@ -62,7 +62,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the author, the book and the program, without a result. The program came with the source on the disk of the book, see the page of [Just Solve](https://fileformats.archiveteam.org/wiki/Bob_ray_tracer_scene_description).
 
 ## Related formats
 

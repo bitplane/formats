@@ -7,8 +7,8 @@ extensions: ["cgf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Cadath"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2003"
+date_basis: "sourced limit: the year of [DA Pantsu!!](https://archive.org/details/da-pantsu), a game of this maker"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Cadath CGF
@@ -56,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DA Pantsu!!](https://archive.org/details/da-pantsu), Cadath, January 2003, two discs, for Windows, a visual novel for adults. GARbro's list names it as a game with pictures of this maker
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -87,6 +89,6 @@ A channel starts with 4 bytes that give the length of what follows. Then come 4 
 
 ## Sources
 
-- Date: no source
+- Date: the year of [DA Pantsu!!](https://archive.org/details/da-pantsu), a game of this maker
 - [GARbro, `ImageCGF.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/Cadath/ImageCGF.cs)
 - [GameEngineTools, `ImageCGF.cs`](https://github.com/rewjx/GameEngineTools/blob/c69598f9220b7c764dcfdded865d1c7cd5c5e031/Cadath/ImageCgf/ImageCGF.cs)

@@ -7,8 +7,8 @@ extensions: ["het"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: ["Topaz Beerline"]
-first_released: "~1991"
-date_basis: "unsourced estimate"
+first_released: "<=1991"
+date_basis: "sourced limit: the date in the title of the [disk with Hires Editor 1.0](https://archive.org/details/d64_Hires_Editor_V1.0_AFLI_Editor_V2.0_1991-10-21_Topaz_Beerline), 21 October 1991"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["hiresEditor"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # C64 Hires-Editor
@@ -50,7 +50,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Hires Editor 1.0](https://archive.org/details/d64_Hires_Editor_V1.0_AFLI_Editor_V2.0_1991-10-21_Topaz_Beerline), Topaz Beerline, 21 October 1991, for the Commodore 64, on one disk with AFLI Editor 2.0
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -66,6 +68,6 @@ From RECOIL's source. After the load address (2 bytes) come 1,000 bytes with two
 
 ## Sources
 
-- Date: no source that could be opened; the first survey named <https://csdb.dk/release/?id=7135>, a site that refuses automated readers
+- Date: the date in the title of the [disk with Hires Editor 1.0](https://archive.org/details/d64_Hires_Editor_V1.0_AFLI_Editor_V2.0_1991-10-21_Topaz_Beerline), 21 October 1991; the first survey named <https://csdb.dk/release/?id=7135>, a site that refuses automated readers
 - [recoil: `recoil.fu` line 10732](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10732)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)

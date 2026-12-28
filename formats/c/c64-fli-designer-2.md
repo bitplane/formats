@@ -7,8 +7,8 @@ extensions: ["fd2", "fli"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: ["FBI Crew"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=1990"
+date_basis: "sourced limit: the year in the title of the [disk with FLI Designer 2.0](https://archive.org/details/d64_FLI-Designer_v2.0_1990_FBI_Crew)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # C64 FLI Designer 2
@@ -57,7 +57,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [FLI Designer 2.0](https://archive.org/details/d64_FLI-Designer_v2.0_1990_FBI_Crew), FBI Crew, 1990, for the Commodore 64
+- [FLI Designer 1.1](https://archive.org/details/d64_FLI-Designer_V1.1_1989_FBI_Crew), 1989
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -83,7 +86,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source that could be opened; the first survey named <https://csdb.dk/release/?id=98073>, a site that refuses automated readers
+- Date: the year in the title of the [disk with FLI Designer 2.0](https://archive.org/details/d64_FLI-Designer_v2.0_1990_FBI_Crew); the first survey named <https://csdb.dk/release/?id=98073>, a site that refuses automated readers
 - [recoil: `recoil.fu` line 11179](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L11179)
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu)
 - [C64 Graphics File Format Specs](http://web.archive.org/web/2022id_/http://codebase64.org/doku.php?id=base:c64_grafix_files_specs_list_v0.03)

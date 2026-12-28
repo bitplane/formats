@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the ending and the maker. It has several versions of Brother's PE-DESIGN, such as [10.21](https://archive.org/details/pe-design-10.21), but no source says that the program reads or writes `.phb`.
 
 ## Related formats
 

@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the system and for games that [GARbro](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/docs/supported.html) and [brs2png](https://web.archive.org/web/2012id_/http://asmodean.reverse.net/pages/brs2png.html) name, without a result.
 
 ## Related formats
 

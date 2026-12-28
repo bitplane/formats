@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Film of Brain Dead 13
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Brain Dead 13, Dutch edition](https://archive.org/details/brain-dead-13-ibm-pc-netherlands), ReadySoft, November 1995, for DOS
+- [Brain Dead 13, demo](https://archive.org/details/Braindead13_1020), April 1995, for DOS. It has many small `.DAT` files and no `BD.DAT`
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["artworxDrawing"]
 opened_by: "open tool"
 status: researched
-needs: ["original software", "samples"]
+needs: ["samples"]
 ---
 
 # C64 Create with Garfield
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Create with Garfield, side A](https://archive.org/details/d64_Create_with_Garfield_1986_Ahead_Designs_Side_A), 1986, for the Commodore 64
+- [Side B](https://archive.org/details/d64_Create_with_Garfield_1986_Ahead_Designs_Side_B), of the same disk
+
+None of them was opened for this page.
 
 ## Related formats
 

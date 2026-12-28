@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["blazingPaddles", "blazingPaddlesWindow"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Blazing Paddles
@@ -66,7 +66,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Blazing Paddles for the Commodore 64](https://archive.org/details/d64_Blazing_Paddles_1984_Baudville), Baudville, 1984
+- [Blazing Paddles for Atari computers](https://archive.org/details/a8b_Blazing_Paddles_1986_Baudville_US), Baudville, 1986, American edition
+- [Blazing Paddles for the Apple II](https://archive.org/details/3d0g_058a_Blazing_Paddles), a disk of the program for a third machine
+
+None of them was opened for this page.
 
 ## Related formats
 

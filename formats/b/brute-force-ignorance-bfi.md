@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Brute Force & Ignorance film (BFI)
@@ -47,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Flash Traffic: City of Angels](https://archive.org/details/flash-traffic-city-of-angels): the folder `BFI` of the first disc, for example `1001.BFI` of 18 October 1994, 17 MB (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Flash Traffic: City of Angels](https://archive.org/details/flash-traffic-city-of-angels), Tsunami Media, 1994, three discs, for DOS
+- [Flash Traffic: City of Angels, demo](https://archive.org/details/FLASH_201408), for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

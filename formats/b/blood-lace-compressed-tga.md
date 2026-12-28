@@ -5,10 +5,10 @@ also_known_as: ["JGF5"]
 kinds: ["texture"]
 extensions: ["tga"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["GMM Entertainment"]
-first_released: "?2001"
-date_basis: "unsourced estimate"
+first_released: "<=2001"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["bloodLaceCompressedTGA"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "samples", "original software"]
+needs: ["date", "versions", "samples"]
 ---
 
 # Blood & Lace compressed TGA
@@ -51,7 +51,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Blood & Lace, Italian edition](https://archive.org/details/blood-lace), GMM Entertainment, 2001, for Windows
+- [Blood & Lace](https://archive.org/details/BloodAndLaceGothicNovel-LivBs), March 2001, a German and Russian edition and an Italian one, with patches
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -67,7 +70,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: the year of the game
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
 - [dexvert: `src/format/image/bloodLaceCompressedTGA.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/bloodLaceCompressedTGA.js)
 - [deark: `misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)

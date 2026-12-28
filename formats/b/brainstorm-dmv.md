@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker's name, without a result. The address brainstorm.com belonged to a seller of internet lines in 1998. No game or trailer with this video is known by name.
 
 ## Related formats
 

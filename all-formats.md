@@ -719,7 +719,7 @@
 | ?1990 | [BIN (Binary Text)](formats/b/bin-binary-text.md) | bin | text or character art | open tool |
 | 1990 | [Bitstream Speedo font (SPD)](formats/b/bitstream-speedo-font.md) | spd | vector, game graphics, sprite or bitmap font | open tool |
 | 1990 | [C64 EMC-editor](formats/c/c64-emc-editor.md) | emc | raster | open tool |
-| ~1990 | [C64 FLI Designer 2](formats/c/c64-fli-designer-2.md) | fd2 fli | raster | open tool |
+| <=1990 | [C64 FLI Designer 2](formats/c/c64-fli-designer-2.md) | fd2 fli | raster | open tool |
 | ~1990 | [C64 FLI raw screen](formats/c/c64-fli-raw-screen.md) | fli | raster | open tool |
 | ~1990 | [C64 VIC raw](formats/c/c64-vic-raw.md) | vic | raster | open tool |
 | ~1990 | [C64 Zoomatic](formats/c/c64-zoomatic.md) | zom | raster | open tool |
@@ -899,7 +899,7 @@
 | <=1991 | [Avery Label Pro and DesignPro](formats/a/avery-label-design.md) | lpd lvd zdp zdl avery cmdx | document, catalogue or container | original software |
 | <=1991 | [BRL-CAD pix and bw](formats/b/brl-cad-pix.md) | pix bw | raster | open tool |
 | ~1991 | [C64 CFLI Designer](formats/c/c64-cfli-designer.md) | cfli | raster | open tool |
-| ~1991 | [C64 Hires-Editor](formats/c/c64-hires-editor.md) | het | raster | open tool |
+| <=1991 | [C64 Hires-Editor](formats/c/c64-hires-editor.md) | het | raster | open tool |
 | <=1991 | [Cabaret raw picture (ColourPic, SuperPic)](formats/c/cabaret-raw-picture.md) | raw | raster | original software |
 | 1991 | [Calamus vector document (CVD)](formats/c/calamus-vector-document.md) | cvd | vector | original software |
 | 1991 | [CFAST Disney Animation Studio](formats/c/cfast-disney-animation-studio.md) | cft | animation | nothing found |
@@ -1908,6 +1908,7 @@
 | ?1996 | [BMI (Zoner)](formats/b/bmi-zoner.md) | bmi | raster | open tool |
 | <=1996 | [BOB figures (The Settlers II)](formats/s/settlers-2-bob.md) | bob | animation, game graphics, sprite or bitmap font | open tool |
 | <=1996 | [Broken Sword sprites and screens](formats/b/broken-sword-graphics.md) | clu | raster, game graphics, sprite or bitmap font | open tool |
+| <=1996 | [Build engine palette (PALETTE.DAT, LOOKUP.DAT)](formats/b/build-engine-palette.md) | dat | game graphics, sprite or bitmap font | open tool |
 | <=1996 | [Business Card Designer Plus (BCP)](formats/b/business-card-designer-plus.md) | bcp | document, catalogue or container | original software |
 | ~1996 | [C64 Super Hires FLI Editor / SHF-XL](formats/c/c64-super-hires-fli-editor-shf-xl.md) | shf shx | raster | open tool |
 | ~1996 | [C64 Super Hires Studio](formats/c/c64-super-hires-studio.md) | shs | raster | open tool |
@@ -2307,8 +2308,8 @@
 | <=1998 | [Brownie NGC picture](formats/b/brownie-ngc.md) | ngc | raster | open tool |
 | <=1998 | [Brownie NGW bitmap](formats/b/brownie-ngw.md) | ngw | raster | open tool |
 | <=1998 | [BTIF bank image](formats/b/btif-bank-image.md) | btif btf | fax or scanned page | original software |
+| <=1998 | [BVH (Biovision Hierarchy)](formats/b/bvh-biovision-hierarchy.md) | bvh | 3D model or scene, animation | open tool |
 | ~1998 | [C64 Super Hires Interlace FLI Editor](formats/c/c64-super-hires-interlace-fli-editor.md) | sif | raster | open tool |
-| ~1998 | [Caiman graphics](formats/c/caiman-graphics.md) | dat | game graphics, sprite or bitmap font | open tool |
 | <=1998 | [CAR model (Carnivores)](formats/c/carnivores-car-model.md) | car | 3D model or scene, animation, texture | open tool |
 | <=1998 | [cdrLabel label](formats/c/cdrlabel-label.md) | clb | document, catalogue or container | original software |
 | ~1998 | [Champions' Interlace](formats/c/champions-interlace.md) | cci cin | raster | open tool |
@@ -2494,7 +2495,6 @@
 | ~1999 | [Blue Scan drawing](formats/b/blue-scan-drawing.md) | blsc | vector | nothing found |
 | <=1999 | [Brilliant Digital b3d movie (B3D)](formats/b/brilliant-digital-b3d.md) | b3d | 3D model or scene, animation | closed program only |
 | <=1999 | [BRLE greyscale picture (Amiga)](formats/a/amiga-brle-bitmap.md) | brle | raster | original software |
-| <=1999 | [BVH (Biovision Hierarchy)](formats/b/bvh-biovision-hierarchy.md) | bvh | 3D model or scene, animation | open tool |
 | <=1999 | [C2PC overlay](formats/c/c2pc-mgc.md) | mgc | vector, scientific or geospatial | closed program only |
 | <=1999 | [CD Box Labeler Pro label](formats/c/cd-box-labeler-pro.md) | cbl cbp | document, catalogue or container | original software |
 | <=1999 | [Chef's Luv Shack EXP textures](formats/c/chefs-luv-shack-exp.md) | exp | texture | open tool |
@@ -2669,6 +2669,7 @@
 | ~2000 | [Border Screen](formats/b/border-screen.md) | bsc bmc4 | raster | open tool |
 | ~2000 | [CadStd drawing](formats/c/cadstd-drawing.md) | cad | vector | original software |
 | <=2000 | [Caiman font](formats/c/caiman-font.md) | fnt | font, game graphics, sprite or bitmap font | original software |
+| <=2000 | [Caiman graphics](formats/c/caiman-graphics.md) | dat | game graphics, sprite or bitmap font | open tool |
 | 2000 | [CartoExploreur map](formats/c/cartoexploreur-byo.md) | byo | raster, scientific or geospatial | original software |
 | 2000 | [CHP!](formats/c/chp-kita.md) | chp | raster | original software |
 | <=2000 | [CompactDRAW project](formats/c/compactdraw.md) | idr | vector | original software |
@@ -2828,7 +2829,7 @@
 | ~2001 | [Aseprite](formats/a/aseprite.md) | ase aseprite | animation | library |
 | <=2001 | [BizTalk XLANG schedule drawing (SKV)](formats/b/biztalk-xlang-drawing.md) | skv | vector, document, catalogue or container | original software |
 | <=2001 | [Blade of Darkness MMP textures](formats/b/blade-of-darkness-mmp.md) | mmp | texture | open tool |
-| ?2001 | [Blood & Lace compressed TGA](formats/b/blood-lace-compressed-tga.md) | tga | texture | open tool |
+| <=2001 | [Blood & Lace compressed TGA](formats/b/blood-lace-compressed-tga.md) | tga | texture | open tool |
 | 2001 | [Cal3D character animation files](formats/c/cal3d.md) | csf caf cmf crf cpf xsf xaf xmf xrf xpf cal3d | 3D model or scene, animation | open tool |
 | 2001 | [CD5](formats/c/cd5.md) | cd5 | raster | original software |
 | 2001 | [CDView encrypted image](formats/c/cdview-encrypted-image.md) | jpg | raster | open tool |
@@ -3172,6 +3173,8 @@
 | <=2003 | [Battle.net icons (BNI)](formats/b/battle-net-bni.md) | bni | icon or cursor | documentation only |
 | <=2003 | [Beyond Good & Evil mesh (MDL)](formats/b/beyond-good-and-evil-mdl.md) | mdl | 3D model or scene | open tool |
 | <=2003 | [Big Rigs model](formats/b/big-rigs-sco.md) | sco | 3D model or scene | open tool |
+| <=2003 | [Cadath CGF](formats/c/cadath-cgf.md) | cgf | raster | open tool |
+| <=2003 | [Cadath KGF](formats/c/cadath-kgf.md) | kgf | raster | open tool |
 | <=2003 | [Cadifra UML Editor diagram](formats/c/cadifra-uml.md) | cdd | vector | original software |
 | <=2003 | [CandyBar and Pixadex icon (PXICON)](formats/c/candybar-pxicon.md) | pxicon pixadex | icon or cursor, document, catalogue or container | open tool |
 | 2003 | [CebraText](formats/c/cebratext.md) | ttx | text or character art | open tool |
@@ -3581,6 +3584,7 @@
 | 2006 | [BAG (Bathymetry Attributed Grid)](formats/b/bag-bathymetry-attributed-grid.md) | bag | scientific or geospatial | open tool |
 | <=2006 | [BANANA Shu-Shu MAG](formats/b/banana-shu-shu-mag.md) | mag | raster | open tool |
 | <=2006 | [BERNINA Quilter ARQ](formats/b/bernina-arq-quilt.md) | arq | vector | original software |
+| <=2006 | [Breuckmann BRE scan](formats/b/breuckmann-bre.md) | bre | 3D model or scene | open tool |
 | <=2006 | [Bruns EENC](formats/b/bruns-eenc.md) | brs png bmp | raster | open tool |
 | ~2006 | [C64 Boogie Down Paint](formats/c/c64-boogie-down-paint.md) | bdp | raster | open tool |
 | ~2006 | [C64 MUFLI Editor](formats/c/c64-mufli-editor.md) | muf mup | raster | open tool |
@@ -4224,7 +4228,6 @@
 | <=2012 | [BrainVoyager surface (SRF)](formats/b/brainvoyager-srf.md) | srf | 3D model or scene, scientific or geospatial | open tool |
 | <=2012 | [BrainVoyager volume (VMR and V16)](formats/b/brainvoyager-vmr.md) | vmr v16 | scientific or geospatial, raster | open tool |
 | <=2012 | [BrainVoyager volume map (VMP)](formats/b/brainvoyager-vmp.md) | vmp | scientific or geospatial | open tool |
-| <=2012 | [Breuckmann BRE scan](formats/b/breuckmann-bre.md) | bre | 3D model or scene | open tool |
 | <=2012 | [Brother P-touch Editor label](formats/p/p-touch-editor-label.md) | lbx lbt | document, catalogue or container, raster, vector | open tool |
 | 2012 | [CCSDS 123 image compression](formats/c/ccsds-123.md) | ccsds | scientific or geospatial | open tool |
 | <=2012 | [Croixleur model (GEO)](formats/c/croixleur-geo.md) | geo | 3D model or scene | open tool |
@@ -5082,7 +5085,6 @@
 |  | [BSPlayer skin](formats/b/bsplayer-skin.md) | bsz | raster, document, catalogue or container | original software |
 |  | [BTGA texture (Lego games)](formats/t/travellers-tales-btga.md) | btga lga | texture | open tool |
 |  | [BTX texture (Yuusha Shisu)](formats/n/nippon-ichi-btx.md) | btx | texture | open tool |
-|  | [Build engine palette (PALETTE.DAT, LOOKUP.DAT)](formats/b/build-engine-palette.md) | dat | game graphics, sprite or bitmap font | open tool |
 |  | [Building the Great Wall of China MPT and JPT pictures](formats/g/great-wall-mpt.md) | mpt jpt | raster, game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [BYOND icon (DMI)](formats/b/byond-dmi.md) | dmi | game graphics, sprite or bitmap font, animation, icon or cursor | library |
 |  | [ByteMap font (BMF)](formats/b/bytemap-font.md) | bmf | game graphics, sprite or bitmap font | open tool |
@@ -5095,8 +5097,6 @@
 |  | [C64 IFLI raw screen](formats/c/c64-ifli-raw-screen.md) | raw | raster | nothing found |
 |  | [CA2 animation (Microcosm)](formats/m/microcosm-ca2.md) | ca2 | animation | open tool |
 |  | [CableMod (XML)](formats/c/cablemod-xml.md) | xml | 3D model or scene | closed program only |
-|  | [Cadath CGF](formats/c/cadath-cgf.md) | cgf | raster | open tool |
-|  | [Cadath KGF](formats/c/cadath-kgf.md) | kgf | raster | open tool |
 |  | [CADintosh drawing](formats/c/cadintosh-drawing.md) |  | vector | original software |
 |  | [CADRE structural model](formats/c/cadre-model.md) | fem | 3D model or scene, scientific or geospatial | original software |
 |  | [Caimans GBA video](formats/c/caimans-gba-video.md) | gba | video | open tool |

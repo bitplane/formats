@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the format and Trefi, without a result. The name of the program that writes the files is not known.
 
 ## Related formats
 

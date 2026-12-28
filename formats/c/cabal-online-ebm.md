@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Cabal Online model (EBM, ECH)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Cabal Online](https://archive.org/details/install-disc_202608), a disc with the installer `CabalSetup_SG.exe` of January 2008, for Windows
+- [Cabal Online, installer for Europe](https://archive.org/details/11132014-eu-setup), November 2014
+
+None of them was opened for this page.
 
 ## Related formats
 

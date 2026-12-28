@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Films of Bureau 13
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Bureau 13](https://archive.org/details/msdos_Bureau_13_1995): `DATA.GL` (12 MB), `SETUP.GL` and `TEXT.GL` in `Bureau13/B13` of the ZIP file. They were not opened, so it is not known which of them holds films
 
 ## Original software
 
-None recorded yet.
+- [Bureau 13](https://archive.org/details/b13cdr), Take-Two Interactive, 1995, for DOS
+- [Bureau 13, demo](https://archive.org/details/B13DEMO), 1995
+- [Bureau 13, Chinese edition](https://archive.org/details/bureau-13-tw-1995-dos), 1995
+
+None of them was opened for this page.
 
 ## Related formats
 

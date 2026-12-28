@@ -60,7 +60,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [CanvasWorkspace](https://canvasworkspace.brother.com/en), a web service of Brother. Only its first page was looked at
+- [Brother's page on its formats](https://support.brother.com/g/b/faqend.aspx?c=au&faqid=faqh00100943_000&lang=en&prod=hf_sdx2250deas), which leads to the program for the computer. The way to the installer refuses automated readers
+
+In December 2026 archive.org was searched for the program too, without a result.
 
 ## Related formats
 

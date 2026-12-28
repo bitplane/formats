@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Brother PHC embroidery
@@ -55,7 +55,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Design Database Transfer](https://support.brother.com/g/s/hf/pcapp_info/ddt/en/index.html?app=0), Brother's program for Windows 8.1 to 11, which shows these files and sends them to a machine. The page has a button for the installer; its address refuses automated readers
+- [PE-DESIGN 10.21](https://archive.org/details/pe-design-10.21), Brother's program for making designs, for Windows
+- [PE-DESIGN 11](https://archive.org/details/pe-design-11), for Windows
+- The [manual of PE-DESIGN 7](https://archive.org/details/manuallib-id-2652182) says that the program reads `.phc` and can't write it
+
+None of them was opened for this page.
 
 ## Related formats
 

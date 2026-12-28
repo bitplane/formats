@@ -7,8 +7,8 @@ extensions: ["bvh"]
 mime_types: []
 platforms: []
 developers: ["Biovision"]
-first_released: "<=1999"
-date_basis: "sourced limit: the year of the university course that describes it"
+first_released: "<=1998"
+date_basis: "sourced limit: the `.bvh` files on the disc of [Poser 3](https://archive.org/details/POSER3), 27 May 1998"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # BVH (Biovision Hierarchy)
@@ -49,11 +49,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Poser 3](https://archive.org/details/POSER3): recordings of May 1998 in `Cool Stuff In Here!/Motion Capture/Biovision` of `POSER3.iso`, such as `dance01.bvh` and `golf_swing.bvh` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Poser 3](https://archive.org/details/POSER3), 1998, for Windows and Classic Mac OS, with recordings by Biovision on its disc
+- [MotionBuilder 7](https://archive.org/details/motionbuilder7), a later program that works with recorded movements
+
+Biovision's own programs were not found. In December 2026 archive.org was searched for the maker and the format. None of these was opened for this page.
 
 ## Related formats
 

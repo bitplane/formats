@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # C64 SEUCK font
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Shoot-'Em-Up Construction Kit](https://archive.org/details/d64_Shoot_Em-Up_Construction_Kit_1987_Outlaw_Productions), 1987, for the Commodore 64
+
+It was not opened for this page.
 
 ## Related formats
 

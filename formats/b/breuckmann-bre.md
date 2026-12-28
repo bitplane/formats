@@ -7,8 +7,8 @@ extensions: ["bre"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Breuckmann"]
-first_released: "<=2012"
-date_basis: "sourced limit: scans were exported to the format in a scanning guide of 2012, by the [address of the guide](https://gmv.cast.uark.edu/wp-content/uploads/2012/08/uncategorized_file-formats-exporting-your-data_.pdf)"
+first_released: "<=2006"
+date_basis: "sourced limit: the maker's [page of OPTOCAT](https://web.archive.org/web/20060501042037/http://breuckmann.com:80/HTML/engl/optocat.html) names the format in 2006"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -49,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - MeshLab's reader, whose header file explains each field: [io_bre.h](https://github.com/cnr-isti-vclab/meshlab/blob/71e7b0b53cd98f520f84cb17b31bac6f1ef947cc/src/meshlabplugins/io_bre/io_bre.h) and [io_bre.cpp](https://github.com/cnr-isti-vclab/meshlab/blob/71e7b0b53cd98f520f84cb17b31bac6f1ef947cc/src/meshlabplugins/io_bre/io_bre.cpp).
 - A guide of the Center for Advanced Spatial Technologies in Arkansas tells what OptoCAT exports: [Exporting your data](https://gmv.cast.uark.edu/wp-content/uploads/2012/08/uncategorized_file-formats-exporting-your-data_.pdf).
+- [OPTOCAT, on the maker's site in 2006](https://web.archive.org/web/20060501042037/http://breuckmann.com:80/HTML/engl/optocat.html): the maker calls BRE the binary format in which the program gives out what it measured.
 
 ## Samples
 
@@ -56,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker and OptoCAT, without a result. The maker's site breuckmann.com was looked at in the [web archive](https://web.archive.org/web/20060107025717/http://www.breuckmann.com/), as it was in 2006; its [page of OPTOCAT](https://web.archive.org/web/20060501042037/http://breuckmann.com:80/HTML/engl/optocat.html) offers a leaflet and additions, but not the program.
 
 ## Related formats
 

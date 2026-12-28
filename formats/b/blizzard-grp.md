@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Blizzard sprite (GRP)
@@ -58,7 +58,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [StarCraft Demo](https://archive.org/details/SCDEMO), Blizzard Entertainment, 1998, for Windows
+- [Warcraft II: Tides of Darkness, shareware version 1.08](https://archive.org/details/Warcraft-II-Tides-of-Darkness-Shareware), 1996
+- [Warcraft II: Tides of Darkness, American edition](https://archive.org/details/WarCraftIITidesOfDarknessUSA), 1995
+
+None of them was opened for this page.
 
 ## Related formats
 

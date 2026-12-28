@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["zonerBitmap"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "original software"]
+needs: ["date", "versions"]
 ---
 
 # BMI (Zoner)
@@ -62,7 +62,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Zoner Draw 4, trial version](https://archive.org/details/tucows_219224_Zoner_Draw), September 2001, for Windows, with a tool for GIF animations and a browser for pictures
+- [Site of the maker in 2002](https://web.archive.org/web/20020118194838/http://www.zoner.com/), with pages on Zoner Draw 3 and 4; whether the installers were saved was not found out
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [FalconView](https://sites.gatech.edu/falconview/), Georgia Tech, a map program for Windows, first released in 1994, which shows these maps. It is given only to offices of the American government
+
+No program that writes the maps was found. In December 2026 archive.org was searched for the format and for FalconView.
 
 ## Related formats
 

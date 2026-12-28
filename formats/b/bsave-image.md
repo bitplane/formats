@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["bsave"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # BSAVE Image
@@ -86,7 +86,12 @@ Many DOS programs support BSAVE in some way.
 
 ## Original software
 
-None recorded yet.
+- [QuickBASIC 4.0](https://archive.org/details/quickbasic-4.0-dos), Microsoft, 1987, for DOS
+- [IBM PC DOS 1.10](https://archive.org/details/ibm-pc-dos-1.10-scp-1982), 1982, the system of the first PCs
+- [Apple DOS 3.3](https://archive.org/details/Apple_DOS_3.3_Master), the master disk, for the Apple II
+- [MSX-DOS](https://archive.org/details/MSXDOS), Microsoft and ASCII, 1984, for MSX computers
+
+None of them was opened for this page.
 
 ## Related formats
 

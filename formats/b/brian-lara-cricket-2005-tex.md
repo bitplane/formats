@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Brian Lara International Cricket 2005 TEX
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Brian Lara International Cricket 2005, demo](https://archive.org/details/BrianLaraInternationalCricket2005), Swordfish Studios and Codemasters, 2005, for Windows. Whether its textures are like those of the PlayStation 2 was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

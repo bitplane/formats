@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # C64 Zoomatic
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Zoomatic](https://archive.org/details/d64_Zoomatic_19xx_Panoramic_Designs), Panoramic Designs, without a year, for the Commodore 64
+- [Zoomatic 2](https://archive.org/details/Zoomatic_V2_19xx_Panoramic_Design), without a year
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Blazing Dragons font (fntfiles.dat)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Blazing Dragons, American edition](https://archive.org/details/psx_blazdrgn), Crystal Dynamics, 1996, for the PlayStation
+
+It was not opened for this page.
 
 ## Related formats
 

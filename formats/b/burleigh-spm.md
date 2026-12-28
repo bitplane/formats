@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker and its microscopes, without a result. The [maker's site in March 2000](https://web.archive.org/web/20000302164813/http://burleigh.com:80/) names its microscopes; no download was seen on its first page.
 
 ## Related formats
 

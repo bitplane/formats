@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Burnout Paradise texture
@@ -59,7 +59,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Burnout Paradise: The Ultimate Box](https://archive.org/details/burnoutparadisetheultimatebox_eavaluegames_2009_pc), Criterion Games, February 2009, for Windows
+- [Burnout Paradise, disc for reviewers](https://archive.org/details/burnout-paradise-20071128-x360.7z), 28 November 2007, for the Xbox 360
+
+None of them was opened for this page.
 
 ## Related formats
 

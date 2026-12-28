@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # BlueGale ZBM
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Bikini Junkie](https://archive.org/details/bikini-junkie-japones_202307), BlueGale, April 2010, for Windows, a visual novel for adults. GARbro's list names it among the games of this maker that it reads; whether it holds pictures of this kind was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

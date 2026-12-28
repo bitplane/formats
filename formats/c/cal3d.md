@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Cal3D character animation files
@@ -58,11 +58,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Cal3D](https://github.com/mp3butcher/Cal3D/tree/a44143dff1cd461ec05f642a9e67a20a3228e3fc/cal3d/data): figures that come with the source, such as `DokuroChan/DokuroChan.csf` with its `.xrf` materials (not opened)
+- [Cal3D for the PSP](https://archive.org/details/cal3D-RC1.7z): the figure Cally, with skeleton, meshes, movements and materials, for example `cal3D-RC1/cally.csf`, `cally_head.cmf` and `cally_jog.caf` of March 2006 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Cal3D](https://github.com/mp3butcher/Cal3D/tree/a44143dff1cd461ec05f642a9e67a20a3228e3fc), the source of the library, in a later copy
+- [Cal3D for the PSP](https://archive.org/details/cal3D-RC1.7z), March 2006, a demonstration by somebody else
+
+None of them was opened for this page.
 
 ## Related formats
 

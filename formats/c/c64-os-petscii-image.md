@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # C64 OS PETSCII picture (.pet)
@@ -58,7 +58,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [C64 OS](https://www.c64os.com/c64os/), the present version, sold by the maker, with a manual
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the editor, without a result. It has issues of Magic Disk 64 from 1990; which of them holds the editor is not known.
 
 ## Related formats
 

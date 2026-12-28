@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # BrainVoyager surface (SRF)
@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [BrainVoyager 25.0](https://www.brainvoyager.com/downloads/brainvoyager/), from the maker, for Windows and macOS, with 24.2.5 for Linux. The program needs a licence; the maker also names a free version for learning, BrainVoyager EDU
+- [Older versions](https://helpdesk.brainvoyager.com/837648-Download-Links-Previous-BrainVoyager-Versions), from the maker, from 20.4 on
+
+None of them was opened for this page.
 
 ## Related formats
 

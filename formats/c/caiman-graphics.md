@@ -7,8 +7,8 @@ extensions: ["dat"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Caiman"]
-first_released: "~1998"
-date_basis: "unsourced estimate"
+first_released: "<=2000"
+date_basis: "sourced limit: `Gfx/Escalera.DAT` on the disc of [Yo Matías: Fantasmas y Calabazas](https://archive.org/details/yomatias2), 23 August 2000"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -67,6 +67,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: `Gfx/Escalera.DAT` on the disc of [Yo Matías: Fantasmas y Calabazas](https://archive.org/details/yomatias2), 23 August 2000
 - [wuimg: `src/lib/caiman.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/caiman.c)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Caiman graphics Data`

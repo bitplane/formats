@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Blade Runner slice animation
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Blade Runner, European edition](https://archive.org/details/blade-2_202512): `BASE/COREANIM.DAT` and `CD1/CDFRAMES.DAT` of 29 October 1997 in `BLADE1.iso` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Blade Runner, European edition](https://archive.org/details/blade-2_202512), Westwood Studios, November 1997, four discs, for Windows
+- [Blade Runner](https://archive.org/details/bladeruncdrom), 1997
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software", "samples"]
+needs: ["date", "original software"]
 ---
 
 # BSB
@@ -57,11 +57,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [NOAA RNC Charts 2018](https://archive.org/details/noaa-rnc-charts-2018-raster): the full set of American sea charts of August 2018, one folder for each chart, for example `50/50.BSB`, `50/50_1.KAP` and `50/50_2.KAP` (not opened)
+- [NOAA RNC](https://archive.org/details/NOAA_RNC): more charts as single files, for example `11006.bsb` and `11006_1.kap` (not opened)
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Maptech and its programs. Only manuals and a [disc of land maps](https://archive.org/details/maptech-maine) of 1997 came up. The maker's [page of downloads in 2003](https://web.archive.org/web/20031202172220/http://www.maptech.com/support/downloads/index.cfm) has a form to choose a product, such as Offshore Navigator, and a kind of download, such as demos, which the web archive can't answer.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["dat"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Ken Silverman"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the year of Duke Nukem 3D"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Build engine palette (PALETTE.DAT, LOOKUP.DAT)
@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Duke Nukem 3D, shareware version 1.1](https://archive.org/details/cdrom-duke-nukem-3d-shareware), 3D Realms, 1996, for DOS
+- [Shadow Warrior, shareware version](https://archive.org/details/shadow-warrior-shareware), 1997, for DOS
+- [Shadow Warrior, shareware version 1.2](https://archive.org/details/ayers-software-repair-shadow-warrior), 1997, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -87,6 +91,6 @@ The rest of the file is palettes of 768 bytes, stored like the first one. JFDuke
 
 ## Sources
 
-- Date: no source
+- Date: the year of Duke Nukem 3D
 - [Notes on PALETTE.DAT](http://advsys.net/ken/palette.txt)
 - [ModdingWiki: Duke Nukem 3D Palette Format](https://moddingwiki.shikadi.net/wiki/Duke_Nukem_3D_Palette_Format)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Brother PEN stitch data
@@ -64,7 +64,9 @@ All five agree on the record. The files and commits of the first three have no m
 
 ## Original software
 
-None recorded yet.
+- [Design Database Transfer](https://support.brother.com/g/s/hf/pcapp_info/ddt/en/index.html?app=0), Brother's program for Windows 8.1 to 11, which shows these files and sends them to a machine. The page has a button for the installer; its address refuses automated readers
+
+It was not opened for this page.
 
 ## Related formats
 

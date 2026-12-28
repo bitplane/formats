@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # BrainNet Viewer surface, node and edge files
@@ -50,11 +50,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [BrainNet Viewer](https://github.com/mingruixia/BrainNet-Viewer/tree/9a56dcd212190f0844d680e229a7cdbfbe4eb0a5): surfaces in `resources/atlases`, such as `human/SUIT/SUIT_pial.nv`, and pairs of `.node` and `.edge` files in `src/matlab/BrainNetViewer/Data/ExampleFiles`, such as `AtlasNetworks/AAL116_GroupFC.node` and `.edge` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [BrainNet Viewer](https://github.com/mingruixia/BrainNet-Viewer/tree/9a56dcd212190f0844d680e229a7cdbfbe4eb0a5), the source, for MATLAB
+- [Versions 1.6 and 2.0.0](https://github.com/mingruixia/BrainNet-Viewer/tags), from the same authors
+
+None of them was opened for this page.
 
 ## Related formats
 

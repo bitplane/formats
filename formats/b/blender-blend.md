@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Blender file
@@ -62,7 +62,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Blender 1.35, 1.56 and 1.58](https://archive.org/details/blender-nan-era-bsd-sunos-builds), for BSD and SunOS, from the time before the source was opened
+- [Blender 2.27](https://archive.org/details/blender-v-2.27), 2003, for Windows
+- [Blender 2.31a](https://archive.org/details/tucows_9067_Blender), November 2003, for Linux
+
+None of them was opened for this page.
 
 ## Related formats
 
