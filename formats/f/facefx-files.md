@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "date"]
+needs: ["samples", "date"]
 ---
 
 # FaceFX actors and animation sets
@@ -60,7 +60,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [FaceFX 2025.1, evaluation](https://www.facefx.com/page/evaluate): the maker's page, with an installer for Windows that cannot save, and one for the plug-ins
+
+No older version was found among the titles of archive.org.
 
 ## Related formats
 

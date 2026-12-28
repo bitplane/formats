@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # FreeSpace ANI animation
@@ -56,7 +56,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Descent: FreeSpace, demo](https://archive.org/details/DescentFreespaceTheGreatWar_1020): 1998, `fsdemo10.zip` (26,736,397 bytes)
+- [FreeSpace 2, demo](https://archive.org/details/Freespace2_1020): 1999, `fs2demo10.zip` (61,847,011 bytes)
+- [Descent: FreeSpace](https://archive.org/details/descent-freespace-the-great-war-1998-volition-interplay-2-cd-set): 1998, images of the two discs
+- [FreeSpace 2, USA](https://archive.org/details/Nova_FreeSpace2USA): the full game
+
+The files are not visible in the file lists.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["fontrixFontSet"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Fontrix font
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [CiderPress II: Fontrix Fonts](https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/Fontrix-notes.md), after work by Mark Long
+- [CiderPress II: Fontrix Fonts](https://github.com/fadden/CiderPress2/blob/5a7b831873e3ea4583e749d1d5bf771ac6413bdf/FileConv/Gfx/Fontrix-notes.md), after work by Mark Long
 
 ## Samples
 
@@ -50,7 +50,9 @@ None found yet.
 
 ## Original software
 
-None found yet.
+- [Fontrix 1.0](https://archive.org/details/341_Fontrix_1.0): disk image, 143,360 bytes
+- [Fontrix 1.5](https://archive.org/details/337_Fontrix_1.5): disk image, 143,360 bytes
+- [Font Pak 4](https://archive.org/details/a2_Fontrix_Font_Pak_04_1983_Data_Transforms): 1983, one of the sets of fonts sold for the program; others are on archive.org under the same name
 
 ## Related formats
 
@@ -82,6 +84,6 @@ None recorded yet.
 
 ## Sources
 
-- <https://github.com/fadden/CiderPress2/blob/main/FileConv/Gfx/Fontrix-notes.md>
+- <https://github.com/fadden/CiderPress2/blob/5a7b831873e3ea4583e749d1d5bf771ac6413bdf/FileConv/Gfx/Fontrix-notes.md>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Fontrix Font Set`
 - Date: no source

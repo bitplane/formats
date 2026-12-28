@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Seven Pirates" and "Genkai Tokki", for the maker's name too. No site of the maker is known.
 
 ## Related formats
 

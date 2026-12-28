@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Fallout 2 world map mask (MSK)
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fallout 2](https://archive.org/details/fallout-2-1998-interplay-cd): 1998, disc image
+- [Fallout 2 on Steam](https://store.steampowered.com/app/38410/): sold for Windows
+- [Fallout 2 Classic 2.0.0.4](https://archive.org/details/fallout_2_classic_2.0.0.4_mac_gog_20240223): for macOS, as sold by GOG
+
+The files are not visible in the file lists.
 
 ## Related formats
 

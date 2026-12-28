@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Hajimete no Otsukai", and have no game of that name by Force. No site of the maker is known.
 
 ## Related formats
 

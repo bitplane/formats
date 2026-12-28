@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Fortron". No site of the maker is known. A program by somebody else that knows the format, Embird, is there: [Embird Plus](https://archive.org/details/tucows_250854_Embird_Plus), 2002, for Windows. That this old version knows the format too is not proven.
 
 ## Related formats
 

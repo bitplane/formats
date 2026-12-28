@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for the maker's name as creator. What is there does not show whether it uses this picture format.
 
 ## Related formats
 

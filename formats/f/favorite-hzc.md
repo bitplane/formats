@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Favorite HZC picture
@@ -66,7 +66,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy is linked.
 
 ## Related formats
 

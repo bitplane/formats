@@ -5,7 +5,7 @@ also_known_as: ["FTEXS"]
 kinds: ["texture"]
 extensions: ["ftex", "ftexs"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Konami", "Kojima Productions"]
 first_released: "<=2013"
 date_basis: "sourced limit: the year of the first game with the engine"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "platform", "original software"]
+needs: ["date", "samples"]
 ---
 
 # FTEX (Fox Engine)
@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Metal Gear Solid V: Ground Zeroes on Steam](https://store.steampowered.com/app/311340/): 18 December 2014, sold for Windows
+- [Metal Gear Solid V: The Phantom Pain on Steam](https://store.steampowered.com/app/287700/): 1 September 2015, sold for Windows
+- [Pro Evolution Soccer 2015](https://archive.org/details/Pro_Evolution_Soccer_2015_CSF): the files of the Windows version as Steam gave them out
+
+The files are not visible in the file lists.
 
 ## Related formats
 
@@ -116,3 +120,4 @@ FtexTool's author worked out the meaning of the flags from how often they appear
 - [`FtexsFileChunk.cs`](https://github.com/Atvaark/FtexTool/blob/b92003125be2a05e737f0388e1e0e7e0db240d3f/FtexTool/Ftexs/FtexsFileChunk.cs)
 - [Converting between FTEX and DDS](https://mgsvmoddingwiki.github.io/Converting_Between_FTEX_and_DDS)
 - [TrID's list](https://mark0.net/soft-trid-deflist-f.html)
+- Platform: [Metal Gear Solid V: Ground Zeroes on Steam](https://store.steampowered.com/app/311340/)

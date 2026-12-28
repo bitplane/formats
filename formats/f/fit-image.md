@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["fitImage"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # FIT image
@@ -59,7 +59,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [ImageVision Library 3.2 Development Option](https://archive.org/details/SGIImageVisionLibrary32DevelopmentOption): for IRIX, disc image
+- [ImageVision Library 3.2.1 Development Option](https://archive.org/details/sgi_ImageVision_Library_3.2.1_Development_Option_for_IRIX_6.5): for IRIX 6.5, disc image
 
 ## Related formats
 

@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The program of the microscope writes the files. The titles of archive.org were searched for "Quanta", "xT microscope" and "FEI Company", for programs only.
 
 ## Related formats
 

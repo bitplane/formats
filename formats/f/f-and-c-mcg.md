@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # F&C MCG picture
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy is linked.
 
 ## Related formats
 

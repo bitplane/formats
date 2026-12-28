@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Game Boy Printer capture
@@ -49,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Captures in the repository of the Arduino program: [gameboy_printer_emulator.txt](https://github.com/mofosyne/arduino-gameboy-printer-emulator/blob/43aa5ca562c1c75836bde41e1b6be113939ad20f/sample_image/gameboy_printer_emulator.txt) (21,654 bytes), [Game Boy Camera](https://github.com/mofosyne/arduino-gameboy-printer-emulator/blob/43aa5ca562c1c75836bde41e1b6be113939ad20f/research/Captures/2020-08-10_RaphaelBOICHOT/Game_Boy_Camera_gbp_dev.txt) (36,889 bytes), [Link's Awakening DX](https://github.com/mofosyne/arduino-gameboy-printer-emulator/blob/43aa5ca562c1c75836bde41e1b6be113939ad20f/research/Captures/2020-08-10_RaphaelBOICHOT/Links_awakening_DX_gbp_dev.txt) (36,619 bytes), [Pokemon Crystal](https://github.com/mofosyne/arduino-gameboy-printer-emulator/blob/43aa5ca562c1c75836bde41e1b6be113939ad20f/research/Captures/2020-08-10_RaphaelBOICHOT/Pokemon_Crystal_gbp_dev.txt) (56,746 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Arduino Game Boy Printer emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator/tree/43aa5ca562c1c75836bde41e1b6be113939ad20f): the open source program that records the bytes
 
 ## Related formats
 

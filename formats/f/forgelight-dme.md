@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # ForgeLight model (DME)
@@ -57,7 +57,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [PlanetSide 2, beta of 8 September 2012](https://archive.org/details/planetside-2-beta-09082012-game-backup): the installed game; its data are in files such as `Assets_000.pack` (102,987,821 bytes)
+- [PlanetSide 2, DVD](https://archive.org/details/planetside-2-dvd_202105): 14 June 2013, disc image
+- [PlanetSide 2 on Steam](https://store.steampowered.com/app/218230/): free, for Windows
+
+The files are not visible in the file lists.
 
 ## Related formats
 

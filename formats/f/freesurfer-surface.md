@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # FreeSurfer surface, curvature and paint files
@@ -75,7 +75,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [FreeSurfer, downloads](https://surfer.nmr.mgh.harvard.edu/fswiki/rel7downloads): the makers' own page: 8.2.0, 8.1.0 and older versions for Linux and macOS; the program is open source
 
 ## Related formats
 

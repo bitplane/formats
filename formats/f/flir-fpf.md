@@ -55,7 +55,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+- [ThermaCAM Explorer 99](https://archive.org/details/Thermacam): a viewer for Windows 98, `TCEXPSETUP.EXE` (4,856,663 bytes); the item also has picture files of an Agema Thermovision 470, with names such as `I0000100.002`
+
+It is a program of the maker for pictures of its cameras. Whether it reads or writes FPF is not proven.
 
 ## Related formats
 

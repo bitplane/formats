@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Frostbite texture
@@ -52,7 +52,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Battlefield 3, French](https://archive.org/details/battlefield-3-limited-edition-french): 2011, images of the two discs
+- [Battlefield 4 on Steam](https://store.steampowered.com/app/1238860/): 2013, sold for Windows
+- [Battlefield 1 on Steam](https://store.steampowered.com/app/1238840/): 2016, sold for Windows
+
+Which games have exactly this form of the header was not looked up.
 
 ## Related formats
 

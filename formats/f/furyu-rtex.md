@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # RTEX texture (FuRyu)
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Downtown no Gaki no Tsukai ya Arahende!! Zettai ni Tsukamatte wa Ikenai Gasu Kurobikari Land](https://archive.org/details/downtown-no-gaki-no-tsukai-ya-arahende-zettai-ni-tsukamatte-wa-ikenai-gasu-kurobikari-land): 17 December 2015, for the Nintendo 3DS, `.3ds` file of 152,551,424 bytes
+
+The page there names other companies as makers. That it is the game meant by the source is likely by the name, but not proven.
 
 ## Related formats
 

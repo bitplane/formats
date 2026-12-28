@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Fury of the Furries picture (IMM)
@@ -58,7 +58,9 @@ FuryUtils has small test files of its own, made from BMP pictures: [testassets](
 
 ## Original software
 
-None recorded yet.
+- [Fury of the Furries](https://archive.org/details/msdos_Fury_of_the_Furries_1993): 1993, for DOS, `Fury_of_the_Furries_1993.zip` (2,712,630 bytes)
+
+The folder `Furyofth` has `INTRO.EXE` with `INTRO.DAT` (1,351,205 bytes) and `LANG.EXE` with `LANG.DAT` (27,405 bytes). The pictures have no files of their own there; that these two data files hold them is likely, but not proven.
 
 ## Related formats
 

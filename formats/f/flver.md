@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # FromSoftware model (FLVER)
@@ -62,7 +62,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Demon's Souls, trade demo](https://archive.org/details/demons-souls-trade-demo): 2009, for the PlayStation 3, disc image
+- [Dark Souls, prototype](https://archive.org/details/DarkSoulsAug212011prototype): 21 August 2011
+- [Dark Souls: Prepare to Die Edition](https://archive.org/details/dark-souls-prepare-to-die-edition-bles-01765): 2012, for the PlayStation 3, disc image
+- [Dark Souls with Artorias of the Abyss, Japan](https://archive.org/details/dark-souls-with-artorias-of-the-abyss-edition-japan-pc.-7z): 25 October 2012, for Windows
+- [Dark Souls: Remastered on Steam](https://store.steampowered.com/app/570940/): 2018, sold for Windows
+- [Dark Souls III on Steam](https://store.steampowered.com/app/374320/): 2016, sold for Windows
+- [Sekiro on Steam](https://store.steampowered.com/app/814380/): 2019, sold for Windows
+
+The files are not visible in the file lists.
 
 ## Related formats
 

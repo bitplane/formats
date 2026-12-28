@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # F.E.A.R. model (MODEL00P)
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [F.E.A.R., demo](https://archive.org/details/F.e.a.r.FirstEncounterAssaultReconDemo): 2005, `fear_spdemo_en.exe` (678,081,814 bytes)
+- [F.E.A.R., several demos and test versions](https://archive.org/details/fear_pm_demo_eng): among them `fear_mpdemo_en.exe` (473,365,672 bytes) for several players, and those of the add-ons, `fearxp_spdemo_en.exe` (579,207,879 bytes) and `fear_pm_demo_eng.exe` (770,512,998 bytes)
+- [F.E.A.R.](https://archive.org/details/f.e.a.r.-first-encounter-assault-recon-2005-monolith-sierra-5-cd-set): 2005, images of the five discs
+- [F.E.A.R. on Steam](https://store.steampowered.com/app/21090/): sold for Windows
+
+The files are not visible in the file lists.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["faxx"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # FAXX
@@ -57,7 +57,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+- [GPFax 2.3](https://archive.org/details/GPFax_v2.3_1992_GP_Software): 1992, GP Software, disk image
+
+The format comes from Atlantis Design Group; no program of that company was found. GP Software, the maker of GPFax, defined the extra header `GPHD` for FAXX files. That this version writes them is therefore likely, but not proven.
 
 ## Related formats
 
@@ -78,3 +80,4 @@ None recorded yet.
 - [abydos' format list](http://snisurset.net/code/abydos/)
 - Date: [AmigaOS wiki: FAXX](http://wiki.amigaos.net/wiki/FAXX_IFF_Facsimile_Image)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IFF Facsimile image)
+- Header `GPHD` by GP Software: [AmigaOS wiki](https://wiki.amigaos.net/wiki/FAXX_IFF_Facsimile_Image)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # IMX video (Fable)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fable, USA](https://archive.org/details/Nova_Fable1996_USA): the full game, disc image
+
+The files are not visible in the file lists.
 
 ## Related formats
 

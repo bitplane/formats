@@ -58,7 +58,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "FARO" together with "SCENE" and "scanner", and have only manuals and films. The maker's site refuses automated readers and was not opened.
 
 ## Related formats
 

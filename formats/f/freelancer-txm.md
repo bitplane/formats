@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # TXM texture library (Freelancer)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Freelancer, demo](https://archive.org/details/freelancer_demo): 2003, `freelancer_demo.exe` (154,010,544 bytes)
+- [Freelancer 1.0](https://archive.org/details/freelancer-v1-2003-microsoft-game-studios-cd): 2003, disc image
+
+The files are not visible in the file lists.
 
 ## Related formats
 

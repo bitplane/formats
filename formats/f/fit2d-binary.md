@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Fit2D". The site of the ESRF, which gives the program out, refuses automated readers and was not opened.
 
 ## Related formats
 

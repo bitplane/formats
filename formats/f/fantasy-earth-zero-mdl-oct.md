@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for "Fantasy Earth" and the web for the program of the game, which was an online game and has been shut down. The web archive's index has no saved program from its sites fezero.jp and fez.gamepotusa.com.
 
 ## Related formats
 

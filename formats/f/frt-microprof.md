@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "original software", "documentation"]
 ---
 
 # FRT MicroProf
@@ -48,11 +48,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Test files of SurfaceTopography, binary form: [frt-1.frt](https://github.com/ContactEngineering/SurfaceTopography/blob/893f322c7539f19dafd3c945a9ffc853fc05a83a/test/file_format_examples/frt-1.frt) (1,504,364 bytes) and [frt-2.frt](https://github.com/ContactEngineering/SurfaceTopography/blob/893f322c7539f19dafd3c945a9ffc853fc05a83a/test/file_format_examples/frt-2.frt) (273,580 bytes)
 
 ## Original software
 
-None recorded yet.
+Not found. The program of the machine writes the files. The titles of archive.org were searched for "MicroProf".
 
 ## Related formats
 

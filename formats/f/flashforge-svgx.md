@@ -5,7 +5,7 @@ also_known_as: [".svgx", "DLP-II"]
 kinds: ["vector", "raster"]
 extensions: ["svgx"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS"]
 developers: ["FlashForge"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # FlashForge SVGX sliced model
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [FlashDLPrint 2.3.0 for Windows](https://en.fss.flashforge.com/10000/software/dd3d315b67718f456e10700781df1633.zip)
+- [FlashDLPrint 2.3.0 for macOS](https://en.fss.flashforge.com/10000/software/313a288f64a2d63a3970cad6d018a4eb.zip)
+- [FlashDLPrint 2.2.1 for Windows](https://en.fss.flashforge.com/10000/software/d47779aa99eab5a4b40a4f2158d7371d.zip)
+- [FlashDLPrint 2.2.1 for macOS](https://en.fss.flashforge.com/10000/software/ecaa1832be77cb3a1b04df343d93771f.zip)
+
+All are on the [maker's page of downloads](https://www.flashforge.com/blogs/download-center/software). The program's [manual](https://en.fss.flashforge.com/10000/software/537040216e11d7cc411ec7ecd2d7ea04.pdf) says that it generates the `.svgx` file for the printer.
 
 ## Related formats
 
@@ -82,3 +87,4 @@ Numbers are stored low byte first.
 - Date: no source
 - [UVtools](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/README.md)
 - [FlashForgeSVGXFile.cs](https://github.com/sn4k3/UVtools/blob/4eb28698ad397d59f911b93c8e1d9e914ee6a0cf/UVtools.Core/FileFormats/FlashForgeSVGXFile.cs)
+- Program and platforms: [FlashDLPrint manual](https://en.fss.flashforge.com/10000/software/537040216e11d7cc411ec7ecd2d7ea04.pdf) and [FlashForge downloads](https://www.flashforge.com/blogs/download-center/software)

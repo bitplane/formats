@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Fallout FRM animation
@@ -54,7 +54,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fallout, demo](https://archive.org/details/FalloutDemo): 1997, `falldemo.zip` (20,529,953 bytes)
+- [Fallout Interactive Demo 1.0](https://archive.org/details/FALLOUTtmInteractiveDemo1.0): 22 April 1997
+- [Fallout on Steam](https://store.steampowered.com/app/38400/): the full game, sold for Windows
+- [Fallout 2](https://archive.org/details/fallout-2-1998-interplay-cd): 1998, disc image
+- [Fallout 2 on Steam](https://store.steampowered.com/app/38410/): sold for Windows
+- [Fallout Classic 2.0.0.7](https://archive.org/details/fallout_classic_2.0.0.7_mac_gog_20240209): for macOS, as sold by GOG
+- [Fallout 2 Classic 2.0.0.4](https://archive.org/details/fallout_2_classic_2.0.0.4_mac_gog_20240223): for macOS, as sold by GOG
+
+The files are not visible in the file lists.
 
 ## Related formats
 

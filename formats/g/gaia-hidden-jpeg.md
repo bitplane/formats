@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The titles of archive.org were searched for the maker's name together with "visual novel" and "PC game". No site of the maker is known.
 
 ## Related formats
 

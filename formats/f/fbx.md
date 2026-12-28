@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # FBX
@@ -52,11 +52,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The disc of MotionBuilder 2010, linked below, has samples in `ClipArt/Characters`, for example `Aragor.fbx` (9,616,688 bytes), `BBallPlayer.fbx` (2,880,992 bytes), `Beast.fbx` (19,303,840 bytes) and `DogSkeleton.fbx` (5,986,624 bytes)
 
 ## Original software
 
-None recorded yet.
+- [MotionBuilder 5.1](https://archive.org/details/motionbuilder51): 2003, Kaydara
+- [MotionBuilder 7](https://archive.org/details/motionbuilder7): 2005, Alias
+- [MotionBuilder 7.5 Professional](https://archive.org/details/autodesk-motion-builder-7.5): 20 March 2006, Autodesk, disc image
+- [MotionBuilder 2010](https://archive.org/details/Autodesk_MotionBuilder_2010_727B1-05A001-P301A_Autodesk_Inc._2009): 2009, Autodesk, disc image
+- [FBX plug-ins of Kaydara](https://archive.org/details/KaydaraFBXPlugins): 2003, for 3ds Max, Maya, Softimage and LightWave, `FBXPlugins367.exe` (5,281,202 bytes)
+
+No copy of Filmbox, the first program, was found among the titles of archive.org.
 
 ## Related formats
 

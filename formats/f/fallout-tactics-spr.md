@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Fallout Tactics sprite
@@ -52,7 +52,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fallout Tactics, demo](https://archive.org/details/FalloutTacticsDemo): 2001, `FalloutTacticsDemo.exe` (120,626,176 bytes)
+- [Fallout Tactics, multiplayer demo](https://archive.org/details/ftmulti-demo): 2001, `FTMultiDemo.zip` (131,404,883 bytes)
+- [Fallout Tactics, USA](https://archive.org/details/fallout-tactics-brotherhood-of-steel-usa-pc-original): March 2001, images of the three discs
+- [Fallout Tactics on Steam](https://store.steampowered.com/app/38420/): sold for Windows
+
+The files are not visible in the file lists.
 
 ## Related formats
 
