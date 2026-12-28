@@ -127,4 +127,4 @@ What the ArchiveTeam wiki says:
 - [The Mac Observer: The Return of TypeStyler](https://web.archive.org/web/20111009043506/http://www.macobserver.com/tmo/article/the_return_of_typestyler/)
 - <https://www.macintoshrepository.org/1063-typestyler-3-and-3-7-2>
 - <https://www.macintoshrepository.org/1755-typestyler-2-0>
-- <https://www.macworld.com/article/218665/typestyler_11_sports_new_grunge_styles_better_documentation_lower_price.html>
+- <https://www.macworld.com/article/218665/typestyler_11_sports_new_grunge_styles_better_documentation_lower_price.html> (not checked: the site refuses automated readers)
