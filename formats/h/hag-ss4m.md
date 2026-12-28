@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["ss"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "?1998"
-date_basis: "unsourced estimate"
+platforms: ["DOS"]
+developers: ["Sanctuary Woods"]
+first_released: "<=1995"
+date_basis: "sourced limit: the files of The Riddle of Master Lu are of July to September 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: ["hagSS4M"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "original software"]
+needs: ["date", "versions"]
 ---
 
 # HAG SS4M
 
-A picture from the data files (`.hag`) of a computer game. Which game was not found out.
+A picture from the data files (`.hag`) of two DOS games by Sanctuary Woods, Ripley's Believe It or Not!: The Riddle of Master Lu and Orion Burger.
 
 ## How to recognise it
 
@@ -50,7 +50,22 @@ None found yet.
 
 ## Original software
 
-None found yet.
+The Riddle of Master Lu, DOS, 1995:
+
+- [Demo](https://archive.org/details/Riddle_demo), July 1995
+- [Larger demo](https://archive.org/details/Riddle_201307), with `RESOURCE/GLOBAL.HAG` and three more `.HAG` files
+- [Edition by U.S. Gold](https://archive.org/details/Ripleys_Believe_it_or_not_-_The_Riddle_of_Master_Lu_1995_U.S._Gold), with `GLOBAL.HAG`, `SECTION2.HAG` to `SECTION9.HAG` and a preview of Orion Burger
+- [Edition by Kixx](https://archive.org/details/Ripleys_Believe_It_or_Not_The_Riddle_of_Master_Lu_Kixx__Europe)
+- [German edition](https://archive.org/details/the-riddle-of-master-lu-1995-german-pc-big-box-cd)
+
+Orion Burger, 1996:
+
+- [Demo](https://archive.org/details/OrionBurgerDemo), DOS
+- [Large demo](https://archive.org/details/Orion_Burger_demo_big), DOS
+- [The game](https://archive.org/details/orion-burger), DOS, with `RESOURCE/GLOBAL.HAG` and `SECTION1.HAG` to `SECTION9.HAG`
+- [American edition](https://archive.org/details/orion-burger-usa), Classic Mac OS
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -66,5 +81,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [the demo of The Riddle of Master Lu](https://archive.org/details/Riddle_demo)
+- Games: [`Plugin_HAG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_HAG.java)
 - [Game Extractor](https://github.com/wattostudios/GameExtractor), `HAG_SS_SS4M`

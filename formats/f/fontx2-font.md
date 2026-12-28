@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["fnt", "chf"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Lepton"]
 first_released: "<=1992"
 date_basis: "sourced limit: DEN2V at Vector"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "reverse engineering"]
+needs: ["date", "original software", "reverse engineering"]
 ---
 
 # FONTX2
@@ -54,11 +54,17 @@ This comes from the source, the documentation or the format list of each tool. N
 
 ## Samples
 
-None recorded yet.
+- [CHiPs44/fontx2-fonts](https://github.com/CHiPs44/fontx2-fonts/tree/4d0936d8565871ce87473173733c1ca12a2e62d7): for example [BIOS_F16.fnt](https://github.com/CHiPs44/fontx2-fonts/blob/4d0936d8565871ce87473173733c1ca12a2e62d7/BIOS/BIOS_F16.fnt) and [font8x8.fnt](https://github.com/CHiPs44/fontx2-fonts/blob/4d0936d8565871ce87473173733c1ca12a2e62d7/font8x8/font8x8.fnt)
+- [tuupola/embedded-fonts](https://github.com/tuupola/embedded-fonts/tree/0362413ea41086c31e82cfcfc2f0f9dcbbff64f6/X11/fontx2): for example [font10x20-ISO8859-1.fnt](https://github.com/tuupola/embedded-fonts/blob/0362413ea41086c31e82cfcfc2f0f9dcbbff64f6/X11/fontx2/font10x20-ISO8859-1.fnt)
 
 ## Original software
 
-None recorded yet.
+The driver `$FONTX.SYS` by Lepton itself was not found; archive.org and Vector were looked at on 28 December 2026. Later editors for the files:
+
+- [FONTX Editor](https://www.elm-chan.org/fsw/fontxedit.zip), Windows, 2014, from [the page of elm-chan](https://www.elm-chan.org/fsw_e.html)
+- [FontXEdit](https://github.com/allenck/FontXEdit), source code
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -88,6 +94,7 @@ None recorded yet.
 
 ## Sources
 
+- Maker: [a page on fonts for DOS/V](https://www.ne.jp/asahi/krk/kct/misc/dosv.htm), in Japanese, which quotes `$FONTX.SYS` with a copyright of 1991
 - Date: [DEN2V, HIB2V and TC2V at Vector](https://www.vector.co.jp/soft/dl/dos/writing/se009279.html), whose file `cv68fn01.lzh` is of 26 February 1992. They make fonts for version 2 of `$FONTX`
 - [ふぉんと昆布 at Vector](https://www.vector.co.jp/soft/dos/writing/se018864.html)
 - [chf2txt and txt2chf at Vector](https://www.vector.co.jp/soft/dos/writing/se023554.html)

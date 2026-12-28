@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["sbv"]
 mime_types: []
-platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["DOS", "Windows"]
+developers: ["Mad Genius Software"]
+first_released: "<=1998"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: []
 ---
 
 # SBV video (Gunmetal)
@@ -43,14 +43,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2), file `src/input/decoders/sbv.rs`: a reader
+- [SBV, an unusual game codec](https://codecs.multimedia.cx/2026/08/sbv-an-unusual-game-codec/), by the reader's author, August 2026
 
 ## Samples
 
-None recorded yet.
+- In `Gunmetal.zip` of the first item below: `Vid/Intro.sbv` (2,811,092 bytes) and `Vid/winner.sbv` (183,788 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Gunmetal 0.99, demo](https://archive.org/details/Gunmetal)
+- [Gunmetal 1.30, demo](https://archive.org/details/gundemo2)
+- [Gunmetal 1.0](https://archive.org/details/gunmetal_dos), DOS, disc
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -108,5 +113,6 @@ The divisions round down. At the end the last place, length − s, gets the valu
 
 ## Sources
 
+- Date, maker, platforms: [Gunmetal at archive.org](https://archive.org/details/Gunmetal)
 - Date: no source
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

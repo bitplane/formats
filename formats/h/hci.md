@@ -50,7 +50,7 @@ None found yet.
 
 ## Original software
 
-None found yet.
+Not found. archive.org and the web were searched on 28 December 2026.
 
 ## Related formats
 

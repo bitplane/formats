@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer", "second reader"]
+needs: ["date", "samples", "documentation", "developer", "second reader"]
 ---
 
 # HBPL (Host Based Printer Language)
@@ -55,7 +55,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The drivers of the printers write the files:
+
+- [Driver for the Dell 1250c](https://archive.org/details/1250c_driver), Windows, version A05: version 1 of the format
+- [Disc of the Xerox WorkCentre 6015](https://archive.org/details/xerox-workcentre-6015-301e63181-rev-a), Windows XP, Vista and 7, 2012: version 2 of the format
+
+Neither was opened for this page.
 
 ## Related formats
 

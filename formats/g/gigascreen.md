@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["ZX Spectrum"]
 developers: []
 first_released: "~1996"
-date_basis: "unsourced estimate"
+date_basis: "estimate: without a source"
 registry_ids:
   just_solve: "Gigascreen"
   pronom: []
@@ -58,7 +58,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+The program that first wrote `.img` files was not found on archive.org or the web on 28 December 2026. Later tools for such pictures; whether they write `.img` is not known:
+
+- [Image to ZX Spec 2.3.0](https://github.com/KodeMunkie/imagetozxspec/releases), Windows, macOS and Linux, with [source code](https://github.com/KodeMunkie/imagetozxspec/tree/3d41a99aa04d27d62ea410920c86569a37ed2564)
+- [ZX4 Pixelizer](https://github.com/mistificator/zx4pixelizer/tree/7b296b5f13cccaf4c04202dabef635d7d7c0a38b), source code
+
+Neither was opened for this page.
 
 ## Related formats
 

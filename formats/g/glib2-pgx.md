@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Glib2 PGX picture
@@ -56,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Hitozuma Net Auction](https://archive.org/details/Hitozuma_Net_Auction_Japan), Windows, a game for adults that GARbro names for this engine; two discs
+
+It was not opened for this page.
 
 ## Related formats
 

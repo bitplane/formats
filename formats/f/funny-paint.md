@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Atari Falcon"]
 developers: []
 first_released: "~1993"
-date_basis: "unsourced estimate"
+date_basis: "estimate: without a source"
 registry_ids:
   just_solve: "Funny Paint"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["funnyPaint"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Funny Paint
@@ -50,10 +50,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: funnyPaint](https://sembiance.com/fileFormatSamples/image/funnyPaint/)
+- In the first item below, folder `extra/grafik/funpaint`: `terasse.fun` (153,611 bytes) and `test.fun` (567,436 bytes), November 1997
 
 ## Original software
 
-None found yet.
+- [The Very Best of Atari Inside, volume 2](https://archive.org/details/TheVeryBestOfAtariInsideVol2), disc of 1997: the program with its help, `funpaint.prg`, in the folder `extra/grafik/funpaint`
+- [ST-Computer CD 1/1999](https://archive.org/details/stc-cd-01-1999): a demo, `FUNPAINT.PRG`, in the folder `DEMOS/FUNPAINT`
+- [Funny Paint at AtariUpToDate](https://atariuptodate.de/en/4689/funny-paint): version 1.9, the forerunner of FunMedia
+
+Neither was opened for this page.
 
 ## Related formats
 

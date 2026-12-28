@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2), file `src/input/decoders/flk.rs`
+- [Note by the reader's author](https://codecs.multimedia.cx/2025/12/these-weeks-in-na_game_tool/), December 2025: the format is apparently Italian and has animations laid over something else as well as films
 
 ## Samples
 
@@ -50,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The reader's author names no game in his blog, and a search of archive.org on 28 December 2026 gave nothing.
 
 ## Related formats
 

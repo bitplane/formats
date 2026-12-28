@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org and the web were searched on 28 December 2026; the results are libraries that read the format, not the software of Guy's Hospital in London.
 
 ## Related formats
 

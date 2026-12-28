@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["pbl"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Core Design"]
+first_released: "<=1997"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Fighting Force PBL texture
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fighting Force](https://archive.org/details/fighting-force-with-music-and-intro-eng-pc.w), Windows, image of the English disc
+- [Fighting Force](https://archive.org/details/fighting-force_202408), Windows, the installed game; its folder `WADS` holds the archives of 1997, such as `ALANA.WAD` and `CHARS11.WAD`
+- [Fighting Force](https://archive.org/details/fighting-force-pc-cd-1997), Windows, 1997, a version that runs without being installed; perhaps a changed copy
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -74,6 +78,7 @@ The file doesn't give the size. The width is 256, and the height is what is left
 
 ## Sources
 
+- Date: [the game at archive.org](https://archive.org/details/fighting-force-pc-cd-1997)
 - Date: no source
 - [Game Extractor, `Viewer_WAD_5_PBL.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_WAD_5_PBL.java)
 - [XeNTaX wiki backup, page "Fighting Force WAD"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)

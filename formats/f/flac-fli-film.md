@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["DOS"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "~1995"
+date_basis: "estimate: the years of the two advertised games, 1994 and 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "extension", "samples", "original software"]
+needs: ["developer", "extension", "samples", "original software"]
 ---
 
 # FLI film with sound (FLAC)
@@ -50,7 +50,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The disc that holds the advertising films was not found. The games they are about, DOS; no `FLAC` film was seen in their file lists:
+
+- [Bureau 13, demo](https://archive.org/details/B13DEMO), 1995
+- [Bureau 13](https://archive.org/details/bureau-13_202110)
+- [Bureau 13](https://archive.org/details/msdos_Bureau_13_1995), 1995, runs in the browser
+- [Hell: A Cyberpunk Thriller, revision 1](https://archive.org/details/hell-a-cyberpunk-thriller-usa-rev-1), December 1994
+- [Hell: A Cyberpunk Thriller](https://archive.org/details/msdos_Hell_-_A_Cyberpunk_Thriller_1994), 1994, runs in the browser
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -83,5 +91,6 @@ The first picture has the full size of the film. Later ones can be smaller and a
 
 ## Sources
 
+- Date: [Bureau 13](https://archive.org/details/msdos_Bureau_13_1995) and [Hell](https://archive.org/details/msdos_Hell_-_A_Cyberpunk_Thriller_1994) at archive.org
 - Date: no source
 - [NihAV EOFDEC 0.1.5, source archive](https://nihav.org/na_eofdec-0.1.5.tar.bz2)

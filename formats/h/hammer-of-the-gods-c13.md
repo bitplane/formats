@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["c13"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Holistic Design"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software"]
+needs: []
 ---
 
 # C13 film (Hammer of the Gods)
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In `hammer.zip` of the first item below: `INTRO/CYCLE.C13` (599,340 bytes) and `INTRO/INTRO.C13` (11,436,766 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Hammer of the Gods, demo](https://archive.org/details/HammeroftheGods_1020), DOS
+- [Hammer of the Gods](https://archive.org/details/hammer-of-the-gods), DOS, disc
+- [Hammer of the Gods](https://archive.org/details/Hammer_of_the_Gods_New_World_Computing_1994), DOS, disc, 1994
+
+None of them was opened for this page.
 
 ## Related formats
 

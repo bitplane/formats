@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["hcm"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
-first_released: "?1998"
-date_basis: "unsourced estimate"
+developers: ["Sandor Teli"]
+first_released: "<=2017"
+date_basis: "sourced limit: the author's description lies with the source of the demo Reharden, December 2017"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["hcm"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["original software"]
 ---
 
 # Hard Color Map (HCM)
@@ -44,7 +44,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- The author's description was at [bitbucket.org](https://bitbucket.org/sandor-hard/reharden/src/master/HCM.md) (address from TrID); its text could not be opened
+- The author's description was at [bitbucket.org](https://bitbucket.org/sandor-hard/reharden/src/master/HCM.md) (address from TrID); the repository was gone on 28 December 2026
+- [hcm2.pas](https://github.com/tebe6502/Mad-Pascal/blob/d66f569a36cf0bc32d10c14405ba2f47c6d852f0/lib/hcm2.pas), Mad Pascal, by Sandor Teli and Tomasz Biela: the display of the mode on the computer itself
 
 ## Samples
 
@@ -52,7 +53,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+The author's converter was at [bitbucket.org](https://bitbucket.org/sandor-hard/hcm-converter/src/master/), an address from the source of Mad Pascal. It was gone on 28 December 2026, and no copy was found on GitHub. The demo by the same author, with whose source the description lay:
+
+- [Reharden](https://archive.org/details/REHARDEN), Atari 8-bit, HARD Software, December 2017
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -68,6 +73,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Reharden at archive.org](https://archive.org/details/REHARDEN)
+- Maker: [`hcm2.pas`](https://github.com/tebe6502/Mad-Pascal/blob/d66f569a36cf0bc32d10c14405ba2f47c6d852f0/lib/hcm2.pas)
 - [recoil: `recoil.fu` line 20051](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20051)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Hard Color Map bitmap)

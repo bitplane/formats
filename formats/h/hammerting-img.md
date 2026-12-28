@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["img"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Warpzone Studios"]
+first_released: "<=2021"
+date_basis: "sourced limit: the release of the game, 16 November 2021; it was on sale unfinished from 27 October 2020"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # Hammerting IMG texture
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Hammerting](https://store.steampowered.com/app/760650/Hammerting/), Windows, at Steam
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -85,5 +87,6 @@ Numbers have the low byte first.
 
 ## Sources
 
+- Date, maker: [Hammerting at Steam](https://store.steampowered.com/app/760650/Hammerting/)
 - Date: no source
 - [Game Extractor, `Viewer_WKZ_WKZ10_IMG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_WKZ_WKZ10_IMG.java)

@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for the games that GARbro names, among them Dokusen Kango, Himawari Oka and Seikoujo Claudia, and for 天巫女姫 and くノ一桔梗.
 
 ## Related formats
 

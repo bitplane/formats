@@ -55,11 +55,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In the test files of MetPy: [WEST-CONUS_4km_WV_20151208_2200.gini](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/WEST-CONUS_4km_WV_20151208_2200.gini), [AK-REGIONAL_8km_3.9_20160408_1445.gini](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/AK-REGIONAL_8km_3.9_20160408_1445.gini), [NHEM-MULTICOMP_1km_IR_20151208_2100.gini](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/NHEM-MULTICOMP_1km_IR_20151208_2100.gini), [PR-NATIONAL_1km_PCT_20200320_0446.gini](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/staticdata/PR-NATIONAL_1km_PCT_20200320_0446.gini) and others
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026; the files come from the American weather service's own systems.
 
 ## Related formats
 

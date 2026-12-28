@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. GARbro names no game, so there was no name to search for; a search of archive.org for the engine on 28 December 2026 gave nothing.
 
 ## Related formats
 

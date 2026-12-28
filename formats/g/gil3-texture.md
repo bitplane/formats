@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["tcgil"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Parallax Arts Studio"]
+first_released: "<=2005"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # GIL3 texture (Utopia City)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Utopia City](https://archive.org/details/utopia-city), Windows, Polish disc
+- [Utopia City](https://archive.org/details/utopia-city_202605), Windows
+- [Utopia City, manual](https://archive.org/details/utopia-city-user-manual)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -84,6 +88,7 @@ With the kinds 21 and 62 a pixel is red, green, blue and opacity, a byte each. T
 
 ## Sources
 
+- Date, maker: [Utopia City at archive.org](https://archive.org/details/utopia-city)
 - Date: no source
 - [Microsoft, D3DFORMAT](https://learn.microsoft.com/en-us/windows/win32/direct3d9/d3dformat)
 - [Game Extractor, `Viewer_TCGIL_GIL3.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_TCGIL_GIL3.java)

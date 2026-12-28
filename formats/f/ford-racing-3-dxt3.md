@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["dxt3"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Razorworks"]
 first_released: "<=2004"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Ford Racing 3 DXT3 texture
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In `Ford Racing 3.zip` of the second item below: `GRAPHICS/BOOT/graphics.pcg` (180,880 bytes), `GRAPHICS/GAME/BKGNDS/graphics.pcg` (1,212,690 bytes) and others
 
 ## Original software
 
-None recorded yet.
+- [Ford Racing 3, demo](https://archive.org/details/ford-racing-3-demo), Windows, October 2004, 37 MB
+- [Ford Racing 3](https://archive.org/details/ford-racing-3_202012), Windows, the files of the game
+- [Ford Racing 3](https://archive.org/details/Ford_Racing_3_CSF), Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

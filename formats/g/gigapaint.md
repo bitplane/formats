@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["gih", "gig"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: "<=2010"
-date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: about 1988"
+developers: ["Wolfgang Oppacher", "Klaus Oppacher", "Martin Wenzel"]
+first_released: "<=1988"
+date_basis: "sourced limit: the book on the program, 1988"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples", "original software"]
 ---
 
 # GigaPaint (C64)
@@ -49,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [Giga Paint, C 64/C 128](https://archive.org/details/giga-paint-c-64-c-128), book by Wolfgang Oppacher, Klaus Oppacher and Martin Wenzel, Markt & Technik, 1988, in German; not read for this page
 
 ## Samples
 
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. archive.org was searched on 28 December 2026 and has only the publisher's book, no disk.
 
 ## Related formats
 
@@ -73,6 +73,7 @@ None recorded yet.
 
 ## Sources
 
+- Date, makers: [Giga Paint, C 64/C 128](https://archive.org/details/giga-paint-c-64-c-128), the book of 1988
 - Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
 - [recoil: `formats.xml` line 630](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/formats.xml#L630)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/GigaPaint`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/GigaPaint)

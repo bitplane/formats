@@ -6,9 +6,9 @@ kinds: ["texture", "document, catalogue or container"]
 extensions: ["txt", "dat", "toc", "tmb", "sz"]
 mime_types: []
 platforms: ["Android", "iOS", "PlayStation 3"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Rockstar Games"]
+first_released: "<=2015"
+date_basis: "sourced limit: the data files of San Andreas 2.00 for Android are dated 26 January 2015"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "documentation"]
+needs: ["documentation"]
 ---
 
 # Texture database (GTA mobile versions)
@@ -58,11 +58,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In the first item below, folder `Payload/gta3vc.app`: `gta3img.txt` (472,149 bytes), `gta3img.pvr.dat` (58,795,968 bytes), `gta3img.pvr.toc` and `gta3img.pvr.tmb`; the same for `menu`
+- In the second item, folder `Payload/gta3sa.app`: `gta3.pvr.toc` (49,792 bytes), `gta3.pvr.tmb` and the files of `gta_int`, `cutscene`, `mobile` and `menu`
 
 ## Original software
 
-None recorded yet.
+- [Vice City 1.5.6](https://archive.org/details/gta_vice_city_1.5.6_ios_8.0), iOS
+- [San Andreas 2.01](https://archive.org/details/gta-san-andreas-v-2.01), iOS
+- [San Andreas 2.00, data files](https://archive.org/details/gta-san-andreas-v-2-00-cache), Android, January 2015
+- [San Andreas 2.00](https://archive.org/details/gta_sa_android_apk_obb_by_eg), Android, program and data files
+- [Vice City 1.07](https://archive.org/details/gta-vice-city.-7z), Android, program and data files
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -109,6 +116,7 @@ The `.tmb` files of `ps3` are built like the `.dat` file, with pictures of 8×8 
 
 ## Sources
 
+- Date: [GTA San Andreas 2.00, data files](https://archive.org/details/gta-san-andreas-v-2-00-cache)
 - Date: no source
 - [`TextureDb.cpp`](https://github.com/rod1onov98/MobileTexDBEditor/blob/329297b5c58e52a8388db635596694cfbdc108cb/src/TextureDb.cpp)
 - [README](https://github.com/rod1onov98/MobileTexDBEditor/blob/329297b5c58e52a8388db635596694cfbdc108cb/README.md)

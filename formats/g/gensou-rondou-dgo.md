@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: []
 first_released: ""
-date_basis: ""
+date_basis: "no source"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for "Gensou Rondou", 幻想輪舞 and 幻想ロンド.
 
 ## Related formats
 

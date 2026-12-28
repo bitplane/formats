@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["map"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Ubisoft Montreal"]
+first_released: "<=2017"
+date_basis: "sourced limit: the release of the game, 13 February 2017"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # For Honor MAP texture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [For Honor](https://store.steampowered.com/app/304390), Windows, at Steam, 2017
+- [For Honor](https://www.ubisoft.com/en-gb/game/for-honor), the page of Ubisoft
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -87,5 +90,6 @@ The stored picture can be smaller than the size in the header: the larger levels
 
 ## Sources
 
+- Date, maker: [For Honor at Steam](https://store.steampowered.com/app/304390)
 - Date: no source
 - [Game Extractor, `Viewer_FORGEDAT_MAP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_FORGEDAT_MAP.java)

@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for games that GARbro names, among them Imouto de Ikou!, Large PonPon and Summer Radish Vacation!!.
 
 ## Related formats
 

@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: []
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Ron C. Hackley"]
+first_released: "<=1992"
+date_basis: "sourced limit: the manual of version 6, March 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # Fun Graphics Machine clip art
@@ -50,6 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [GoDot: FGM clip art loader](https://www.godot64.de/german/l_fgmca.htm): kinds, header and packing (in German)
 - [GoDot: l_FGM-Clipart.a](https://github.com/godot64/GoDot/blob/d08cc20e79235b5d9b0e6bc75cb73772e9ce5a80/loaders/l_FGM-Clipart.a): the loader's source
+- [Fun Graphics Machine V6 Reference Manual](https://archive.org/details/fun-graphics-machine-v6-reference-manual), third edition, March 1992: chapter 6, pages 76 to 80, is about clip art. By its words the files are meant to fit the Busy Bee programs of Eric Lee
 
 ## Samples
 
@@ -57,7 +58,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Version 8, Commodore 64, is on the disk magazine Loadstar, issue 182, as the page of the manual says. Which side holds it is not known:
+
+- [Loadstar 182, side A](https://archive.org/details/Loadstar_Issue_182_199x_Softdisk_Side_A)
+- [Loadstar 182, side B](https://archive.org/details/Loadstar_Issue_182_199x_Softdisk_Side_B)
+- [Loadstar 182, side C](https://archive.org/details/Loadstar_Issue_182_199x_Softdisk_Side_C)
+- [Loadstar 182, side D](https://archive.org/details/Loadstar_Issue_182_199x_Softdisk_Side_D)
+- [Loadstar 182, side F](https://archive.org/details/Loadstar_Issue_182_199x_Softdisk_Side_F)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -88,6 +97,7 @@ The unpacked bytes go cell by cell from left to right, eight bytes for each cell
 
 ## Sources
 
+- Date, maker: [the manual of version 6](https://archive.org/details/fun-graphics-machine-v6-reference-manual)
 - Date: no source
 - [GoDot: FGM clip art loader](https://www.godot64.de/german/l_fgmca.htm)
 - [GoDot: l_FGM-Clipart.a](https://github.com/godot64/GoDot/blob/d08cc20e79235b5d9b0e6bc75cb73772e9ce5a80/loaders/l_FGM-Clipart.a)

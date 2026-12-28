@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["pdt"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Core Design"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Fighting Force PDT textures
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fighting Force](https://archive.org/details/fighting-force-with-music-and-intro-eng-pc.w), Windows, image of the English disc
+- [Fighting Force](https://archive.org/details/fighting-force_202408), Windows, the installed game; its folder `WADS` holds the archives of 1997, such as `ALANA.WAD` and `CHARS11.WAD`
+- [Fighting Force](https://archive.org/details/fighting-force-pc-cd-1997), Windows, 1997, a version that runs without being installed; perhaps a changed copy
+
+None of them was opened for this page.
 
 ## Related formats
 

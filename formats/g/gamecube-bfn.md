@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["bfn"]
 mime_types: []
 platforms: ["GameCube"]
-developers: []
+developers: ["Nintendo"]
 first_released: "<=2002"
 date_basis: "sourced limit: the year of a game that uses it"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # GameCube font (BFN)
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program that makes the fonts was not found. A game that holds such files:
+
+- [The Legend of Zelda: The Wind Waker](https://archive.org/details/legend-of-zelda-the-the-wind-waker-europe-en-fr-de-es-it), GameCube, European disc
+
+It was not opened for this page.
 
 ## Related formats
 

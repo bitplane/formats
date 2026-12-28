@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. archive.org was searched on 28 December 2026 for games that GARbro names, among them Aiyoku no Apron, Para-Sol, Puni Puni Handmaid and Touka Gettan; it has only their music.
 
 ## Related formats
 

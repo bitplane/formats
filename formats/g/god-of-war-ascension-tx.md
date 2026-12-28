@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["tx"]
 mime_types: []
 platforms: ["PlayStation 3"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Santa Monica Studio"]
+first_released: "<=2013"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["samples", "documentation"]
 ---
 
 # God of War: Ascension TX texture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [God of War: Ascension](https://archive.org/details/god-of-war-ascension-iso-parts), PlayStation 3, 2013, American disc BCUS98232
+- [God of War: Ascension](https://archive.org/details/god-of-war-ascension-rpcs3), PlayStation 3, the files for the emulator RPCS3
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -81,5 +84,6 @@ Without letters at 164 the masks tell the kind: 32 bits, 16 bits as 1-5-5-5, 4-4
 
 ## Sources
 
+- Date: [the game at archive.org](https://archive.org/details/god-of-war-ascension-iso-parts)
 - Date: no source
 - [Game Extractor, `Viewer_WAD_22_TX.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_WAD_22_TX.java)

@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["Game Boy Advance"]
-developers: []
+developers: ["Nintendo"]
 first_released: "<=2001"
 date_basis: "sourced limit: the year the console came out"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Game Boy Advance tile
@@ -55,7 +55,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Nintendo's kits for makers of games, which hold the tools and examples:
+
+- [Game Boy Advance SDK 2.0](https://archive.org/details/gba-sdk-v2.0_agb-cpu-ts2), July 2000
+- [Game Boy Advance SDK 3.0](https://archive.org/details/game-boy-advance-sdk-v-3.0)
+- [AGB devkit 1.0](https://archive.org/details/game-boy-advance-agb-devkit-1.0)
+- [Samples and demos of SDK 3.0](https://archive.org/details/gbasdksampledemo), 2001, with source code
+
+None of them was opened for this page.
 
 ## Related formats
 

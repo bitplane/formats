@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["dds"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["EleFun Games"]
+first_released: "<=2018"
+date_basis: "sourced limit: the release of the collector's edition of City of the Past at Steam, 17 September 2018"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["samples", "specification"]
 ---
 
 # Fear for Sale DDS texture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fear for Sale: City of the Past](https://bigfishgames.com/us/en/games/8983/fear-for-sale-city-of-the-past), Windows, at the publisher Big Fish Games, with a free trial version
+- [Fear for Sale: City of the Past, collector's edition](https://store.steampowered.com/app/926070), Windows, at Steam, 2018
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -66,5 +69,6 @@ The first 128 bytes are the usual DDS header. All that follows is one Snappy blo
 
 ## Sources
 
+- Date, maker: [City of the Past at Steam](https://store.steampowered.com/app/926070)
 - Date: no source
 - [`Viewer_PAK_EEPAK_3_DDS_DDS`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PAK_EEPAK_3_DDS_DDS.java)

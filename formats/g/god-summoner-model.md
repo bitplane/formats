@@ -61,7 +61,7 @@ No description by the makers was found. The import script shows most of the layo
 
 ## Original software
 
-None found yet.
+Not found. archive.org was searched on 28 December 2026 for "God Summoner" and 封神召唤师.
 
 ## Related formats
 

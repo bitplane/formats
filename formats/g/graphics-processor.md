@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Atari ST", "Atari STE"]
 developers: []
 first_released: "~1986"
-date_basis: "unsourced estimate"
+date_basis: "estimate: without a source"
 registry_ids:
   just_solve: "Graphics Processor"
   pronom: []
@@ -61,7 +61,7 @@ A decoder in [bitplane/datatypes](https://github.com/bitplane/datatypes/blob/a9a
 
 ## Original software
 
-None found yet.
+Not found. archive.org and the web were searched on 28 December 2026; lists of Atari programs have a Graphics Processor 3.0 of 1989, without a file.
 
 ## Related formats
 

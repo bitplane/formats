@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Building the Great Wall of China MPT and JPT pictures
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Perhaps a changed copy:
+
+- [Building the Great Wall of China](https://archive.org/details/ab_buildingthegreatwallofchina), Windows, packed again by somebody else in 2012
+
+No unchanged copy was found. It was not opened for this page.
 
 ## Related formats
 

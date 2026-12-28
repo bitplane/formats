@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Gwyddion dumb dump
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Gwyddion](https://gwyddion.net/download.php), Windows and source code, the makers' downloads; version 2.72 in December 2026, older ones too
+
+It was not opened for this page.
 
 ## Related formats
 

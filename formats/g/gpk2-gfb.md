@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # GPK2 GFB picture
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Studio Ryokucha games](https://archive.org/details/studio-ryokucha_20231223), Windows: `プリンセス小夜曲.rar` in the folder `[051125] プリンセス小夜曲` is Princess Serenade, November 2005, a game for adults that GARbro names for this engine
+
+It was not opened for this page.
 
 ## Related formats
 

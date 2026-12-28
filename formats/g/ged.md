@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Atari 8-bit"]
 developers: []
 first_released: "?1990"
-date_basis: "unsourced estimate"
+date_basis: "estimate: without a source"
 registry_ids:
   just_solve: "GED"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["ged"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # GED
@@ -52,7 +52,12 @@ None found yet.
 
 ## Original software
 
-None found yet.
+By the results of a web search, whose pages could not be opened, the program is called GED too. It is by John Harris, of 1993 or before, and was packed as `gedstuf2.arc` on one disk side of the Polish magazine Energy:
+
+- [Energy 2, side F](https://archive.org/details/a8b_Energy_2_1996_Taquart_pl_Side_F), Atari 8-bit, 1996
+- [Grim Reaper, issue 13](https://archive.org/details/a8b_Grim_Reaper_The_Issue_13_1994__BASIC), Atari 8-bit, 1994: probably with its description, `ged.doc`
+
+Neither was opened for this page.
 
 ## Related formats
 

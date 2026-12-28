@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster", "animation"]
 extensions: []
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["DOS"]
+developers: ["Magic Canvas Entertainment"]
+first_released: "<=1997"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "extension", "samples", "original software"]
+needs: ["extension", "samples"]
 ---
 
 # Pictures and animations of Guts 'n' Garters
@@ -50,7 +50,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Guts 'n' Garters in DNA Danger, DOS, 1997:
+
+- [Disc in six languages](https://archive.org/details/guts-n-garters)
+- [Image of the disc](https://archive.org/details/guts-n-garters-in-dna-danger)
+- [Version that runs in the browser](https://archive.org/details/msdos_Guts_n_Garters_in_DNA_Danger_1997)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -106,5 +112,6 @@ None recorded yet.
 
 ## Sources
 
+- Date, maker, platform: [the game at archive.org](https://archive.org/details/guts-n-garters-in-dna-danger)
 - Date: no source
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

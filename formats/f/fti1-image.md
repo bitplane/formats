@@ -7,8 +7,8 @@ extensions: ["fti"]
 mime_types: []
 platforms: []
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2026"
+date_basis: "sourced limit: the web page FTItoPNG, whose repository was made on 6 November 2026"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "samples", "original software", "second reader", "documentation"]
+needs: ["developer", "platform", "samples", "original software", "second reader", "documentation"]
 ---
 
 # FTI1 image
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The page FTItoPNG speaks of a program FTI Studio and of "Flat Transparency Image" files; neither archive.org nor GitHub had such a program on 28 December 2026.
 
 ## Related formats
 

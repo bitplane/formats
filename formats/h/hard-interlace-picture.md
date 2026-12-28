@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["hip", "hps"]
 mime_types: []
 platforms: ["Atari 8-bit"]
-developers: []
-first_released: "~1996"
-date_basis: "unsourced estimate"
+developers: ["HARD Software"]
+first_released: "1996"
+date_basis: "sourced: the HIP-FAQ of 29 August 1996 says that the mode was found in June and July 1996"
 registry_ids:
   just_solve: "Hard Interlace Picture"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["hip"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: []
 ---
 
 # Hard Interlace Picture
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Altirra Hardware Reference Manual](https://www.virtualdub.org/downloads/Altirra%20Hardware%20Reference%20Manual.pdf), Avery Lee, chapter 6: the two screen modes that the format mixes. It doesn't name the format
 - [recoil: `recoil.fu`](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17767), `DecodeHip` and `DecodeHps`: a reader
+- [HIP-FAQ 0.5](https://ftp.pigwa.net/stuff/mirror/Marek%20Tomczyk%27s%20Homepage/www.stud.uni-karlsruhe.de/%7Eun55/Atari8/hipfaq.html), by HeAvEn of Taquart, August 1996: how the mode works, its history and how pictures are converted
 
 ## Samples
 
@@ -54,7 +55,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+The mode is by Tamas Bene and Sanyi of the Hungarian group HARD Software. Their converter for the PC, from BMP to HIP, was not found by itself. Programs of the time for the Atari 8-bit computers:
+
+- [hippack1.zip](https://ftp.pigwa.net/stuff/mirror/Marek%20Tomczyk%27s%20Homepage/www.stud.uni-karlsruhe.de/%7Eun55/Atari8/hippack1.zip), 23 KB, in the same folder as the HIP-FAQ; its contents are not known
+- [16k intro with a HIP picture](https://ftp.pigwa.net/stuff/mirror/Marek%20Tomczyk%27s%20Homepage/www.stud.uni-karlsruhe.de/%7Eun55/Atari8/hip16tro.com), 1996, and [its text](https://ftp.pigwa.net/stuff/mirror/Marek%20Tomczyk%27s%20Homepage/www.stud.uni-karlsruhe.de/%7Eun55/Atari8/16khip-readme.html), which names the converters for PC and Amiga
+- [HIP Viewer 1.0](https://archive.org/details/a8b_HIP_Viewer_v1.0_19xx_Cobra_pl_k_file), by Cobra
+- [HIP Viewer 1.1](https://archive.org/details/a8b_HIP_Viewer_v1.1_19xx_Cobra_pl), by Cobra
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -79,7 +87,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, maker: [HIP-FAQ 0.5](https://ftp.pigwa.net/stuff/mirror/Marek%20Tomczyk%27s%20Homepage/www.stud.uni-karlsruhe.de/%7Eun55/Atari8/hipfaq.html)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Hard_Interlace_Picture), CC0
 - [recoil: `recoil.fu` line 17767](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L17767)
 - [Altirra Hardware Reference Manual](https://www.virtualdub.org/downloads/Altirra%20Hardware%20Reference%20Manual.pdf)

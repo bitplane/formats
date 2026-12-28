@@ -5,10 +5,10 @@ also_known_as: ["TIN", "Triangular Irregular Network"]
 kinds: ["3D model or scene", "scientific or geospatial"]
 extensions: ["tin"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["Aquaveo"]
 first_released: ""
-date_basis: ""
+date_basis: "no source"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "date"]
+needs: ["date"]
 ---
 
 # GMS TIN (triangulated ground surface)
@@ -51,11 +51,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [minimal.tin](https://github.com/serapeum-org/pyramids-mesh/blob/2842d979d3452a6d36ae7dd64688e12bed70c9b6/examples/data/minimal.tin), four points and two triangles
+- [example.tin](https://github.com/TeamIndex3/WatershedSimulator/blob/6ab001a4b4f7afaf4facbba9ecb1afd5c550dfd0/PNG2Mesh/example.tin), with a line for the colour
+- [Surface.tin](https://github.com/glscene/GLXEngine/blob/141a9e31c756ec6a965fe432f613c655712b2ecf/Assets/Model/Surface.tin), 737 points, from GLScene
 
 ## Original software
 
-None recorded yet.
+- [GMS](https://www.aquaveo.com/downloads-gms), Groundwater Modeling System, Windows, the maker's downloads; a [free trial](https://www.aquaveo.com/software/gms-groundwater-modeling-system-introduction) is offered
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -87,6 +91,7 @@ A point has x, y, z and an optional 0 or 1. A 1 locks the point, so that a progr
 
 ## Sources
 
+- Maker, platform: [the maker's page on GMS](https://www.aquaveo.com/software/gms-groundwater-modeling-system-introduction)
 - [Paul Bourke: TIN](https://paulbourke.net/dataformats/tin/)
 - [Reader](https://github.com/LabHidro/ParFlow-EFDC/blob/ae904afa9352b1de727109ce31ad0816dface1b6/src/pftools/gmsreadTIN.c)
 - [writer](https://github.com/LabHidro/ParFlow-EFDC/blob/ae904afa9352b1de727109ce31ad0816dface1b6/src/pftools/gmswriteTIN.c)

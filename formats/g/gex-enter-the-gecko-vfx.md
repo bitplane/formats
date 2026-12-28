@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["vfx"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Crystal Dynamics"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Gex: Enter the Gecko VFX textures
@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Gex 3D: Enter the Gecko](https://archive.org/details/gex-3-d-enter-the-gecko-windows-german), Windows, 1998, German disc
+- [Gex 3D: Enter the Gecko](https://archive.org/details/gex-3d-enter-the-gecko-pc-pointsoft), Windows, edition by Pointsoft, 2000
+- [Gex 3D: Enter the Gecko](https://archive.org/details/g-3-x-3-d-et-g-full), Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["img"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Small Rockets"]
 first_released: "?1995"
-date_basis: "unsourced estimate"
+date_basis: "estimate: without a source"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["gmiImage"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # GMI image
@@ -54,7 +54,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+- [Jetboat Superchamps, demo](https://archive.org/details/sr-jbs-demo-v01), Windows, 2001
+- [Jetboat Superchamps 2, demo](https://archive.org/details/sr-jbs2-demo-v01), Windows, 2001
+- [Jetboat Superchamps](https://archive.org/details/jetboat-superchamps-1999), Windows, 1999
+- [Jetboat Superchamps 2](https://archive.org/details/jetboat-superchamps-2), Windows, 2000
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "developer"]
 ---
 
 # Graal animation (GANI)
@@ -49,11 +49,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Folder of animations](https://github.com/dustyshouri/dustyshouri.github.io/tree/070541ae60dcda8ae90d2dde414fcf2e746ec3a3/res/ganis), for example [carry.gani](https://github.com/dustyshouri/dustyshouri.github.io/blob/070541ae60dcda8ae90d2dde414fcf2e746ec3a3/res/ganis/carry.gani)
+- [classic_wings.gani](https://github.com/xl0g/Graal-Reborn/blob/31b9e97ff98f2ab78f56e94afd728f2cfaf3f535/GANITEMPLATE/res/ganis/classic_wings.gani), from Graal Reborn
 
 ## Original software
 
-None recorded yet.
+- [Graal 1.41](https://archive.org/details/graal-v141), Windows, November 2000
+- [Clients of 1998 to 2000](https://archive.org/details/graalonline-clients_stinkybear-spos), Windows, from the first one to 1.2.7
+- [Collection of clients and servers](https://archive.org/details/nekoroy-graal-files-try2), up to 1.3.9
+- [GraalOnline Classic 1.7](https://archive.org/details/graalonline_classic__1_7_android_2_1), Android
+- [GraalOnline Classic 1.13](https://archive.org/details/GraalOnline_Classic__1.13_ios_3.0), iOS
+- [GraalOnline](https://graalonline.com/download/), the maker's download page
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["fwa"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Fun with Art
@@ -50,7 +50,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Fun With Art](https://archive.org/details/a8b_Fun_With_Art_19xx_), Atari 8-bit, disk image
+
+It was not opened for this page.
 
 ## Related formats
 
