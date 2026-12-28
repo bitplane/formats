@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["pnt"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Studio Wildcard"]
+first_released: "<=2017"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # ARK painting
@@ -72,7 +72,7 @@ A canvas has 256 by 256 pixels, a war map or a body 512 by 512, and small signs 
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: Ark: Survival Evolved](https://en.wikipedia.org/wiki/ARK:_Survival_Evolved). The game was finished in August 2017, and players had it from 2015 on. Also the maker
 - [ArkPaintingConverter: README](https://github.com/BugRepellentExtraStrong/ArkPaintingConverter/blob/55ab9367fba4381cde5c5dde612b08a3ac7f4cfb/README.md)
 - [ArkPaintingConverter: mainwindow.cpp](https://github.com/BugRepellentExtraStrong/ArkPaintingConverter/blob/55ab9367fba4381cde5c5dde612b08a3ac7f4cfb/src/mainwindow.cpp)
 - [ArkPaintingConverter: painting.ini](https://github.com/BugRepellentExtraStrong/ArkPaintingConverter/blob/55ab9367fba4381cde5c5dde612b08a3ac7f4cfb/data/painting.ini)

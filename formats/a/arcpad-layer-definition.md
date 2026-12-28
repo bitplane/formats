@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["apl"]
 mime_types: []
-platforms: []
+platforms: ["Windows CE"]
 developers: ["Esri"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the manual of ArcPad 6, April 2002, names the files"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # ArcPad layer definition (APL)
@@ -42,6 +42,7 @@ None recorded.
 
 - [ArcPad 10.2, files of ArcPad](https://resourcesbeta.arcgis.com/en/help/arcpad/10.2/sdk/concepts/01q0/01q000000056000000.htm)
 - [Layer definition, list of the XML elements](https://resources.arcgis.com/en/help/arcpad/10.2/sdk/xml/Layer%20Definition_xsd.html)
+- [Using ArcPad](https://archive.org/details/manualzilla-id-7248848), Esri, 2002: the manual of ArcPad 6 for Windows CE
 
 ## Samples
 
@@ -50,8 +51,6 @@ None recorded yet.
 ## Original software
 
 - [Page of the maker](https://web.archive.org/web/20101223174520/http://www.esri.com:80/software/arcgis/arcpad/download.html), Esri, December 2010: an evaluation version of ArcPad 10, which runs for 20 minutes at a time. Whether the file itself was saved was not found out
-
-It was not opened for this page.
 
 ## Related formats
 
@@ -69,6 +68,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Using ArcPad](https://archive.org/details/manualzilla-id-7248848), the manual of ArcPad 6, April 2002. Also the platform
 - [ArcPad 10.2, files of ArcPad](https://resourcesbeta.arcgis.com/en/help/arcpad/10.2/sdk/concepts/01q0/01q000000056000000.htm)
 - [Layer definition, list of the XML elements](https://resources.arcgis.com/en/help/arcpad/10.2/sdk/xml/Layer%20Definition_xsd.html)

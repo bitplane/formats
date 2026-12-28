@@ -62,7 +62,7 @@ Nothing is known about the layout.
 
 ## Open questions and notes
 
-- Which game it is. Several have this name
+- Which game it is. Several have this name. The file lists of [Strip Poker III](https://archive.org/details/msdos_Strip_Poker_III_1991) (1991) and [Strip Poker Professional, revision B](https://archive.org/details/msdos_Strip_Poker_Professional_rev._B_1995) (Artworx, 1995), both for DOS, have no `.stp` files
 
 ## Sources
 

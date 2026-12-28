@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["mul"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["SPECS"]
 first_released: "<=2011"
 date_basis: "sourced limit: Gwyddion's news list, which says when the reader was added"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software", "documentation", "developer"]
+needs: ["date", "original software", "documentation"]
 ---
 
 # MUL (Aarhus STM)
@@ -108,3 +108,4 @@ The description that the reader's author used gives the size of the area in unit
 - Date: [Gwyddion's news list](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/NEWS), version 2.24 (2011)
 - [Gwyddion's list of formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
 - [mulfile.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/mulfile.c)
+- [Readme of mulfile](https://github.com/matkrin/mulfile/blob/e8f70c270bf07ee2bf9bc4bff4f79211a71e77ae/README.rst): the program SpecsProbe and its maker SPECS

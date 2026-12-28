@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["bmz"]
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Alfa System"]
+first_released: "<=2001"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date", "second reader"]
+needs: ["date", "second reader"]
 ---
 
 # Alfa System BMZ
 
-Pictures from the PlayStation 2 game Abarenbou Princess: 24 bits for each pixel, packed as a whole. The reader files the game under the name Alfa System.
+Pictures from the PlayStation 2 game Abarenbou Princess: 24 bits for each pixel, packed as a whole. The game is by Alfa System.
 
 ## How to recognise it
 
@@ -76,5 +76,5 @@ The packed part is a plain Deflate stream, without the head and check sum of zli
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: Alfa System](https://en.wikipedia.org/wiki/Alfa_System). The game came out on 29 November 2001, published by Kadokawa Shoten
 - [PS2 Visual Novel Tool, `alfaSystem.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/alfaSystem.gd)

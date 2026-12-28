@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [QuickVideo Demo](https://archive.org/details/qvdemo) and [Videogram Rocket Demo](https://archive.org/details/rocket_202107) by Alaris, 1996, both Windows programs. Whether their films are in this codec is not known
 
 ## Related formats
 
@@ -122,7 +122,7 @@ The first colour part has its own table of difference codes, the second and thir
 
 - The wiki describes the last two columns as those for "when global skip length is non-zero". It is taken here to be the same as the other set chosen by flag 0x05.
 - How a pixel below or to the right can be copied in a picture that is built from one corner isn't explained. In a picture that is not complete it may be that of the picture before.
-- The address of the Java player given on the wiki was not tried.
+- The [address of the Java player](http://www.ila-ila.com/xvd-hist/sites/vgram/index.htm) given on the wiki shows a saved page of Videogram.com, "video email software", by The Right Bits, 2002.
 - Still to find: order of the pixels
 
 ## Sources

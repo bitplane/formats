@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font", "texture"]
 extensions: ["ancl", "ancg", "ansc", "atex", "bin", "r00"]
 mime_types: []
 platforms: ["Nintendo DS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Marvelous Entertainment"]
+first_released: "<=2006"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date", "samples", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # AI Igo DS graphics (ANCL, ANCG, ANSC, ATEX, BIN)
@@ -91,7 +91,7 @@ Numbers have the low byte first. Colours have 2 bytes with 5 bits each, red lowe
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: list of Nintendo DS games](https://en.wikipedia.org/wiki/List_of_Nintendo_DS_games_%28D%E2%80%93I%29), 23 February 2006. Also the maker
 - [Tinke: `README.md`](https://github.com/pleonex/tinke/blob/3263fc2baeea40c847e5267f826730210864fb8c/README.md): name of the game
 - [`ANCL.cs`](https://github.com/pleonex/tinke/blob/3263fc2baeea40c847e5267f826730210864fb8c/Plugins/AI%20IGO%20DS/AI%20IGO%20DS/ANCL.cs)
 - [`ANCG.cs`](https://github.com/pleonex/tinke/blob/3263fc2baeea40c847e5267f826730210864fb8c/Plugins/AI%20IGO%20DS/AI%20IGO%20DS/ANCG.cs)

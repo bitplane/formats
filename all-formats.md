@@ -1472,6 +1472,7 @@
 | <=1994 | [Actor98 PIC picture](formats/a/actor98-pic.md) | pic | raster | open tool |
 | 1994 | [AFNI BRIK / HEAD](formats/a/afni-brik-head.md) | BRIK HEAD | scientific or geospatial | open tool |
 | <=1994 | [American Laser Games film (MM)](formats/a/american-laser-games-mm.md) | mm | video | open tool |
+| <=1994 | [Amstrad CPC snapshot (SNA)](formats/a/amstrad-cpc-snapshot.md) | sna | document, catalogue or container | open tool |
 | <=1994 | [ANM animation (Maelstrom)](formats/m/maelstrom-1992-anm.md) | anm | animation | open tool |
 | 1994 | [Apple QuickTake raw](formats/a/apple-quicktake-raw.md) | qtk | camera raw | open tool |
 | <=1994 | [Arena font (FONT_x.DAT)](formats/a/arena-font.md) | dat | game graphics, sprite or bitmap font | open tool |
@@ -2359,6 +2360,7 @@
 | <=1997 | [XIFF](formats/x/xiff.md) | xif | fax or scanned page | closed program only |
 | ~1998 | ["2 percent" demo vectors (00X)](formats/t/two-percent-demo-00x.md) | 00x | 3D model or scene | closed program only |
 | ~1998 | [3i SlideBook](formats/0-9/3i-slidebook.md) | sld sldy sldyz | scientific or geospatial | open tool |
+| <=1998 | [Acclaim skeleton and motion (ASF, AMC)](formats/a/acclaim-asf-amc.md) | asf amc | animation, 3D model or scene | open tool |
 | <=1998 | [Addiction Pinball IMG picture](formats/a/addiction-pinball-img.md) | img | raster, game graphics, sprite or bitmap font | open tool |
 | <=1998 | [ADSC and d*TREK image (SMV)](formats/a/adsc-smv.md) | img smv | scientific or geospatial | open tool |
 | 1998 | [Airline Tycoon GLI picture](formats/a/airline-tycoon-gli.md) |  | raster, game graphics, sprite or bitmap font | open tool |
@@ -2551,7 +2553,6 @@
 | <=1998 | [WhereIsIt catalogue](formats/w/whereisit-catalog.md) | ctf | document, catalogue or container | closed program only |
 | <=1998 | [ZX Spectrum tape file (TAP, TZX)](formats/z/zx-spectrum-tape.md) | tap tzx blk cdt | document, catalogue or container | library |
 | <=1999 | [3D GameStudio MDL](formats/0-9/3d-gamestudio-mdl.md) | mdl | 3D model or scene, animation, texture | open tool |
-| <=1999 | [Acclaim skeleton and motion (ASF, AMC)](formats/a/acclaim-asf-amc.md) | asf amc | animation, 3D model or scene | open tool |
 | <=1999 | [ACDSee album (AIS)](formats/a/acdsee-album-ais.md) | ais | document, catalogue or container | original software |
 | ?1999 | [ACDSee Image](formats/a/acdsee-image.md) | apd acdc | raster | original software |
 | 1999 | [Adobe InDesign document (INDD)](formats/i/indesign-indd.md) | indd indt ind indb indl | document, catalogue or container, vector | open tool |
@@ -2930,6 +2931,7 @@
 | <=2001 | [3dedit model (3D)](formats/0-9/3dedit-3d.md) | 3d | 3D model or scene | closed program only |
 | 2001 | [ACE texture (Microsoft Train Simulator)](formats/a/ace-texture.md) | ace | texture | open tool |
 | <=2001 | [AirZip Accelerator image](formats/a/airzip-accelerator-azv.md) | azv | raster | original software |
+| <=2001 | [Alfa System BMZ](formats/a/alfa-system-bmz.md) | bmz | raster | open tool |
 | ~2001 | [Apple volume label image](formats/a/apple-volume-label-image.md) |  | raster | open tool |
 | 2001 | [Arcanum ART sprite](formats/a/arcanum-art.md) | art | animation, game graphics, sprite or bitmap font | open tool |
 | 2001 | [ArmA PAA](formats/a/arma-paa.md) | paa | texture | open tool |
@@ -3091,6 +3093,7 @@
 | <=2002 | [Amazing Mahjongg 3D tile set and skin](formats/a/amazing-mahjongg-3d-tile-set.md) | mjt mji mjl | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | <=2002 | [Apollo HDRU](formats/a/apollo-hdru.md) | hdru hdr gn | raster | unproven decoder only |
 | 2002 | [Archangel model (XBN)](formats/a/archangel-xbn.md) | xbn | 3D model or scene | closed program only |
+| <=2002 | [ArcPad layer definition (APL)](formats/a/arcpad-layer-definition.md) | apl | scientific or geospatial | original software |
 | <=2002 | [ArcSoft Greeting Card Creator project](formats/a/arcsoft-greeting-card-creator.md) | gcf | document, catalogue or container | original software |
 | <=2002 | [ArcSoft PhotoPrinter mask (MSK)](formats/a/arcsoft-photoprinter-mask.md) | msk | raster | closed program only |
 | <=2002 | [ARF (XnView)](formats/a/arf-xnview.md) | arf | raster | unproven decoder only |
@@ -3178,6 +3181,7 @@
 | >=2002 | [Monarch Graphic File (MGF)](formats/m/monarch-graphic-file.md) | mgf | vector | nothing found |
 | <=2002 | [MotoGP: Ultimate Racing Technology TEX texture](formats/m/motogp-urt-tex.md) | tex | texture | open tool |
 | <=2002 | [MyHarvest UNH picture](formats/m/myharvest-unh.md) | unh | raster | open tool |
+| <=2002 | [N3 model (N3PMESH, N3CSKINS)](formats/a/ares-n3-mesh.md) | n3pmesh n3cskins | 3D model or scene | open tool |
 | <=2002 | [NCR image](formats/n/ncr-image.md) | ncr | fax or scanned page | unproven decoder only |
 | <=2002 | [NeoBook Cartoon](formats/n/neobook-cartoon.md) | car | animation | unproven decoder only |
 | <=2002 | [Neverwinter Nights model (MDL)](formats/n/neverwinter-nights-mdl.md) | mdl | 3D model or scene | open tool |
@@ -3728,6 +3732,7 @@
 | <=2005 | [WSxM data](formats/n/nanotec-wsxm.md) | stp top tom cur | scientific or geospatial | open tool |
 | ~2005 | [Zeiss XRM / TXRM](formats/z/zeiss-xrm-txrm.md) | txm txrm | scientific or geospatial | open tool |
 | <=2006 | [8088 Corruption film (TMV)](formats/0-9/8088-corruption-tmv.md) | tmv | video, text or character art | open tool |
+| <=2006 | [AI Igo DS graphics (ANCL, ANCG, ANSC, ATEX, BIN)](formats/a/ai-igo-ds-graphics.md) | ancl ancg ansc atex bin r00 | game graphics, sprite or bitmap font, texture | open tool |
 | <=2006 | [Angelica model with bones (SKI)](formats/a/angelica-ski.md) | ski | 3D model or scene | open tool |
 | <=2006 | [Art Text document](formats/a/art-text-document.md) | artx | vector | original software |
 | <=2006 | [Asda 2 model (JBM)](formats/a/asda-2-jbm.md) | jbm | 3D model or scene | open tool |
@@ -4072,6 +4077,7 @@
 | ~2009 | [Abyss Engine AEI](formats/a/abyss-engine-aei.md) | aei | texture | open tool |
 | <=2009 | [ACE2 height grid](formats/a/ace2-height-grid.md) | ace2 | scientific or geospatial | library |
 | <=2009 | [Adobe Photoshop Album thumbnail cache](formats/p/photoshop-album-cache.md) | cache | raster, document, catalogue or container | original software |
+| <=2009 | [Aika Online texture (JIT)](formats/a/aika-online-jit.md) | jit | texture | open tool |
 | <=2009 | [AIST-NT](formats/a/aist-nt.md) | aist | scientific or geospatial | open tool |
 | <=2009 | [ArcGIS Explorer map (NMF, NMC)](formats/a/arcgis-explorer-map.md) | nmf nmc | scientific or geospatial | original software |
 | <=2009 | [Astah and JUDE model (ASTA, JUDE)](formats/a/astah.md) | asta jude | vector, document, catalogue or container | open tool |
@@ -4166,7 +4172,7 @@
 | <=2010 | [3D World Studio mesh (SMF)](formats/0-9/3d-world-studio-mesh.md) | smf | 3D model or scene | library |
 | <=2010 | [3dMD face scan (TSB)](formats/0-9/3dmd-tsb.md) | tsb | 3D model or scene, scientific or geospatial | original software |
 | <=2010 | [4A Engine texture (Metro 512, 1024 and 2048)](formats/m/metro-4a-texture.md) | 512 1024 2048 512c 1024c 2048c | raster, texture | open tool |
-| <=2010 | [Adobe HTTP Dynamic Streaming (F4M, F4F)](formats/a/adobe-hds-f4f.md) | f4m f4f f4x abst | video, document, catalogue or container | library |
+| 2010 | [Adobe HTTP Dynamic Streaming (F4M, F4F)](formats/a/adobe-hds-f4f.md) | f4m f4f f4x abst | video, document, catalogue or container | library |
 | <=2010 | [Agisoft Metashape and PhotoScan files](formats/a/agisoft-metashape.md) | psx psz oc3 tls | 3D model or scene, scientific or geospatial | open tool |
 | <=2010 | [AIPD](formats/a/aipd.md) | apd aipd | scientific or geospatial | open tool |
 | <=2010 | [Album b b FRM](formats/a/album-b-b-frm.md) | frm | raster | unproven decoder only |
@@ -4755,6 +4761,7 @@
 | <=2016 | [Virtual textures of Doom 2016 (.mega2)](formats/i/id-tech-6-mega2.md) | mega2 | texture | closed program only |
 | 2016 | [Wallpaper Engine texture](formats/w/wallpaper-engine-tex.md) | tex | texture, animation | library |
 | <=2016 | [XRay FLI](formats/x/xray-fli.md) |  | raster | open tool |
+| <=2017 | [ARK painting](formats/a/ark-painting.md) | pnt | raster | open tool |
 | <=2017 | [ASD (high-speed atomic force microscope)](formats/h/high-speed-afm-asd.md) | asd | scientific or geospatial | open tool |
 | 2017 | [BGA (Binary GPU Attribute)](formats/b/bga-binary-gpu-attribute.md) | bga | 3D model or scene | library |
 | ~2017 | [Commodore VIC-20 MINIPAINT](formats/c/commodore-vic-20-minipaint.md) | mg | raster | open tool |
@@ -5097,13 +5104,10 @@
 |  | [Aegis icon pack](formats/a/aegis-icon-pack.md) | zip | icon or cursor, document, catalogue or container | open tool |
 |  | [Agon Game (SIM)](formats/a/agon-game-sim.md) | sim | animation | closed program only |
 |  | [AGSI TIL tiled picture](formats/a/agsi-til.md) | til | raster | open tool |
-|  | [AI Igo DS graphics (ANCL, ANCG, ANSC, ATEX, BIN)](formats/a/ai-igo-ds-graphics.md) | ancl ancg ansc atex bin r00 | game graphics, sprite or bitmap font, texture | open tool |
-|  | [Aika Online texture (JIT)](formats/a/aika-online-jit.md) | jit | texture | open tool |
 |  | [AIMP skin project (ACSJ)](formats/a/aimp-skin-project.md) | acs5proj | raster, document, catalogue or container | original software |
 |  | [AJPG camera video](formats/a/ajpg-camera-video.md) | avi | video, camera raw | open tool |
 |  | [Akatombo FB picture](formats/a/akatombo-fb.md) | fb | raster | open tool |
 |  | [Alaris VideoGramPiX](formats/a/alaris-videogrampix.md) |  | video | documentation only |
-|  | [Alfa System BMZ](formats/a/alfa-system-bmz.md) | bmz | raster | open tool |
 |  | [Alice Greenfingers GFX picture](formats/a/alice-greenfingers-gfx.md) | gfx | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Alice Soft AJP](formats/a/alice-soft-ajp.md) | ajp | raster | open tool |
 |  | [Alice Soft DCF](formats/a/alice-soft-dcf.md) | dcf pcf | raster | open tool |
@@ -5128,7 +5132,6 @@
 |  | [Amiga outline font (OTAG)](formats/a/amiga-outline-font.md) | otag font | vector, document, catalogue or container | open tool |
 |  | [Amiga Plot parameters](formats/a/amiga-plot-parameters.md) | parms | scientific or geospatial | original software |
 |  | [amray sketch](formats/a/amray-sketch.md) | txt | vector | original software |
-|  | [Amstrad CPC snapshot (SNA)](formats/a/amstrad-cpc-snapshot.md) | sna | document, catalogue or container | open tool |
 |  | [aMule Skin](formats/a/amule-skin.md) | zip | icon or cursor, document, catalogue or container | open tool |
 |  | [AMV](formats/a/actions-amv.md) | amv | video | open tool |
 |  | [An*tique GPD](formats/a/antique-gpd.md) | gpd | raster | open tool |
@@ -5163,13 +5166,11 @@
 |  | [ArchiCAD library part](formats/a/archicad-library-part.md) | gsm | vector, 3D model or scene | original software |
 |  | [ArchiCAD project](formats/a/archicad-project.md) | pln tpl pla | vector, 3D model or scene | original software |
 |  | [ArcPad graphics layer](formats/a/arcpad-graphics-layer.md) | apg | vector, scientific or geospatial | original software |
-|  | [ArcPad layer definition (APL)](formats/a/arcpad-layer-definition.md) | apl | scientific or geospatial | original software |
 |  | [ArcSoft PhotoStudio marker file (IMS)](formats/p/photostudio-marker.md) | ims | raster | closed program only |
 |  | [Arena picture library](formats/a/arena-picture-library.md) | plb | vector, raster | original software |
 |  | [Ares online texture](formats/a/ares-dxt.md) | dxt | texture | open tool |
 |  | [ArgoUML project](formats/a/argouml-zargo.md) | zargo uml argo | vector, document, catalogue or container | original software |
 |  | [ArgusLab molecule (AGL)](formats/a/arguslab-molecule.md) | agl | 3D model or scene, scientific or geospatial | open tool |
-|  | [ARK painting](formats/a/ark-painting.md) | pnt | raster | open tool |
 |  | [ArmadilloMedia vignettes (VIG)](formats/a/armadillomedia-vignettes.md) | vig | document, catalogue or container | closed program only |
 |  | [Arsenal Extended Power RGBRLE picture](formats/a/arsenal-rgbrle.md) | rgbrle | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Artdink FAC](formats/a/artdink-fac.md) | fac | raster | open tool |
@@ -5990,7 +5991,6 @@
 |  | [MyNetMedia skin (MNS)](formats/m/mynetmedia-skin.md) | mns | document, catalogue or container | original software |
 |  | [Mystica (DAT)](formats/m/mystica-dat.md) | dat | raster | closed program only |
 |  | [MyVuewPAD skin (SKIN)](formats/m/myvuewpad-skin.md) | skin | document, catalogue or container | closed program only |
-|  | [N3 model (N3PMESH, N3CSKINS)](formats/a/ares-n3-mesh.md) | n3pmesh n3cskins | 3D model or scene | open tool |
 |  | [NAGS NGP picture](formats/n/nags-ngp.md) | ngp | raster | open tool |
 |  | [Namco texture for the GameCube (NUTC)](formats/n/namco-nutc.md) | nut | texture | open tool |
 |  | [NanoDLP plate archive](formats/n/nanodlp-plate.md) | nanodlp | raster | open tool |

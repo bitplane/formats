@@ -5,10 +5,10 @@ also_known_as: ["HDS", "Flash Media Manifest", "F4F fragment"]
 kinds: ["video", "document, catalogue or container"]
 extensions: ["f4m", "f4f", "f4x", "abst"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Linux"]
 developers: ["Adobe"]
-first_released: "<=2010"
-date_basis: "sourced limit: the year of the specification"
+first_released: "2010"
+date_basis: "sourced: Wikipedia says that Adobe released it in June 2010"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["date", "platform", "samples"]
+needs: ["samples"]
 ---
 
 # Adobe HTTP Dynamic Streaming (F4M, F4F)
@@ -119,7 +119,8 @@ Numbers have the high byte first. A box starts with its size (4), which counts t
 
 ## Sources
 
-- Date: the specification 10.1 has the date August 2010
+- Date: [Wikipedia: Adaptive bitrate streaming](https://en.wikipedia.org/wiki/HTTP_Dynamic_Streaming), June 2010. The specification 10.1 has the date August 2010
+- [Wikipedia: Adobe Media Server](https://en.wikipedia.org/wiki/Adobe_Media_Server): the server runs on Windows and Linux
 - [PDF at ossrs.io](https://ossrs.io/lts/en-us/assets/files/video_file_format_spec_v10_1-95842d5d9c6e7091c510b72655ea9df7.pdf)
 - [hdsenc.c](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/hdsenc.c)
 - [Hds/SPEC.md](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Video/Formats/Hds/SPEC.md)

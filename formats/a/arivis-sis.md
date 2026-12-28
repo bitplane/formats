@@ -5,7 +5,7 @@ also_known_as: ["Single Image Stack"]
 kinds: ["scientific or geospatial", "raster"]
 extensions: ["sis"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["arivis"]
 first_released: "<=2019"
 date_basis: "sourced limit: the Vision4D guide of May 2019"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "platform", "MIME type"]
+needs: ["date", "samples", "MIME type"]
 ---
 
 # arivis SIS image
@@ -53,8 +53,6 @@ None recorded yet.
 
 - [Page of arivis Pro](https://www.zeiss.com/microscopy/en/products/software/arivis-pro.html), ZEISS: the present program of arivis, with a trial for 30 days on request. The page also leads to the maker's SIS Converter, a program that turns other pictures into SIS files
 
-Neither program was opened for this page.
-
 ## Related formats
 
 None known.
@@ -74,10 +72,10 @@ The picture is stored in several sizes, without storing any pixel twice. Each ti
 
 ## Open questions and notes
 
-- The sources don't say on which systems Vision4D runs.
+None recorded yet.
 
 ## Sources
 
-- [arivis Vision4D Basics Guide, version 3.0](https://imb.uq.edu.au/files/31630/arivis%20Vision4D_Basics%20Guide_ver%203_0_May_2019-1.pdf)
+- [arivis Vision4D Basics Guide, version 3.0](https://imb.uq.edu.au/files/31630/arivis%20Vision4D_Basics%20Guide_ver%203_0_May_2019-1.pdf): also the platform
 - [sis2zarr, `reader.rs`](https://github.com/camlloyd/sis2zarr/blob/cc546f317a1f5b82732d19bc1cfac9905d6e2d2f/src/reader.rs)
 - [sis2zarr, `tile_index.rs`](https://github.com/camlloyd/sis2zarr/blob/cc546f317a1f5b82732d19bc1cfac9905d6e2d2f/src/tile_index.rs)

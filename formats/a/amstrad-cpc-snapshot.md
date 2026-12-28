@@ -6,9 +6,9 @@ kinds: ["document, catalogue or container"]
 extensions: ["sna"]
 mime_types: []
 platforms: ["Amstrad CPC"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Marco Vieth"]
+first_released: "<=1994"
+date_basis: "sourced limit: the version history of CPCEMU names snapshots in an entry of August and September 1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples"]
+needs: ["date", "samples"]
 ---
 
 # Amstrad CPC snapshot (SNA)
@@ -50,6 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - Caprice32, [cap32.h](https://github.com/ColinPitrat/caprice32/blob/5fb4644f79ab53b04b36d3492f5c766684d8ecef/src/cap32.h): the header field by field
+- [Manual of CPCEMU 1.6](https://cpc-emu.org/linux/cpcemu_e.txt), 2001: how snapshots are saved and loaded. Its list of contents has a section on their structure (7.7.2)
 
 ## Samples
 
@@ -105,11 +106,11 @@ CPCCore also names the blocks `CPC+`, `ROMS`, `BRKS`, `DSCA` and `DSCB`.
 
 - 8BitAnalysers takes a `MEM0` block of exactly 65,536 bytes as not packed, and refuses it. CPCCore unpacks every block.
 - A program can change colours and mode while the picture is drawn. The header has only the last state, so some pictures can't be shown right from it.
-- MAME calls the files "CPCEMU style snapshots". Descriptions on two fan sites could not be opened.
+- MAME calls the files "CPCEMU style snapshots", after the emulator CPCEMU by Marco Vieth. Descriptions on two fan sites could not be opened.
 
 ## Sources
 
-- Date: no source
+- Date: [manual of CPCEMU 1.6](https://cpc-emu.org/linux/cpcemu_e.txt), 2001: the entry for version 1.1b. Also the maker
 - [Caprice32, cap32.h](https://github.com/ColinPitrat/caprice32/blob/5fb4644f79ab53b04b36d3492f5c766684d8ecef/src/cap32.h)
 - [Caprice32, slotshandler.cpp](https://github.com/ColinPitrat/caprice32/blob/5fb4644f79ab53b04b36d3492f5c766684d8ecef/src/slotshandler.cpp)
 - [Caprice32, cap32.cpp](https://github.com/ColinPitrat/caprice32/blob/5fb4644f79ab53b04b36d3492f5c766684d8ecef/src/cap32.cpp)

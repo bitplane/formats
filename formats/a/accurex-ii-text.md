@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["txt"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["TopoMetrix"]
 first_released: "<=2014"
 date_basis: "sourced limit: Gwyddion's news list, which says when the reader was added"
 registry_ids:
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "original software", "documentation"]
 ---
 
 # Accurex II text data
 
-Pictures of surfaces, written as text by the software of the Accurex II atomic force microscope.
+Pictures of surfaces, written as text by the software of the Accurex II atomic force microscope of TopoMetrix.
 
 ## How to recognise it
 
@@ -80,3 +80,4 @@ None recorded yet.
 - Date: [Gwyddion's news list](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/NEWS), version 2.35 (2014)
 - [Gwyddion's list of formats](https://gwyddion.net/documentation/user-guide-en/file-formats.html)
 - [accurexii-txt.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/accurexii-txt.c)
+- [Laser Focus World, 1 January 1998](https://www.laserfocusworld.com/test-measurement/test-measurement/article/16547749/atomic-force-microscope): the Accurex II MS microscope of TopoMetrix

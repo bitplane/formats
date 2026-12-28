@@ -6,7 +6,7 @@ kinds: ["vector", "3D model or scene"]
 extensions: ["pl0", "pl1", "pl2", "pl3", "pl4", "pb1", "pb2", "pb3", "pb4"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["Broderbund"]
+developers: ["Broderbund", "Advanced Relational Technology"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of the first version at the Internet Archive"
 registry_ids:
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "versions"]
+needs: ["date", "versions"]
 ---
 
 # 3D Home Architect plan
 
-House plans from 3D Home Architect for Windows, sold by Broderbund. A plan has walls, doors, windows, cabinets, rooms, dimensions and electrical symbols, and the program makes the 3D view from them. Each storey is a file of its own.
+House plans from 3D Home Architect for Windows, sold by Broderbund and developed together with Advanced Relational Technology. A plan has walls, doors, windows, cabinets, rooms, dimensions and electrical symbols, and the program makes the 3D view from them. Each storey is a file of its own.
 
 ## How to recognise it
 
@@ -68,7 +68,7 @@ None found.
 - [Demo](https://archive.org/details/3DARCH_zip) (1994)
 - [Furniture Library, volume 1](https://archive.org/details/3D_Home_Architect_Furniture_Library_Series_Volume_1) (1996)
 
-All are for Windows. None of them was opened for this page.
+All are for Windows.
 
 ## Related formats
 
@@ -185,3 +185,4 @@ In one sample the size at 4 and the offsets of all symbols are too small by the 
 - <https://discmaster.textfiles.com/browse/12771>
 - File list of [3D Home Architect Deluxe 3.0](https://archive.org/details/3D-Home-Architect-Deluxe-30)
 - [3D Home Architect](https://archive.org/details/3D_Home_Architect) (1994)
+- [Wikipedia: 3D Home Architect](https://en.wikipedia.org/wiki/3D_Home_Architect): Advanced Relational Technology

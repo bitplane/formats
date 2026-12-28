@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial", "document, catalogue or container"]
 extensions: ["aqm"]
 mime_types: []
 platforms: ["Android"]
-developers: []
+developers: ["Psyberia"]
 first_released: "<=2010"
 date_basis: "sourced limit: Mobile Atlas Creator could write the format from version 1.8 beta 1 of 24 August 2010"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "developer"]
+needs: ["date", "samples"]
 ---
 
 # AlpineQuest map (AQM)
@@ -96,3 +96,4 @@ None recorded yet.
 - [`AlpineQuestMap.java`](https://github.com/larroy/mobac/blob/a94c3bc6926e2202122de9c93c5661a2a905c2f7/src/main/java/mobac/program/atlascreators/AlpineQuestMap.java)
 - [`FlatPackCreator.java`](https://github.com/larroy/mobac/blob/a94c3bc6926e2202122de9c93c5661a2a905c2f7/src/main/java/mobac/program/atlascreators/impl/aqm/FlatPackCreator.java)
 - [`aqmmap.cpp`](https://github.com/tumic0/GPXSee/blob/325ebbb6d4b72737dc813a436a267b7ffa007639/src/map/aqmmap.cpp)
+- [Page of BlueStacks on AlpineQuest](https://www.bluestacks.com/campaign/psyberia.alpinequest.full/en): the maker, Psyberia

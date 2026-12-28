@@ -6,7 +6,7 @@ kinds: ["raster", "document, catalogue or container"]
 extensions: ["hstx"]
 mime_types: []
 platforms: ["Nintendo 3DS"]
-developers: []
+developers: ["hShop developer team"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples"]
+needs: ["date", "samples"]
 ---
 
 # 3hs Theme (HSTX)
@@ -93,4 +93,4 @@ A picture is plain pixels of 4 bytes: red, green, blue and alpha. The tool refus
 - Date: no source
 - [HSTX description](https://github.com/p0mpurin/Rune3DS/blob/43c45e052754180f66bbf93531b1b90f9a904a55/romfs/public/doc/hstx.html)
 - [3hstool, hstx.c](https://github.com/p0mpurin/Rune3DS/blob/43c45e052754180f66bbf93531b1b90f9a904a55/3hstool/hstx.c)
-- [3hs, theme.cc](https://github.com/Tescu48/3hs/blob/719ca92cd6dd0eeab88ae469f8c5a5ef886f86ea/source/ui/theme.cc)
+- [3hs, theme.cc](https://github.com/Tescu48/3hs/blob/719ca92cd6dd0eeab88ae469f8c5a5ef886f86ea/source/ui/theme.cc): its first lines name the hShop developer team, 2021 to 2022

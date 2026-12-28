@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font", "raster"]
 extensions: ["rsrc"]
 mime_types: []
 platforms: ["Classic Mac OS"]
-developers: []
+developers: ["Alex Metcalf", "David Wareing", "Ben Spees", "Jesse Liesch"]
 first_released: "1996"
 date_basis: "year of Bubble Trouble, the earliest dated game with one of the forms"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "documentation"]
+needs: ["samples", "documentation"]
 ---
 
 # Ambrosia sprites (btSP, HrSp, Sprt, SprD)
@@ -106,10 +106,10 @@ The height isn't stored. It is 1 plus the number of commands of kind 3.
 
 - According to the README of resource_dasm, Harry the Handsome Executive has no colour table of its own and uses the [256-colour one of the System file](../m/mac-icon-resources.md).
 - A rebuilt Bubble Trouble exists that was made from the disassembled game. It wasn't used for this page.
-- The first two games were published by Ambrosia Software. Whether Bonkheads was, isn't checked.
+- Ambrosia Software published Bubble Trouble (by Alex Metcalf and David Wareing), Harry the Handsome Executive (Ben Spees), Mars Rising (David Wareing) and Slithereens (Jesse Liesch). Its list of games on Wikipedia doesn't have Bonkheads, whose maker is still to find.
 
 ## Sources
 
-- Date: [Wikipedia, Ambrosia Software](https://en.wikipedia.org/wiki/Ambrosia_Software): Bubble Trouble 1996, Harry the Handsome Executive 1997, Mars Rising and Slithereens 1998
+- Date: [Wikipedia, Ambrosia Software](https://en.wikipedia.org/wiki/Ambrosia_Software): Bubble Trouble 1996, Harry the Handsome Executive 1997, Mars Rising and Slithereens 1998. Also their makers
 - [resource_dasm, `README.md`](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/README.md): games and resource types
 - [resource_dasm, `Ambrosia-btSP-HrSp-SprD.cc`](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/src/SpriteDecoders/Ambrosia-btSP-HrSp-SprD.cc)

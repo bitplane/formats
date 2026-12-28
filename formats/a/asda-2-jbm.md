@@ -57,6 +57,7 @@ From the Arabic edition:
 
 - [Asda 2](https://archive.org/details/asda2client20110728), GamesCampus, July 2011, Windows, installer, English
 - [Asda 2](https://archive.org/details/asda-2-arabic), Windows, Arabic
+- [Asda 2](https://archive.org/details/ClientAsda2), Windows, 2.3 GB
 
 ## Related formats
 
@@ -95,8 +96,10 @@ After the headers stand the data of the meshes. For each mesh: the indices, 2 by
 
 - The plug-in doesn't connect the meshes with the materials.
 - A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
+- The maker is still to find. The first game, Asda Story, is by MaxOn Soft; the source doesn't say who made the second
 
 ## Sources
 
 - [`fmt_Asda2_jbm.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_Asda2_jbm.py)
 - Date: [Asda 2, Arabic](https://archive.org/details/asda-2-arabic)
+- [Wikipedia: Asda Story](https://en.wikipedia.org/wiki/Asda_Story)

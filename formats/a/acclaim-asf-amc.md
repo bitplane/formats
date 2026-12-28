@@ -7,8 +7,8 @@ extensions: ["asf", "amc"]
 mime_types: []
 platforms: []
 developers: ["Acclaim Entertainment"]
-first_released: "<=1999"
-date_basis: "sourced limit: description in the material of a university course of 1999"
+first_released: "<=1998"
+date_basis: "sourced limit: an article in Game Developer, January 1998, describes it"
 registry_ids:
   just_solve: "Acclaim_ASF/AMC"
   pronom: []
@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Acclaim ASF/AMC](http://research.cs.wisc.edu/graphics/Courses/cs-838-1999/Jeff/ASF-AMC.html), a description from a course of 1999 at the University of Wisconsin. It also explains how to compute the pose.
 - [readASF.R](https://github.com/gsimchoni/mocap/blob/afc152978d894fa6c5be6f1216be09154155c05b/R/readASF.R), [readAMC.R](https://github.com/gsimchoni/mocap/blob/afc152978d894fa6c5be6f1216be09154155c05b/R/readAMC.R) and [utils.R](https://github.com/gsimchoni/mocap/blob/afc152978d894fa6c5be6f1216be09154155c05b/R/utils.R) in the R package mocap: a reader.
+- [Game Developer, January 1998](https://archive.org/details/GDM_January_1998): an article on motion capture with a short description and parts of an ASF and an AMC file
 
 ## Samples
 
@@ -119,7 +120,7 @@ The R reader gives the same result in another way: it leaves out B and adds the 
 
 ## Sources
 
-- Date: <http://research.cs.wisc.edu/graphics/Courses/cs-838-1999/Jeff/ASF-AMC.html>
+- Date: [Game Developer, January 1998](https://archive.org/details/GDM_January_1998)
 - [Just Solve the File Format Problem: Acclaim ASF/AMC](http://fileformats.archiveteam.org/wiki/Acclaim_ASF/AMC)
 - [Acclaim ASF/AMC](http://research.cs.wisc.edu/graphics/Courses/cs-838-1999/Jeff/ASF-AMC.html)
 - [readASF.R](https://github.com/gsimchoni/mocap/blob/afc152978d894fa6c5be6f1216be09154155c05b/R/readASF.R)

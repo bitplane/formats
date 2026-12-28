@@ -82,7 +82,7 @@ It's difficult to find any information about ADEX ChromaGraph. We can confirm th
 - PNGCrushCS has an entry for ADEX with a different signature (`ADEX`) that matches neither the wiki nor TrID, and names no source. It is not used here.
 - A 1992 product list gives Adex Corp of San Jose, California, as a maker of graphics boards and monitors.
 - The Image Alchemy manual says that some files have no palette. A second ADEX file with the palette usually comes with them.
-- An advertisement of October 1987 has the ADEX Chromagraph boards: up to 1280 × 1024 pixels, 16 or 256 colours. The maker was then in Los Gatos, California.
+- An advertisement of October 1987 has the ADEX Chromagraph boards: up to 1280 × 1024 pixels, 16 or 256 colours. ADEX also sold them in a computer with a 386 processor and an AT keyboard, with drivers for TGRAF, AutoCAD and VersaCAD. The maker was then in Los Gatos, California.
 
 ## Sources
 

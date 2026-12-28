@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["n3pmesh", "n3cskins"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: ""
+developers: ["Mgame", "Noahsystem"]
+first_released: "<=2002"
+date_basis: "sourced limit: the year of Knight Online"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date"]
+needs: ["date"]
 ---
 
 # N3 model (N3PMESH, N3CSKINS)
@@ -59,7 +59,7 @@ The models are in the installed game, see below.
 - [Knight Online, build 1268](https://archive.org/details/knightonline20040810), 10 August 2004
 - [Knight Online, version 2689](https://archive.org/details/knight-online-v2689), with patches
 
-All are at the Internet Archive. None of them was opened for this page.
+All are at the Internet Archive.
 
 ## Related formats
 
@@ -119,7 +119,7 @@ The file has four such forms one after another, for different distances, each be
 
 - The Noesis plug-ins read only the first part of each file. The one for N3CSKINS doesn't use the second list of indices, so its textures are wrong. They call the two numbers after the indices those of the texture coordinates, which the other two readers don't.
 - The text of OpenKO-blender leaves out the names at the start and the two unused addresses. Its code has them, and is followed here.
-- Who made the engine, and which game exactly Ares is, is not known here. Game Extractor names Legend of Ares as a game with the same textures.
+- The makers given here are those of Knight Online. Which game exactly Ares is, is not known here. Game Extractor names Legend of Ares as a game with the same textures.
 
 ## Sources
 
@@ -127,3 +127,4 @@ The file has four such forms one after another, for different distances, each be
 - [`Main.cpp`](https://github.com/srmeier/N3PMeshConverter/blob/de9bf2749e02defc94ed73f230b5fcfc5adb929f/N3PMeshConverter/Main.cpp) of N3PMeshConverter
 - [`fmt_Ares_n3pmesh.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_Ares_n3pmesh.py)
 - [`fmt_ares_n3cskins.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_ares_n3cskins.py)
+- Date: [Wikipedia: Knight Online](https://en.wikipedia.org/wiki/Knight_Online), 15 July 2002 in Korea. Also the makers

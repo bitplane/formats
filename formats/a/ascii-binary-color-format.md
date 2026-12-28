@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [adobe_acf.py](https://github.com/olivierberten/SwatchBooker/blob/c5c8b021c8f9420c26c11372c95a4a6f440dcc97/src/swatchbook/codecs/adobe_acf.py) and [adobe_bcf.py](https://github.com/olivierberten/SwatchBooker/blob/c5c8b021c8f9420c26c11372c95a4a6f440dcc97/src/swatchbook/codecs/adobe_bcf.py) of SwatchBooker
+- [Help of Adobe FrameMaker 2015](https://help.adobe.com/en_US/framemaker/2015/using/using-framemaker-2015/frm_graphics_gr/Manage_color_libraries-.htm): it takes colour libraries in ACF up to version 2.1 and BCF version 2.0, and can't save BCF
 
 ## Samples
 

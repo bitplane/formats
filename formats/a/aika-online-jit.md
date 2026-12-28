@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["jit"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Joy Impact", "HanbitSoft"]
+first_released: "<=2009"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # Aika Online texture (JIT)
@@ -85,5 +85,5 @@ For a TGA file the reader tries each place in the first 8 KB until one makes sen
 
 ## Sources
 
-- Date: no source
+- Date: [Wikipedia: AIKA Online](https://en.wikipedia.org/wiki/AIKA_Online), also the makers
 - [`textura.py`](https://github.com/diegobfr07/AikaOptimizer/blob/e0095c2d0741ceae31db75bcf06d413a344e14ea/textura.py)
