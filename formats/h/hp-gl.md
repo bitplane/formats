@@ -83,7 +83,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [Epson GL/2](../e/epson-gl2.md): Epson's version of HP-GL/2, in its laser printers
 
 ## Technical specification
 

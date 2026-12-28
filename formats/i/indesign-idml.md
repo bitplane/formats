@@ -1,9 +1,9 @@
 ---
 id: indesign-idml
 name: "InDesign Markup Language (IDML)"
-also_known_as: ["IDML", "Adobe InDesign Markup Language", "InDesign Snippet", "ICML"]
+also_known_as: ["IDML", "Adobe InDesign Markup Language", "InDesign Snippet", "ICML", "InCopy document"]
 kinds: ["document, catalogue or container", "vector"]
-extensions: ["idml", "idms", "icml", "icma"]
+extensions: ["idml", "idms", "icml", "icmt", "icma"]
 mime_types: ["application/vnd.adobe.indesign-idml-package"]
 platforms: ["Windows", "macOS"]
 developers: ["Adobe"]
@@ -24,7 +24,7 @@ needs: ["samples", "date"]
 
 The open form of Adobe InDesign documents, for exchange and for older versions of the program. It is a ZIP archive with XML files that hold pages, frames, outlines, texts, styles and colours. InDesign CS4 was the first version with it. Adobe published a specification with a schema.
 
-Single parts of a document are written as one XML file without an archive: snippets (`.idms`), InCopy stories (`.icml`) and InCopy assignments (`.icma`).
+Single parts of a document are written as one XML file without an archive: snippets (`.idms`), InCopy stories (`.icml`, templates `.icmt`) and InCopy assignments (`.icma`).
 
 ## How to recognise it
 
@@ -42,7 +42,7 @@ The single files are XML and have a line `<?aid … ?>` near the start:
 
 The attribute `DOMVersion` gives the version of the format. It follows the inner version of InDesign. The specification is for version 8.0, which belongs to CS6, but its schema and examples still say `7.0`.
 
-An older format, InDesign Interchange (`.inx`), came with InDesign CS2 and was also XML. Adobe replaced it because it was hard to read and write outside the program. It isn't described here.
+An older format, [InDesign Interchange](../i/indesign-interchange.md) (`.inx`), came with InDesign CS2 and was also XML. Adobe replaced it because it was hard to read and write outside the program.
 
 ## What opens it
 
@@ -59,6 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [IDML File Format Specification, version 8.0](https://web.archive.org/web/20210601125047/http://wwwimages.adobe.com/content/dam/acom/en/devnet/indesign/sdk/cs6/idml/idml-specification.pdf) by Adobe (2012, archive copy): the whole format with its schema. Adobe has taken the original offline.
 - [The importer of Scribus](https://github.com/scribusproject/scribus/blob/5aa8e710903e396cca7e3d6bd8326fe35d36c850/scribus/plugins/import/idml/importidml.cpp): a reader written on its own.
 - [SimpleIDML's parts](https://github.com/Starou/SimpleIDML/blob/842ec1b9ddfad0e9061f042d020cb26774514420/src/simple_idml/components.py): places and matrices in short comments.
+- [InCopy](http://fileformats.archiveteam.org/wiki/InCopy) on the file formats wiki: the endings of the InCopy files, old and new.
 
 ## Samples
 
@@ -71,6 +72,7 @@ None recorded yet.
 ## Related formats
 
 - [Adobe InDesign document (INDD)](../i/indesign-indd.md): the binary documents of the same program.
+- [InDesign Interchange (INX)](../i/indesign-interchange.md): the older XML form.
 - [Scribus](../s/scribus.md): the documents of a program that opens these files.
 - [DesignCraft document](../d/designcraft.md): another layout program with its own format.
 - [Adobe UCF](../a/adobe-ucf.md): the kind of ZIP package that this format uses.
@@ -126,3 +128,4 @@ Between two points runs a cubic curve. Areas are filled by the nonzero winding r
 - [IDML File Format Specification, version 8.0](https://web.archive.org/web/20210601125047/http://wwwimages.adobe.com/content/dam/acom/en/devnet/indesign/sdk/cs6/idml/idml-specification.pdf)
 - [The importer of Scribus](https://github.com/scribusproject/scribus/blob/5aa8e710903e396cca7e3d6bd8326fe35d36c850/scribus/plugins/import/idml/importidml.cpp)
 - [SimpleIDML's parts](https://github.com/Starou/SimpleIDML/blob/842ec1b9ddfad0e9061f042d020cb26774514420/src/simple_idml/components.py)
+- [InCopy](http://fileformats.archiveteam.org/wiki/InCopy)

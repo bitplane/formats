@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # DeLorme drawing layer
@@ -55,6 +55,7 @@ None recorded.
 - [GPSBabel's help for .an1](https://www.gpsbabel.org/htmldoc-1.6.0/fmt_an1.html)
 - [The change that took the format out](https://github.com/GPSBabel/gpsbabel/commit/3cad550413c56896c88eae540a22d0bb00008607)
 - [DeLorme](https://en.wikipedia.org/wiki/DeLorme) on Wikipedia
+- [Street Atlas USA 2015 user guide](https://static.garmin.com/pumac/Street_Atlas2015.pdf) (PDF): the program keeps draw files in `C:\DeLorme Docs\Draw` with names such as `DrawLayer#.an1`, with a number for the `#`
 
 ## Samples
 
@@ -62,10 +63,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Street Atlas USA 2005](https://archive.org/details/delorme-street-atlas-usa-2005-program-data-disc-earthmate-gps) at archive.org
+- [Topo USA 4.0](https://archive.org/details/topo-usa-4) (2002)
+
+Neither was opened for this page.
 
 ## Related formats
 
+- [DeLorme map file](../d/delorme-map-file.md): a map with its drawing layers
+- [DeLorme symbol set](../d/delorme-symbol-set.md): the symbols to put on such a layer
 - [GPS Exchange Format](../g/gpx.md): an open format for points and tracks; GPSBabel converts between the two
 - [Garmin MapSource GDB and MPS](../g/garmin-mapsource.md): maps and tracks of another maker
 
@@ -136,3 +142,4 @@ None recorded yet.
 - [an1sym.h in GPSBabel](https://github.com/GPSBabel/gpsbabel/blob/533ba0bcefdd43ddca1e7889fdba5b19b46e19df/an1sym.h)
 - [GPSBabel's help for .an1](https://www.gpsbabel.org/htmldoc-1.6.0/fmt_an1.html)
 - [The change that took the format out](https://github.com/GPSBabel/gpsbabel/commit/3cad550413c56896c88eae540a22d0bb00008607)
+- [Street Atlas USA 2015 user guide](https://static.garmin.com/pumac/Street_Atlas2015.pdf)

@@ -55,13 +55,14 @@ Draw itself, in DeskMate for DOS. No other reader for the full picture was found
 - [DeskMate 3.05](https://archive.org/details/DOS-GUI-DOS-Tandy-DeskMate-v3.05-1990) (1990), with Draw
 - [DeskMate 3.05.02 for the Tandy 1110HD](https://archive.org/details/tandy_1110hd_deskmate_30502) (1991), the disks
 - [A copy named IBM DeskMate](https://archive.org/details/hdemudeskmate); its list of files has `DRAW.PDM`
-- [DeskMate Programs and Related Files](http://www.oldskool.org/guides/tvdog/deskmate.html), Tvdog's archive: the disks of 3.00, 3.02, 3.03 and 3.05, and `dmclip.zip`, Tandy's program that turns drawings into `.clp` files
+- [DeskMate Programs and Related Files](http://www.oldskool.org/guides/tvdog/deskmate.html), Tvdog's archive: the disks of 3.00, 3.02, 3.03 and 3.05, and [`dmclip.zip`](http://ftp.oldskool.org/pub/tvdog/tandy1000/deskmate/dmclip.zip), Tandy's program that turns drawings into `.clp` files
 - DeskMate 1.01 (1984), which is on archive.org, is a text-mode version from before Draw
 
 None of them was opened for this page.
 
 ## Related formats
 
+- [DeskMate clip art](../d/deskmate-clip-art.md): drawings turned into clip art
 - [DeskMate Paint](../d/deskmate-paint.md): picture format of the program Draw replaced
 
 ## Technical specification

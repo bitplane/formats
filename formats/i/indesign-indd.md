@@ -1,18 +1,18 @@
 ---
 id: indesign-indd
 name: "Adobe InDesign document (INDD)"
-also_known_as: ["INDD", "InDesign Template"]
+also_known_as: ["INDD", "InDesign Template", "InDesign Book", "INDB", "InDesign Library", "INDL"]
 kinds: ["document, catalogue or container", "vector"]
-extensions: ["indd", "indt"]
+extensions: ["indd", "indt", "ind", "indb", "indl"]
 mime_types: []
 platforms: ["Windows", "macOS"]
 developers: ["Adobe"]
 first_released: "1999"
 date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Adobe_InDesign) for the first version of InDesign; 1999-08-31"
 registry_ids:
-  just_solve: ""
-  pronom: []
-  wikidata: []
+  just_solve: "InDesign INDD"
+  pronom: ["x-fmt/450", "fmt/1628", "fmt/1629", "fmt/1630", "fmt/196", "fmt/548", "fmt/549", "fmt/550", "fmt/551", "fmt/1631", "fmt/552", "fmt/1632", "fmt/1633", "fmt/1634", "fmt/1635", "fmt/1636", "fmt/1637", "fmt/1638", "fmt/1639", "fmt/1640", "fmt/1941", "fmt/1942", "fmt/1191", "fmt/1192"]
+  wikidata: ["Q59914742", "Q105857675"]
   loc: []
   dexvert: []
 opened_by: "open tool"
@@ -32,6 +32,8 @@ The first 16 bytes are `06 06 ED F5 D8 1D 46 E5 BD 31 EF E7 FE 74 B7 1D`, follow
 
 Files of InDesign 1.0 and 1.5 don't have the 16 bytes. In them, `DOCUMENT` is at 5Ch.
 
+Two other kinds of file begin with the same 16 bytes and then have another word: `BOOKBOOK` in a book (`.indb`), and `LIBRARY4` in a library (`.indl`). Older libraries have `LIBRARY2`.
+
 ## Versions and variants
 
 | Version | What differs |
@@ -43,6 +45,19 @@ Files of InDesign 1.0 and 1.5 don't have the 16 bytes. In them, `DOCUMENT` is at
 | later | as described here |
 
 indd-utils says that it converts 3.0 to 21.6.
+
+| Inner version | InDesign | Year |
+|---|---|---|
+| 1.0, 1.5 | 1.0, 1.5 | 1999, 2001 |
+| 2.0 | 2.0 | 2002 |
+| 3, 4, 5, 6 | CS, CS2, CS3, CS4 | 2003, 2005, 2007, 2008 |
+| 7, 7.5, 8 | CS5, CS5.5, CS6 | 2010, 2011, 2012 |
+| 9, 10, 11, 12 | CC, CC 2014, CC 2015, CC 2017 | 2014, 2014, 2015, 2016 |
+| 13 to 20 | CC 2018 to CC 2025 | 2017 to 2024, one each year |
+
+These years come from the file formats wiki.
+
+A book is a list of documents that share styles, swatches and master pages. A library keeps pictures and other objects for use in more than one document.
 
 The byte at 18h gives the order of the bytes inside the objects: 1 = low byte first, 2 = high byte first. The database around them always has the low byte first.
 
@@ -59,6 +74,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [The head of the file](https://github.com/storytold/indd-utils/blob/368a72e486749bf9689857d6fdc85292ebe017aa/docs/format/header.md), [the container](https://github.com/storytold/indd-utils/blob/368a72e486749bf9689857d6fdc85292ebe017aa/docs/format/container.md), [the database](https://github.com/storytold/indd-utils/blob/368a72e486749bf9689857d6fdc85292ebe017aa/docs/format/database.md), [the objects](https://github.com/storytold/indd-utils/blob/368a72e486749bf9689857d6fdc85292ebe017aa/docs/format/objects.md) and [files with the high byte first](https://github.com/storytold/indd-utils/blob/368a72e486749bf9689857d6fdc85292ebe017aa/docs/format/big-endian.md), all from indd-utils. For most statements they say in how many files it was checked. [How the work was done](https://github.com/storytold/indd-utils/blob/368a72e486749bf9689857d6fdc85292ebe017aa/CLEANROOM.md): with an AI model, from files alone, without the program and without the development kit for InDesign.
 - [Adobe's own reader for the XMP text](https://github.com/adobe/XMP-Toolkit-SDK/blob/7093513bd3caaad29da01db0f275d88a39d6bcc2/XMPFiles/source/FileHandlers/InDesign_Handler.cpp): the outer container.
+- [InDesign INDD](http://fileformats.archiveteam.org/wiki/InDesign_INDD), [InDesign Book](http://fileformats.archiveteam.org/wiki/InDesign_Book) and [InDesign Library](http://fileformats.archiveteam.org/wiki/InDesign_Library) on the file formats wiki: versions, years and first bytes.
+- PRONOM: [book](https://www.nationalarchives.gov.uk/PRONOM/fmt/1191), [library](https://www.nationalarchives.gov.uk/PRONOM/fmt/1192).
+- [inddver.py](https://gist.github.com/monokano/31876b3f96e0c92e8a61fdc540d69dc9): a short Python script that finds the version of a document, book or library.
 
 ## Samples
 
@@ -71,6 +89,7 @@ None recorded yet.
 ## Related formats
 
 - [InDesign Markup Language (IDML)](../i/indesign-idml.md): the open form of the same documents.
+- [InDesign Interchange (INX)](../i/indesign-interchange.md): the older XML form.
 - [Scribus](../s/scribus.md), [DesignCraft document](../d/designcraft.md): documents of other layout programs.
 
 ## Technical specification
@@ -127,7 +146,7 @@ All parts of an object, joined in order, are its content. In the class tree, the
 - The outer container is confirmed by Adobe's own source code. Everything about the database and the objects comes from one project, and no second reader was found.
 - The checksum at the end of every page isn't worked out.
 - indd-utils lists many settings whose place in the file isn't known yet.
-- Books (`.indb`), libraries (`.indl`) and packages were not looked at.
+- What comes after the head of a book or a library wasn't looked at. Packages weren't looked at either.
 - Still to find: the container of versions 1.0 and 1.5
 
 ## Sources
@@ -140,3 +159,9 @@ All parts of an object, joined in order, are its content. In the class tree, the
 - [files with the high byte first](https://github.com/storytold/indd-utils/blob/368a72e486749bf9689857d6fdc85292ebe017aa/docs/format/big-endian.md)
 - [How the work was done](https://github.com/storytold/indd-utils/blob/368a72e486749bf9689857d6fdc85292ebe017aa/CLEANROOM.md)
 - [Adobe's own reader for the XMP text](https://github.com/adobe/XMP-Toolkit-SDK/blob/7093513bd3caaad29da01db0f275d88a39d6bcc2/XMPFiles/source/FileHandlers/InDesign_Handler.cpp)
+- [InDesign INDD](http://fileformats.archiveteam.org/wiki/InDesign_INDD)
+- [InDesign Book](http://fileformats.archiveteam.org/wiki/InDesign_Book)
+- [InDesign Library](http://fileformats.archiveteam.org/wiki/InDesign_Library)
+- [PRONOM: InDesign Book](https://www.nationalarchives.gov.uk/PRONOM/fmt/1191)
+- [PRONOM: InDesign Library 4](https://www.nationalarchives.gov.uk/PRONOM/fmt/1192)
+- [inddver.py](https://gist.github.com/monokano/31876b3f96e0c92e8a61fdc540d69dc9)

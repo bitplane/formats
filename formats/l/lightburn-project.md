@@ -1,9 +1,9 @@
 ---
 id: lightburn-project
 name: "LightBurn project"
-also_known_as: ["LBRN", "LBRN2"]
+also_known_as: ["LBRN", "LBRN2", "LightBurn Art Library", "LBART"]
 kinds: ["vector", "raster"]
-extensions: ["lbrn", "lbrn2"]
+extensions: ["lbrn", "lbrn2", "lbart"]
 mime_types: []
 platforms: []
 developers: ["LightBurn Software"]
@@ -28,10 +28,13 @@ Projects of LightBurn, a program for laser cutters. A project holds outlines, pi
 
 XML text with the root element `LightBurnProject`. Its attributes include `AppVersion` and `FormatVersion`.
 
+An art library (`.lbart`) is not XML. It has two zero bytes at 4 and a PNG picture of 256 × 256 pixels from byte 8 on. This is in all 16 files from which the TrID definition was made.
+
 ## Versions and variants
 
 - `.lbrn`: the older form. It is easier to read by eye.
 - `.lbrn2`: the default now. Points and lines are packed into two strings.
+- `.lbart`: a library of drawings for use in projects. The maker's manual says that the drawings are kept in a compact form, and that the name of the library is the name of the file.
 
 ## What opens it
 
@@ -48,6 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [LightBurn forum: how points and lines are stored](https://forum.lightburnsoftware.com/t/lbrn-or-lbrn2-xml-file-docuumentation/42317), with answers from the maker
 - [LightBurn forum: LBRN2 file documentation](https://forum.lightburnsoftware.com/t/lbrn2-file-documentation/52174), notes by a user
 - [lbrn2-to-svg: the reader](https://github.com/jlucaso1/lbrn2-to-svg/blob/7cea0bf68b7caf4ad8d9b16ea03bd8a90c2c9c49/src/lbrn2Parser.ts) and [the drawing code](https://github.com/jlucaso1/lbrn2-to-svg/blob/7cea0bf68b7caf4ad8d9b16ea03bd8a90c2c9c49/src/svgConverter.ts)
+- [LightBurn: art library](https://docs.lightburnsoftware.com/2.0/Reference/ArtLibrary/)
+- [TrID definition for art libraries](https://mark0.net/soft-trid-deflist-l.html)
 
 ## Samples
 
@@ -90,7 +95,7 @@ A curve from point p to point q uses the `c0` control point of p and the `c1` co
 
 ## Open questions and notes
 
-None recorded yet.
+- What follows after the first picture in an art library isn't known.
 
 ## Sources
 
@@ -100,3 +105,5 @@ None recorded yet.
 - [LightBurn forum: LBRN2 file documentation](https://forum.lightburnsoftware.com/t/lbrn2-file-documentation/52174)
 - [lbrn2-to-svg: the reader](https://github.com/jlucaso1/lbrn2-to-svg/blob/7cea0bf68b7caf4ad8d9b16ea03bd8a90c2c9c49/src/lbrn2Parser.ts)
 - [the drawing code](https://github.com/jlucaso1/lbrn2-to-svg/blob/7cea0bf68b7caf4ad8d9b16ea03bd8a90c2c9c49/src/svgConverter.ts)
+- [LightBurn: art library](https://docs.lightburnsoftware.com/2.0/Reference/ArtLibrary/)
+- [TrID definition](https://mark0.net/soft-trid-deflist-l.html)

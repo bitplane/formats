@@ -65,6 +65,7 @@ None recorded yet.
 
 ## Related formats
 
+- [BrainVoyager volume map (VMP)](../b/brainvoyager-vmp.md): results of tests, shown over such a volume
 - [BrainVoyager surface (SRF)](../b/brainvoyager-srf.md): surfaces made from such a volume
 - [FreeSurfer MGH / MGZ](../f/freesurfer-mgh-mgz.md): volume of another brain program
 

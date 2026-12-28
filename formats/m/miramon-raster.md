@@ -59,7 +59,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [MiraMon map](../m/miramon-map.md): the list of layers that shows these files as a map.
 
 ## Technical specification
 

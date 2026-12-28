@@ -60,6 +60,7 @@ MapInfo Professional.
 ## Related formats
 
 - [MapInfo table](../m/mapinfo-tab.md), the working format of the same program
+- [MapInfo workspace](../m/mapinfo-workspace.md), the maps made from the tables
 
 ## Technical specification
 

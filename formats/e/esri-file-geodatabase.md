@@ -3,7 +3,7 @@ id: esri-file-geodatabase
 name: "Esri file geodatabase (GDB)"
 also_known_as: ["FileGDB", "FGDB", ".gdb folder"]
 kinds: ["scientific or geospatial", "vector", "raster"]
-extensions: ["gdb", "gdbtable", "gdbtablx"]
+extensions: ["gdb", "gdbtable", "gdbtablx", "gdbindexes", "atx", "spx"]
 mime_types: []
 platforms: ["Windows", "Linux"]
 developers: ["Esri"]
@@ -41,8 +41,8 @@ The section with the fields has a number of its own: 3 for version 9 of ArcGIS, 
 
 | Program | What it does |
 |---|---|
-| - [GDAL](https://gdal.org/) | reads and writes the drawings, reads the pictures |
-| - QGIS | shows it, by way of GDAL |
+| [GDAL](https://gdal.org/) | reads and writes the drawings, reads the pictures |
+| QGIS | shows it, by way of GDAL |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [FGDB-Spec](https://github.com/rouault/dump_gdbtable/wiki/FGDB-Spec): description worked out from files
 - GDAL, [filegdbtable.cpp](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/ogr/ogrsf_frmts/openfilegdb/filegdbtable.cpp): code of the reader for tables
 - GDAL, [gdalopenfilegdbrasterband.cpp](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/ogr/ogrsf_frmts/openfilegdb/gdalopenfilegdbrasterband.cpp): code of the reader for pictures
+- GDAL, [openfilegdb.rst](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/vector/openfilegdb.rst): what its driver can do, with the index of a column (`.atx`) and of places on the map (`.spx`)
 
 ## Samples
 
@@ -69,7 +70,7 @@ None recorded yet.
 
 Numbers have the low byte first. A **varuint** is a whole number of any length: the lower 7 bits of each byte count, lowest part first, and the highest bit is set in all bytes but the last. A **varint** is the same with a sign: bit 6 of the first byte means minus, so this byte has only 6 bits of the value.
 
-**The files.** Each table has a number, written with 8 hexadecimal digits: `.gdbtable` holds the rows, `.gdbtablx` tells where they are. Table 1 (`GDB_SystemCatalog`) has the names of all tables.
+**The files.** Each table has a number, written with 8 hexadecimal digits: `.gdbtable` holds the rows, `.gdbtablx` tells where they are. `.gdbindexes` is about the indexes of the table, `.atx` is an index for a column and `.spx` one for the places on the map. Table 1 (`GDB_SystemCatalog`) has the names of all tables.
 
 **`.gdbtablx`:**
 
@@ -166,3 +167,4 @@ A 0 (1), the number of index grids (4) and an 8-byte float for each grid end it.
 - [FGDB-Spec](https://github.com/rouault/dump_gdbtable/wiki/FGDB-Spec)
 - [filegdbtable.cpp](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/ogr/ogrsf_frmts/openfilegdb/filegdbtable.cpp)
 - [gdalopenfilegdbrasterband.cpp](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/ogr/ogrsf_frmts/openfilegdb/gdalopenfilegdbrasterband.cpp)
+- [openfilegdb.rst](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/vector/openfilegdb.rst)

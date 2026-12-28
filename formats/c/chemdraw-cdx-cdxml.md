@@ -1,9 +1,9 @@
 ---
 id: chemdraw-cdx-cdxml
 name: "ChemDraw drawing (CDX and CDXML)"
-also_known_as: ["ChemDraw Exchange", "ChemDraw XML", "ChemDraw template"]
+also_known_as: ["ChemDraw Exchange", "ChemDraw XML", "ChemDraw template", "ChemDraw 3.5 document", "ChemDraw style sheet"]
 kinds: ["vector"]
-extensions: ["cdx", "cdxml", "ctr"]
+extensions: ["cdx", "cdxml", "ctr", "chm", "cds"]
 mime_types: ["chemical/x-cdx"]
 platforms: ["Macintosh", "Windows"]
 developers: ["Cambridge Scientific Computing", "CambridgeSoft"]
@@ -35,6 +35,8 @@ CDX: the text `VjCD0100`, then 04 03 02 01 and 16 zero bytes. CDXML: an XML file
 | CDX | Binary; written and read since ChemDraw 4.0, by the notes on its objects | the maker's documents |
 | CDXML | The same tree as XML | the maker's documents |
 | Template (`ctr`) | A document with a template grid object and one page for each cell of the grid | the maker's documents; the ending from one list of endings |
+| ChemDraw 3.5 (`chm`) | The older form for Windows. ChemDraw 17 still opens and saves it. Its build isn't described | [guide for ChemDraw 17](https://library.columbia.edu/content/dam/libraryweb/locations/dsc/Software%20Subpages/ChemDraw_17_manual.pdf) |
+| Style sheet (`cds`) | The settings for new documents: page, texts, drawing and colours. The default one is `New Document.cds` | [guide for ChemDraw 17](https://library.columbia.edu/content/dam/libraryweb/locations/dsc/Software%20Subpages/ChemDraw_17_manual.pdf) |
 
 ## What opens it
 
@@ -54,6 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Indigo's list of constants](https://github.com/epam/Indigo/blob/6ed1cc9574ef28a742acc720ac16b0d50c7eee07/core/indigo-core/molecule/CDXConstants.h): a second reader. Its repository has a folder of instructions for Claude (`.claude`), and some commits are marked as written with it.
 - [pycdxml](https://github.com/kienerj/pycdxml/tree/0cb554faaa25494b374473852d2e839c91691c73): a Python library with its own tables.
 - [Wikipedia: ChemDraw](https://en.wikipedia.org/wiki/ChemDraw): history of the program and its makers.
+- [ChemDraw 17 user guide](https://library.columbia.edu/content/dam/libraryweb/locations/dsc/Software%20Subpages/ChemDraw_17_manual.pdf): the files that the program opens and saves.
 
 ## Samples
 
@@ -157,3 +160,4 @@ The rectangle of a graphic is in truth a pair of points: the ends of a line, the
 - [Indigo's list of constants](https://github.com/epam/Indigo/blob/6ed1cc9574ef28a742acc720ac16b0d50c7eee07/core/indigo-core/molecule/CDXConstants.h)
 - [pycdxml](https://github.com/kienerj/pycdxml/tree/0cb554faaa25494b374473852d2e839c91691c73)
 - [Wikipedia: ChemDraw](https://en.wikipedia.org/wiki/ChemDraw)
+- [ChemDraw 17 user guide](https://library.columbia.edu/content/dam/libraryweb/locations/dsc/Software%20Subpages/ChemDraw_17_manual.pdf)

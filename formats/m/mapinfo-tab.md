@@ -67,6 +67,8 @@ MapInfo Professional.
 
 ## Related formats
 
+- [MapInfo workspace](../m/mapinfo-workspace.md), the maps and layouts made from such tables
+- [MapInfo Geoset](../m/mapinfo-geoset.md), a list of such tables with the way to show them
 - [MapInfo Interchange Format](../m/mapinfo-mif-mid.md), the text format of the same program
 - [MapInfo Multi-Resolution Raster](../m/mapinfo-multi-resolution-raster.md), grids and pictures of MapInfo
 - [Vertical Mapper NWT grid](../v/vertical-mapper-nwt-grid.md), grids of an extension for MapInfo

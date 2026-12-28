@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "extension", "samples", "original software", "reverse engineering"]
+needs: ["date", "extension", "samples", "reverse engineering"]
 ---
 
 # FlowDraw Plus drawing
@@ -61,12 +61,14 @@ None recorded yet.
 
 ## Original software
 
-The list of the shareware disc names two packages. Neither was looked for in the disc itself.
+Both packages are in the [folder of flowchart programs](http://cd.textfiles.com/pslv4nv03/WORDS/DOS/GR_FLOW/) of the shareware disc.
 
 | Package | Date | What it is |
 |---|---|---|
-| `FDPLUS10.ZIP` | 10 April 1995 | FlowDraw Plus 1.0 |
-| `FLODRAW.ZIP` | 5 April 1994 | FloDraw 2.25, which converts to and from PCX |
+| [`FDPLUS10.ZIP`](http://cd.textfiles.com/pslv4nv03/WORDS/DOS/GR_FLOW/FDPLUS10.ZIP) | 10 April 1995 | FlowDraw Plus 1.0 |
+| [`FLODRAW.ZIP`](http://cd.textfiles.com/pslv4nv03/WORDS/DOS/GR_FLOW/FLODRAW.ZIP) | 5 April 1994 | FloDraw 2.25, which converts to and from PCX |
+
+Neither was opened for this page.
 
 ## Related formats
 
