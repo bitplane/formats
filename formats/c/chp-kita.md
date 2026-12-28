@@ -3,7 +3,7 @@ id: chp-kita
 name: "CHP!"
 also_known_as: ["CH compressor for Picture!"]
 kinds: ["raster"]
-extensions: []
+extensions: ["chp"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["KiTa laboratory"]
@@ -26,7 +26,7 @@ A lossless picture format by a Japanese group called KiTa laboratory. The full n
 
 ## How to recognise it
 
-Begins with `CHP!`.
+Begins with `CHP!`. The usual extension is `.chp`.
 
 ## Versions and variants
 
@@ -82,3 +82,4 @@ None recorded yet.
 
 - Date: [news of the makers](http://archiv.sega-dc.de/_ch3/main_e.html): the format was added on 27 August 2000
 - <http://archiv.sega-dc.de/_ch3/randd_e.html>
+- Extension: [TrID](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/b/bitmap-chp.trid.xml), from two files

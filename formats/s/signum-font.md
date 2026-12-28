@@ -35,7 +35,7 @@ The fonts of Signum, a word processor for the Atari ST. Each font is a set of fi
 
 ## Versions and variants
 
-None recorded.
+The four kinds above belong to Signum!2. The fonts of Signum!3 and 4 are different files. TrID knows them by `chset001` at offset 2, with the endings `.s01`, `.24p`, `.30l` and `.9p`. Nothing more was found about their layout.
 
 ## What opens it
 
@@ -115,3 +115,4 @@ The printer files do not say how far to move after a character. Rows are counted
 - [`editor.rs`](https://github.com/Xiphoseer/sdo-tool/blob/47826eb3ee9c99182f249431654131b37d0988c5/crates/signum/src/chsets/editor.rs)
 - [`printer.rs`](https://github.com/Xiphoseer/sdo-tool/blob/47826eb3ee9c99182f249431654131b37d0988c5/crates/signum/src/chsets/printer.rs)
 - [`signum.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/apps/signum.py)
+- Fonts of Signum!3 and 4: [TrID](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/font-signum!3.trid.xml), from 187 files
