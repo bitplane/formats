@@ -7,8 +7,8 @@ extensions: ["lgf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Andrej Blaho", "Ivan Kalaš", "Ľubomír Salanci", "Peter Tomcsányi"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2004"
+date_basis: "sourced limit: a file on Logotron's site, saved in December 2004"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -48,14 +48,16 @@ No description was found.
 
 ## Samples
 
-In the archive below, in the folder `Obrazky`.
+- In the archive below, in the folder `Obrazky`
+- `card.lgf`, 69 KB, linked from [a guide by Logotron](http://web.archive.org/web/20041216130307/http://www.logo.com/rna/card.htm) for its program Revelation Natural Art. Not opened for this page.
 
 ## Original software
 
 - [LogoMotion - Tvorivá Informatika](https://archive.org/details/logo-motion_202308), CD with the pupils' edition at the Internet Archive
 - [Logotron](https://www.logotron.co.uk/), the site that TrID's list gives for the format
+- [Revelation Natural Art](http://web.archive.org/web/20041212114705/http://www.logo.com/rna/), a paint program sold by Logotron. A demo for 30 days, without printing, saving and help, was offered [behind a form](http://web.archive.org/web/20041211234527/http://www.logo.com:80/downloads/demos/rna.html).
 
-The CD's data files were opened for this page. The program was not run, and Logotron's site wasn't looked at.
+The CD's data files were opened for this page. The programs were not run.
 
 ## Related formats
 
@@ -95,10 +97,12 @@ Each picture starts with the number 4, for its four blocks:
 
 - The 18 bytes at the start of the unpacked data
 - What 0 and 1 mean in the mask
+- Whether Revelation Natural Art has a format of its own with the ending `.rna`, as lists of file endings say. Its guide only shows `.lgf`.
 - Whether there are files with other versions than 04
 
 ## Sources
 
-- Date: no source
+- Date: [Make a card, a guide by Logotron](http://web.archive.org/web/20041216130307/http://www.logo.com/rna/card.htm)
+- [Revelation Natural Art](http://web.archive.org/web/20041212114705/http://www.logo.com/rna/) and [its demo](http://web.archive.org/web/20041211234527/http://www.logo.com:80/downloads/demos/rna.html)
 - [LogoMotion](https://archive.org/details/logo-motion_202308), for the files
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/l/lgf.trid.xml)

@@ -3,7 +3,7 @@ id: corelchart
 name: "CorelChart"
 also_known_as: ["CCH"]
 kinds: ["vector"]
-extensions: ["cch"]
+extensions: ["cch", "3fx"]
 mime_types: []
 platforms: ["Windows", "OS/2"]
 developers: ["Corel"]
@@ -39,6 +39,8 @@ As PRONOM lists them:
 | CorelCHART Document | 3-4 | [fmt/1312](https://pronom.nationalarchives.gov.uk/fmt/1312) |
 | CorelCHART Document | 5 | [fmt/1313](https://pronom.nationalarchives.gov.uk/fmt/1313) |
 
+CorelCHART also keeps binary files with the ending `.3fx` in its folder `CHART\EFFECTS`: `PICTURES.3FX`, `SFX.3FX`, `VIRGIN.3FX` and `WASHES.3FX`. A list of Windows file types calls them "CorelChart Effect". Their layout is not described.
+
 ## What opens it
 
 | Program | What it does |
@@ -56,6 +58,8 @@ No open reader for the full picture was found.
 
 - Version 3: [ADVER.CCH](https://archive.org/download/coreldraw2.5foros2-cdrom/DRAW_OS2_CD.ISO/LIBRARY%2FCHART%2FSAMPLES%2FADVER.CCH), one of 301 on the disc of [CorelDRAW 2.5 for OS/2](https://archive.org/details/coreldraw2.5foros2-cdrom)
 - Version 5: [COMPUTER.CCH](https://archive.org/download/CorelDraw5/CorelDraw5_Disc1.iso/CHART%2FSAMPLES%2FCOMPUTER.CCH), one of 295 on the first disc of [CorelDRAW 5](https://archive.org/details/CorelDraw5)
+
+- Effects: [PICTURES.3FX](https://archive.org/download/coreldraw2.5foros2-cdrom/DRAW_OS2_CD.ISO/CORELDRW%2FCHART%2FEFFECTS%2FPICTURES.3FX), [SFX.3FX](https://archive.org/download/coreldraw2.5foros2-cdrom/DRAW_OS2_CD.ISO/CORELDRW%2FCHART%2FEFFECTS%2FSFX.3FX), [VIRGIN.3FX](https://archive.org/download/coreldraw2.5foros2-cdrom/DRAW_OS2_CD.ISO/CORELDRW%2FCHART%2FEFFECTS%2FVIRGIN.3FX) and [WASHES.3FX](https://archive.org/download/coreldraw2.5foros2-cdrom/DRAW_OS2_CD.ISO/CORELDRW%2FCHART%2FEFFECTS%2FWASHES.3FX), on the disc of CorelDRAW 2.5 for OS/2, all of 24 August 1992. Not opened for this page.
 
 ## Original software
 
@@ -92,4 +96,5 @@ CCH files have a [TIFF](../t/tiff.md) header, but are incompatible with the [TIF
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CorelChart), CC0
 - <https://archive.org/details/corel-corel-draw-4-4.0-1994-02-english-cd>
 - <https://pronom.nationalarchives.gov.uk/x-fmt/310>
+- [Inside CorelDRAW!](https://archive.org/details/insidecoreldraw0004gray), 1992, for the `.3fx` files
 - File lists of the discs of [CorelDRAW 2.5 for OS/2](https://archive.org/details/coreldraw2.5foros2-cdrom) and [CorelDRAW 5](https://archive.org/details/CorelDraw5)

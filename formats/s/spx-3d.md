@@ -62,7 +62,7 @@ Nothing is known about the bytes.
 ## Open questions and notes
 
 - This page rests on the list of 3D Object Converter alone. Its author wrote a program that opens the files.
-- Searches for the name on GitHub, archive.org and the web found nothing about the files.
+- Searches for the name on GitHub and archive.org found nothing about the files.
 
 ## Sources
 

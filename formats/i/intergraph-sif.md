@@ -1,7 +1,7 @@
 ---
 id: intergraph-sif
 name: "Intergraph SIF"
-also_known_as: ["Standard Interchange Format"]
+also_known_as: ["Standard Interchange Format", "ISIF", "Intergraph Standard Interchange Format"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["sif"]
 mime_types: []
@@ -48,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [SIF format description](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_DOC/CONVERT/REFERENCE/SIF_FORMAT.RNO), Laser-Scan, after Intergraph's manual DIXD4110
 - The converter that writes the format, among others [SIFDID.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFDID.SRC) (first command), [SIFLST.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFLST.SRC) (lines), [SIFCIR.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFCIR.SRC) (circles), [SIFARC.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFARC.SRC) (arcs), [SIFTXT.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFTXT.SRC) (texts), [SIFSYM.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFSYM.SRC) (symbols)
 - [Graphics Translators for Computer-Aided Drafting and Design](https://archive.org/details/DTIC_ADA148892), a report for the US Army, November 1984: pages 11 and 12 tell where the format comes from and what kinds of command it has
+- [GRASS-Intergraph Data Conversion Guide](https://archive.org/details/DTIC_ADA251458), a report for the US Army of 1992, which calls the format ISIF and names a program that turns DLG maps into it
 - [Software Conversion of SLF to SIF](https://archive.org/details/DTIC_ADA161086), July 1985: programs for the US Army on VAX/VMS that turn map data in the format SLF into SIF and back
 
 ## Samples
@@ -111,3 +112,4 @@ ASCII lines of 40 to 80 characters, normally 72, filled up with blanks. A longer
 - [SIFSYM.SRC](https://github.com/1SpatialGroupLtd/VMSLAMPS/blob/d5584c9e082eac7c45e2629aea2cc191ea32c97a/LAMPS_SRC/CONVERT/IFF2SIF/SRC/SIFSYM.SRC)
 - Date: [Graphics Translators for Computer-Aided Drafting and Design](https://archive.org/details/DTIC_ADA148892)
 - [Software Conversion of SLF to SIF](https://archive.org/details/DTIC_ADA161086)
+- [GRASS-Intergraph Data Conversion Guide](https://archive.org/details/DTIC_ADA251458)
