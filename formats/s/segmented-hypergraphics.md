@@ -68,6 +68,9 @@ See also [HLP (WinHelp)](https://fileformats.archiveteam.org/wiki/HLP_(WinHelp))
 
 - [Segmented Hyper Graphics](https://en.wikipedia.org/wiki/Segmented_Hyper_Graphics)
 - [Using Graphics Within a Help File](https://web.archive.org/web/20100819114844/http://support.microsoft.com/kb/90291/) (archived copy)
+### From Microsoft
+
+- [Windows 3.1 Programming Tools](https://archive.org/details/bitsavers_microsoftwProgrammingTools1992_10444198), 1992, pages 30 and 31: the compiler MRBC, which joins BMP files into an `.mrb`. The first letter of each ending can tell it the screen: `C` for CGA, `E` for EGA, `V` for VGA and `8` for the 8514. The manual's example joins `MYBUTTON.EGA`, `MYBUTTON.VGA` and `MYBUTTON.854`
 
 ## Samples
 
@@ -98,3 +101,4 @@ None recorded yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Segmented_Hypergraphics), CC0
 - <https://www.oocities.org/mwinterhoff/helpfile.htm>
 - [deark: `modules/shg.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/shg.c)
+- [Windows 3.1 Programming Tools](https://archive.org/details/bitsavers_microsoftwProgrammingTools1992_10444198), 1992

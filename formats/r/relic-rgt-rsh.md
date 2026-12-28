@@ -3,7 +3,7 @@ id: relic-rgt-rsh
 name: "Relic RGT / RSH"
 also_known_as: ["Relic Chunky texture"]
 kinds: ["texture"]
-extensions: ["rgt", "rsh"]
+extensions: ["rgt", "rsh", "rtx"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Relic Entertainment"]
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: ["relicRGTImage"]
 opened_by: "open tool"
 status: researched
-needs: ["versions", "documentation"]
+needs: []
 ---
 
 # Relic RGT / RSH
 
-Pictures for walls and objects in games by Relic, such as Warhammer 40,000: Dawn of War (2004). A `.rgt` file has one picture. What a `.rsh` file has was not found.
+Pictures for walls and objects in games by Relic, such as Warhammer 40,000: Dawn of War (2004). A `.rgt` file has one picture. A `.rsh` file has the normal textures of a model.
 
 ## How to recognise it
 
@@ -30,7 +30,14 @@ Begins with the text `Relic Chunky`. Relic uses this container for other files t
 
 ## Versions and variants
 
-None recorded yet.
+| Ending | What it holds |
+|---|---|
+| `.rgt` | one picture |
+| `.rsh` | textures of a model, in layers: colour, shine and glow |
+| `.rtx` | textures with the army's colour already in them, for the single-player story and for games with team colours turned off |
+| [`.wtp`](../r/relic-wtp.md) | which parts take the player's colour |
+
+The last three come from [a list of the game's files](https://github.com/amorgun/dow_utils/blob/3ce2d2333f7409b7f75388ee86802dd5d4306c48/articles/files.md).
 
 ## What opens it
 
@@ -42,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found.
+- [Files of Dawn of War](https://github.com/amorgun/dow_utils/blob/3ce2d2333f7409b7f75388ee86802dd5d4306c48/articles/files.md), dow_utils: what each kind of file is for
 
 ## Samples
 
@@ -50,10 +57,11 @@ None found.
 
 ## Original software
 
-None recorded yet.
+- [Dawn of War: Winter Assault, demo](https://archive.org/details/DawnOfWarWinterAssault_201404) (Windows, 2005)
 
 ## Related formats
 
+- [Relic WTP team colour texture](../r/relic-wtp.md): the same container, for the parts that take a colour
 - [DDS](../d/directdraw-surface.md): also keeps DXT pictures with smaller copies
 
 ## Technical specification
@@ -78,3 +86,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War>
 - [Game Extractor: `Viewer_RGT_RELIC.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_RGT_RELIC.java)
+- [Files of Dawn of War](https://github.com/amorgun/dow_utils/blob/3ce2d2333f7409b7f75388ee86802dd5d4306c48/articles/files.md)

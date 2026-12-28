@@ -3,7 +3,7 @@ id: affinity
 name: "Affinity documents"
 also_known_as: ["Affinity Designer", "Affinity Photo", "Affinity Publisher"]
 kinds: ["raster", "vector"]
-extensions: ["af", "afdesign", "afphoto", "afpub", "aftemplate"]
+extensions: ["af", "afdesign", "afphoto", "afpub", "aftemplate", "afpackage"]
 mime_types: []
 platforms: ["macOS", "Windows", "iPadOS"]
 developers: ["Serif", "Canva"]
@@ -37,6 +37,10 @@ The file begins `00 FF 4B 41` and has `23 49 6E 66` (`#Inf`) at offset 12. TrID'
 | Affinity Photo 1.3.1 | 9 July 2015 | First full release, macOS; a test version came out in February 2015 | [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Photo) |
 | Affinity 3 | 2025 | One program replaces Designer, Photo and Publisher, and one extension, `.af`, replaces theirs | [XnView forum](https://newsgroup.xnview.com/viewtopic.php?p=209818), [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Designer) |
 
+### Packages
+
+Affinity Publisher can put a document and everything it needs in one folder, to pass it on. The folder has a file with the ending `.afpackage` and two more folders, `Fonts` and `Images`. The package can be opened like a document, but changes to it have to be saved as an `.afpub` file or by making the package again. This comes from the maker's help on [making](https://affinity.help/publisher2ipad/en-US.lproj/pages/Publishing/creatingPackages.html), [opening](https://affinity.help/publisher2ipad/en-US.lproj/pages/Publishing/openingPackages.html) and [saving](https://affinity.help/publisher2ipad/en-US.lproj/pages/Publishing/resavingPackages.html) packages.
+
 ## What opens it
 
 | Program | What it does |
@@ -56,10 +60,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [AFDesignLoad notes](https://raw.githubusercontent.com/NickBeeuwsaert/AFDesignLoad/master/doc/source/affinity.rst)
 - [afread source](https://github.com/VMDevCpp/afread)
 - [Affinity forum: file format specification](https://forum.affinity.serif.com/index.php?/topic/31716-file-format-specification/)
+- Affinity Publisher's help on packages: [making](https://affinity.help/publisher2ipad/en-US.lproj/pages/Publishing/creatingPackages.html), [opening](https://affinity.help/publisher2ipad/en-US.lproj/pages/Publishing/openingPackages.html) and [saving again](https://affinity.help/publisher2ipad/en-US.lproj/pages/Publishing/resavingPackages.html)
 
 ## Samples
 
-- [AFDesignLoad test files](https://github.com/NickBeeuwsaert/AFDesignLoad/tree/master/testDesigns): small `.afdesign` drawings
+- [AFDesignLoad test files](https://github.com/NickBeeuwsaert/AFDesignLoad/tree/a18dd50a7079fb861a28835eeefa0d015f03f4a1/testDesigns): small `.afdesign` drawings
 
 ## Original software
 
@@ -89,3 +94,4 @@ None recorded yet.
 - [TrID definitions](https://mark0.net/soft-trid-e.html): the `Affinity` entries
 - Date of Affinity Photo: [Wikipedia: Affinity Photo](https://en.wikipedia.org/wiki/Affinity_Photo)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Affinity_Photo), CC0
+- Affinity Publisher's help: [making](https://affinity.help/publisher2ipad/en-US.lproj/pages/Publishing/creatingPackages.html), [opening](https://affinity.help/publisher2ipad/en-US.lproj/pages/Publishing/openingPackages.html) and [saving](https://affinity.help/publisher2ipad/en-US.lproj/pages/Publishing/resavingPackages.html) packages

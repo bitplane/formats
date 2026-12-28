@@ -74,6 +74,7 @@ None recorded yet.
 
 ## Related formats
 
+- [Motion Graphics template](../m/motion-graphics-template.md): a ready title for Premiere Pro, which can hold such a project.
 - [EffectCraft project](../e/effectcraft-ecproj.md): the project format of a program that also reads this one.
 - [Lottie](../l/lottie.md): animations as JSON, often made from such projects.
 - [Adobe Illustrator Artwork](../a/adobe-illustrator-artwork.md), [Photoshop pattern (PAT)](../p/photoshop-pattern.md): other formats by Adobe.
