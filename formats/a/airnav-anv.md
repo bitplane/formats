@@ -22,7 +22,7 @@ needs: ["date", "versions", "samples", "original software"]
 
 # AirNav ANV
 
-A 256-colour picture that XnView lists as AirNav, with the extension `.anv`. By PNGCrushCS's account it is a Windows bitmap with a changed signature. Which program made it was not found.
+A 256-colour picture that XnView lists as AirNav, with the extension `.anv`. By PNGCrushCS's account it is a Windows bitmap with a changed signature. The name fits AirNav, a Windows program by AirNav Systems that shows aircraft on a map. No source ties the file to it.
 
 ## How to recognise it
 
@@ -53,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Perhaps, not proven, AirNav by AirNav Systems, for Windows:
+
+- [AirNav 3.1](https://archive.org/details/an31_full_zip), 1999, and [a later build of 3.1](https://archive.org/details/an31h3_zip), 2000
+- [AirNav Internet Lite 1.0](https://archive.org/details/anil32b_zip), 2000
+
+None of them was opened for this page. No `.anv` file was seen in their lists.
 
 ## Related formats
 

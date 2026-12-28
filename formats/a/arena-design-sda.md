@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["sda"]
 mime_types: []
-platforms: []
-developers: []
-first_released: "<=2014"
-date_basis: "sourced limit: the format list of 3D Object Converter, archived copy of 24 September 2014"
+platforms: ["Windows"]
+developers: ["Andover Advanced Technologies"]
+first_released: "<=1995"
+date_basis: "sourced limit: scenes on the CD of ARENA Design 2.5 are dated 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["documentation"]
 ---
 
 # ARENA Design model (SDA)
 
-The 3D model file of a program called ARENA Design. No other source on the file was found, so this page rests on the list of 3D Object Converter, a closed Windows program that opens it.
+The scenes of ARENA Design, a program for Windows 3.1 that builds, colours and moves 3D models. It was made by Andover Advanced Technologies. No description of the file was found, so this page rests on the list of 3D Object Converter, a closed Windows program that opens it.
 
 ## How to recognise it
 
@@ -49,11 +49,13 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- [The CD of ARENA Design 2.5](https://archive.org/details/arena-design-v-2.5) has 76 `.SDA` files: 19 in `ARENA/SCENE`, among them `TEAPOT.SDA`, 49 in `EXTRAS/SCENES` and 8 in `SERIF/PROJECT1` to `PROJECT5`
 
 ## Original software
 
-None found yet.
+- [ARENA Design 2.5](https://archive.org/details/arena-design-v-2.5), 1995, for Windows 3.1 and later: the CD-ROM, with the manual in `ARENA/MANUAL`
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -65,10 +67,11 @@ Nothing is known about the bytes.
 
 ## Open questions and notes
 
-The name was searched for by itself on archive.org, the repositories of GitHub and the web on 28 December 2026, without finding anything on the file.
+No description of the file was found on archive.org, GitHub or the web on 28 December 2026.
 
 ## Sources
 
+- Date, maker: [ARENA Design 2.5](https://archive.org/details/arena-design-v-2.5), its list of files and readme
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)
 - [The list of September 2014](http://web.archive.org/web/20140924112648/http://3doc.i3dconverter.com:80/formats-f.html)

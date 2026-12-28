@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["ter", "hf"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Daylon Graphics"]
-first_released: "~2001"
-date_basis: "unsourced estimate"
+first_released: "<=2001"
+date_basis: "sourced limit: the readme of the demo of Leveller 2.0 is dated 4 April 2001"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -57,7 +57,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Leveller 2.0 demo](https://archive.org/details/Daylon-Leveller-2-demo), 2001 (`lev20demo.zip`)
+- [Leveller 2.5 demo](https://archive.org/details/Daylon-Leveller-2.5-demo), 2005 (`lev25demo.zip`)
+
+Neither of them was opened for this page. Their lists of files show no heightfield.
 
 ## Related formats
 
@@ -78,6 +81,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Leveller 2.0 demo](https://archive.org/details/Daylon-Leveller-2-demo), the date of its readme
 - [gdal: `doc/source/drivers/raster/leveller.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/leveller.rst)
 - [GDAL: `levellerdataset.cpp`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/frmts/leveller/levellerdataset.cpp)

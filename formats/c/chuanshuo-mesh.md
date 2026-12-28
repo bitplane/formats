@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["documentation", "original software", "date"]
 ---
 
 # Chuanshuo Online model (MESH)
@@ -39,6 +39,7 @@ By the forum thread a `.mesh` begins with the letters `MESH2.00`.
 | Program | What it does |
 |---|---|
 | 3D Object Converter (Windows, closed) | reads it, by its list |
+| [Chuanshuo_mesh_to_obj](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/21922_Chuanshuo_mesh_to_obj.zip) | turns `.mesh` into Wavefront OBJ, by the forum thread |
 
 ## Documentation
 
@@ -49,11 +50,11 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- [chuanshuo OL.zip](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/21872_chuanshuo%20OL.zip), from the forum thread
 
 ## Original software
 
-None found yet.
+Not found. The titles on archive.org were searched for the name on 28 December 2026.
 
 ## Related formats
 

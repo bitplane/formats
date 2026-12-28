@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["s3d"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "<=2019"
-date_basis: "sourced limit: version 7.0 of 3D Object Converter, February 2019"
+developers: ["Nitro Games"]
+first_released: "<=2010"
+date_basis: "sourced limit: the game came out on 30 July 2010"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "documentation", "original software", "date"]
+needs: ["samples", "documentation", "date"]
 ---
 
 # Commander: Conquest of the Americas model (S3D)
 
-The 3D models of the strategy game Commander: Conquest of the Americas.
+The 3D models of the strategy game Commander: Conquest of the Americas, by Nitro Games.
 
 ## How to recognise it
 
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [Commander: Conquest of the Americas](https://store.steampowered.com/app/49300/Commander_Conquest_of_the_Americas/), 2010, sold on Steam for Windows
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -69,6 +71,7 @@ The name was searched for by itself on archive.org, the repositories of GitHub a
 
 ## Sources
 
+- Date, maker: [the game on Steam](https://store.steampowered.com/app/49300/Commander_Conquest_of_the_Americas/)
 - [Manual of the game](https://archive.org/details/pdx-6005-us-commander-online-manual)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)

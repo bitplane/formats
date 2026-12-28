@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["upf"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "<=2014"
-date_basis: "sourced limit: the format list of 3D Object Converter, archived copy of 24 September 2014"
+developers: ["Alias Research"]
+first_released: "<=1991"
+date_basis: "sourced limit: a review of the program in AV Video, November 1991"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["samples", "documentation", "original software", "date"]
 
 # Alias Upfront model (UPF)
 
-The model file of Alias Upfront. No other source on the file was found, so this page rests on the list of 3D Object Converter, a closed Windows program that opens it.
+The model file of Alias Upfront, a 3D modelling program for the PC. No description of the file was found, so this page rests on the list of 3D Object Converter, a closed Windows program that opens it.
 
 ## How to recognise it
 
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The titles and texts on archive.org were searched for the name on 28 December 2026. They have only papers on the program, such as [a comparison of modelling programs](https://archive.org/details/manualzilla-id-5829622) by the University of North Carolina.
 
 ## Related formats
 
@@ -65,10 +65,11 @@ Nothing is known about the bytes.
 
 ## Open questions and notes
 
-The name was searched for by itself on archive.org, the repositories of GitHub and the web on 28 December 2026, without finding anything on the file.
+No description of the file was found on archive.org, GitHub or the web on 28 December 2026.
 
 ## Sources
 
+- Date: [AV Video, index for 1991](https://archive.org/details/sim_av-video_1991_13_index)
 - [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
 - [its history](http://3dconverter.synology.me/3doc/history-h.html)
 - [The list of September 2014](http://web.archive.org/web/20140924112648/http://3doc.i3dconverter.com:80/formats-f.html)

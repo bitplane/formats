@@ -5,7 +5,7 @@ also_known_as: ["FaceGen FG", "FaceGen EGT", "FaceGen EGM", "FaceGen TRI", "Face
 kinds: ["3D model or scene", "texture"]
 extensions: ["fg", "egt", "egm", "tri", "ctl"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Singular Inversions"]
 first_released: "<=2003"
 date_basis: "sourced limit: a review of FaceGen Modeller 2.2 in Game Developer, June 2003, named by Wikipedia"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "library"
 status: researched
-needs: ["samples", "date", "platform"]
+needs: ["date"]
 ---
 
 # FaceGen face and head model (FG, EGT, EGM, TRI)
@@ -59,11 +59,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [FaceGen Modeller Character](https://archive.org/details/facegen-modeller-character): `.fg` files such as `Andrew.fg` and `Debby.fg`
 
 ## Original software
 
 FaceGen Modeller and its relatives, by Singular Inversions.
+
+- [FaceGen Modeller 3.0, demo](https://archive.org/details/fg30DemoInstall), 2003, for Windows (`fg30DemoInstall.exe`, 22.4 MB)
+
+It was not opened for this page.
 
 ## Related formats
 

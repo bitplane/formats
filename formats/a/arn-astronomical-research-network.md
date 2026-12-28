@@ -5,7 +5,7 @@ also_known_as: ["ARN"]
 kinds: ["scientific or geospatial"]
 extensions: ["arn"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: []
 first_released: "<=1992"
 date_basis: "sourced"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["versions", "original software"]
+needs: ["versions"]
 ---
 
 # ARN (Astronomical Research Network)
@@ -50,10 +50,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [STARLITE.ZIP](http://cd.textfiles.com/swsii/112/STARLITE.ZIP) → *.ARN
+- [Amazing Universe](https://archive.org/details/amazing-universe), the CD-ROM of 1992, has 143 `.ARN` files in folders by subject, such as `EARTH/24_4.ARN` and `VENUS/VENUS_V.ARN`
 
 ## Original software
 
-None recorded yet.
+- `DOS/PROVIS.EXE` on the CD-ROM [Amazing Universe](https://archive.org/details/amazing-universe), 1992. Its name fits the word `PROVISION` in the files
+- Other copies of the CD-ROM: [version 2.1a](https://archive.org/details/cdrinc_Amazing_Universe_Version_2.1a) and [101 Incredible Images](https://archive.org/details/Amazing_Universe_101_Incredible_Images)
+
+None of them was opened for this page.
 
 ## Related formats
 
