@@ -3101,6 +3101,7 @@
 | <=2002 | [ArcSoft PhotoPrinter mask (MSK)](formats/a/arcsoft-photoprinter-mask.md) | msk | raster | closed program only |
 | <=2002 | [ARF (XnView)](formats/a/arf-xnview.md) | arf | raster | unproven decoder only |
 | <=2002 | [Ark model (3D, MAT)](formats/a/ark-3d.md) | 3d mat | 3D model or scene | closed program only |
+| <=2002 | [Arsenal Extended Power RGBRLE picture](formats/a/arsenal-rgbrle.md) | rgbrle | raster, game graphics, sprite or bitmap font | open tool |
 | 2002 | [ArtIcons icon collection](formats/a/articons-icon-collection.md) | icc | icon or cursor | original software |
 | <=2002 | [Asheron's Call 2 texture](formats/a/asherons-call-2-texture.md) |  | texture | open tool |
 | <=2002 | [Autologic GM / GM2 / GM4](formats/a/autologic-gm-gm2-gm4.md) | gm gm2 gm4 | raster | closed program only |
@@ -5183,7 +5184,6 @@
 |  | [ArgoUML project](formats/a/argouml-zargo.md) | zargo uml argo | vector, document, catalogue or container | original software |
 |  | [ArgusLab molecule (AGL)](formats/a/arguslab-molecule.md) | agl | 3D model or scene, scientific or geospatial | open tool |
 |  | [ArmadilloMedia vignettes (VIG)](formats/a/armadillomedia-vignettes.md) | vig | document, catalogue or container | closed program only |
-|  | [Arsenal Extended Power RGBRLE picture](formats/a/arsenal-rgbrle.md) | rgbrle | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Artdink FAC](formats/a/artdink-fac.md) | fac | raster | open tool |
 |  | [Artdink TAG](formats/a/artdink-tag.md) | tag | raster | open tool |
 |  | [Artdink TEX](formats/a/artdink-tex.md) | tex | raster | open tool |

@@ -49,7 +49,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [A-Graph 1.0.3](https://aminet.net/package/gfx/edit/a-graph) on Aminet, 20 December 2026, for the Amiga
 
 ## Related formats
 
@@ -61,7 +61,7 @@ Not described in the sources opened here.
 
 ## Open questions and notes
 
-The program was not opened for this page.
+None recorded yet.
 
 ## Sources
 

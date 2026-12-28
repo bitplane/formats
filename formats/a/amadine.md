@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "specification"]
+needs: ["specification"]
 ---
 
 # Amadine drawing (AMDC, AMDN)
@@ -49,13 +49,15 @@ A drawing from Amadine, a vector program for Mac, iPad and iPhone.
 
 ## Samples
 
-None recorded yet.
+From a project about a map projection:
+
+- [`GrTr_LatLong.amdc`](https://github.com/nickyonge/grieger-triptychial/raw/76f44572b0df2c272100270f6e1f766cd33218f2/amadine/GrTr_LatLong.amdc) (232,758 bytes)
+- [`GrTr_Land.amdc`](https://github.com/nickyonge/grieger-triptychial/raw/76f44572b0df2c272100270f6e1f766cd33218f2/amadine/GrTr_Land.amdc) (511,500 bytes)
+- [`GrTr_Land_LatLong.amdc`](https://github.com/nickyonge/grieger-triptychial/raw/76f44572b0df2c272100270f6e1f766cd33218f2/amadine/GrTr_Land_LatLong.amdc) (672,205 bytes)
 
 ## Original software
 
 - [Installer from the maker](https://cdn.belightsoft.com/downloads/Amadine.dmg), BeLight, for macOS
-
-It was not opened for this page.
 
 ## Related formats
 

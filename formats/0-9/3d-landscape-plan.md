@@ -44,7 +44,12 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+Plans on the setup disks of [3D Landscape](https://archive.org/details/3DLAND), by the name. They are still packed, as the `_` at the end shows:
+
+- [`3DLAND/DISK2/SAMPLE.LN_`](https://archive.org/download/3DLAND/3DLAND.zip/3DLAND%2FDISK2%2FSAMPLE.LN_) (3,038 bytes)
+- [`3DLAND/DISK2/INFORML.LN_`](https://archive.org/download/3DLAND/3DLAND.zip/3DLAND%2FDISK2%2FINFORML.LN_) (11,816 bytes)
+- [`3DLAND/DISK2/FORMAL.LN_`](https://archive.org/download/3DLAND/3DLAND.zip/3DLAND%2FDISK2%2FFORMAL.LN_) (15,818 bytes)
+- [`3DLAND/DISK2/SMALL.LN_`](https://archive.org/download/3DLAND/3DLAND.zip/3DLAND%2FDISK2%2FSMALL.LN_) (15,871 bytes)
 
 ## Original software
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "second reader"]
+needs: ["second reader"]
 ---
 
 # 3DV wireframe text
@@ -48,7 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`SHUTTLE.3DV`](https://github.com/yyl-20020115/fmslogo-unicode/blob/3b577904edc20fcc0f61552bf7f31b4ede905a38/Examples/3d/SHUTTLE.3DV) (21,302 bytes), a space shuttle from the examples of FMSLogo. It is text with the layout described above
 
 ## Original software
 

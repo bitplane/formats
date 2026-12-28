@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "MIME type"]
+needs: ["date", "MIME type"]
 ---
 
 # Adium icon and emoticon packs
@@ -45,11 +45,19 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+From Adium's own source. Each is a folder:
+
+- [`Adiumy Black.AdiumIcon`](https://github.com/adium/adium/tree/0f7136b34698b09e886f8a41f64d81636c47c567/Resources/Dock%20Icons/Adiumy%20Black.AdiumIcon), 7 files
+- [`Adiumy.AdiumEmoticonset`](https://github.com/adium/adium/tree/0f7136b34698b09e886f8a41f64d81636c47c567/Resources/Emoticons/Adiumy.AdiumEmoticonset), 17 files
+- [`Adiumy.AdiumMenuBarIcons`](https://github.com/adium/adium/tree/0f7136b34698b09e886f8a41f64d81636c47c567/Resources/Menu%20Bar%20Icons/Adiumy.AdiumMenuBarIcons), 3 files
+- [`Adiumy Flashy.AdiumMenuBarIcons`](https://github.com/adium/adium/tree/0f7136b34698b09e886f8a41f64d81636c47c567/Resources/Menu%20Bar%20Icons/Adiumy%20Flashy.AdiumMenuBarIcons), 7 files
 
 ## Original software
 
-None recorded yet.
+- [Adium 1.5.10.4](https://adiumx.cachefly.net/Adium_1.5.10.4.dmg), for Mac OS X 10.7.5 or newer
+- [Adium 0.89.1](https://adiumx.cachefly.net/AdiumX_0.89.1.dmg)
+
+Both are from the [program's site](https://adium.im/), which has more versions.
 
 ## Related formats
 

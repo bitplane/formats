@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "specification"]
+needs: ["specification"]
 ---
 
 # Adobe Dimensions document
@@ -55,15 +55,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From the CD of version 3.0:
+
+- [`GALLERY/CUP.DIM`](https://archive.org/download/adobe-dimensions-3-0/Adobe-Dimensions-3-0.ISO/GALLERY%2FCUP.DIM) (80,390 bytes)
+- [`GALLERY/DOG.DIM`](https://archive.org/download/adobe-dimensions-3-0/Adobe-Dimensions-3-0.ISO/GALLERY%2FDOG.DIM) (206,885 bytes)
+- [`GALLERY/GLOBE.DIM`](https://archive.org/download/adobe-dimensions-3-0/Adobe-Dimensions-3-0.ISO/GALLERY%2FGLOBE.DIM) (959,205 bytes)
 
 ## Original software
 
 - [WinWorld: Adobe Dimensions](https://winworldpc.com/product/adobe-dimensions): 1.0 for the Macintosh (1992) and later versions
 - [Adobe Dimensions 3.0](https://archive.org/details/adobe-dimensions-3-0) (1997), a CD
 - [Adobe Dimensions 3.0.1](https://archive.org/details/adobe-dimensions-301) for the Macintosh
-
-None of them was opened for this page.
 
 ## Related formats
 

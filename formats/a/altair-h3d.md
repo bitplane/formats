@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "second reader"]
+needs: ["date", "specification", "second reader"]
 ---
 
 # Altair HyperView results (H3D)
@@ -51,7 +51,11 @@ None recorded.
 
 ## Samples
 
-None was found.
+From exercises for Altair's program HyperLife:
+
+- [`sn_carm.h3d`](https://github.com/caefeagroup/Altair-Hyperlife-Time_Domain/raw/34deb7fae0768710df3d48ad8c4ae43ad28369a5/STUDENT-EXERCISE/Exercise%203A%20-%20SN%20%28Uniaxial%29%20Analysis%20of%20a%20Control%20Arm/sn_carm.h3d) (285,364 bytes)
+- [`SpringLink_Static.h3d`](https://github.com/caefeagroup/Altair-Hyperlife-Time_Domain/raw/34deb7fae0768710df3d48ad8c4ae43ad28369a5/STUDENT-EXERCISE/Exercise%205A%20-%20Dang%20Van%20FOS%20Analysis%20of%20a%20Spring%20Link/SpringLink_Static.h3d) (2,278,168 bytes)
+- [`Hook_withoutSkin.h3d`](https://github.com/caefeagroup/Altair-Hyperlife-Time_Domain/raw/34deb7fae0768710df3d48ad8c4ae43ad28369a5/STUDENT-EXERCISE/Exercise%201A%20-%20HyperLife%20Workflow/Hook_withoutSkin.h3d) (4,819,268 bytes)
 
 ## Original software
 

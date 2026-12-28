@@ -42,6 +42,7 @@ None recorded.
 
 - [TrID: 20/20 SlideShow](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/ss2-2020.trid.xml): the first bytes and the words in the file
 - [20/20](https://web.archive.org/web/20040703082914/http://www.hotfreeware.com/2020/2020.htm): page of the program, with its slide show
+- [Help file of 20/20 as a Word document](https://web.archive.org/web/20040703083952/http://www.hotfreeware.com/ftp/2020/2020doc.zip), ZIP file, a copy from the web archive
 
 ## Samples
 
@@ -62,8 +63,6 @@ A text file with a setting on each line, among them the delay, the number of pic
 ## Open questions and notes
 
 The program also has its own picture format, BIF, for pictures with notes on them.
-
-The program was not opened for this page.
 
 ## Sources
 

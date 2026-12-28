@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["abcSnapGraphixGraph"]
 opened_by: "original software"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # ABC SnapGraphics graph
@@ -46,14 +46,20 @@ None found yet.
 
 ## Samples
 
-- Palettes on the [CD of ABC FlowCharter 4](https://archive.org/details/abc-flowcharter-4), in `ABC/NETWORK`: for example [ARROWS.SGP](https://archive.org/download/abc-flowcharter-4/ABC_Flowcharter_4.iso/ABC%2FNETWORK%2FARROWS.SGP). No graph (`.sg`) was found
+- Palettes on the [CD of ABC FlowCharter 4](https://archive.org/details/abc-flowcharter-4), in `ABC/NETWORK`: for example [ARROWS.SGP](https://archive.org/download/abc-flowcharter-4/ABC_Flowcharter_4.iso/ABC%2FNETWORK%2FARROWS.SGP)
+
+Graphs and other files from the same CD:
+
+- [`ABC/SAMPLES/SMPLEND.SG`](https://archive.org/download/abc-flowcharter-4/ABC_Flowcharter_4.iso/ABC%2FSAMPLES%2FSMPLEND.SG) (6,722 bytes)
+- [`ABC/TUTORIAL/BUILD14.SG`](https://archive.org/download/abc-flowcharter-4/ABC_Flowcharter_4.iso/ABC%2FTUTORIAL%2FBUILD14.SG) (6,972 bytes)
+- [`ABC/TUTORIAL/CUSTOM17.SG`](https://archive.org/download/abc-flowcharter-4/ABC_Flowcharter_4.iso/ABC%2FTUTORIAL%2FCUSTOM17.SG) (6,972 bytes)
+- [`ABC/TUTORIAL/HFUL.SGW`](https://archive.org/download/abc-flowcharter-4/ABC_Flowcharter_4.iso/ABC%2FTUTORIAL%2FHFUL.SGW) (2,085 bytes)
+- [`ABC/SAMPLES/SAMPLES.SGW`](https://archive.org/download/abc-flowcharter-4/ABC_Flowcharter_4.iso/ABC%2FSAMPLES%2FSAMPLES.SGW) (3,581 bytes)
 
 ## Original software
 
 - [ABC SnapGraphics 2.0](https://archive.org/details/ABCSnapGraphics2) (1994) for 16-bit Windows, three disks
 - [ABC SnapGraphics](https://archive.org/details/snapgrap-1), another copy
-
-None of them was opened for this page.
 
 ## Related formats
 

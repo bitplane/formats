@@ -52,6 +52,9 @@ Two Korean fonts from the repository of a font maker for the watch. Both start w
 
 - [`hogamm_kr.ft`](https://github.com/jacegem/amazfit-bip/blob/ef43dcc5e7a5a44645c6d7b312bcf1f7bfbaeb8b/font/ft/hogamm_kr.ft) (1,363,240 bytes)
 - [`pack_malgunsl.ft`](https://github.com/jacegem/amazfit-bip/blob/ef43dcc5e7a5a44645c6d7b312bcf1f7bfbaeb8b/font/ft/pack_malgunsl.ft) (417,208 bytes)
+From a changed firmware by Mr Postman:
+
+- [`ES_Google_MrPostman.ft`](https://github.com/azagramac/customFirmware-AmazfitBip/blob/70ea38f551e1e1e91bedd2d93e5ae9c204b6101d/lasted/ES_Google_MrPostman.ft) (73,921 bytes)
 
 ## Original software
 

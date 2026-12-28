@@ -52,7 +52,14 @@ None found yet.
 
 ## Samples
 
-- [3D Studio MAX 1.0](https://archive.org/details/3dsmax1): 123 scenes that came with the program, such as `3DSMAX/SAMPLES/SCENES/TUT2_1.MAX`. Known from the list of the disc; whether they hold a preview was not looked at
+The [CD of 3D Studio MAX 1.0](https://archive.org/details/3dsmax1) has 123 scenes. The small ones are:
+
+- [`3DSMAX/SAMPLES/SCENES/TUT20_1.MAX`](https://archive.org/download/3dsmax1/3dsmax1.iso/3DSMAX%2FSAMPLES%2FSCENES%2FTUT20_1.MAX) (12,288 bytes)
+- [`3DSMAX/SAMPLES/SCENES/TUT21_1.MAX`](https://archive.org/download/3dsmax1/3dsmax1.iso/3DSMAX%2FSAMPLES%2FSCENES%2FTUT21_1.MAX) (12,800 bytes)
+- [`3DSMAX/SAMPLES/SCENES/TUT6_1.MAX`](https://archive.org/download/3dsmax1/3dsmax1.iso/3DSMAX%2FSAMPLES%2FSCENES%2FTUT6_1.MAX) (12,800 bytes)
+- [`3DSMAX/SAMPLES/SCENES/TUT2_1.MAX`](https://archive.org/download/3dsmax1/3dsmax1.iso/3DSMAX%2FSAMPLES%2FSCENES%2FTUT2_1.MAX) (101,376 bytes)
+
+Whether they hold a preview was not looked at.
 
 ## Original software
 

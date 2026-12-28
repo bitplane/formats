@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [2fax 3.05](https://web.archive.org/web/20200302122255/https://www.atbas.org/2fax/2fax305.tgz), by Hans Harder, a copy from the web archive
+- [2fax for Windows](https://web.archive.org/web/20200302122255/https://www.atbas.org/2fax/2faxwin.zip), a copy from the web archive
 
 ## Related formats
 
@@ -78,8 +79,6 @@ From the page of the author. The file starts with the 7 letters and one byte wit
 ## Open questions and notes
 
 - Still to find out: how fonts for high resolution differ
-
-The program was not opened for this page.
 
 ## Sources
 
