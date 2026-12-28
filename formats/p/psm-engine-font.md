@@ -45,7 +45,7 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+`DS2/000.FNT` (1,082 bytes) on [Dunkle Schatten 1 & 2](https://archive.org/details/dunkle-schatten-1-2), by its ending and place. It is not proven that it is of the kind on this page, see below.
 
 ## Original software
 
@@ -57,8 +57,6 @@ Games in the list of the engine at MultimediaWiki, by The Art Department:
 - [Bi-Fi Roll: Action in Hollywood](https://archive.org/details/bifi-2-action-in-hollywood-ms-dos) (1994, DOS)
 - [Die Enviro-Kids greifen ein](https://archive.org/details/die-enviro-kids-greifen-ein) (1996)
 - [Captain Gysi und das Raumschiff Bonn](https://archive.org/details/000010-CaptainGysiunddasRaumschiffBonn) (1997), a floppy disk
-
-None of them was opened for this page.
 
 ## Related formats
 

@@ -46,11 +46,12 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+The [Korean version for DOS](https://archive.org/details/2-pm-2-krv) has the data of the game in packed files with the ending `.lbx`, for example `Princess2/TXOP.LBX` (5,850 bytes), `FE.LBX` (21,986 bytes) and `FM.LBX` (321,418 bytes). Which of them hold the pictures is not known.
 
 ## Original software
 
-None is linked here.
+- [Princess Maker 2, Korean version](https://archive.org/details/2-pm-2-krv) for DOS, with the files unpacked
+- [Princess Maker 2, Japanese version](https://archive.org/details/princessmaker2-dos-ja) (1993) for DOS/V, images of the disks
 
 ## Related formats
 

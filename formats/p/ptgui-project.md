@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # PTGui project
@@ -47,7 +47,9 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- Projects of AMD's stitching example: [RicohThetaV_4k.pts](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/57ee0cfb0e1a08d9041f77435653794c1b012be0/amf/public/samples/CPPSamples/Stitch/PTGuiProjects/RicohThetaV_4k.pts) (4,767 bytes), [ZCam_1080p.pts](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/57ee0cfb0e1a08d9041f77435653794c1b012be0/amf/public/samples/CPPSamples/Stitch/PTGuiProjects/ZCam_1080p.pts) (8,005 bytes) and [Gopro_1440p.pts](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/57ee0cfb0e1a08d9041f77435653794c1b012be0/amf/public/samples/CPPSamples/Stitch/PTGuiProjects/Gopro_1440p.pts) (44,228 bytes)
+- Templates of pano-tools: [nadir_extract.pts](https://github.com/Tour-360/pano-tools/blob/832707f58ead1f256a1ff8c7308169dbc1543d54/templates/ptgui/nadir_extract.pts) (3,138 bytes) and [sigma8.pts](https://github.com/Tour-360/pano-tools/blob/832707f58ead1f256a1ff8c7308169dbc1543d54/templates/ptgui/sigma8.pts) (4,572 bytes)
+- [Under the Bridge PTGui v12.pts](https://github.com/Kartaverse/Kartascript/blob/0e7033975412a3915cfc6083071d6fb4607877ec/Demo%20PT/Under%20the%20Bridge%20PTGui%20v12.pts) (37,928 bytes), from Kartascript: version 12, so the newer form
 
 ## Original software
 
@@ -64,8 +66,6 @@ The insides are not described in the sources opened here. The maker says that th
 ## Open questions and notes
 
 - Still to find out: the inside of the JSON form
-
-The program was not opened for this page.
 
 ## Sources
 

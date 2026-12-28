@@ -45,7 +45,7 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+None found for certain. [`Zeebo Files.zip`](https://archive.org/details/Zeebo) at archive.org has `brew/qx_animsample.rar` (65,300 bytes), an animation example by its name. The games in the same item may hold more.
 
 ## Original software
 

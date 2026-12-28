@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "specification"]
+needs: ["date", "developer", "specification"]
 ---
 
 # PowerBullet animation (FVANIM)
@@ -46,7 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [Ingeniería Simple](http://www.ingenieriasimple.com/powerbullet/index.html): many files
+- [Ingeniería Simple](http://www.ingenieriasimple.com/powerbullet/index.html): many files, for example [blink.fvanim](http://www.ingenieriasimple.com/powerbullet/blink.fvanim) (260 bytes), [attention.fvanim](http://www.ingenieriasimple.com/powerbullet/attention.fvanim) (444 bytes), [andyg.fvanim](http://www.ingenieriasimple.com/powerbullet/andyg.fvanim) (999 bytes) and [bounce.fvanim](http://www.ingenieriasimple.com/powerbullet/bounce.fvanim) (1,084 bytes)
 
 ## Original software
 

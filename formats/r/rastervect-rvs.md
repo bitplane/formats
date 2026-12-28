@@ -51,9 +51,10 @@ None recorded yet.
 
 ## Original software
 
+- [RasterVect 3.0](https://archive.org/details/rvect30_zip) (November 2000)
 - [RasterVect 8.9, trial version](https://archive.org/details/tucows_198025_RasterVect) at archive.org
 
-Only its read-me was read for this page.
+Only the read-me of version 8.9 was read for this page.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["pvl"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Hi-Tech Expressions"]
-first_released: "<=1993"
-date_basis: "sourced limit: news of an improved version of the program, July/August 1993"
+first_released: "<=1991"
+date_basis: "sourced limit: version 1.0K of the program, 1991"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,6 +50,7 @@ None recorded yet.
 
 ## Original software
 
+- [Print Power Pro 1.0K](https://archive.org/details/printpowerprov10k) (1991) for DOS, images of the two disks
 - [WinWorld: PrintPower](https://winworldpc.com/product/printpower)
 
 ## Related formats
@@ -66,5 +67,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: [Game Players PC Entertainment, July/August 1993](https://archive.org/details/game-players-pc-entertainment-vol.-6-no.-4-july-august-1993)
+- Date: [Print Power Pro 1.0K](https://archive.org/details/printpowerprov10k)
+- News of an improved version: [Game Players PC Entertainment, July/August 1993](https://archive.org/details/game-players-pc-entertainment-vol.-6-no.-4-july-august-1993)
 - [TrID's list](https://mark0.net/soft-trid-deflist-p.html)

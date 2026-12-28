@@ -53,6 +53,7 @@ None recorded yet.
 
 - [Pro Motion 4.0.1](https://archive.org/details/pm401ed_zip) (1999) for Windows. The package was not unpacked for this page.
 - [pm32v30e.zip in the list of a CD-ROM](http://cd.textfiles.com/cica32/disk1/00GLOBAL.TXT): Pro Motion 3.0 of 6 November 1997. Only the list was read
+- [Pro Motion 4.2](https://archive.org/details/pm42fd_zip) (June 2000), demo version for Windows
 - [Pro Motion today](https://www.cosmigo.com/pixel_animation_software/downloads), the maker's page, with a free edition
 
 ## Related formats

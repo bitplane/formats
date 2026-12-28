@@ -51,7 +51,12 @@ None found.
 
 ## Samples
 
-None found yet.
+Pages, by the ending, in `Print Magic.zip` at [archive.org](https://archive.org/details/PrintMagic):
+
+- `PAD.PMP` (10,402 bytes), `IDEA.PMP` (15,199 bytes) and `MIRROR.PMP` (15,550 bytes), with the program's own date of 14 April 1988
+- `AT50.PMP` (8,380 bytes) and `TSBEP1.PMP` (11,393 bytes), saved by a user in 1989
+
+No banner (`.pmb`) is in the list.
 
 ## Original software
 

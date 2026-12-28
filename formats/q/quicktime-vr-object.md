@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # QuickTime VR object movie
@@ -51,7 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None found for certain. [Raven Shield: Medium Armor](https://archive.org/details/rs_mediumarmor_hi) (2002) is a QuickTime VR film of a piece of equipment from a game, and may be one. It was not opened.
+- [VR2.mov](https://archive.org/details/QuickTimeVRobject) (2,759,160 bytes): a small object made in 3D, by the description of the person who shared it
+- [Raven Shield: Medium Armor](https://archive.org/details/rs_mediumarmor_hi) (2002) is a QuickTime VR film of a piece of equipment from a game, and may be an object movie. It was not opened
 
 ## Original software
 

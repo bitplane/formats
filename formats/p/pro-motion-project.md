@@ -52,6 +52,7 @@ None recorded yet.
 ## Original software
 
 - [Pro Motion 4.0.1](https://archive.org/details/pm401ed_zip) (1999) for Windows. The package was not unpacked for this page, and whether this version already saves projects isn't known. The technical part of its [manual](https://archive.org/details/ETC3209) (1998) doesn't name them.
+- [Pro Motion 4.2](https://archive.org/details/pm42fd_zip) (June 2000), demo version for Windows
 - [Pro Motion today](https://www.cosmigo.com/pixel_animation_software/downloads), the maker's page, with a free edition
 
 ## Related formats

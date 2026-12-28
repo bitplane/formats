@@ -50,9 +50,9 @@ None recorded yet.
 ## Original software
 
 - [5 in 1 Home Design 3.5.2](https://archive.org/details/5-in-1-home-design), Punch! Software, 2000, for Windows
+- [Professional Home Design Suite](https://archive.org/details/040122-1642) (2000) and [Platinum Edition](https://archive.org/details/punch-platinum) (2001), for Windows
+- [Your 3D Home Designer Deluxe Edition](https://archive.org/details/3dhomedesigner) (2005), sold by Focus Multimedia
 - [Professional Home Design Suite Platinum 12](https://archive.org/details/my_disc), 2007, for Windows
-
-None of them was opened for this page.
 
 ## Related formats
 
