@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Spark AR project
@@ -59,7 +59,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Spark AR Studio 187](https://archive.org/details/spark-arstudio-v-187), Windows
+- [Meta Spark Studio 159](https://archive.org/details/spark-arstudio-v-159), Windows, 2023
 
 ## Related formats
 

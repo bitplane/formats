@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Studio e.go! ANT picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Castle Fantasia: Seima Taisen](https://archive.org/details/CastleFantasiaSeimaTaisenCht), Windows, 1999, the version in Chinese for Taiwan. The games were changed there for [all ages](https://en.wikipedia.org/wiki/Studio_e.go!). Whether this one has the format is unproven
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # StarCraft font (FNT)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [StarCraft, demo](https://archive.org/details/SCDEMO), Windows, 1998
+- [StarCraft, shareware version](https://archive.org/details/StarCraftUSAShareware), 1998, disc image
+- [StarCraft](https://archive.org/details/starcraft-1998-blizzard-cd), 1998, CD
 
 ## Related formats
 

@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-The files come from the maker's printer driver for the C500n, which was not found at archive.org. Lexmark's [page for drivers](https://support.lexmark.com/en_us/drivers-downloads.html) can only be searched by hand.
+The files come from the maker's printer driver for the C500n, which was not found at archive.org. Lexmark's [page for drivers](https://support.lexmark.com/en_us/drivers-downloads.html) can only be searched by hand. The web archive's copy of the support site of 2007 stops at its start page, and the one address tried for the page of the C500 has no copy.
 
 ## Related formats
 

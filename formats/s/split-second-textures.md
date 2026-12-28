@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Split/Second textures
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Split/Second](https://archive.org/details/splitsecond-pc-redump), Windows, 2010, disc image
 
 ## Related formats
 

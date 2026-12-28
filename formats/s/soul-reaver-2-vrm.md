@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Soul Reaver 2 texture file (.vrm)
@@ -62,7 +62,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Legacy of Kain: Soul Reaver 2](https://archive.org/details/soul-reaver-2_202509), Windows, 2001, disc image
+- [Legacy of Kain: Defiance](https://archive.org/details/legacy-of-kain-defiance-pc), Windows, 2003, two disc images
 
 ## Related formats
 

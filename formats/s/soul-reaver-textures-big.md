@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Soul Reaver texture file (textures.big, textures.vq)
@@ -61,7 +61,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Legacy of Kain: Soul Reaver](https://archive.org/details/legacy-of-kain-soul-reaver_202403), Windows, the versions sold by Steam and GOG
+- [Trial build of 12 January 2000](https://archive.org/details/soul-reaver-jan-12-2000-dreamcast-prototype.-7z), Dreamcast
+- [Legacy of Kain: Soul Reaver](https://archive.org/details/rd-se-dc), Dreamcast, versions for the USA and Europe, in a big collection
 
 ## Related formats
 

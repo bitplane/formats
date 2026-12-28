@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [GARbro: `ImagePIC.cs`](https://github.com/morkt/GARbro/blob/master/ArcFormats/ImagePIC.cs)
+- [GARbro: `ImagePIC.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/ImagePIC.cs)
 
 ## Samples
 
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. The source of the reader names no game. Archive.org has nothing under the maker's name, only X68000 games by a maker called Sprite, which may be someone else. No site of the maker is known.
 
 ## Related formats
 
@@ -67,4 +67,4 @@ None recorded yet.
 ## Sources
 
 - Date: no source
-- [GARbro: `ImagePIC.cs`](https://github.com/morkt/GARbro/blob/master/ArcFormats/ImagePIC.cs)
+- [GARbro: `ImagePIC.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/ImagePIC.cs)

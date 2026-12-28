@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # SRD texture container (Danganronpa)
@@ -52,7 +52,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Demo of Danganronpa V3: Killing Harmony](https://store.steampowered.com/app/589120/), Windows, free at Steam
+- [Danganronpa V3: Killing Harmony](https://store.steampowered.com/app/567640), Windows, for sale at Steam
 
 ## Related formats
 

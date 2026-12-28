@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Duck video of Star Control II (3DO)
@@ -53,7 +53,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Star Control II](https://archive.org/details/panasonic_3do_interactive_multiplayer), 3DO, versions for the USA, Europe and Japan, in a big collection
+- [The Ur-Quan Masters](https://sc2.sourceforge.net/downloads.php), the free version of the game. Its downloads have the music and voices of the 3DO version, not the films
 
 ## Related formats
 

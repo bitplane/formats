@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Soul of the Ultimate Nation model (WZM, WZA)
@@ -58,7 +58,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [S.U.N. Classic](https://sunclassic.webzen.com/en/support/download), Windows, the maker's present version of the game, free. Whether it still has these files is unproven
+
+Archive.org has only films about the game.
 
 ## Related formats
 

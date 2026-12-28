@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Summon Night texture
@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Summon Night 3 and Summon Night Granthese](https://archive.org/details/sony_playstation2_s_part4), PlayStation 2, Japan, disc images in a big collection
 
 ## Related formats
 

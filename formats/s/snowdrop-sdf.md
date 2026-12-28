@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # SDF package with textures (Snowdrop engine)
@@ -52,7 +52,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Tom Clancy's The Division](https://store.steampowered.com/app/365590), Windows, for sale at Steam
+- [Tom Clancy's The Division](https://archive.org/details/thedivision), Windows, an unpacked copy uploaded in 2025
 
 ## Related formats
 

@@ -5,7 +5,7 @@ also_known_as: ["Softimage hierarchy"]
 kinds: ["3D model or scene"]
 extensions: ["hrc"]
 mime_types: []
-platforms: []
+platforms: ["IRIX", "Windows"]
 developers: ["Softimage"]
 first_released: "<=1999"
 date_basis: "sourced limit: IVCON's reader with an example of version 3.00 is from 1999"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Softimage HRC model
@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - John Burkardt: [reader and writer in IVCON, with an example file in a comment](https://github.com/johannesgerer/jburkardt-cpp/blob/92f5302e9442757b4a1f8e4f335b34395847c096/ivcon/ivcon.cpp) (free, open source)
 - Surface Evolver: [writer for version 1.6](https://github.com/kashif/evolver/blob/311714617a630afabf72411bff184f3c42b4aa58/src/softimag.c) (source)
+- [Softimage 3D 4.0 Library CD](https://archive.org/details/softimage-3d-4.0-docs): the manuals of the program. Changed copy: the help pages were altered to work in newer browsers, and manuals of 3.8 were added
 
 ## Samples
 
@@ -58,7 +59,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Softimage 2.61 and 2.62](https://archive.org/details/softimage-2.tar), 1993, IRIX
+- [Softimage 2.6](https://archive.org/details/softimage-2.6), June 1994, IRIX
+- [Softimage 3D 3.8 SP2](https://archive.org/details/soft-image-cd-3-8-sp2), 1999, IRIX and Windows NT, 3 CDs. The second and third hold sample databases and reference works
+- [Softimage 3D 3.9.1](https://archive.org/details/si3d39install), 1999
+- [Softimage 3D 3.9.2](https://archive.org/details/si3d_irix), IRIX
 
 ## Related formats
 

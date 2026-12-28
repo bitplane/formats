@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["stadPAC"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # STAD PAC
@@ -68,7 +68,9 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [STAD 1.3](https://archive.org/details/atarist-vectronix-2), Atari ST, in German, `FILES_07/STAD13D.ZIP` and `FILES_01/STAD13D.LZH` on a CD. Perhaps a changed copy: the CD is a collection of a group that cracked programs; no unchanged copy was found
+
+The [page of AtariUpToDate](https://atariuptodate.de/en/687/stad) names a demo, number 0810 of Floppyshop.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Sega CD film of The Amazing Spider-Man vs. The Kingpin
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [The Amazing Spider-Man vs. The Kingpin](https://archive.org/details/sega_mega-cd_sega-cd), Sega CD, two versions for the USA and one for Europe, in a big collection
 
 ## Related formats
 

@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Archive.org has nothing under the names of the game and its maker. The maker's site, succubus.co.jp, doesn't answer, and the web archive gave no copy of its start page.
 
 ## Related formats
 

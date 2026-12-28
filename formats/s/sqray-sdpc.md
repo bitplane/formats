@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # SQRAY slide scan (SDPC)
@@ -51,7 +51,7 @@ None recorded.
 
 ## Original software
 
-None recorded yet.
+- [SQRAY's viewer](http://web.archive.org/web/20221225153825/https://www.sqray.com/yprj), in Chinese. The maker's page of 2022 leads to the download at Baidu, which wasn't tried. The viewer comes with a sample slide
 
 ## Related formats
 

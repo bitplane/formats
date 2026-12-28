@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font", "document, catalogue or container"]
 extensions: ["mco"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["SouthPeak Interactive"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the date of a file in the demo of Temujin"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["original software", "date", "specification", "second reader"]
+needs: ["date", "specification", "second reader"]
 ---
 
 # SouthPeak Interactive puzzle library (MCO)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Demo of Temujin](https://archive.org/details/Temujin_playable_demo), `Temujin_demo/RENDE.MCO` in the ZIP file, 7,129,482 bytes
+- [Dark Side of the Moon](https://archive.org/details/DARKSIDE3), `DSOM/rende.mco` on each of the 6 discs, 55,011,388 bytes
 
 ## Original software
 
-None recorded yet.
+- [Temujin, demo](https://archive.org/details/Temujin_playable_demo), Windows, 1997
+- [Temujin](https://archive.org/details/TemujinUSA), Windows, 1997, 6 discs
+- [Dark Side of the Moon](https://archive.org/details/DARKSIDE3), Windows, 1998, 6 discs
 
 ## Related formats
 
@@ -103,12 +106,11 @@ The list, from 0 on, 8 entries in each row:
 ## Open questions and notes
 
 - The highest bit of a pixel is always 0, because a byte from 0x80 on means a copy.
-- Still to find: names of the games
 - Still to find: the kinds of items besides `r16c`
 - Still to find: the names inside the file
 
 ## Sources
 
-- Date: no source
+- Date: `RENDE.MCO` of 28 May 1997 in the [demo of Temujin](https://archive.org/details/Temujin_playable_demo)
 - [NihAV game tool](https://nihav.org/game_tool.html)
 - [NihAV game tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

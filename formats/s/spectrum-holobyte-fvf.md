@@ -7,8 +7,8 @@ extensions: ["fvf"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Spectrum HoloByte"]
-first_released: "<=1995"
-date_basis: "sourced limit: the year of the game Star Trek: The Next Generation \u2013 A Final Unity"
+first_released: "<=1994"
+date_basis: "sourced limit: the dates of the films in Falcon Gold"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # FVF film (Spectrum Holobyte)
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Demo of A Final Unity](https://archive.org/details/StarTrekTheNextGenerationAFinalUnity_1020), 7 films in `STTNG-AFU.zip`, such as `WARPDEMO.FVF` (743,424 bytes)
+- [Falcon Gold](https://archive.org/details/FALCONGOLD), `AOTK/CLIP0.FVF` to `CLIP4.FVF`
 
 ## Original software
 
-None recorded yet.
+- [Star Trek: The Next Generation – A Final Unity, demo](https://archive.org/details/StarTrekTheNextGenerationAFinalUnity_1020), DOS
+- [Star Trek: The Next Generation – A Final Unity](https://archive.org/details/Star_Trek_-_The_Next_Generation_-_A_Final_Unity_1994_Spectrum_HoloByte_), DOS
+- [Falcon Gold](https://archive.org/details/FALCONGOLD), DOS, 1994
 
 ## Related formats
 
@@ -155,5 +158,5 @@ If the flag of an 8 × 8 block is 1, one of its four blocks, given by the number
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Star_Trek:_The_Next_Generation_%E2%80%93_A_Final_Unity>
+- Date: `AOTK/CLIP0.FVF` of 8 May 1994 on the [CD of Falcon Gold](https://archive.org/details/FALCONGOLD)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

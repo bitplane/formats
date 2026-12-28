@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Studio Jikkenshitsu DAT picture
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Maid Hunter Zero One: Nora Maid](https://archive.org/details/Maid_Hunter_Zero_One_Nora_Maid_Japan), Windows, a game for adults, disc image. Whether it has this format too is unproven
 
 ## Related formats
 

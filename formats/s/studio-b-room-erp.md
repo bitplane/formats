@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Archive.org has nothing under the names of the game and its maker. A web search found no site of the maker.
 
 ## Related formats
 

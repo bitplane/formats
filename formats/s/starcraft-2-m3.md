@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Blizzard M3 model
@@ -59,7 +59,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [StarCraft II, demo 1.0.0.17164](https://archive.org/details/starcraft-ii-demo-1-0-0-17164), December 2010
+- [StarCraft II: Wings of Liberty 1.0.0.15405](https://archive.org/details/starcraft-ii-pc), Windows, 2010, DVD
 
 ## Related formats
 

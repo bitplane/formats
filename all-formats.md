@@ -1504,6 +1504,7 @@
 | <=1994 | [FM Towns TownsPaint II](formats/f/fm-towns-townspaint-ii.md) | pii | raster | original software |
 | <=1994 | [FontChameleon font descriptor](formats/f/font-chameleon.md) | chm cho | font | original software |
 | 1994 | [FSH (EA Sports)](formats/f/fsh-ea-sports.md) | fsh qfs ssh msh xsh psh gsh cmb | raster, texture | open tool |
+| <=1994 | [FVF film (Spectrum Holobyte)](formats/s/spectrum-holobyte-fvf.md) | fvf | video | open tool |
 | <=1994 | [Gafu animation (画譜)](formats/g/gafu-animation.md) |  | animation | closed program only |
 | ~1994 | [GD image format](formats/g/gd-image-format.md) | gd | raster | library |
 | <=1994 | [GE scanner image (IMGF)](formats/g/ge-scanner-image.md) | MR CT pd t1 t2 fre | raster, scientific or geospatial | library |
@@ -1699,7 +1700,6 @@
 | <=1995 | [FlowDraw Plus drawing](formats/f/flowdraw-plus.md) | tmp | vector | original software |
 | <=1995 | [Formula Graphics project and animation](formats/f/formula-graphics-project.md) | fgx xdo vdo wdo | document, catalogue or container, animation | original software |
 | <=1995 | [FRAMME Standard Exchange Format](formats/f/framme-sef.md) |  | vector, scientific or geospatial | nothing found |
-| <=1995 | [FVF film (Spectrum Holobyte)](formats/s/spectrum-holobyte-fvf.md) | fvf | video | open tool |
 | <=1995 | [Galaxy Fraulein Yuna picture (PC Engine)](formats/g/galaxy-fraulein-yuna-picture.md) |  | raster, game graphics, sprite or bitmap font | closed program only |
 | <=1995 | [GDS "Things" object](formats/g/gds-things.md) | gds 000 inp | 3D model or scene | closed program only |
 | <=1995 | [Geometry Center triangles (TRI)](formats/g/geometry-center-tri.md) | tri | 3D model or scene | closed program only |
@@ -2064,7 +2064,7 @@
 | ~1996 | [Spaceward Graphics](formats/s/spaceward-graphics.md) | r g b a cvs rir | raster | closed program only |
 | <=1996 | [SPIHT coded images](formats/s/spiht.md) | ims lsp | raster | library |
 | 1996 | [Squeak Form file](formats/s/squeak-form.md) |  | raster | open tool |
-| ~1996 | [StarOffice Gallery](formats/s/staroffice-gallery.md) | sdg sdv thm | document, catalogue or container | open tool |
+| <=1996 | [StarOffice Gallery](formats/s/staroffice-gallery.md) | sdg sdv thm | document, catalogue or container | open tool |
 | <=1996 | [STT (Sega Saturn textures)](formats/s/sega-saturn-stt.md) | stt | texture | original software |
 | <=1996 | [SuperJPG thumbnail cache](formats/s/superjpg-thumbnail-cache.md) | tnc | raster | original software |
 | 1996 | [SWF](formats/s/swf.md) | swf spl gfx | vector | open tool |
@@ -2251,6 +2251,7 @@
 | 1997 | [Sith engine texture (MAT)](formats/s/sith-engine-mat.md) | mat | texture | open tool |
 | <=1997 | [SMA animation (Armed & Delirious)](formats/m/makh-shevet-sma.md) | sma | animation | original software |
 | <=1997 | [SmoothMove Pan Viewer](formats/s/smoothmove-pan-viewer.md) | pan | raster | closed program only |
+| <=1997 | [SouthPeak Interactive puzzle library (MCO)](formats/s/southpeak-mco.md) | mco | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | 1997 | [Spidy animation (Imperium Galactica ANI)](formats/s/spidy-ani.md) | ani | animation | open tool |
 | 1997 | [SPIFF](formats/s/spiff.md) | jpg jpeg spf | raster | library |
 | <=1997 | [SURFCAM part](formats/s/surfcam-part.md) | dsn | 3D model or scene, vector | original software |
@@ -3104,6 +3105,7 @@
 | <=2002 | [SriSun SSI](formats/s/srisun-ssi.md) | ssi | raster | unproven decoder only |
 | <=2002 | [Starlight Xpress SX raw](formats/s/starlight-xpress-sx-raw.md) |  | scientific or geospatial | closed program only |
 | <=2002 | [Structured Fax File](formats/s/structured-fax-file.md) | sff | fax or scanned page | open tool |
+| <=2002 | [Studio Jikkenshitsu GRC picture](formats/s/studio-jikkenshitsu-grc.md) | grc | raster | open tool |
 | <=2002 | [SXD](formats/s/sxd.md) | sxd std | vector | open tool |
 | 2002 | [Syberia Texture](formats/s/syberia-texture.md) | syj | texture | open tool |
 | <=2002 | [TealPaint](formats/t/tealpaint.md) | pdb | raster | open tool |
@@ -4596,6 +4598,7 @@
 | <=2018 | [Samsung Medison ultrasound volume](formats/s/samsung-medison-mvl.md) | mvl | scientific or geospatial | closed program only |
 | <=2018 | [SIGDEM height grid](formats/s/sigdem.md) | sigdem | scientific or geospatial | library |
 | <=2018 | [SparkMaker print file](formats/s/sparkmaker-wow.md) | wow | 3D model or scene | documentation only |
+| <=2018 | [Supercell model (SCW)](formats/s/supercell-scw.md) | scw | 3D model or scene | open tool |
 | 2018 | [SWFTY](formats/s/swfty.md) | swfty | animation, game graphics, sprite or bitmap font | open tool |
 | <=2018 | [SZI (Smart Zoom Image)](formats/s/szi.md) | szi | raster, document, catalogue or container | open tool |
 | <=2018 | [Techne model (TCN)](formats/t/techne-model.md) | tcn | 3D model or scene | open tool |
@@ -4661,7 +4664,6 @@
 | <=2020 | [QDATA quilting file](formats/q/qdata-quilting-file.md) | qdata | vector | closed program only |
 | ~2020 | [Rive](formats/r/rive.md) | riv | vector | open tool |
 | 2020 | [Separations output format](formats/s/separations-output-format.md) |  | raster | open tool |
-| <=2020 | [Supercell model (SCW)](formats/s/supercell-scw.md) | scw | 3D model or scene | open tool |
 | 2020 | [TeXnicard image mask](formats/t/texnicard-image-mask.md) |  | raster | open tool |
 | ~2020 | [WebP 2](formats/w/webp-2.md) | wp2 | raster | open tool |
 | <=2020 | [XBM texture (Cyberpunk 2077)](formats/c/cyberpunk-2077-xbm.md) | xbm | texture | open tool |
@@ -6312,7 +6314,6 @@
 |  | [Sorenson Video 3](formats/s/sorenson-video-3.md) |  | video | open tool |
 |  | [Sothink SWF Easy files (GLA, GLS, GLB, GLM)](formats/s/sothink-swf-easy.md) | gla gls glb glm | vector, animation | original software |
 |  | [Source engine model (MDL, VVD, VTX)](formats/v/valve-source-model-mdl.md) | mdl vvd vtx ani | 3D model or scene, animation | open tool |
-|  | [SouthPeak Interactive puzzle library (MCO)](formats/s/southpeak-mco.md) | mco | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [Spec Ops: Covert Assault SPR sprites](formats/s/spec-ops-covert-assault-spr.md) | spr psx | raster, game graphics, sprite or bitmap font, animation | open tool |
 |  | [SpecSCII text stream](formats/s/specscii-text-stream.md) | specscii C | text or character art | open tool |
 |  | [SPIL image library](formats/s/spil-image-library.md) | ilb slb | raster, document, catalogue or container | original software |
@@ -6351,7 +6352,6 @@
 |  | [STudent-CAD2 drawing](formats/s/student-cad2-drawing.md) | zei | vector | original software |
 |  | [Studio e.go! ANT picture](formats/s/studio-ego-ant.md) | ant | raster | open tool |
 |  | [Studio Jikkenshitsu DAT picture](formats/s/studio-jikkenshitsu-dat.md) | dat | raster | open tool |
-|  | [Studio Jikkenshitsu GRC picture](formats/s/studio-jikkenshitsu-grc.md) | grc | raster | open tool |
 |  | [Studio Jikkenshitsu GRD picture](formats/s/studio-jikkenshitsu-grd.md) | grd | raster | open tool |
 |  | [Studio Nabe YPF picture](formats/s/studio-nabe-ypf.md) | ypf | raster | open tool |
 |  | [Studio Nekopunch PBM picture](formats/n/nekopunch-pbm.md) | pbm | raster | open tool |

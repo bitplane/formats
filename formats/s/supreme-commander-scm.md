@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Supreme Commander model and animation (SCM, SCA)
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Supreme Commander, test version 1.0.27 for several players](https://archive.org/details/Supreme_Commander_Multiplayer_Beta_27), Windows, October 2006
+- [Supreme Commander](https://archive.org/details/Gas_Powered_Games_Supreme_Commander_WinXP_2007_Eng), Windows, 2007, DVD
+- [Supreme Commander 2](https://archive.org/details/supreme-commander-2-2010-square-enix-gas-powered-games-dvd), Windows, 2010, DVD
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # STM video (Sonic CD)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Sonic CD](https://archive.org/details/sonic_cd_-_sega_cd_mk-4407_redump), Sega CD, version for the USA, disc image
+- [Sonic CD, other versions](https://archive.org/details/sega_mega-cd_sega-cd), Europe, a second one for the USA and trial builds of 1993, in a big collection
 
 ## Related formats
 

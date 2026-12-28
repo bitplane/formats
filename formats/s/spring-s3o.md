@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Spring 3D object (S3O)
@@ -51,11 +51,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Models of Beyond All Reason](https://github.com/beyond-all-reason/Beyond-All-Reason/tree/14d259fac448067ba3ae06afcc0f521d9737a551/objects3d), a game that began on the Spring engine: [`airbomb.s3o`](https://github.com/beyond-all-reason/Beyond-All-Reason/blob/14d259fac448067ba3ae06afcc0f521d9737a551/objects3d/airbomb.s3o), [`SimpleFlare.s3o`](https://github.com/beyond-all-reason/Beyond-All-Reason/blob/14d259fac448067ba3ae06afcc0f521d9737a551/objects3d/SimpleFlare.s3o) and many more
 
 ## Original software
 
-None recorded yet.
+- [Spring engine 106.0](https://archive.org/details/springrtswin), Windows, with its source and the lobby program
+- [Spring engine, source](https://github.com/spring/spring/tree/106.0), version 106.0
+- [Recoil](https://github.com/beyond-all-reason/RecoilEngine/releases), the engine that carries Spring on
+- [Gundam mod](https://archive.org/details/Gundam-Spring-RTS), Windows, 2010
+- [Star Wars mod with the engine](https://archive.org/details/Starwars_spring_rts), Windows, 2010
 
 ## Related formats
 

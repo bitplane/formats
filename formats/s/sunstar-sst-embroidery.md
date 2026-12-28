@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Archive.org has nothing, and the start pages of the [maker's site](http://web.archive.org/web/20161209043022/http://www.sunstar.co.kr:80/) of 2002 and 2016 name no program.
 
 ## Related formats
 

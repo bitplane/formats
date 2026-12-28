@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Softpal PGD picture
@@ -70,7 +70,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Nanatsuiro Drops Pure!!](https://archive.org/details/nanatsuiro-drops-pure-japan-shokai-genteiban-ps2), PlayStation 2, Japan, a game of Softpal's brand Unison Shift for all ages. Whether it has the format is unproven
 
 ## Related formats
 

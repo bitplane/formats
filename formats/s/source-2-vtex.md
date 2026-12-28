@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Source 2 texture
@@ -53,7 +53,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dota 2](https://store.steampowered.com/app/570), Windows, Linux and macOS, free at Steam
+- [Dota 2, copy of the test version of March 2023](https://archive.org/details/dota-2-beta-march-2023-backup)
 
 ## Related formats
 

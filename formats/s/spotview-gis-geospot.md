@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found, and there may be none: this is a form in which pictures were delivered. Archive.org has nothing under the name SPOTView, and the start pages of Spot Image's sites of [1998](http://web.archive.org/web/19981203124612/http://www.spotimage.fr:80/) and 1999 name no program for it.
 
 ## Related formats
 

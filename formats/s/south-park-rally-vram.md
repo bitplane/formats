@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # South Park Rally VRAM textures
@@ -49,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [South Park Rally](https://archive.org/details/SouthParkRally_201903), disc image, folder `art`: `Bebe.vram`, `Carriage.vram`, `Chef.vram` and others
 
 ## Original software
 
-None recorded yet.
+- [South Park Rally](https://archive.org/details/SouthParkRally_201903), Windows, 1999
 
 ## Related formats
 

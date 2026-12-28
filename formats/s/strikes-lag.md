@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Archive.org has nothing under the maker's name or the titles of its games. The maker's site refuses automated readers, so it wasn't read.
 
 ## Related formats
 

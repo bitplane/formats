@@ -7,8 +7,8 @@ extensions: ["grc"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Studio Jikkenshitsu"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the game that the reader names"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Studio Jikkenshitsu GRC picture
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Maid Hunter Zero One: Nora Maid](https://archive.org/details/Maid_Hunter_Zero_One_Nora_Maid_Japan), Windows, a game for adults, disc image. GARbro's reader names it
 
 ## Related formats
 
@@ -92,6 +92,6 @@ The control bits have two bits for each pixel, the highest bits of a byte first.
 
 ## Sources
 
-- Date: no source
+- Date: the reader in [GARbro](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/StudioJikkenshitsu/ImageGRC.cs) names a game of 12 April 2002
 - [GARbro, `ImageGRC.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/StudioJikkenshitsu/ImageGRC.cs)
 - [GARbro, `SjTransform.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/ArcFormats/StudioJikkenshitsu/SjTransform.cs)

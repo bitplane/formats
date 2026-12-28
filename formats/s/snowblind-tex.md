@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Snowblind TEX texture
@@ -54,7 +54,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Baldur's Gate: Dark Alliance](https://archive.org/details/sony_playstation2_b), PlayStation 2, disc images of the versions for the USA, Europe and Japan, in a big collection
+- [Baldur's Gate: Dark Alliance, trial build of 7 October 2001](https://archive.org/details/BaldursGateDarkAllianceOct72001prototype), PlayStation 2
+- [Baldur's Gate: Dark Alliance, trial build of 22 June 2002](https://archive.org/details/BaldursGateDarkAllianceJun222002prototype), Xbox
 
 ## Related formats
 

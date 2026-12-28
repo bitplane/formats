@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Street Racing Syndicate mesh (ARC_VERTS)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Street Racing Syndicate](https://archive.org/details/srs-pc-redump), Windows, versions for Italy and Russia, disc images
+- [Trial build of 28 July 2004](https://archive.org/details/SRSStreetRacingSyndicateJul282004prototype), PlayStation 2
 
 ## Related formats
 

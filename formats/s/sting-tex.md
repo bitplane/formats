@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # TEX texture (Sting Entertainment)
@@ -52,7 +52,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dokapon! Sword of Fury](https://store.steampowered.com/app/3077020), Windows, 2025, for sale at Steam
+- [Dungeon Travelers 2](https://archive.org/details/dungeon-travelers-2-ouritsu-toshokan-to-mamono-no-fuuin), PlayStation Portable, Japan, 2013. Whether its files are the same as on the PlayStation Vita is unproven
 
 ## Related formats
 

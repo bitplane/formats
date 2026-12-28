@@ -7,8 +7,8 @@ extensions: ["scw"]
 mime_types: []
 platforms: ["iOS", "Android"]
 developers: ["Supercell"]
-first_released: "<=2020"
-date_basis: "sourced limit: the older of the two descriptions used here is dated October 2020"
+first_released: "<=2018"
+date_basis: "sourced limit: the date of the files in a version of Brawl Stars"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Supercell model (SCW)
@@ -51,11 +51,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Brawl Stars 12.197](https://archive.org/details/Brawl_Stars_12.197_ios_8.0), 266 files in `Payload/Brawl Stars.app/res/sc3d/`, such as `ball_geo.scw` (13,378 bytes) and `barkeep_attack1.scw` (2,608 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Brawl Stars 12.197](https://archive.org/details/Brawl_Stars_12.197_ios_8.0), iOS, 2018
 
 ## Related formats
 
@@ -113,3 +113,4 @@ The first frame always has all parts. Parts without a bit keep the value of the 
 - [node.go](https://github.com/PeterHackz/conv3d/blob/585257c2b21db21224b694af8c45c12ca3116565/models/scw/node.go)
 - [SCW.bt](https://github.com/danila-schelkov/010-Editor-Templates/blob/79659fb065d6544de29c0b28bdbe75b3a9764e2b/SCW.bt)
 - [importer/scw](https://github.com/Daniil-SV/gltf-Supercell-IO/blob/b72900106865d0dd3b9f55f1cdd3d7cd9e0106c4/gltf_supercell_io/importer/scw/__init__.py)
+- Date: `ball_geo.scw` of 4 October 2018 in [Brawl Stars 12.197](https://archive.org/details/Brawl_Stars_12.197_ios_8.0)

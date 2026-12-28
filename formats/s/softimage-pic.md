@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["softimage"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Softimage PIC
@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 Not all of these have been checked against the table above.
 
 - [Konvertor](https://fileformats.archiveteam.org/wiki/Konvertor)
-- [stb_image](https://github.com/nothings/stb/blob/master/stb_image.h)
+- [stb_image](https://github.com/nothings/stb/blob/1da9ade1e66195252114f5da497f244704a6c58d/stb_image.h)
 - [Softimage "pic" file converter](http://paulbourke.net/dataformats/softimagepic/)
 
 ## Documentation
@@ -69,10 +69,15 @@ Not all of these have been checked against the table above.
 ## Samples
 
 - [dexvert samples: softimage](https://sembiance.com/fileFormatSamples/image/softimage/)
+- [Softimage Picture CD](https://archive.org/details/softimage-picture-cd), 1997, came with the manuals of Softimage 3.7 SP1: 422 pictures in the folder `PIC_LIB`, such as [`BUMPS/ROLLRAMP.PIC`](https://archive.org/download/softimage-picture-cd/VOLUME_NAME.ISO/PIC_LIB%2FBUMPS%2FROLLRAMP.PIC) (2354 bytes)
 
 ## Original software
 
-None recorded yet.
+- [Softimage 2.61 and 2.62](https://archive.org/details/softimage-2.tar), 1993, IRIX
+- [Softimage 2.6](https://archive.org/details/softimage-2.6), June 1994, IRIX
+- [Softimage 3D 3.8 SP2](https://archive.org/details/soft-image-cd-3-8-sp2), 1999, IRIX and Windows NT, 3 CDs. The second and third hold sample databases and reference works
+- [Softimage 3D 3.9.1](https://archive.org/details/si3d39install), 1999
+- [Softimage 3D 3.9.2](https://archive.org/details/si3d_irix), IRIX
 
 ## Related formats
 

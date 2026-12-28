@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # Standard Product Format ASRP / USRP
@@ -49,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Small USRP map for GDAL's tests: [`FKUSRP01.GEN`](https://github.com/OSGeo/gdal/blob/446096545852e0bee414b9bf21a3c5b6eca65f74/autotest/gdrivers/data/srp/USRP_PCB0/FKUSRP01.GEN), [`FKUSRP01.IMG`](https://github.com/OSGeo/gdal/blob/446096545852e0bee414b9bf21a3c5b6eca65f74/autotest/gdrivers/data/srp/USRP_PCB0/FKUSRP01.IMG), [`TRANSH01.THF`](https://github.com/OSGeo/gdal/blob/446096545852e0bee414b9bf21a3c5b6eca65f74/autotest/gdrivers/data/srp/USRP_PCB0/TRANSH01.THF). The folders `USRP_PCB4` and `USRP_PCB8` beside it have two more
 
 ## Original software
 
-None recorded yet.
+No program of the makers of the maps was found; archive.org has nothing under the names ASRP, USRP and ADRG. The maps were made for several programs. [Global Mapper](https://bluemarblegeo.com/knowledgebase/global-mapper/Formats/ASRP_File.htm) opens them.
 
 ## Related formats
 

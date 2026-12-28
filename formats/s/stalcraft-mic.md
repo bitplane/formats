@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # STALCRAFT MIC picture
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [STALCRAFT](https://store.steampowered.com/app/1818450/), now named STALZONE, Windows, free at Steam. Whether the present version still has these files is unproven
 
 ## Related formats
 
