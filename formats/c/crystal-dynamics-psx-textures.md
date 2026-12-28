@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Crystal Dynamics PlayStation texture file (.crm, .vrm)
@@ -58,7 +58,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Gex 3: Deep Cover Gecko 1.0](https://archive.org/details/gex-3-version-1_202603), Crystal Dynamics, March 1999, American edition, for the PlayStation
+- [Legacy of Kain: Soul Reaver, prototype of 14 April 1999](https://archive.org/details/legacy-of-kain-soul-reaver-apr-14-1999-prototype), for the PlayStation
+- [Legacy of Kain: Soul Reaver, prototype of 16 February 1999](https://archive.org/details/LegacyOfKainSoulReaver19990216), for the PlayStation
+
+None of them was opened for this page. Whether the prototypes have the same textures as the finished game was not checked.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Cyberia film (C93)
@@ -47,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Cyberia](https://archive.org/details/Cyberia_-_Project_Description_1994_Interplay_OEM): `INTRO1.C93`, `CHARLIE.C93`, `GOTHIC.C93` and `ICE.C93` of 7 February 1995, and others (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Cyberia](https://archive.org/details/Cyberia_-_Project_Description_1994_Interplay_OEM), Xatrix and Interplay, a CD sold with hardware, with files of February 1995, for DOS
+- [Cyberia 1.86](https://archive.org/details/cyberia-us-1994-dos-1.86), 1994, American edition, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["dav"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["John Romero", "Softdisk"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=1990"
+date_basis: "sourced limit: the year of the game for DOS"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Dangerous Dave tileset
@@ -52,11 +52,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Dangerous Dave](https://archive.org/details/dangerous_dave_1990): `EGADAVE.DAV` in `dangerous_dave.zip`, the set for EGA; the other two are in `DAVE.EXE` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Dangerous Dave](https://archive.org/details/dangerous_dave_1990), John Romero and Softdisk, 1990, for DOS
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -105,3 +107,4 @@ None recorded yet.
 - [ModdingWiki: Dangerous Dave tileset format](https://moddingwiki.shikadi.net/wiki/Dangerous_Dave_Tileset_Format)
 - [ModdingWiki: Keen 1-3 RLE compression](https://moddingwiki.shikadi.net/wiki/Keen_1-3_RLE_compression)
 - [Just Solve: Dangerous Dave tileset format](http://fileformats.archiveteam.org/wiki/Dangerous_Dave_tileset_format)
+- Date: <https://en.wikipedia.org/wiki/Dangerous_Dave>

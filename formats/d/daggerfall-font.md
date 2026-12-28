@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Daggerfall font (FNT)
@@ -48,11 +48,14 @@ One search in code found lists of files and new copies of this engine, but no in
 
 ## Samples
 
-None recorded yet.
+- [Daggerfall](https://archive.org/details/1996_10_10_Daggerfall): `DAGGER/ARENA2/FONT0000.FNT` to `FONT0004.FNT` of September 1996 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Daggerfall](https://archive.org/details/1996_10_10_Daggerfall), Bethesda Softworks, the CD, with files of September 1996, for DOS
+- [Daggerfall 1.0.165](https://archive.org/details/the-elder-scrolls-chapter-ii-daggerfall-us-1996-dos-1.0.165), the American CD, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for the maker and its programs. Only development kits that are not public came up, and tools of others for the older Sofdec. The [site of the maker](https://www.criware.com/en/) presents the product; no free program was seen there.
+None found. In December 2026 archive.org was searched for the maker and its programs. Only development kits that are not public came up, and tools of others for the older Sofdec. The [site of the maker](https://www.criware.com/en/) presents the product; no free program was seen there. Old kits for the older Sofdec are on the page of the [MPEG program stream](../m/mpeg-program-stream.md).
 
 ## Related formats
 

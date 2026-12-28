@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # CryEngine geometry (CGF, CHR, CGA, CAF)
@@ -59,7 +59,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Far Cry, demo](https://archive.org/details/FarCryDemo), Crytek and Ubisoft, January 2004, for Windows
+- [Far Cry, German edition](https://archive.org/details/farcrygerman), 2004, the DVD, for Windows
+- [Far Cry, Polish edition](https://archive.org/details/far-cry_202508), 2004, for Windows
+
+None of them was opened for this page. In the demo the files stand inside the archives of the installer.
 
 ## Related formats
 

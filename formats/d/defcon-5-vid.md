@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # VID video (Defcon 5)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Defcon 5](https://archive.org/details/Defcon_5_GT_Interactive_1995), GT Interactive, 1995, the CD, for DOS
+- [Defcon 5 for the PlayStation](https://archive.org/details/psx_defcon5), November 1995
+
+None of them was opened for this page. Which edition has films of this kind is not known.
 
 ## Related formats
 

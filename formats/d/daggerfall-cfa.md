@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # CFA animation (The Elder Scrolls)
@@ -48,11 +48,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Daggerfall](https://archive.org/details/1996_10_10_Daggerfall): `DAGGER/ARENA2/MOON00I0.CFA` and `MRED00I0.CFA` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Daggerfall](https://archive.org/details/1996_10_10_Daggerfall), Bethesda Softworks, the CD, with files of September 1996, for DOS
+- [Daggerfall 1.0.165](https://archive.org/details/the-elder-scrolls-chapter-ii-daggerfall-us-1996-dos-1.0.165), the American CD, for DOS
+- [Arena 1.06](https://archive.org/details/arena-106), 1994, the edition on disks, as the maker gave it away later, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

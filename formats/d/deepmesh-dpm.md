@@ -5,10 +5,10 @@ also_known_as: ["DPM Scene", "IDM200"]
 kinds: ["3D model or scene"]
 extensions: ["dpm"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["deepMesh3D"]
-first_released: "<=2013"
-date_basis: "sourced limit: the maker's home page of 2013 offers version 2.01, dated 5 February 2013, [deepMesh](http://web.archive.org/web/2009id_/http://www.deepmesh3d.com/)"
+first_released: "<=2011"
+date_basis: "sourced limit: the maker's list of versions, which names the format for beta 0.3 of 7 April 2011"
 registry_ids:
   just_solve: "DPM"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "platform"]
+needs: ["samples"]
 ---
 
 # DeepMesh model (DPM)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [deepMesh 2.0, demo](https://web.archive.org/web/20130807173041/http://www.deepmesh3d.com/downloads/Setup_deepMesh20_DEMO.zip), the maker's trial, saved in August 2013, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -115,3 +117,4 @@ A vertex has 44 bytes:
 - [Irrlicht: EMaterialTypes.h](https://github.com/zaki/irrlicht/blob/97472da9c22ae4a49dfcefb9da5156601fa6a82a/include/EMaterialTypes.h), [SMaterialLayer.h](https://github.com/zaki/irrlicht/blob/97472da9c22ae4a49dfcefb9da5156601fa6a82a/include/SMaterialLayer.h) and [SMaterial.h](https://github.com/zaki/irrlicht/blob/97472da9c22ae4a49dfcefb9da5156601fa6a82a/include/SMaterial.h)
 - [DEEPMESH .DPM MODEL FORMAT SPECS](http://web.archive.org/web/2009id_/http://www.deepmesh3d.com/help/formatspecs.txt)
 - [DPM at Just Solve](http://fileformats.archiveteam.org/wiki/DPM)
+- Date: [list of versions of deepMesh](https://web.archive.org/web/20130216045624/http://www.deepmesh3d.com/blog/version-history/), saved in 2013. The first version, 0.1, is from 19 December 2010

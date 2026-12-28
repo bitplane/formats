@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Crowd CRZ picture
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [X-Change](https://archive.org/details/Nova_XChange-Alt_USA), the American edition of a game by Crowd, for Windows
+- [X-Change 1 and 2](https://archive.org/details/Nova_X-Change1-2Set_USA), the American set on DVD
+- [Brave Soul](https://archive.org/details/brave-soul), Crowd, 2001, in a later edition of 2002. Changed copy: its description says that it was patched to run on later versions of Windows and without installation; no unchanged copy was found
+
+None of them was opened for this page, so whether they hold pictures of this kind is not known. [GARbro's list](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/docs/supported.html) names X-Change and X-Change 2 for the archives of this maker.
 
 ## Related formats
 

@@ -59,7 +59,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Many programs write this format. For the kind with the ending `.sfd` there are two old development kits of CRI Middleware. CRI did not publish them:
+
+- [CRI SDK 1.13 for the Xbox](https://archive.org/details/CRISDK113XB), January 2001 by its description, for the first Xbox, with the library for Sofdec films
+- [CRI SDK 1.10 for the PlayStation 2, patch 5](https://archive.org/download/cri-sdk/CRISDK_ps2_110_patch5.zip)
+
+None of them was opened for this page.
 
 ## Related formats
 

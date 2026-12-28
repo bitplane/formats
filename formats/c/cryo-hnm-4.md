@@ -7,8 +7,8 @@ extensions: ["hnm", "ubb"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Cryo Interactive"]
-first_released: "<=1996"
-date_basis: "sourced limit: the year of the game MegaRace 2, which has UBB2 films"
+first_released: "<=1995"
+date_basis: "sourced limit: the date of the data file on the CD of Lost Eden, a game with HNM4 films"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # HNM4 and UBB2 film (Cryo)
@@ -49,11 +49,20 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Versailles 1685](https://archive.org/details/Versailles_1685_CRYO_1996): `DATAS_V/ANIMACTI/LEVEL1/1GAMEOVE.HNM` and `10D2_1.HNM` of 4 November 1996 (not opened)
+- [MegaRace 2, demo](https://archive.org/details/MEGARACE): `BOYLE/BOYLE26.UBB` of 26 January 1996 and `TRACK1/TIBET.UBB` of 13 February 1996 in `MEGARACE.rar` (not opened)
+- [MegaRace 2](https://archive.org/details/Megarace_2_1997_Mindscape): `BOYLE/BOYLE01.UBB` of 21 July 1996 on the first disc (not opened)
+- [Atlantis, demo](https://archive.org/details/ATLANTIS_201610): `ATLANTIS.UBB` of 10 December 1996 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Lost Eden](https://archive.org/details/Lost_Eden_1995_Virgin_M3_), Cryo and Virgin, the CD, with files of March 1995, for DOS; the films are inside `EDEN.DAT`
+- [Versailles 1685](https://archive.org/details/Versailles_1685_CRYO_1996), Cryo, two CDs with files of November 1996
+- [MegaRace 2](https://archive.org/details/Megarace_2_1997_Mindscape), Mindscape, for DOS
+- [MegaRace 2, demo](https://archive.org/details/MEGARACE), 1996
+- [Atlantis: The Lost Tales, demo](https://archive.org/details/ATLANTIS_201610), with files of December 1996
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -195,7 +204,7 @@ ScummVM shows a picture every 80 ms if there is no sound. With sound, the sample
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/MegaRace_2>
+- Date: the list of files of [Lost Eden](https://archive.org/details/Lost_Eden_1995_Virgin_M3_) (14 March 1995); year of MegaRace 2: <https://en.wikipedia.org/wiki/MegaRace_2>
 - [ScummVM: video/hnm_decoder.cpp](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/video/hnm_decoder.cpp)
 - [ScummVM: image/codecs/hlz.cpp](https://github.com/scummvm/scummvm/blob/64ce4b065f92c5f1c326e9bbf7f793c559a44383/image/codecs/hlz.cpp)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

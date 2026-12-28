@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # HAF animation (Death Rally)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Death Rally, shareware 1.1](https://archive.org/details/DRALLYSW), Remedy and Apogee, December 1996, for DOS
+- [Death Rally](https://archive.org/details/death-rally-1996-dos), 1996, the CD, for DOS
+- [Death Rally for Windows](https://archive.org/details/death-rally-win-10_202204), Remedy's later free edition for Windows
+
+None of them was opened for this page. The data of the shareware edition stand inside `.BPA` archives.
 
 ## Related formats
 

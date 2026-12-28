@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Dawn of War II model (MODEL)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Warhammer 40,000: Dawn of War II](https://archive.org/details/warhammer-40000-dawn-of-war-ii-2009-games-workshop-thq-havok-relic-dvd), Relic and THQ, 2009, the DVD, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -5,7 +5,7 @@ also_known_as: ["inkTextureAtlas"]
 kinds: ["texture"]
 extensions: ["inkatlas"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["CD Projekt Red"]
 first_released: "<=2020"
 date_basis: "sourced limit: the year of the game"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "platform", "original software"]
+needs: ["date", "samples"]
 ---
 
 # INKATLAS texture atlas (Cyberpunk 2077)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Cyberpunk 2077 at Steam](https://store.steampowered.com/app/1091500/Cyberpunk_2077/), for Windows, for sale
+
+It was not opened for this page.
 
 ## Related formats
 

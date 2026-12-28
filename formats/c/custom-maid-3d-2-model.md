@@ -7,8 +7,8 @@ extensions: ["model"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["KISS"]
-first_released: "<=2019"
-date_basis: "sourced limit: version 7.0 of 3D Object Converter, February 2019"
+first_released: "<=2015"
+date_basis: "sourced limit: the maker's page for the game, saved in the web archive in July 2015"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "original software"]
+needs: ["samples", "date"]
 ---
 
 # Custom Maid 3D 2 model
@@ -52,7 +52,9 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+- [Custom Maid 3D 2 at the maker's site](http://www.kisskiss.tv/cm3d2/), KISS, for Windows, for sale
+
+It was not opened for this page. The site also has the updates. In December 2026 archive.org was searched for the game, without a result.
 
 ## Related formats
 
@@ -81,4 +83,5 @@ None recorded yet.
 
 - [Reader of Blender-CM3D2-Converter](https://raw.githubusercontent.com/CM3D2user/Blender-CM3D2-Converter/add1bc104633837cb7a0574ca30b73992de1dc6f/CM3D2%20Converter/model_import.py)
 - [History of 3D Object Converter](http://3dconverter.synology.me/3doc/history-h.html)
+- Date: [page of the game](https://web.archive.org/web/20150714003236/http://www.kisskiss.tv/cm3d2/), saved on 14 July 2015
 - [Wikipedia: KISS (brand)](https://en.wikipedia.org/wiki/KISS_%28brand%29), the maker of the series

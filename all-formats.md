@@ -744,7 +744,7 @@
 | 1990 | [CUR](formats/c/cur.md) | cur | icon or cursor | library |
 | ?1990 | [D-GRAPH](formats/d/d-graph.md) | p3c | raster | open tool |
 | 1990 | [Daisy-Dot III font](formats/d/daisy-dot-iii-font.md) | nlq nl2 nl3 nl4 | game graphics, sprite or bitmap font | open tool |
-| ~1990 | [Dangerous Dave tileset](formats/d/dangerous-dave-tileset.md) | dav | game graphics, sprite or bitmap font | open tool |
+| <=1990 | [Dangerous Dave tileset](formats/d/dangerous-dave-tileset.md) | dav | game graphics, sprite or bitmap font | open tool |
 | ~1990 | [DCTV (Digital Creations)](formats/d/dctv-digital-creations.md) | dct dctv | raster | open tool |
 | <=1990 | [DCX](formats/d/dcx.md) | dcx | raster | library |
 | ~1990 | [DESI-III drawing](formats/d/desi-iii-drawing.md) | din bin asc | vector | nothing found |
@@ -1509,6 +1509,7 @@
 | 1994 | [EZ-Art Professional](formats/e/ez-art-professional.md) | eza | raster | open tool |
 | <=1994 | [FAR picture](formats/f/far-picture.md) | far | raster | original software |
 | 1994 | [File Format for the Interchange of Virtual Worlds (FFIVW)](formats/f/ffivw.md) |  | 3D model or scene | documentation only |
+| <=1994 | [Film of Cyclemania](formats/c/cyclemania-video.md) | col hed frm vid | animation | open tool |
 | <=1994 | [FM Towns TownsPaint II](formats/f/fm-towns-townspaint-ii.md) | pii | raster | original software |
 | <=1994 | [FontChameleon font descriptor](formats/f/font-chameleon.md) | chm cho | font | original software |
 | 1994 | [FSH (EA Sports)](formats/f/fsh-ea-sports.md) | fsh qfs ssh msh xsh psh gsh cmb | raster, texture | open tool |
@@ -1684,6 +1685,7 @@
 | <=1995 | [Dark Forces movement (VUE)](formats/d/dark-forces-vue.md) | vue | animation | open tool |
 | <=1995 | [Dark Forces WAX sprite](formats/d/dark-forces-wax.md) | wax fme | animation, game graphics, sprite or bitmap font | open tool |
 | <=1995 | [debox.library image](formats/d/debox-image.md) |  | raster | open tool |
+| <=1995 | [Delphine Software film (CIN)](formats/d/delphine-cin.md) | cin | video | open tool |
 | <=1995 | [DJP picture](formats/d/djp.md) | djp | raster | closed program only |
 | <=1995 | [Doukyuusei 2 picture](formats/d/doukyuusei-2-picture.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 | <=1995 | [DPEG film (Bloodwings)](formats/d/dpeg-bloodwings.md) | dpg | animation | open tool |
@@ -1730,6 +1732,7 @@
 | <=1995 | [Hi-Octane texture atlas](formats/h/hi-octane-texture-atlas.md) | dat tab | raster, game graphics, sprite or bitmap font, texture | nothing found |
 | <=1995 | [Highlight Pro object (OBT)](formats/h/highlight-pro-obt.md) | obt | 3D model or scene | closed program only |
 | ?1995 | [HMR](formats/h/hmr.md) | hmr | scientific or geospatial | nothing found |
+| <=1995 | [HNM4 and UBB2 film (Cryo)](formats/c/cryo-hnm-4.md) | hnm ubb | video | open tool |
 | ~1995 | [Husqvarna HUS embroidery](formats/h/husqvarna-hus-embroidery.md) | hus | vector | open tool |
 | <=1995 | [HyperWorks G picture](formats/h/hyperworks-g.md) | g | raster | open tool |
 | <=1995 | [I.M. Meen textures (IMG)](formats/i/im-meen-textures.md) | img | raster, texture, game graphics, sprite or bitmap font | open tool |
@@ -1940,6 +1943,7 @@
 | <=1996 | [Corel Print House project](formats/c/corel-print-house.md) | cph | vector | original software |
 | <=1996 | [Creative Edge Studios image](formats/c/creative-edge-studios-image.md) | img8 img16 | game graphics, sprite or bitmap font | nothing found |
 | <=1996 | [Creatures sprites (SPR, S16, C16, BLK)](formats/c/creatures-sprites.md) | spr s16 c16 blk | game graphics, sprite or bitmap font | open tool |
+| <=1996 | [Cryo font (CRF)](formats/c/cryo-font.md) | crf cri | game graphics, sprite or bitmap font | open tool |
 | <=1996 | [Cryo HLZ](formats/c/cryo-hlz.md) | hlz | raster, game graphics, sprite or bitmap font | open tool |
 | <=1996 | [Cryo Omni3D sprites (SPR)](formats/c/cryo-omni3d-spr.md) | spr | raster, game graphics, sprite or bitmap font | open tool |
 | <=1996 | [Daggerfall font (FNT)](formats/d/daggerfall-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
@@ -1986,7 +1990,6 @@
 | <=1996 | [Heroes of Might and Magic II BMP cursor](formats/h/heroes-2-bmp.md) | bmp | icon or cursor, game graphics, sprite or bitmap font | open tool |
 | <=1996 | [Heroes of Might and Magic II ICN](formats/h/heroes-2-icn.md) | icn | game graphics, sprite or bitmap font, animation | open tool |
 | <=1996 | [Heroes of Might and Magic II TIL](formats/h/heroes-2-til.md) | til | raster, game graphics, sprite or bitmap font | open tool |
-| <=1996 | [HNM4 and UBB2 film (Cryo)](formats/c/cryo-hnm-4.md) | hnm ubb | video | open tool |
 | 1996 | [Houdini geometry (geo, bgeo)](formats/h/houdini-geometry.md) | geo bgeo bhclassic geo.gz bgeo.gz geo.sc bgeo.sc | 3D model or scene | open tool |
 | <=1996 | [HUF film (Arc Developments)](formats/a/arc-developments-huf.md) | huf | animation | open tool |
 | <=1996 | [IconAuthor flowchart](formats/i/iconauthor-flowchart.md) | iw iwm | vector, document, catalogue or container | original software |
@@ -2156,7 +2159,6 @@
 | <=1997 | [Corel PrintOffice project](formats/c/corel-printoffice.md) | cpo cpd | vector, document, catalogue or container | original software |
 | ~1997 | [Corel Wavelet](formats/c/corel-wavelet.md) | wi wvl | raster | closed program only |
 | <=1997 | [CRH film (Dark Earth, Nightmare Creatures)](formats/c/crh-kalisto.md) | crh | video | open tool |
-| <=1997 | [Cryo font (CRF)](formats/c/cryo-font.md) | crf cri | game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Desire DPC picture](formats/d/desire-dpc.md) | dpc | raster | open tool |
 | <=1997 | [Diablo CEL graphics](formats/d/diablo-cel.md) | cel | animation, game graphics, sprite or bitmap font | open tool |
 | <=1997 | [Diablo CL2 graphics](formats/d/diablo-cl2.md) | cl2 | animation, game graphics, sprite or bitmap font | open tool |
@@ -2865,6 +2867,7 @@
 | <=2001 | [Cisco IP Phone image](formats/c/cisco-ip-phone-image.md) | cip | raster | closed program only |
 | <=2001 | [Click'N Design 3D label](formats/c/clickn-design-3d.md) | cd2 cdn tpl | document, catalogue or container, vector | original software |
 | <=2001 | [Colobot model (MOD, TXT)](formats/c/colobot-model.md) | mod txt | 3D model or scene | open tool |
+| <=2001 | [Crystal Dynamics !WAR picture](formats/c/crystal-dynamics-war.md) | war | raster, texture | open tool |
 | 2001 | [DataDiagrammingML](formats/d/datadiagrammingml.md) | vdx vsx vtx | vector | open tool |
 | <=2001 | [DosStart font](formats/d/dosstart-font.md) | dsf | vector, game graphics, sprite or bitmap font | open tool |
 | <=2001 | [Edgebreaker mesh files (OV table and BEB)](formats/e/edgebreaker-ovtable.md) | ov beb | 3D model or scene | open tool |
@@ -4156,6 +4159,7 @@
 | ~2011 | [CRN (crunch)](formats/c/crn-crunch.md) | crn res | texture | open tool |
 | <=2011 | [Croixleur model (GEO)](formats/c/croixleur-geo.md) | geo | 3D model or scene | open tool |
 | <=2011 | [CTXB texture (Grezzo)](formats/g/grezzo-ctxb.md) | ctxb | texture | open tool |
+| <=2011 | [DeepMesh model (DPM)](formats/d/deepmesh-dpm.md) | dpm | 3D model or scene | open tool |
 | <=2011 | [Digital Reality model (BMOD, DRS)](formats/d/digital-reality-model.md) | bmod drs | 3D model or scene | closed program only |
 | >=2011 | [DMPBM (Nintendo 3DS)](formats/d/dmpbm-nintendo-3ds.md) | dmpbm | raster, game graphics, sprite or bitmap font | open tool |
 | <=2011 | [Dragon Age mesh (MSH, MMH)](formats/d/dragon-age-mesh.md) | msh mmh | 3D model or scene | open tool |
@@ -4340,7 +4344,6 @@
 | <=2013 | [BirdFont project (BF)](formats/b/birdfont-project.md) | bf | font | open tool |
 | <=2013 | [BrainNet Viewer surface, node and edge files](formats/b/brainnet-viewer-nv.md) | nv node edge | 3D model or scene, scientific or geospatial | open tool |
 | <=2013 | [BTGA texture (Lego games)](formats/t/travellers-tales-btga.md) | btga lga | texture | open tool |
-| <=2013 | [DeepMesh model (DPM)](formats/d/deepmesh-dpm.md) | dpm | 3D model or scene | open tool |
 | ?2013 | [DM4](formats/d/dm4.md) | dm4 | scientific or geospatial | open tool |
 | <=2013 | [DOSXYZnrc 3ddose dose file](formats/d/dosxyznrc-3ddose.md) | 3ddose bindos | scientific or geospatial | open tool |
 | <=2013 | [F3XT texture (Metal Max 4)](formats/m/metal-max-f3xt.md) | tex | texture | open tool |
@@ -4496,6 +4499,7 @@
 | <=2015 | [CharPad](formats/c/charpad.md) | ctm | game graphics, sprite or bitmap font | open tool |
 | <=2015 | [COFE flowsheet (FSD)](formats/c/cofe-flowsheet.md) | fsd | vector, scientific or geospatial | original software |
 | <=2015 | [CTE texture (Pokémon Super Mystery Dungeon)](formats/p/pokemon-super-mystery-dungeon-cte.md) | img | texture | open tool |
+| <=2015 | [Custom Maid 3D 2 model](formats/c/custom-maid-3d-2-model.md) | model | 3D model or scene | open tool |
 | <=2015 | [EGO Engine resource package (ERP)](formats/e/ego-engine-erp.md) | erp | document, catalogue or container, texture | open tool |
 | <=2015 | [FARO FLS laser scan](formats/f/faro-fls.md) | fls fws lsproj | 3D model or scene | open tool |
 | <=2015 | [Fit2D mask](formats/f/fit2d-mask.md) | msk | scientific or geospatial | open tool |
@@ -4674,7 +4678,6 @@
 | <=2019 | [Brother BAS sewing data](formats/b/brother-bas-sew.md) | sew | vector | closed program only |
 | 2019 | [Brunsli](formats/b/brunsli.md) |  | raster | open tool |
 | <=2019 | [Corning Tropel UltraSort](formats/c/corning-tropel.md) | ttf csv | scientific or geospatial | open tool |
-| <=2019 | [Custom Maid 3D 2 model](formats/c/custom-maid-3d-2-model.md) | model | 3D model or scene | open tool |
 | <=2019 | [DCC Virtual Reality LAB model (DCC)](formats/d/dcc-virtual-reality-lab.md) | dcc | 3D model or scene | closed program only |
 | >=2019 | [Dinopixel project](formats/d/dinopixel-dino.md) | dino | raster, animation | original software |
 | <=2019 | [Facet XDR](formats/f/facet-xdr.md) | xdr | scientific or geospatial, 3D model or scene | closed program only |
@@ -5236,7 +5239,6 @@
 |  | [Crowd CWD and CWL picture](formats/c/crowd-cwd.md) | cwd cwl | raster | open tool |
 |  | [Crowd ZBM picture](formats/c/crowd-zbm.md) | zbm | raster | open tool |
 |  | [Cryo sprite bank](formats/s/sprcryo.md) | spr | raster, game graphics, sprite or bitmap font | unproven decoder only |
-|  | [Crystal Dynamics !WAR picture](formats/c/crystal-dynamics-war.md) | war | raster, texture | open tool |
 |  | [CsWare GDT](formats/c/csware-gdt.md) | gdt da1 | game graphics, sprite or bitmap font | open tool |
 |  | [CTF MRI (MRI)](formats/c/ctf-mri.md) | mri | scientific or geospatial | open tool |
 |  | [CTFF picture (CTF)](formats/c/ctff-ctf.md) | ctf | raster | open tool |
@@ -5294,7 +5296,6 @@
 |  | [DeleD map (DMF)](formats/d/deled-map.md) | dmf dxs dpf | 3D model or scene | library |
 |  | [DeLorme map file](formats/d/delorme-map-file.md) | saf tpx dmt | scientific or geospatial, document, catalogue or container | original software |
 |  | [DeLorme symbol set](formats/d/delorme-symbol-set.md) | dim sym | icon or cursor, raster, vector | original software |
-|  | [Delphine Software film (CIN)](formats/d/delphine-cin.md) | cin | video | open tool |
 |  | [Deluxe Game Animator files](formats/d/deluxe-game-animator.md) |  | animation, game graphics, sprite or bitmap font | original software |
 |  | [DeluxePaint gallery](formats/d/deluxepaint-gallery.md) | gal | document, catalogue or container | original software |
 |  | [DemoManiac files](formats/d/demomaniac-files.md) | dat font script txt | vector, font | original software |
@@ -5455,7 +5456,6 @@
 |  | [FFA System PT1 picture](formats/f/ffa-system-pt1.md) | pt1 | raster | open tool |
 |  | [Fiberworks draft (DTX)](formats/f/fiberworks-dtx.md) | dtx | vector | open tool |
 |  | [Filesystem Dialogs thumbnail database](formats/f/filesystem-dialogs-thumbnail-database.md) | db | document, catalogue or container, raster | library |
-|  | [Film of Cyclemania](formats/c/cyclemania-video.md) | col hed frm vid | animation | open tool |
 |  | [Filmora thumbnail (fsthumb)](formats/f/filmora-thumbnail-fsthumb.md) | fsthumb | raster | open tool |
 |  | [Finder picture clipping](formats/f/finder-picture-clipping.md) | pictClipping | raster, vector, document, catalogue or container | open tool |
 |  | [Firefox complete theme](formats/f/firefox-complete-theme.md) | jar | raster, document, catalogue or container | original software |

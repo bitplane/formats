@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Daytona USA BIN texture
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Daytona USA, demo](https://archive.org/details/DAYTONA_201603), Sega, 1996, for Windows
+- [Daytona USA Deluxe, demo](https://archive.org/details/Daytona_201402), 1997, for Windows
+- [Daytona USA Deluxe](https://archive.org/details/SEGA_PC_Daytona_USA_Deluxe_Win95_1999_Eng), for Windows
+- [Sega PC demo disc](https://archive.org/details/daytona-vs-vf), with a demo of Daytona USA, for Windows
+
+None of them was opened for this page. The demo of Daytona USA Deluxe has `.bin` files in `GAME/Resource`, such as `cs0_blk.bin`; which of them are textures is not known.
 
 ## Related formats
 

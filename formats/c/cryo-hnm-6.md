@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # HNM6 film (Cryo)
@@ -53,7 +53,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Chine: Intrigue dans la Cité interdite](https://archive.org/details/chineintriguedanslaciteinterdite), Cryo, October 1998, French edition, for Windows
+- [Atlantis II, French edition](https://archive.org/details/Cryo_Atlantis_II_French_Version_Win95_1999), 1999, four CDs, for Windows
+- [Beyond Atlantis 1.1](https://archive.org/details/beyond-atlantis-your-journey-awaits-v1.1-2000-cryo-dreamcatcher-4-cd-set), 2000, the American edition of Atlantis II, four CDs
+- [Aztec, Italian edition](https://archive.org/details/aztec_202509), 1999, for Windows
+
+None of them was opened for this page. The first one is the game that dates this page; whether the others use this version of the film was not checked.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Crowd CWP picture
@@ -51,11 +51,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Yin-Yang! X-Change Alternative](https://archive.org/details/yin-yang-x-change-alternative): `xca/cg/B_010.cwp`, `B_011.cwp` and `B_020.cwp` of 14 September 2006 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Yin-Yang! X-Change Alternative](https://archive.org/details/yin-yang-x-change-alternative), the English edition of 2007, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

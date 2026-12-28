@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # C's ware B5 picture
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Desire](https://archive.org/details/desire-cd-disc-1-2), C's ware, June 1998, two CDs, for Windows
+- [Re-Leaf Plus](https://archive.org/details/re-leaf-plus), C's ware, November 1998, for Windows
+- [Fatal Relations](https://archive.org/details/fatal-relations-win-en-full-audio-version), the English edition, 1998, for Windows
+- [Love Potion](https://archive.org/details/love-potion), the English edition, 1999, for Windows
+
+None of them was opened for this page. Whether they hold pictures of this kind was not checked.
 
 ## Related formats
 

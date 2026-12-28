@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Yumemiru Tsuki no Lunalutia, which [GARbro's list](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/docs/supported.html) names, and for the games on the page of [exdpk](https://web.archive.org/web/2012id_/http://asmodean.reverse.net/pages/exdpk.html), such as Hakugin no Karu (2010) and Shiromiko (2012), without a result. The address of a site of DAC was not found.
 
 ## Related formats
 

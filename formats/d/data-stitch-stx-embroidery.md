@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker. Only articles came up. [Current Notes of May 1993](https://archive.org/details/current-notes-volume-13-number-4-may-1993) describes its STitchitizer, a system for embroidery designs with Atari computers, and an [Atari newsletter](https://archive.org/details/image-atari-newsletter-2003-08) says that the firm was in Dallas. Whether that system already wrote STX files is not known. The address data-stitch.com did not answer.
 
 ## Related formats
 

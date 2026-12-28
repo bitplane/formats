@@ -7,8 +7,8 @@ extensions: ["cin"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Delphine Software International"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the dates of the films in the demo of Fade to Black"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Delphine Software film (CIN)
@@ -47,11 +47,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Fade to Black, demo](https://archive.org/details/FadeToBlack_831): `F2BDEMO/DATA/DDTITLE.CIN`, `DDLOGO.CIN`, `DDGAMEOV.CIN` and others of 29 June 1995 in `f2bdemo.zip` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Fade to Black, demo](https://archive.org/details/FadeToBlack_831), Delphine Software, 1995, for DOS
+- [Fade to Black](https://archive.org/details/Fade_to_Black_1995_Electronic_Arts_M3_), 1995, the CD, for DOS
+- [Moto Racer, demos](https://archive.org/details/motoracerdemosandextras), 1997, for Windows. Whether they have films of this kind was not checked
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -123,6 +127,6 @@ This rests on one reader. No search for a second one was made.
 
 ## Sources
 
-- Date: no source
+- Date: the list of files of the [demo of Fade to Black](https://archive.org/details/FadeToBlack_831)
 - FFmpeg, [`dsicinvideo.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/dsicinvideo.c): the maker
 - [`dsicin.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/dsicin.c)

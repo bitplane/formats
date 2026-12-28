@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Cryptic WTEX texture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Champions Online](https://archive.org/details/Champions-Online-2009), Cryptic Studios, 2009, a copy of the installed game made in July 2023, for Windows
+- [Champions Online at Steam](https://store.steampowered.com/app/9880/Champions_Online/), for Windows, free to play
+
+None of them was opened for this page. The textures stand inside `.hogg` archives, such as `texture.hogg`.
 
 ## Related formats
 

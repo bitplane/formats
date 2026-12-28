@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Sega CD film of Data East games
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Road Avenger](https://archive.org/details/roadavenger_segacd), Wolf Team, December 1992, for the Sega CD
+- [Cobra Command](https://archive.org/details/cobracommand_segacd), August 1992, for the Sega CD
+- [Revenge of the Ninja](https://archive.org/details/revenge-of-the-ninja-pal), for the Sega CD. Changed copy: converted for European consoles; no unchanged copy was found
+
+None of them was opened for this page.
 
 ## Related formats
 

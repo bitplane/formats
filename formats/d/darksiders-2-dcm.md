@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Darksiders II model (DCM)
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Darksiders II](https://archive.org/details/Darksiders_II_CSF), Vigil Games, August 2012, the files of the edition at Steam, for Windows
+- [Darksiders II, two discs](https://archive.org/details/darksiders-ii), 2012, for Windows
+
+None of them was opened for this page. The data stand inside `.upak` archives, such as `media.upak`.
 
 ## Related formats
 

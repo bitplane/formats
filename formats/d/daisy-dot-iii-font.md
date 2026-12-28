@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Daisy-Dot III font
@@ -56,11 +56,14 @@ RECOIL reads only the older fonts. No files have been opened to test this.
 
 ## Samples
 
-None found yet.
+- [A disk of fonts](https://archive.org/details/a8b_misc_ddiii_b): `MADRID.NLQ`, `PICA10.NLQ`, `POET.NLQ` and others (not opened)
+- [A disk of the ABBUC club](https://archive.org/details/a8b_abbuc_319_a): `OBSERVER.NLQ`, `OHIO2.NLQ`, `OLDENGC.NLQ` and others. Whether some are in the older format was not checked (not opened)
 
 ## Original software
 
-None found yet.
+- [Daisy-Dot III](https://archive.org/details/DaisyDotIII), Roy Goldman, 1990, four disk sides from the author, for the Atari 8-bit
+
+It was not opened for this page.
 
 ## Related formats
 

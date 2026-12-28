@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # HNM film, first versions (Cryo)
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dune, the CD](https://archive.org/details/Dune_CryoEng), Cryo, with files of June 1993, for DOS
+- [Dune, French edition on disks](https://archive.org/details/Dune1992French), 1992, for DOS
+- [MegaRace 1.01](https://archive.org/details/megarace-v1.01-1993-the-software-toolworks-cryo-interactive-cd), 1993, the CD, for DOS
+- [Dragon Lore, disc 1](https://archive.org/details/dragon-lore-the-legend-begins-disc-1), with files of November 1994, for DOS
+
+None of them was opened for this page. Which of these early games of Cryo have films of this kind was not checked.
 
 ## Related formats
 

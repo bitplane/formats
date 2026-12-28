@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for CrossNet by title and in its full texts, without a result. A web search for the maker and its games found nothing either.
 
 ## Related formats
 

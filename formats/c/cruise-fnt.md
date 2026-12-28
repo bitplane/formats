@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Cruise for a Corpse font (FNT)
@@ -46,11 +46,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Cruise for a Corpse on CD](https://archive.org/details/cruise-for-a-corpse_kixx-xl): `CR256/ENGLISH/SYSTEM.FNT` of 15 October 1991; the folders `FRENCH`, `GERMAN`, `ITALIAN` and `SPANISH` have their own (not opened)
+- [Cruise for a Corpse, Italian edition](https://archive.org/details/cruise-for-a-corpse-256-dos-italian): `SYSTEM.FNT`, with another length (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Cruise for a Corpse](https://archive.org/details/cruise-for-a-corpse_kixx-xl), Delphine Software, the edition on CD of 1994, for DOS
+- [Cruise for a Corpse, Italian edition](https://archive.org/details/cruise-for-a-corpse-256-dos-italian), with 256 colours, for DOS
+- [Cruise for a Corpse, 1991](https://archive.org/details/msdos_Cruise_for_a_Corpse_1991), for DOS
+- [Cruise for a Corpse for the Atari ST](https://archive.org/details/atarist-hd-gemdos-gemdrive-croispuc), 1991. Perhaps a changed copy: it was made ready to run from a hard disk
+
+None of them was opened for this page.
 
 ## Related formats
 

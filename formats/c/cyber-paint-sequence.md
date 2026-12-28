@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["versions", "original software"]
+needs: ["versions"]
 ---
 
 # Cyber Paint Sequence
@@ -60,10 +60,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 - Some files on [The Crawly Crypt Collection CD 2](http://cd.textfiles.com/crawlycrypt2/demos/), such as [jack.seq](http://cd.textfiles.com/crawlycrypt2/demos/jack/jack.seq)
 - [Atari ST Animations](http://www.randelshofer.ch/animations/atari.html) - Some of the animations are offered in SEQ format, such as [landscp.seq.zip](http://www.randelshofer.ch/animations/anims_atari/chris_harmon/atari/landscp.seq.zip)
 - [dexvert samples: cyberPaintSeq](https://sembiance.com/fileFormatSamples/video/cyberPaintSeq/)
+- [Lexicor Phase IV](https://archive.org/details/lexicor-phase-iv): `CYBPAINT.2TT/ANIMATOR.004/BOUNCER.SEQ` and `CYBPAINT.2TT/TUTORIAL/STARS_1.SEQ` of December 1992, and `SEQ2FLM/MANTA.SEQ` of December 1990 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Lexicor Phase IV, Limited Edition](https://archive.org/details/lexicor-phase-iv), a CD with the programs that Lexicor sold for the Atari ST, TT and Falcon. Cyber Paint is in the folder `CYBPAINT.2TT`, with `CYPAINT2.PRG` of December 1992
+
+It was not opened for this page.
 
 ## Related formats
 

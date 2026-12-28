@@ -6,9 +6,9 @@ kinds: ["animation"]
 extensions: ["col", "hed", "frm", "vid"]
 mime_types: []
 platforms: ["DOS"]
-developers: ["Accolade"]
-first_released: ""
-date_basis: "no source"
+developers: ["Compro Games", "Accolade"]
+first_released: "<=1994"
+date_basis: "sourced limit: the dates of the films in the demo of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Film of Cyclemania
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Cyclemania, demo](https://archive.org/details/cycledemo): `cd/CYCLEDEM/INTRO/ACCO.COL`, `ACCO.FRM`, `ACCO.HED` and `ACCO.VID` of 1 September 1994, and `CHAMP` with the same four endings (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Cyclemania, demo](https://archive.org/details/cycledemo), Compro Games and Accolade, 1994, for DOS
+- [Cyclemania](https://archive.org/details/Nova_Cyclemania_USA), the American CD, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -84,5 +87,5 @@ The reader shows 10 frames in a second.
 
 ## Sources
 
-- Date: no source
+- Date and makers: the list of files of [the demo](https://archive.org/details/cycledemo); <https://en.wikipedia.org/wiki/Cyclemania>
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

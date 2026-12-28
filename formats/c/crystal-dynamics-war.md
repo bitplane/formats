@@ -7,8 +7,8 @@ extensions: ["war"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Crystal Dynamics"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2001"
+date_basis: "sourced limit: the year of Soul Reaver 2"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Crystal Dynamics !WAR picture
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Legacy of Kain: Soul Reaver 2, demo](https://archive.org/details/sr2demosetup), 2001, for Windows
+- [Legacy of Kain: Soul Reaver 2, Polish edition](https://archive.org/details/soul-reaver-2_202509), 2001, for Windows
+- [Tomb Raider: Legend, demo](https://archive.org/details/TombRaiderLegends), 2006, for Windows
+- [Tomb Raider: Legend, three demos](https://archive.org/details/trtlt_trl_demo), June 2006, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -85,6 +90,5 @@ Pixels with 32 bits are stored as blue, green, red, opacity. For 16 bits the rea
 
 ## Sources
 
-- Date: no source
-- <https://en.wikipedia.org/wiki/Soul_Reaver_2>
+- Date: <https://en.wikipedia.org/wiki/Soul_Reaver_2>
 - [Game Extractor, `Viewer_000_9_WAR_WAR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_000_9_WAR_WAR.java)

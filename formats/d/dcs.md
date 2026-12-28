@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["document, catalogue or container"]
 extensions: ["dcs", "eps", "c", "m", "y", "k"]
 mime_types: []
-platforms: []
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Quark"]
 first_released: "<=1993"
 date_basis: "sourced"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # DCS
@@ -57,7 +57,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [QuarkXPress 3.32](https://archive.org/details/QuarkXPress_For_Macintosh_and_Power_Macintosh_Quark_1996_3.32), Quark, 1996, for Classic Mac OS
+- [QuarkXPress 3.31, Greek edition](https://archive.org/details/gr-quark-3.31), 1995, for Classic Mac OS
+- [QuarkXPress 4.0, demo](https://archive.org/details/QuarkXPress_40_demo), 1997, for Windows
+- [QuarkXPress 5.0](https://archive.org/details/quarkxpress5.0version5.00r02002), 2002
+- [QuarkXPress 6.1](https://archive.org/details/quarkxpress6.1version6.1r02004), 2004
+
+None of them was opened for this page.
 
 ## Related formats
 

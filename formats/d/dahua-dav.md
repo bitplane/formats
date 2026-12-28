@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "documentation", "developer"]
 ---
 
 # Dahua DAV
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [SmartPSS 2.02.0](https://archive.org/details/dh_smartpss_win32_is_v2.02.0.r.171124), Dahua, November 2017, for Windows
+- [SmartPSS 2.003](https://archive.org/details/dh-smartpss-win-64-en-is-v-2.003.0000004.0.-r.-201021), October 2020, for 64-bit Windows
+
+None of them was opened for this page. SmartPSS is the program with which owners watch and save the pictures of their cameras.
 
 ## Related formats
 

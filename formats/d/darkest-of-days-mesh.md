@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Marmoset engine mesh (Darkest of Days, MESH)
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Darkest of Days](https://archive.org/details/Darkest_of_Days_CSF), 8monkey Labs, 2009, the files of the edition at Steam, for Windows. No file with the ending `.mesh` stands openly in its list
+
+It was not opened for this page.
 
 ## Related formats
 

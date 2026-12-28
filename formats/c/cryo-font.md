@@ -7,8 +7,8 @@ extensions: ["crf", "cri"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Cryo Interactive"]
-first_released: "<=1997"
-date_basis: "sourced limit: the year of the game Versailles 1685"
+first_released: "<=1996"
+date_basis: "sourced limit: the dates of the fonts on the discs of Versailles 1685"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Cryo font (CRF)
@@ -49,11 +49,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Versailles 1685](https://archive.org/details/Versailles_1685_CRYO_1996): `DATAS_V/FONTS/ARIAL11.CRF`, `FRUITL9.CRF` to `FRUITL18.CRF`, `GARAMB18.CRF` and `GENEVA9.CRF` of 4 November 1996, on both discs (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Versailles 1685](https://archive.org/details/Versailles_1685_CRYO_1996), Cryo, two CDs with files of November 1996
+- [Versailles 1685, Chinese edition](https://archive.org/details/versaill-cht), 1997, two CDs
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -88,6 +91,6 @@ A letter has a header of 10 bytes: height, width, x offset (with sign), y offset
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Versailles_1685>
+- Date: the list of files of [Versailles 1685](https://archive.org/details/Versailles_1685_CRYO_1996); year of the game (1997): <https://en.wikipedia.org/wiki/Versailles_1685>
 - [`cryofont.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/cryomni3d/fonts/cryofont.cpp)
 - [`cryoextfont.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/cryomni3d/fonts/cryoextfont.cpp)

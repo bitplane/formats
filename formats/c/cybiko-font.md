@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Cybiko font
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Files for the Cybiko](https://archive.org/details/cybiko-files): `Classic/apps/b2cv5/fonts/font3x5.fnt` of 14 January 2001, `font4x6.fnt` and `font5x7.fnt` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Files for the Cybiko](https://archive.org/details/cybiko-files), a collection with the maker's kits for programmers, such as `Cybiko_SDK_2010_Std.exe` and `cybiko_sdk_2112_std.exe` in the folder `Classic/windows`, for Windows
+- [Programs from the FTP site](https://archive.org/details/cybiko), installers and programs for the Cybiko and the Cybiko Xtreme
+- [Cybiko Game CD, volume 1](https://archive.org/details/CybikoGAMECDVolume1), 2001
+
+None of them was opened for this page.
 
 ## Related formats
 

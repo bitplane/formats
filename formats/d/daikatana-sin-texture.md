@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Daikatana / SiN texture (SWL)
@@ -51,11 +51,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Files for SiN](https://archive.org/details/sin-files): `sin/base/textures/bank/CP_bankmonitor.swl` and `WL_bankdoor.swl` of 16 October 1998 in `Files/Editing Tools/sintools_full.zip` (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Files for SiN](https://archive.org/details/sin-files), Ritual Entertainment, 1998: the maker's tools for making levels (`sintools_full.zip`) and demos for Windows, Linux and the Mac
+- [SiN, demo](https://archive.org/details/swizzle_demu_Sin), 1998, for Windows
+- [SiN, American edition](https://archive.org/details/SiNUSA), 1998, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # TIL ground tiles (Dark Reign)
@@ -47,11 +47,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Dark Reign](https://archive.org/details/darkreign): `INSTALL/DATA/DARK/GRAPHICS/BARREN.TIL`, `JUNGLE.TIL` and `SNOW.TIL` of 5 September 1997 (not opened)
 
 ## Original software
 
-None recorded yet.
+- [Dark Reign](https://archive.org/details/darkreign), Auran and Activision, 1997, the CD, for Windows
+- [Dark Reign, demo](https://archive.org/details/DarkReignTheFutureofWar_1020), 1997, for Windows
+- [Dark Reign, expansion](https://archive.org/details/Dark_Reign_Expansion_Activision_1998), 1998
+
+None of them was opened for this page.
 
 ## Related formats
 

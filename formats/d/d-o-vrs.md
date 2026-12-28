@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # D.O. VRS picture
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Zatsuon Ryouiki](https://archive.org/details/zathuonryoiki-win), D.O., January 1996, the CD for Windows 95. Whether it holds pictures of this kind was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

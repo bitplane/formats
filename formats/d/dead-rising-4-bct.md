@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Dead Rising 4 BCT texture
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dead Rising 4 at Steam](https://store.steampowered.com/app/543460/Dead_Rising_4/), for Windows, for sale
+
+It was not opened for this page.
 
 ## Related formats
 
