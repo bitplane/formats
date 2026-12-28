@@ -65,6 +65,7 @@ No open reader that draws all of it was found.
 
 - [Format of GEM metafile](http://www.seasip.info/Gem/ff_gem.html)
 - [GEM Metafile file format](https://temlib.org/AtariForumWiki/index.php/GEM_Metafile_file_format), Atari Forum Wiki
+- [GEMVEC.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FGEMVEC%2FGEMVEC.TXT) on the companion CD of the Encyclopedia of Graphics File Formats, 1996: a part of "ST Picture Formats", edited by David Baggett
 
 ## Samples
 
@@ -79,8 +80,6 @@ No open reader that draws all of it was found.
 - An archive.org item with a similar name is only a symbol pack
 - [GEM Draw Plus 2.0](https://archive.org/details/digital-research-gem-draw-plus-release-2.0-2.0-1986-10-english-5.25-360-kb) (October 1986) and [GEM Draw 1.2U](https://archive.org/details/GEMDRAW) (1988, Swedish), for DOS, archive.org
 - [GEM Draw Business Library](https://archive.org/details/DRAW_BUSINESS_LIBRARY): a disk of ready-made pictures for GEM Draw, archive.org
-
-None of them was opened for this page.
 
 ## Related formats
 

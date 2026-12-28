@@ -64,6 +64,7 @@ None recorded yet.
 ## Open questions and notes
 
 - Which program they come from, and how the three differ
+- TrID, a weak source, knows a [KiT Image](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/k/kim-kit.trid.xml) with the ending `.kim`. It begins with `-k3-` in 13 files, and the remark says that KiT was a Japanese program of the PC-98 for presentations, from the middle of the 1990s. Whether that is the same format is not known
 
 ## Sources
 

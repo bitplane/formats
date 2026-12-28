@@ -26,7 +26,7 @@ Outline fonts by Atech Software. The maker's program AllType turned them into Ty
 
 ## How to recognise it
 
-No mark was found.
+No mark was found. TrID knows a second kind of file of the same program, the "FastFont Symbol Set" with the ending `.sym`: a text that begins with `SYMBOL SET =`, from 28 files.
 
 ## Versions and variants
 

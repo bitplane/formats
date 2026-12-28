@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [LUMENA.TXT](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm) (archived copy): Time Arts' own notes; see "File Format For Lumena .CEL File"
 - [Lumena User's Manual for the Mindset](https://archive.org/details/bitsavers_mindset100nual1984_7288516), Time Arts, 1984. Page 4-21 says that cells are saved with the extension `.CEL`, which the program adds itself. It doesn't describe the bytes, so they may differ from those of the later program for the PC
+- [LUMENA.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FLUMENA%2FLUMENA.TXT), the same notes on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 

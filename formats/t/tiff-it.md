@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- TIFF-IT XT by Total Integration: the maker's [download page of 2001](https://web.archive.org/web/20011022035226/http://www.totalint.com:80/support/downloads.asp) has the updates to versions 1.0.1 and 1.0.2, not the whole program
 
 ## Related formats
 

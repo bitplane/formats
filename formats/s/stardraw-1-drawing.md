@@ -55,11 +55,10 @@ None recorded yet.
 - [StarDraw 2.0, German](https://archive.org/details/StarDivisionStarDraw2.0German) (1993) at the Internet Archive, two disk images
 - [StarDraw für Windows](https://archive.org/details/stardivision_stardraw_fuer_windows) at the Internet Archive, five disk images
 
-None of them was opened for this page.
-
 ## Related formats
 
 - [SDA (StarOffice)](../s/sda-staroffice.md): the drawings of StarOffice
+- [StarDraw 2 picture (SGV)](../s/stardraw-2-sgv.md): the drawings of StarDraw 2.0
 
 ## Technical specification
 

@@ -1,7 +1,7 @@
 ---
 id: naplps
 name: "NAPLPS"
-also_known_as: ["North American Presentation Level Protocol Syntax"]
+also_known_as: ["North American Presentation Level Protocol Syntax", "NAP Metafile"]
 kinds: ["vector"]
 extensions: ["nap", "pdi"]
 mime_types: ["image/naplps"]
@@ -55,6 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [NAPLPS File Format Summary](https://www.fileformat.info/format/naplps/egff.htm), from the Encyclopedia of Graphics File Formats
 - [NAPLPS on Wikipedia](https://en.wikipedia.org/wiki/NAPLPS)
 - [NAPLPS Graphics Gains Legs](https://archive.org/details/Boardwatch_Magazine_Vol_06_10_1992_Dec/page/n41/mode/2up), Boardwatch Magazine, December 1992
+- [NAPLPS.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FNAPLPS%2FNAPLPS.TXT): the text by Michael Dillon on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 The standard itself is sold by ANSI and CSA.
 
@@ -63,6 +64,7 @@ The standard itself is sold by ANSI and CSA.
 - [NALPANML.ZIP](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/NALPANML.ZIP), [NAPFNTA.ZIP](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/NAPFNTA.ZIP) and [NAPLPS.ZIP](http://cd.textfiles.com/simtel/simtel20/MSDOS/NAPLPS/NAPLPS.ZIP)
 - pictures in the [TelidonP5.js](https://github.com/n1ckfg/telidon) project
 - [dexvert samples: naplps](https://sembiance.com/fileFormatSamples/image/naplps/)
+- [MEMRA2.NAP](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FNAPLPS%2FMEMRA2.NAP) on the same CD
 
 ## Original software
 
@@ -89,3 +91,4 @@ The file is a row of codes without a header. Special codes switch between text a
 - <https://github.com/n1ckfg/telidon>
 - Date: <http://www.martinreddy.net/gfx/2d/NAP.txt>
 - <https://en.wikipedia.org/wiki/NAPLPS>
+- The name "NAP Metafile" in CorelDRAW: [Creating great Web graphics](https://archive.org/details/creatinggreatweb00mcca_0) (1997), found by full-text search

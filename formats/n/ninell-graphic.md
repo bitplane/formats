@@ -49,6 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: ninellGraphic](https://sembiance.com/fileFormatSamples/image/ninellGraphic/)
+- Many on the CDs of the Polish magazine Secret Service: `Cd/0c/5TH00.NGF` and others on [number 59](https://archive.org/details/secretservice_cdrom_59a) (1998), `Cd/0c/AGE00.NGF` and others on [number 63](https://archive.org/details/secretservice_cdrom_63)
 
 ## Original software
 

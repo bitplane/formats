@@ -55,8 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [The Settlers II: Veni, Vidi, Vici, demos](https://archive.org/details/TheSettlersIIVeniVidiVici_1020) (Blue Byte, 1996, DOS)
 - [Die Siedler II](https://archive.org/details/die-siedler-ii) (1996, DOS): the German CD
 - [The Settlers II: Gold Edition](https://archive.org/details/msdos_The_Settlers_II_Gold_Edition_1997) (1997, DOS)
-
-None of them was opened for this page.
+- [French demo](https://archive.org/details/settlers-fr) (1996, DOS), with `CARRIER.BOB`, `CARRIER2.BOB` and `JOBS.BOB` in `DATA/BOBS`
 
 ## Related formats
 

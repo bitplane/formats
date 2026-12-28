@@ -59,6 +59,7 @@ None recorded yet.
 ## Related formats
 
 - [Interleaf image](../i/interleaf-image.md): pictures of the same program
+- [QuickSilver document](../q/quicksilver-document.md): the documents of the same program, later sold as QuickSilver
 
 ## Technical specification
 

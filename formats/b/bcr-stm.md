@@ -7,8 +7,8 @@ extensions: ["bcr", "bcrf"]
 mime_types: ["application/x-bcr-spm", "application/x-bcrf-spm"]
 platforms: []
 developers: ["Image Metrology"]
-first_released: "<=2005"
-date_basis: "sourced limit: the copyright year in Gwyddion's reader"
+first_released: "<=2001"
+date_basis: "sourced limit: the copyright year of the SPIP 2.2 guide"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "original software"]
 ---
 
 # BCR-STM and BCRF
@@ -50,6 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [bcrfile.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/bcrfile.c), Gwyddion's reader, in a copy of its source on GitHub
 - [BCR.py](https://github.com/ContactEngineering/SurfaceTopography/blob/893f322c7539f19dafd3c945a9ffc853fc05a83a/SurfaceTopography/IO/BCR.py), the reader of SurfaceTopography
+- [SPIP 2.2, User's and Reference Guide](https://archive.org/details/manualzilla-id-6923583) (Image Metrology, copyright 1998 to 2001), chapter "BCR-STM File Format": the header and its fields. It says that the partners of a project on scanning tunnelling microscopy, contract 3423/1/0/184/4/91-BCR-DK(30), developed the format to exchange files between instruments
 
 ## Samples
 
@@ -91,3 +92,4 @@ None recorded yet.
 
 - [bcrfile.c](https://github.com/RubelMozumder/gwyddion-fork/blob/d6e8801fcc1e92c5a753f973744cd114dda171d1/gwyddion/modules/file/bcrfile.c)
 - [BCR.py](https://github.com/ContactEngineering/SurfaceTopography/blob/893f322c7539f19dafd3c945a9ffc853fc05a83a/SurfaceTopography/IO/BCR.py)
+- Date: [SPIP 2.2, User's and Reference Guide](https://archive.org/details/manualzilla-id-6923583)

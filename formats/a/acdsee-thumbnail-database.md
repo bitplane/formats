@@ -59,6 +59,7 @@ None recorded yet.
 
 - [ACDSee 7.0](https://archive.org/details/acdsee_20261212), installer
 - [List of the PsL library, volume 5 number 9](http://cd.textfiles.com/pslv5nv09/FILES.BBS), which has ACDSee 1.5 for 16-bit and 2.1 for 32-bit Windows, both from June 1997. Whether they already kept these files isn't known
+- [ACDSee 12.0.344](https://archive.org/details/acdsee-12-0-344-win-en), installer for Windows
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["specification", "reverse engineering", "second reader", "original software"]
+needs: ["specification", "reverse engineering", "second reader"]
 ---
 
 # Hanako drawing
@@ -81,7 +81,8 @@ This comes from the makers' own pages. No files have been opened to test it.
 
 ## Original software
 
-Hanako by JustSystems. No copy of an old version was found. The free viewer is listed above.
+- Hanako 1.2 and 2.2 for the PC-98, floppy disk images in `Utility.zip` of the [Neo Kobe PC-98 collection](https://archive.org/details/NeoKobe-NecPc-98012017-11-17): `Hanako Ver. 1.2 [FD].zip` and `Hanako Ver. 2.2 [FD].zip`, each in a folder of its name under `[Utility]`
+- The free viewer is listed above
 
 ## Related formats
 

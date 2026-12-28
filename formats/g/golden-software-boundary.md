@@ -56,8 +56,7 @@ Surfer and Grapher by Golden Software.
 
 - [Surfer 6](https://archive.org/details/surfer-6) (1996) and [Surfer 7](https://archive.org/details/surfer-7) (1999) at the Internet Archive
 - [Surfer 9](https://archive.org/details/surfer-9) (version 9.1.352, 2009, for Windows 2000 and later), in the same place
-
-None of them was opened for this page.
+- [Surfer 6.04](https://archive.org/details/SurferforWindowsVer604271997) (July 1997), five floppy disks, in the same place
 
 ## Related formats
 

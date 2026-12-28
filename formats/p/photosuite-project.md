@@ -75,6 +75,7 @@ None found yet.
 - MGI PhotoSuite III Slide Show File (.pzs)
 - MGI PhotoSuite III Album File (.pza)
 - MGI PhotoSuite 1.0/8.0 Album File (.ctf)
+- [LivePix and Live Picture project](../l/livepix-lpi.md): a project file that MGI PhotoSuite used too
 
 ## Technical specification
 

@@ -75,7 +75,7 @@ None of them was opened for this page. The programs can save the picture in othe
 
 ## Related formats
 
-None known.
+- [PhotoFiltre path](../p/photofiltre-path.md): paths saved by PhotoFiltre Studio X
 
 ## Technical specification
 

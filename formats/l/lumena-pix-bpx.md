@@ -44,6 +44,7 @@ No reader that names this format was found. Since `.pix` files from version 3.4 
 - [LUMENA.TXT](https://web.archive.org/web/20181114055656/http://www.fileformat.info/format/lumena/spec/23431e80921549a09268cd1132db4e41/view.htm) (archived copy): Time Arts' own notes
 - [Lumena Paint](https://www.fileformat.info/format/lumena/egff.htm) in the Encyclopedia of Graphics File Formats
 - [Lumena User's Manual for the Mindset](https://archive.org/details/bitsavers_mindset100nual1984_7288516), Time Arts, 1984. Page 4-21 says that pictures are saved with the extension `.PIX` and colour maps with `.MAP`, which the program adds itself. It doesn't describe the bytes, so they may differ from those of the later program for the PC
+- [LUMENA.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FLUMENA%2FLUMENA.TXT), the same notes on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # MetaCard and LiveCode stack
@@ -56,7 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Eleven stacks](https://github.com/thorsted/PRONOM_Research/tree/1da3769e7a1c3596b0746edbaa9e67a271b8fd28/Submissions/LiveCode%20Stack/Samples), one of MetaCard (`mcdemo2.mc`), four of Revolution (`.rev`) and six of LiveCode (`.livecode`), with the version in each name
 
 ## Original software
 

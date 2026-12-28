@@ -40,7 +40,7 @@ None recorded.
 
 ## Documentation
 
-No description was found.
+No description was found. A [ticket of RECOIL](https://sourceforge.net/p/recoil/bugs/86/) about another picture format points to MKIP100 as an image viewer whose source code can be had.
 
 - [MKIP100 at Vector](https://www.vector.co.jp/soft/dos/art/se023766.html), in Japanese
 

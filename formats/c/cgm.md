@@ -82,6 +82,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - <http://cd.textfiles.com/libris/GRAPHICS/CLIP_ART/> → [2738A.ZIP](http://cd.textfiles.com/libris/GRAPHICS/CLIP_ART/2738A.ZIP), [2738B.ZIP](http://cd.textfiles.com/libris/GRAPHICS/CLIP_ART/2738B.ZIP)
 - [CGM Samples](https://archive.org/download/word-perfect-clip-art-premium-mac-win-1994/WordPerfect_ClipArt_Premium_MacWin_1994.iso/)
 - [dexvert samples: cgm](https://sembiance.com/fileFormatSamples/image/cgm/)
+- [ALLPRIMS.CGM](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FCGM%2FALLPRIMS.CGM), [CORVETTE.CGM](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FCGM%2FCORVETTE.CGM) and [TECHDRAW.CGM](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FCGM%2FTECHDRAW.CGM) on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 

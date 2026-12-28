@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "open tool"
 status: researched
-needs: ["date", "reverse engineering", "software that opens it"]
+needs: ["date", "reverse engineering"]
 ---
 
 # SigmaPlot notebook
@@ -46,6 +46,7 @@ SigmaPlot for Windows 1.0 and 2.0 saved `.spw` files, and version 8.0 can still 
 |---|---|
 | SigmaPlot | the original program, sold by Grafiti |
 | Origin | sold by OriginLab; imports the tables |
+| [jnb-recover](https://github.com/edwardsage419/jnb-recover/tree/a79aa4806b97d830cceecf99af1429fe246ed9d1) (Python, MIT licence) | reads the tables and saves them as CSV or JSON |
 | SYSTAT 12 (Windows, closed) | imports the first table of a notebook |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -55,6 +56,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [SigmaPlot 8.0 User's Guide](https://archive.org/details/manualzilla-id-6858864) (2002): what a notebook holds, its extensions, and in an appendix the list of file types in `SPW.INI`
 - [SigmaPlot 8.0 Programming Guide](https://archive.org/details/manualzilla-id-5757824): the parts of a notebook as objects for macros
 - [import-jnb.md](https://github.com/Electrochemistry-Undergrads/OriginRust/blob/24930188f85d795a76ff654ac53b6ab367616756/docs/spec/import-jnb.md), notes on the tables, made with AI help. They rest on the import script that comes with the program Origin.
+- [jnb-recover](https://github.com/edwardsage419/jnb-recover/tree/a79aa4806b97d830cceecf99af1429fe246ed9d1): the source code of a reader for the tables
 
 ## Samples
 
@@ -67,8 +69,6 @@ SigmaPlot. Jandel made it first; SPSS, Systat Software, Inpixon and Grafiti foll
 
 - SigmaPlot 5.05 for Windows (1999) in the folder `SigmaPlot 5.05` of the CD [PC Shop 252](https://archive.org/details/PCSHOP252) at the Internet Archive
 - [SigmaPlot 5.0 for DOS](https://archive.org/details/sigmaplot-5.0-for-dos) (1992) and [SigmaPlot 3.10](https://archive.org/details/sigmaplot-3.10) (1988) are older than the notebooks
-
-None of them was opened for this page.
 
 ## Related formats
 
@@ -123,3 +123,4 @@ Graphs, their axes, lines and symbols are not described.
 - List of files on the CD [PC Shop 252](https://archive.org/details/PCSHOP252)
 - History: [SigmaPlot](https://en.wikipedia.org/wiki/SigmaPlot), Wikipedia.
 - [import-jnb.md](https://github.com/Electrochemistry-Undergrads/OriginRust/blob/24930188f85d795a76ff654ac53b6ab367616756/docs/spec/import-jnb.md)
+- [jnb-recover](https://github.com/edwardsage419/jnb-recover/tree/a79aa4806b97d830cceecf99af1429fe246ed9d1)

@@ -73,11 +73,10 @@ The files of the last three discs were seen in the lists of contents only.
 
 ## Original software
 
-- [PhotoImpact 3.0](https://archive.org/details/PI3CANON) (1996) for Windows. The program was not run
-- [PhotoImpact 4.2](https://archive.org/details/Ulead_PhotoImpact_4.2_-_Windows95-NT_UleadENG-FRE-DE), the CD image itself. It was not opened for this page
+- [PhotoImpact 3.0](https://archive.org/details/PI3CANON) (1996) for Windows
+- [PhotoImpact 4.2](https://archive.org/details/Ulead_PhotoImpact_4.2_-_Windows95-NT_UleadENG-FRE-DE), the CD image itself
 - [PhotoImpact SE 3.02](https://archive.org/details/ulead-photo-impact-se-v-3.02) (1997), [5](https://archive.org/details/ulead-photo-impact-v-5-multi-lang-2000) (2000, several languages), [a download of 2004](https://archive.org/details/tucows_194911_Ulead_PhotoImpact), [10](https://archive.org/details/ulead-photoimpact-10-chinese-cd) (2005, Chinese), [11](https://archive.org/details/ulead-photoimpact-11) and [12 SE](https://archive.org/details/photo-impact-12-se) (2006), all for Windows
-
-None of these was opened for this page.
+- [PhotoImpact XL](https://archive.org/details/photo-impact-xlgerman) (2003, German), for Windows
 
 ## Related formats
 

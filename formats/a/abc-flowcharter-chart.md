@@ -62,7 +62,7 @@ No open reader was found.
 
 ## Documentation
 
-None found yet.
+- [File formats of iGrafx today](https://doc.igrafx.com/docs/desktop-client/desktop-client-what-file-formats-can-igrafx-open-or-read-from-create-or-publish-to): it opens `.flo`, `.abc`, `.af3` and `.af2` as "FlowCharter File"
 
 ## Samples
 
@@ -73,8 +73,6 @@ None found yet.
 - [ABC FlowCharter 1.03](https://archive.org/details/roykore-abc-flowcharter-1.03) (1990) by Roykore, for Windows 2
 - [ABC FlowCharter 2.0, 3.0 and 4.0](https://archive.org/details/micrografx-abc-flow-charter), disks
 - [ABC FlowCharter 4](https://archive.org/details/abc-flowcharter-4) (1995), a CD for 16-bit Windows
-
-None of them was opened for this page.
 
 ## Related formats
 

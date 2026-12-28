@@ -7,8 +7,8 @@ extensions: ["sdf"]
 mime_types: []
 platforms: []
 developers: ["Autodesk"]
-first_released: "<=2006"
-date_basis: "sourced limit: a message on the project's mailing list of July 2006 asks for a description of it"
+first_released: "<=1999"
+date_basis: "sourced limit: Autodesk's page on the SDF Loader, saved in April 1999"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -59,6 +59,7 @@ None recorded yet.
 ## Original software
 
 - Autodesk MapGuide, AutoCAD Map 3D.
+- [Autodesk MapGuide SDF Loader](https://web.archive.org/web/19990429053052/http://www.mapguide.com:80/docs/sdf_load.htm) for Windows 95 and NT, 1999: it made the SDF files for MapGuide Release 4. The saved page describes it. Whether its download was saved was not checked
 
 ## Related formats
 
@@ -133,7 +134,7 @@ The second gives the numbers per point: X and Y, plus 1 if there is a height, pl
 
 ## Sources
 
-- Date: [message of July 2006 on the FDO list](https://lists.osgeo.org/pipermail/fdo-internals/2006-July/000043.html)
+- Date: [Autodesk MapGuide SDF Loader](https://web.archive.org/web/19990429053052/http://www.mapguide.com:80/docs/sdf_load.htm), saved on 29 April 1999; also a [message of July 2006 on the FDO list](https://lists.osgeo.org/pipermail/fdo-internals/2006-July/000043.html)
 - [a copy on GitHub](https://github.com/jumpinjackie/fdo/blob/1aae70d4c2f19bcc8583d428d4c6f7016909dc57/Providers/SDF/Src/Provider/SchemaDb.cpp)
 - [DataIO.cpp](https://github.com/jumpinjackie/fdo/blob/1aae70d4c2f19bcc8583d428d4c6f7016909dc57/Providers/SDF/Src/Provider/DataIO.cpp)
 - [KeyDb.cpp](https://github.com/jumpinjackie/fdo/blob/1aae70d4c2f19bcc8583d428d4c6f7016909dc57/Providers/SDF/Src/Provider/KeyDb.cpp)

@@ -7,8 +7,8 @@ extensions: ["emt", "amt", "amt42", "jmt"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Wilcom"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: a help page of the maker, last changed in October 2002, names `.emt`"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -53,6 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wilcom: supported design files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-6.htm): the table above
 - [Wilcom: where files are kept](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Management/manage_assets/Asset_locations.htm): what `.emt` files are used for
 - [Wilcom Embroidery Web API guide](https://wilcom.com/web-api/developers/guide)
+- Wilcom's converter TrueSizer: [version 7.1](http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179) opens `.emt`, and [version 8.0](http://web.archive.org/web/20060820055629/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=219), a page of April 2003, also opens `.amt`, which it calls "Artista Template"
 
 One search found no layout and no open reader.
 
@@ -78,7 +79,7 @@ No description of the layout was found.
 
 ## Sources
 
-- Date: no source
+- Date: [Wilcom: formats of TrueSizer 7.1](http://web.archive.org/web/20060820055949/http://www.wilcom.com.au/support/truesizer/faq_detail.cfm?id=179)
 - [Wilcom: supported design files](https://docs.wilcom.com/embroiderystudio/28/en/OnlineHelp/Management/formats/formats-6.htm)
 - [Wilcom: where files are kept](https://docs.wilcom.com/embroiderystudio/26/en/OnlineHelp/Management/manage_assets/Asset_locations.htm)
 - [Wilcom Embroidery Web API guide](https://wilcom.com/web-api/developers/guide)

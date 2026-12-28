@@ -70,6 +70,7 @@ There is no original program: this is a standard for exchanging scanned drawings
 
 - [CCITT Group 4](../c/ccitt-group-4.md): the packing of the picture
 - [NIFF](../n/niff-navy-image-file-format.md) and [JEDMICS C4](../j/jedmics-c4.md): types 3 and 4
+- [TRIF tiled raster](../t/trif-tiled-raster.md): another raster format for technical drawings
 
 ## Technical specification
 

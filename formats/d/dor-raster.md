@@ -45,6 +45,7 @@ The Doré library's source code has converters in its `test` folder to [Sun Rast
 - [Doré raster file format](http://netghost.narod.ru/gff2/vendspec/dore/dore.txt), by Steve Hollasch of Kubota Pacific, from the Encyclopedia of Graphics File Formats
 - [Format summary](https://www.fileformat.info/format/dore/egff.htm) from the same book
 - [Doré 6.01 documentation](https://ibiblio.org/pub/packages/development/graphics/Dore/) (`dore601.docs.tar.gz`): chapter 7 of the reference manual covers raster files
+- [DORE.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FDORE%2FDORE.TXT), the same description on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Samples
 

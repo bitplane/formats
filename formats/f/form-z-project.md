@@ -3,9 +3,9 @@ id: form-z-project
 name: "form·Z project"
 also_known_as: ["formZ", "form-Z"]
 kinds: ["3D model or scene"]
-extensions: ["fmz"]
+extensions: ["fmz", "fml"]
 mime_types: []
-platforms: ["Classic Mac OS"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["auto·des·sys"]
 first_released: "1991"
 date_basis: "release of the program"
@@ -36,6 +36,7 @@ A project has no clear mark. The four samples begin with `FF 1F FF 17 FF 1A FF 5
 |---|---|
 | Newer projects, with 2 at offset 64 | corners are 8-byte floats |
 | Older projects, with 1 at offset 64 | corners are 12-byte floats, and the first entry of the corner table is unused |
+| `.fmz` and `.fml` files of version 9 (2019) | version 8 can't read them, says Wikipedia |
 | Libraries, version 2 | the same tables, one set after another for each symbol |
 
 ## What opens it
@@ -143,3 +144,4 @@ Each symbol has a name, a comment of the kind `Creation time : …` and a previe
 
 - Layout: worked out for this page from the samples on DiscMaster, December 2026
 - [Manual of form·Z Free 8](https://archive.org/details/form-z-free-8)
+- [Wikipedia: form·Z](https://en.wikipedia.org/wiki/Form-Z): Windows, the ending `.fml` and version 9

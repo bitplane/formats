@@ -54,6 +54,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- [RLA_SPEC.PS](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FWAVERLA%2FRLA_SPEC.PS), the specification in PostScript, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+
 ### More links
 
 - [Wavefront RLA File Format Summary](https://www.fileformat.info/format/wavefrontrla/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
@@ -61,6 +63,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: rla](https://sembiance.com/fileFormatSamples/image/rla/)
+- [MARBLES.RLA](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FWAVERLA%2FMARBLES.RLA) on the same CD
 
 ## Original software
 

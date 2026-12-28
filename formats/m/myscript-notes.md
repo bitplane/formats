@@ -52,6 +52,8 @@ None recorded yet.
 ## Original software
 
 - [Intellipen Manual and Disk Archive](https://archive.org/details/intellipen-archive), 2008: the CD of MyScript Notes 2.2 for Windows, as it came with the Intellipen digital pen, in the folder `MyScript Notes 2.2 Disk (MS2201)`, and the pen's own software and manual
+- [MyScript Notes 2.2](http://web.archive.org/web/20160914164316/http://acecad.com.tw/download/MyScriptNotes2201.zip), for Windows, from the site of the pen maker AceCad, saved in September 2016
+- `myscriptnotes1808.exe` in the folder `pub/techsupport/io_pen` of [Logitech's download server](https://archive.org/details/logitech-ftp-20250822), a copy of the whole server in one ZIP file
 
 ## Related formats
 

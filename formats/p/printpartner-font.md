@@ -28,6 +28,8 @@ Letters for PrintPartner, a printing program for DOS by Acropolis Software.
 
 Begins with `PrintPartner Fonts v` and a version number, then a line break (TrID, from 38 files).
 
+TrID knows another font of the same program with the same ending, from 12 files. It begins with `Gee! Fonts v`, has a full stop at offset 13 and a line break (`0D 0A`) at offset 15.
+
 ## Versions and variants
 
 The version number is written in the file. Which ones exist was not found. PrintPartner 1.1 and 2.0 both come with fonts. Those with the same name differ in length.
@@ -53,8 +55,6 @@ None found.
 
 - [PrintPartner 2.0](https://archive.org/details/msdos_PP_shareware) (August 1992) and [PrintPartner 1.1](https://archive.org/details/print-partner-v-1.1) (January 1991), with the manual `PP.DOC`, for DOS
 - The [PrintPartner](../p/printpartner.md) page links to more copies. The program was released mainly as freeware.
-
-None of them was opened for this page.
 
 ## Related formats
 

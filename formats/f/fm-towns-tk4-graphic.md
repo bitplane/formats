@@ -7,8 +7,8 @@ extensions: ["tk4"]
 mime_types: []
 platforms: ["FM Towns"]
 developers: ["Karou Uota"]
-first_released: "~1991"
-date_basis: "unsourced estimate"
+first_released: "<=1991"
+date_basis: "sourced limit: the maker's description and the pictures on a free software disc are dated 19 October 1991"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -65,6 +65,5 @@ After the signature: a mode, the width, the height and a 4-byte number smaller t
 
 ## Sources
 
-- Date: no source
-- <https://archive.org/details/fm-towns-free-software-collection-4-disc-1>
+- Date: the file list of [FM Towns Free Software Collection 4](https://archive.org/details/fm-towns-free-software-collection-4-disc-1)
 - [dexvert: `src/format/unsupported.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/unsupported.js)

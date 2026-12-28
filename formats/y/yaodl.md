@@ -47,6 +47,7 @@ None recorded.
 ## Samples
 
 - [Models of powerflip](https://github.com/remileonard/legacy_opengl_demo/tree/d55d81b71c586b715b91b757ccc424764d707a93/data/powerflip): `beethoven.ydl`, `porsche.ydl`, `tricera.ydl`, `x29.ydl` and others
+- [CUBE.YDL](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FSGIYAODL%2FCUBE.YDL), [DOUGHNUT.YDL](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FSGIYAODL%2FDOUGHNUT.YDL) and [XLOGO.YDL](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FSGIYAODL%2FXLOGO.YDL) on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 
@@ -55,8 +56,6 @@ The original Powerflip was not found by name. It was one of the demos of Silicon
 - [SGI Demos (IRIX)](https://archive.org/details/demos.tar)
 - [General and Platform Demos 6.5.12](https://archive.org/details/SGIGeneralPlatformDemos6512)
 - [IRIX 6.5 Applications, June 1998](https://archive.org/details/sgi-irix-6.5-applications-1998-june)
-
-None of them was opened for this page.
 
 ## Related formats
 

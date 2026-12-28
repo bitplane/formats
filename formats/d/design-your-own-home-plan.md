@@ -90,6 +90,7 @@ Starts and ends match in all files. Walls are thick lines without a comment of t
 
 - The other fields of the header.
 - The numbers for plants. The program may have a list of plants with these numbers.
+- TrID, a weak source, knows another drawing of Abracadata with the ending `.aig`. It begins with `Abracadata  drawing` and the bytes `1A 1A` in 2 files. Which program made it is not known
 
 ## Sources
 

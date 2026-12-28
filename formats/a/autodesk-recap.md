@@ -67,6 +67,7 @@ None found. In December 2026 archive.org was searched for ReCap. Autodesk's own 
 - [LAS and LAZ point cloud](../l/las-lidar.md): the open format for the same kind of data.
 - [Leica Cyclone point clouds (PTS, PTX)](../l/leica-pts-ptx.md): scans as text or in a grid.
 - [FARO FLS laser scan](../f/faro-fls.md): scans that ReCap imports.
+- PCG, the Autodesk Indexed Point Cloud, which Revit used before RCP and RCS. It begins with `PCG`: [ArchiveTeam wiki](http://fileformats.archiveteam.org/wiki/AutoDesk_PCG), [three samples](https://github.com/thorsted/PRONOM_Research/tree/1da3769e7a1c3596b0746edbaa9e67a271b8fd28/Submissions/AutoDesk%20Indexed%20Point%20Cloud)
 
 ## Technical specification
 

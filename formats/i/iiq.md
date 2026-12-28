@@ -75,7 +75,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Capture One for the Mac](https://archive.org/details/capture-one-mac), versions 3.7.9 to 15, disk images
 
 ## Related formats
 

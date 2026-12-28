@@ -71,12 +71,13 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - [Manipulating Bitmaps](http://www.x.org/releases/X11R7.7/doc/libX11/libX11/libX11.html#Manipulating_Bitmaps) section of [Xlib - C Language X Interface: X Consortium Standard](http://www.x.org/releases/X11R7.7/doc/libX11/libX11/libX11.html)
+- [XRDBITF.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FXBM%2FXRDBITF.C) and [XWRBITF.C](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FXBM%2FXWRBITF.C): a reader and a writer in C, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ### More links
 
 - [XBM File Format Summary](https://www.fileformat.info/format/xbm/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
 - [Wikipedia article](https://en.wikipedia.org/wiki/X_BitMap)
-- [Image describing XBM format](https://github.com/corkami/pics/blob/master/binary/XBM.png)
+- [Image describing XBM format](https://github.com/corkami/pics/blob/906c60577732694b92fc0b5bb0e15b48e7942812/binary/XBM.png)
 
 ## Samples
 
@@ -84,6 +85,7 @@ Not all of these have been checked against the table above.
 - <http://ftp.x.org/pub/individual/data/xbitmaps-1.1.1.tar.gz>
 - <http://cd.textfiles.com/blackcrawling/ICONS/>
 - [dexvert samples: xbm](https://sembiance.com/fileFormatSamples/image/xbm/)
+- [XLOGO64.XBM](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FIMAGES%2FXBM%2FXLOGO64.XBM) on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 
 ## Original software
 

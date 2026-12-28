@@ -3,7 +3,7 @@ id: abbyy-finereader
 name: "ABBYY Finereader"
 also_known_as: []
 kinds: ["document, catalogue or container"]
-extensions: ["pac", "frdat"]
+extensions: ["pac", "frdat", "blk"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["ABBYY"]
@@ -67,6 +67,8 @@ ABBYY FR 11 - Sample/
 
 By the help of version 12, the program turns documents of older versions into its own form. This can't be undone.
 
+`.blk` is another kind of file: a template that keeps the areas of a page for use on other pages.
+
 ## What opens it
 
 | Program | What it does |
@@ -78,6 +80,7 @@ No open reader was found.
 ## Documentation
 
 - [What is a FineReader document?](https://help.abbyy.com/en-us/finereader/12/batchwork), the maker's help for version 12
+- [Working with area templates](https://help.abbyy.com/en-us/finereader/12/workwithtemplates/), the same help: `.blk`
 
 ### More links
 
@@ -96,8 +99,6 @@ None recorded yet.
 - [FineReader Professional 6.0](https://archive.org/details/ABBYY-FineReader-Professional-6), disc image of 2004. Its `Demo` folders hold TIFF pictures to try the program with, no saved documents.
 - [FineReader 10 Home Edition](https://archive.org/details/abbyy-fine-reader-10-home-edition)
 - [FineReader 11](https://archive.org/details/finereader11), the version of the folder shown above
-
-None of them was opened for this page.
 
 ## Related formats
 

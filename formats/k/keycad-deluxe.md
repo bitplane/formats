@@ -7,8 +7,8 @@ extensions: ["kcw", "mdl"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["The Learning Company"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: the year of KeyCAD Deluxe 3.0"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -58,6 +58,7 @@ This comes from the tool's own source, documentation or format list. The program
 ## Original software
 
 - [KeyCAD 3.0 for Windows at WinWorld](https://winworldpc.com/product/keycad/30-for-windows)
+- [KeyCAD Deluxe 3.0](https://archive.org/details/KEYCADD3), The Learning Company, 1998, a CD for Windows 3.1 and 95
 
 ## Related formats
 

@@ -83,6 +83,7 @@ Lists follow that are only partly understood. The pixels begin at the file size 
 ## Open questions and notes
 
 The colours are in other files, `.hpa`, which begin with `HomeBrew Palette File` (TrID).
+TrID knows a further kind, [HomeBrew Tile](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/h/hti-hb.trid.xml), with the ending `.hti`. It begins with `HomeBrew Tile file` and the byte `1A` in 3 files.
 
 ## Sources
 

@@ -57,6 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [ExtendedBMP.cpp](https://github.com/microsoft/DirectXTex/blob/95231b6eec2af31d74ef71454059efcac9402849/Texconv/ExtendedBMP.cpp), the reader in Microsoft's Texconv. It calls the extension unofficial
 - [DXT compression explained](https://www.fsdeveloper.com/wiki/index.php/DXT_compression_explained), FSDeveloper Wiki
 - [How do I open r8 files?](https://www.avsim.com/forums/topic/76699-how-do-i-open-r8-files/), AVSIM forum: what an R8 file is
+- Articles in the magazine Full Throttle: [February and March 1999](https://archive.org/details/Full_Throttle_V6N1), how to change `.R8` textures by way of BMP; [February and March 2000](https://archive.org/details/full-throttle-v-7-n-1), on the converter EZTexture
 
 ## Samples
 
@@ -115,3 +116,4 @@ Without compression, the wiki gives the size as height x width x bits / 32 x 4.
 - [ExtendedBMP.cpp](https://github.com/microsoft/DirectXTex/blob/95231b6eec2af31d74ef71454059efcac9402849/Texconv/ExtendedBMP.cpp)
 - [DXT compression explained](https://www.fsdeveloper.com/wiki/index.php/DXT_compression_explained)
 - [How do I open r8 files?](https://www.avsim.com/forums/topic/76699-how-do-i-open-r8-files/)
+- Full Throttle, [volume 6 number 1](https://archive.org/details/Full_Throttle_V6N1) and [volume 7 number 1](https://archive.org/details/full-throttle-v-7-n-1)

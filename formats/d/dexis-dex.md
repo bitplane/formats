@@ -43,6 +43,8 @@ None recorded.
 
 - [Manual of DEXIS Release 5](https://archive.org/details/manual_Dexis_Software_Release_5_Users_Manual): the choice of formats, and DEXview with the ending
 - [Manual of DEXIS version 7](https://archive.org/details/manual_Dexis_digital_x-ray_software_version_7_users_manual) (2005): the choice of formats
+- [Manual of DEXIS Release 7](https://archive.org/details/manual_Dexis_Software_Release_7_Users_Manual) (copyright 1994 to 2005): DEXIS stores pictures in its own compressed format, as TIFF or as DICOM
+- [Having trouble opening .DEX files?](https://www.dentalproductsreport.com/view/having-trouble-opening-dex-files-here-s-some-help), Dental Products Report, 18 May 2015: the files hold dental X-ray pictures, and the maker gives the viewer DEXview away
 
 ## Samples
 
@@ -56,8 +58,6 @@ DEXview, the free viewer, was kept from the maker's site:
 
 - [`DEXview_US.zip`, March 2007](http://web.archive.org/web/20070305052703/http://www.dexis.com:80/_index/img/DEXview_US.zip), 753,174 bytes
 - [`DEXview_US.zip`, December 2010](http://web.archive.org/web/20101225050518/http://www.dexis.com/UserFiles/File/sec_support/downloads/DEXview_US.zip), 858,021 bytes
-
-None of them was opened for this page.
 
 ## Related formats
 
@@ -75,3 +75,5 @@ None recorded yet.
 
 - [Manual of DEXIS Release 5](https://archive.org/details/manual_Dexis_Software_Release_5_Users_Manual)
 - [Manual of DEXIS version 7](https://archive.org/details/manual_Dexis_digital_x-ray_software_version_7_users_manual)
+- [Manual of DEXIS Release 7](https://archive.org/details/manual_Dexis_Software_Release_7_Users_Manual)
+- [Having trouble opening .DEX files?](https://www.dentalproductsreport.com/view/having-trouble-opening-dex-files-here-s-some-help)

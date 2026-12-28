@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["rcg"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["Rave", "Sweet Stuff", "Violet Plan"]
+developers: ["Rave", "Violet Plan"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -22,7 +22,7 @@ needs: ["date", "samples", "documentation", "original software"]
 
 # Rave RCG picture
 
-A picture with 24 or 32 bits per pixel from Windows visual novels of Rave. Sweet Stuff and Violet Plan used simpler kinds with the same ending.
+A picture with 24 or 32 bits per pixel from Windows visual novels of Rave. There are two simpler kinds with the same ending, which GARbro calls "Sweet Stuff" and "Violet Plan".
 
 ## How to recognise it
 
@@ -30,7 +30,7 @@ Rave's own kind starts with the bytes `18 00`, then `R1`. The others have no sig
 
 ## Versions and variants
 
-| Kind | Maker | Header | Pixels |
+| Kind | Name in GARbro | Header | Pixels |
 |---|---|---|---|
 | plain | Sweet Stuff | 4 bytes | not packed |
 | R0 | Violet Plan | 8 bytes | plain or in [zlib](https://www.zlib.net/) |
@@ -107,6 +107,7 @@ In R0 and R1 a pixel is red, green, blue, or with opacity: opacity, red, green, 
 ## Open questions and notes
 
 - A search of public code found only ports of this reader.
+- GARbro does not say whether "Sweet Stuff" and "Violet Plan" are makers or games. Rave has a game called Sweet Stuff.
 
 ## Sources
 

@@ -58,8 +58,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Presentation Kit 3.0](https://archive.org/details/action-3.0), inside `ACTION_3.0.iso`: `ACTION30/SAMPLE.ACT`, five `.STA` files such as `RESUME.STA`, and templates (`.TPL`) in `ACTION30/TEMPLATE`
 - [Action! 2.5 SE and ClipMedia 2 SE](https://archive.org/details/Macromedia_Action_2.5SE_ClipMedia_2_SE_-_Win31_ENG), inside the disc image: `ACTIONSE/SAMPLE.ACT` and templates (`.TPL`)
 
-Neither was opened for this page.
-
 ## Original software
 
 - [WinWorld: Macromedia Action! 1.0](https://winworldpc.com/product/action)
@@ -72,7 +70,7 @@ None of the four copies at the Internet Archive was opened for this page.
 
 ## Related formats
 
-None known.
+- [Macromedia Director movie](../m/macromedia-director-movie.md): another program of the same maker, whose Windows files also begin with `XFIR`
 
 ## Technical specification
 

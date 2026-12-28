@@ -79,8 +79,12 @@ This comes from an independent secondary source. No files have been opened to te
 ## Original software
 
 - [AutoSketch 10](https://archive.org/details/autosketch10) (2008), Windows, archive.org, which also has AutoSketch 9. Versions 8, 9 and 10 can save DWG.
-- AutoSketch 2 demo, Windows: `SKETCH.EXE` in `Cadterns.CAB`, inside the [setup of CADTERNS 5.0.34](https://web.archive.org/web/20060529002737id_/http://www.cadterns.com/_Version_5/5_0_34.exe) (2006). Not run for this page.
+- AutoSketch 2 demo, Windows: `SKETCH.EXE` in `Cadterns.CAB`, inside the [setup of CADTERNS 5.0.34](https://web.archive.org/web/20060529002737id_/http://www.cadterns.com/_Version_5/5_0_34.exe) (2006)
 - [QuickCAD 8](https://archive.org/details/quickcad) (2001), Windows, archive.org
+- [AutoSketch for DOS, three floppy disks](https://archive.org/details/autosketch-disks) with files of 1989 and 1990. The list on the page names drawings too
+- [AutoSketch 3 for DOS](https://archive.org/details/autodesk-autosketch-version-3), four floppy disks
+- [AutoSketch 2.0 for Windows](https://archive.org/details/auto-sketch-2.0-de), German, 1994
+- [Demo of AutoSketch](https://archive.org/details/AUTOSKET) for DOS, 1989. It only shows what the program can do
 
 ## Related formats
 

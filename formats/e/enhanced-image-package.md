@@ -59,6 +59,7 @@ None found yet.
 ## Original software
 
 - [Capture One](https://en.wikipedia.org/wiki/Capture_One), Windows and macOS; writes the format
+- [Capture One for the Mac](https://archive.org/details/capture-one-mac), versions 3.7.9 to 15, disk images
 
 ## Related formats
 

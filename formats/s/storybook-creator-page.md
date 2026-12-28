@@ -3,7 +3,7 @@ id: storybook-creator-page
 name: "Storybook Creator page template"
 also_known_as: ["PAGE", "Artisan page template"]
 kinds: ["document, catalogue or container"]
-extensions: ["page"]
+extensions: ["page", "sbpage"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Creative Memories"]
@@ -30,7 +30,9 @@ Only the ending is known.
 
 ## Versions and variants
 
-None recorded. Artisan has other files whose start is known:
+- `.sbpage`: a single page saved without a project folder, new in Storybook Creator 4.0 of October 2011
+
+Artisan has other files whose start is known:
 
 | Ending | What it is | Start |
 |---|---|---|
@@ -59,7 +61,8 @@ None recorded yet.
 
 ## Original software
 
-- [Creative Memories Storybook Creator Plus 3.0](https://archive.org/details/creative-memories-storybook-creator-plus-3.0-3.0-2010-01-english-cd) (January 2010) for Windows, an image of the disc. It was not unpacked for this page
+- [Creative Memories Storybook Creator Plus 3.0](https://archive.org/details/creative-memories-storybook-creator-plus-3.0-3.0-2010-01-english-cd) (January 2010) for Windows, an image of the disc
+- [Storybook Creator 2](https://archive.org/details/storybook-creator-2) (2005) by Mediascope, for Windows
 
 ## Related formats
 
@@ -80,3 +83,4 @@ The bytes aren't described anywhere that was found. The `.paaf` files are ZIP ar
 - [the other `.pakit`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/pakit-ccpkpstm.trid.xml)
 - [`.paaf`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/paaf.trid.xml)
 - [`.skinx`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/skinx-fa.trid.xml)
+- [Storybook Creator 4.0](https://funscrapmom.wordpress.com/2011/10/03/storybook-creator-4-0-available-today/), a report of October 2011: `.sbpage`
