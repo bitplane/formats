@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q506636"]
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -54,6 +54,11 @@ None recorded yet.
 ## Original software
 
 - Archicad; Windows, macOS; full program, sold
+- [Archicad 6.0](https://archive.org/details/arc-6s.011) (1998), for Windows 95 and 98 and for Mac OS 7.6 to 9.1
+- [ArchiCAD 7.0](https://archive.org/details/archicad7) (2002), the 20th Anniversary Edition with a second CD. It needs its hardware key, a WibuKey
+- [ArchiCAD 13, Polish](https://archive.org/details/archicad13-pl) (build 3013, October 2009), for Windows XP to 7
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -74,3 +79,6 @@ Not written yet.
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/2DL), CC0
 - <https://helpcenter.graphisoft.com/user-guide/65750/>
 - [Wikipedia: Archicad](https://en.wikipedia.org/wiki/ArchiCAD)
+- [Archicad 6.0](https://archive.org/details/arc-6s.011)
+- [ArchiCAD 7.0](https://archive.org/details/archicad7)
+- [ArchiCAD 13, Polish](https://archive.org/details/archicad13-pl)

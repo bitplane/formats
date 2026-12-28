@@ -47,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [TMSat, with its cameras](https://www.fplib.org/partners/mwade/details/tmsat.htm)
 
-PNGCrushCS names the help text of the program CCD Display by Colin Hurst as its source. That text was not found.
+PNGCrushCS names the help text of the program CCD Display by Colin Hurst as its source. That text was not found. [AMSAT News Service, 6 July 1997](https://archive.org/details/amsat-news-service-1997-07-06-ans-187) tells that CCD Display was already used in 1997 to look at the raw pictures of other satellites with the same kind of radio link, such as UO-22 and KO-23.
 
 ## Samples
 
@@ -75,3 +75,4 @@ None recorded yet.
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/TmSat`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/TmSat)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 439
 - <https://www.fplib.org/partners/mwade/details/tmsat.htm>
+- [AMSAT News Service, 6 July 1997](https://archive.org/details/amsat-news-service-1997-07-06-ans-187)

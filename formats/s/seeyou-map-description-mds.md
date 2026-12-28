@@ -7,7 +7,7 @@ extensions: ["mds"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Naviter"]
-first_released: "<=2012"
+first_released: "<=2007"
 date_basis: "sourced limit: the date of the oldest description"
 registry_ids:
   just_solve: ""
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -43,6 +43,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [SeeYou Help](http://download.naviter.com/docs/seeyou.pdf), 1995–2012, by Naviter: the section on raster maps explains the file.
+- [SeeYou user manual, December 2007](https://archive.org/details/manualzilla-id-5797776), by Naviter: has the same section on map description files
 
 ## Samples
 
@@ -75,5 +76,5 @@ The pictures are BMP or JPG, and north must be at the top. The manual recommends
 
 ## Sources
 
-- Date: the manual names the years 1995 to 2012.
+- Date, as a limit: [SeeYou user manual, December 2007](https://archive.org/details/manualzilla-id-5797776), updated 13 December 2007
 - [SeeYou Help](http://download.naviter.com/docs/seeyou.pdf)

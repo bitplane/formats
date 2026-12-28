@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [US patent 9877031](https://patents.google.com/patent/US9877031), Pitney Bowes, filed in 2016 with a priority date of 29 April 2015: how the file is built, without a table of bytes
 - [MapInfo MRR, GDAL driver](https://du8h850wz9371.cloudfront.net/product-downloads/mapinfo-pro/sdks/MRR_GDAL_MAY2022/mrr.pdf), Precisely: what a file can hold and what the driver leaves out
 - [Pitney Bowes Multi-Resolution Raster (MRR) reader](https://docs.safe.com/fme/2021.2/html/FME_Desktop_Documentation/FME_ReadersWriters/mrr/mrr.htm) in the manual of FME: a short overview
+- [Spectrum Spatial guide](https://archive.org/details/manualzilla-id-5893603), 2015, archive.org: the maker's map server reads `.mrr` files, on 64-bit Windows and some Linux systems
 
 ## Samples
 
@@ -96,3 +97,4 @@ With multi-resolution tiles, the cell size of a tile must be a whole multiple of
 - Date: [US patent 9877031](https://patents.google.com/patent/US9877031), priority date
 - [MapInfo MRR, GDAL driver](https://du8h850wz9371.cloudfront.net/product-downloads/mapinfo-pro/sdks/MRR_GDAL_MAY2022/mrr.pdf)
 - [Pitney Bowes Multi-Resolution Raster (MRR) reader](https://docs.safe.com/fme/2021.2/html/FME_Desktop_Documentation/FME_ReadersWriters/mrr/mrr.htm)
+- [Spectrum Spatial guide](https://archive.org/details/manualzilla-id-5893603)

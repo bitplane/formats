@@ -5,10 +5,10 @@ also_known_as: ["Northgate StruMap", "SGF", "SGX"]
 kinds: ["vector", "scientific or geospatial"]
 extensions: ["sgf", "sgx"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Northgate"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1993"
+date_basis: "sourced limit: an advertisement for the program in a yearbook"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "documentation", "platform", "second reader"]
+needs: ["date", "samples", "documentation", "second reader"]
 ---
 
 # StruMap
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-StruMap.
+StruMap. An advertisement in the yearbook for 1992/3 says that it runs on PCs with Windows 3 and takes all map formats of the Ordnance Survey.
 
 ## Related formats
 
@@ -76,6 +76,6 @@ None.
 
 ## Sources
 
-- Date: no source
+- Date: [Geographic Information 1992/3](https://archive.org/details/geographicinform0000unse_j4t3), as a limit. Only a search result of the book was seen
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/strumap/strumap.htm)
 - [on its shapes](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/strumap/Feature_Representation.htm)

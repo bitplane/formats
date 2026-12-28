@@ -7,15 +7,15 @@ extensions: ["ucls", "useq"]
 mime_types: []
 platforms: ["Java"]
 developers: ["ObjectAid"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2015"
+date_basis: "sourced limit: a study found the ending on GitHub in the years from 2008 to 2015"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "second reader"]
 ---
@@ -84,6 +84,6 @@ At the end `classifier-display` and `association-display` hold the settings for 
 
 ## Sources
 
-- Date: no source
+- Date: [A study of UML files on GitHub, IEEE, 2025](https://archive.org/details/icse_uml), as a limit. It says that `.ucls` started to become popular between 2008 and 2015
 - [ObjectAid](https://github.com/iblasquez/tuto_ModelisationUML/blob/358d6b51a7a640896f3da75e319ebeac985c9dc9/ObjectAid/README.md)
 - [filesystem-class-diagram.ucls](https://github.com/OpenSoftwareSolutions/Teamshare/blob/108d5673ec9419a1bd5e9f2d376dc2390d3f4128/DomainModel/src/filesystem/filesystem-class-diagram.ucls)

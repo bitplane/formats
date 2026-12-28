@@ -62,7 +62,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- [simplediagrams-file-formats](https://github.com/mcquilleninteractive/simplediagrams-file-formats), example documents of the maker.
+- [simplediagrams-file-formats](https://github.com/mcquilleninteractive/simplediagrams-file-formats/tree/96b32d2d680ce0db2d5fc2da615d9511dafe274f), example documents of the maker.
 
 ## Original software
 

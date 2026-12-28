@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["IGC Technology"]
-first_released: ""
-date_basis: ""
+first_released: "1987"
+date_basis: "sourced: a magazine of 1988 says that the Macintosh version came out in the fall of 1987"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "versions"]
+needs: ["samples", "versions"]
 ---
 
 # PEGASYS drawing
@@ -39,6 +39,9 @@ Only the original program is known.
 ## Documentation
 
 None found for the format. The [read-me of the PEGASYS II demo](https://discmaster.textfiles.com/browse/8166/Educorp2Compilation.sit/educorp2/Demos/PEGASYS%20II%20Demo) describes the products.
+- [Verbum 2.3, 1988](https://archive.org/details/verbum203unse): PEGASYS stands for Professional Engineering Graphics Application System. It had run on Apollo workstations and Unix since 1983 and was written anew for the Macintosh. Flat and solid shapes are kept in the same file, and there were translators to IGES, IGDS and DXF
+- [MacWEEK, volume 3, number 19, 1989](https://archive.org/details/mac-week-v-3-n-19), a review. It gives early 1988 for the Macintosh version
+- [Program guide of the Macworld Expo in Boston, August 1988](https://archive.org/details/1988-08-macworld-boston-program-guide): the three versions compared
 
 ## Samples
 
@@ -111,3 +114,6 @@ Groups, one after the other. Each has a header of 24 bytes, of which the second 
 
 - Layout: worked out for this page from the sample on DiscMaster, December 2026
 - Company and products: read-me of the PEGASYS II demo
+- Date: [Verbum 2.3, 1988](https://archive.org/details/verbum203unse)
+- [MacWEEK, volume 3, number 19, 1989](https://archive.org/details/mac-week-v-3-n-19)
+- [Program guide of the Macworld Expo in Boston, August 1988](https://archive.org/details/1988-08-macworld-boston-program-guide)

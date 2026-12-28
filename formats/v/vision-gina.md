@@ -7,8 +7,8 @@ extensions: ["gia"]
 mime_types: []
 platforms: []
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: news of Vision 2.0, probably the same program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-- Vision*, a geographic information system
+- Vision*, a geographic information system. It is probably the Vision of GeoVision Systems in Denver, which announced version 2.0 in July 1992. That one could keep its maps in Oracle and Ingres databases
 
 ## Related formats
 
@@ -67,9 +67,9 @@ The layout is not known. PCI's page names the parts:
 
 ## Open questions and notes
 
-None recorded yet.
+- Whether the Vision of GeoVision Systems is the same program as Vision* is not proven. Its news does not name GINA
 
 ## Sources
 
-- Date: no source
+- Date: [Computerworld, 13 July 1992](https://archive.org/details/sim_computerworld_1992-07-13_26_28), news of Vision 2.0, as a limit for the program
 - [Vision* GINA (GIA)](https://catalyst.earth/catalyst-system-files/professional-help/references/gdb_r/gdb3N296.html)

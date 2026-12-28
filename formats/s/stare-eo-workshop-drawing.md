@@ -46,6 +46,8 @@ The program's settings are in a different file, `.cfg`, which starts with `Stare
 
 No description by the maker was found.
 
+- [North Texas PC News, June 1994](https://archive.org/details/north-texas-pc-users-group-1994-06): a review of version 1.21. At each start the program asks a question that only someone who can see its pictures in depth can answer
+
 - [Stare-EO Workshop, `READ.ME`](https://archive.org/details/stare-eo-workshop): on the disk. It tells about the changes in the program, not about the file
 - [TrID's definition of the drawing](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/stw-drw.trid.xml) and [of the settings](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/cfg-stw.trid.xml)
 
@@ -101,3 +103,4 @@ The last 8 bytes of a plain shape or a polygon are two addresses in the memory o
 - [Stare-EO Workshop, `READ.ME`](https://archive.org/details/stare-eo-workshop)
 - [TrID's definition of the drawing](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/stw-drw.trid.xml)
 - [of the settings](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/cfg-stw.trid.xml)
+- [North Texas PC News, June 1994](https://archive.org/details/north-texas-pc-users-group-1994-06)

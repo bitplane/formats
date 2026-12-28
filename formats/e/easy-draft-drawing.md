@@ -7,15 +7,15 @@ extensions: []
 mime_types: []
 platforms: ["DOS"]
 developers: []
-first_released: ""
-date_basis: ""
+first_released: "<=1993"
+date_basis: "sourced limit: the files of version 1.4 are from December 1992 to February 1993"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "developer"]
 ---
@@ -30,7 +30,7 @@ Files are called `DW1`, `DW2` and so on, objects `OBJ1`, `OBJ2` and so on, both 
 
 ## Versions and variants
 
-All samples come with the same version. Its manual says 2.6 and its title screen 2.8.
+All samples that were read come with the same version. Its manual says 2.6 and its title screen 2.8.
 
 ## What opens it
 
@@ -43,10 +43,12 @@ The program's `EDRAFT.DOC` explains how to draw, not the files.
 ## Samples
 
 - 8 drawings, 41 objects and 45 characters in `cad109.zip` of [CAD Tools](https://discmaster.textfiles.com/browse/6432/) on DiscMaster
+- Five drawings, `DW1` to `DW5`, and more than 20 objects in the package of [Easy Draft 1.4](https://archive.org/details/EDRAFT14_ZIP). Known from the list of the archive; they were not opened
 
 ## Original software
 
 - Easy Draft 2.6 or 2.8, a freeware version, in the same archive
+- [Easy Draft 1.4](https://archive.org/details/EDRAFT14_ZIP) (1993), archive.org
 
 ## Related formats
 
@@ -116,3 +118,4 @@ Colours 1 to 15 are the usual ones of EGA. 16 to 30 are the same as dotted lines
 ## Sources
 
 - Layout: worked out for this page from the samples on DiscMaster and from drawings made in the program, December 2026
+- Date, as a limit: [Easy Draft 1.4](https://archive.org/details/EDRAFT14_ZIP), by the dates in its list of files

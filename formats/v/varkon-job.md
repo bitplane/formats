@@ -7,8 +7,8 @@ extensions: ["res", "mbo", "job", "rit", "mbs"]
 mime_types: []
 platforms: ["Linux", "Unix"]
 developers: ["Microform AB", "Örebro University"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: version 1.15B for Linux"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -46,7 +46,7 @@ None of them begins with a fixed text.
 
 ## Versions and variants
 
-Only files of version 1.15B for Linux (1997) were looked at. Version 1.18A of 2004 is free software. Records are laid out like the memory of a C program, so files from other kinds of computers may differ.
+Only files of version 1.15B for Linux (1997) were looked at. Version 1.18A of 2004 is free software, and so is 1.19E of 2012. Records are laid out like the memory of a C program, so files from other kinds of computers may differ.
 
 ## What opens it
 
@@ -66,6 +66,7 @@ None were found.
 
 - Varkon 1.15B for Linux, on a CD of the magazine CHIP, on [DiscMaster](https://discmaster.textfiles.com/browse/12772/). It is a limited version for trying out
 - [Source code and manuals of version 1.18A](https://sourceforge.net/projects/varkon/)
+- [Varkon 1.19E](https://archive.org/details/varkon1.19e) (2012), source code and program, archive.org. It was not opened for this page
 
 ## Related formats
 
@@ -220,3 +221,4 @@ A view has a name of 16 bytes, at 20 the direction from which one looks as three
 
 - <https://sourceforge.net/projects/varkon/>
 - Experiments with version 1.15B
+- [Varkon 1.19E](https://archive.org/details/varkon1.19e)

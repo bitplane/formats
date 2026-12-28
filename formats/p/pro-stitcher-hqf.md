@@ -7,8 +7,8 @@ extensions: ["hqf", "hqv", "hqa"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Handi Quilter"]
-first_released: ""
-date_basis: "in a manual of April 2011, which is a limit; no first date found"
+first_released: "<=2010"
+date_basis: "sourced limit: a manual of August 2010"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -90,7 +90,8 @@ Which way is up, and how a curve or a change of thread would look, isn't known. 
 
 ## Sources
 
-- Date: <https://www.sewingmachinesplus.com/media/products/handi_quilter/HQ_Pro-Stitcher_User_Manual-04-27-11-WEB.pdf> (the manual of April 2011 has HQF, which is a limit)
+- Date, as a limit: [HQ Pro-Stitcher user manual, 2010](https://archive.org/details/manualzilla-id-6872511), dated 19 August 2010, which shows a design called `Pine Tree.hqf`
+- <https://www.sewingmachinesplus.com/media/products/handi_quilter/HQ_Pro-Stitcher_User_Manual-04-27-11-WEB.pdf> (the manual of April 2011 has HQF, which is a limit)
 - [Pro-Stitcher Premium: reference manual](https://www.sewingmachinesplus.com/media/products/handi_quilter/pro-stitcher-premium/Pro-Stitcher_PREMIUM_Reference_Manual.pdf) (PDF)
 - [Art and Stitch: list of changes](https://cdn.sewingmachinesplus.com/media/products/handi_quilter/hq-qm20807-artnstitch-software/moreinfo/artandstitch_versionhistory.pdf) (PDF)
 - [EmbroidePy samples: random1-me.hqf](https://github.com/EmbroidePy/samples/blob/6e65f1ae8599b1e04d3e082aae1b86abed52ec9e/random1-me.hqf), for the lines

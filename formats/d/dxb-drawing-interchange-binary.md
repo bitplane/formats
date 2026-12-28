@@ -7,8 +7,8 @@ extensions: ["dxb"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Autodesk"]
-first_released: "~1983"
-date_basis: "estimate, with a sourced limit of >=1982"
+first_released: "<=1988"
+date_basis: "sourced limit: a book on AutoCAD explains the DXBIN command"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -63,7 +63,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/AutoCAD>
+- Date, as a limit: [Learning CAD with AutoCAD, 1988](https://archive.org/details/learningcadwitha0000dasm). Only a search result of the book was seen
+- <https://en.wikipedia.org/wiki/AutoCAD>
 - <https://help.autodesk.com/cloudhelp/2016/ENU/AutoCAD-Core/files/GUID-9EB8FC2A-50E9-4555-8ADD-80DB8D4DE8AB.htm>
 - <https://www.fileformat.info/format/dxf/egff.htm>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (AutoCAD Drawing Exchange Binary Format (v1.0))

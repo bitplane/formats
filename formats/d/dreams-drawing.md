@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Innovative Data Design"]
-first_released: ""
-date_basis: ""
+first_released: "<=1989"
+date_basis: "sourced limit: a catalogue of 1989 lists the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -30,7 +30,7 @@ Begins with `PHDCDR`. The Macintosh file type is `PHDC` and the creator `PHNX`.
 
 ## Versions and variants
 
-Only one sample was found, from version 1.0.
+Only one sample was found, from version 1.0. The brochure of version 1.1 says that the program saves drawings in the Dreams format, as PICT 2 or as stationery, and that a tool turns MacDraft drawings into Dreams ones.
 
 ## What opens it
 
@@ -38,7 +38,9 @@ Only the original program is known.
 
 ## Documentation
 
-None found.
+None found for the format.
+
+- [Dreams brochure](https://archive.org/details/TNM_Dreams_precision_drawing_and_drafting_tools_V_20170827_0365) by Innovative Data Design, for version 1.1, without a date
 
 ## Samples
 
@@ -118,3 +120,5 @@ All 40 groups name objects that exist. Where an object names a group, that exist
 ## Sources
 
 - Layout: worked out for this page from the sample on DiscMaster, December 2026
+- Date, as a limit: [NeXT Software and Peripherals, Fall 1989](https://archive.org/details/nextsoftwareandperipheralsfall1989), which announces Dreams for NeXT computers
+- [Dreams brochure](https://archive.org/details/TNM_Dreams_precision_drawing_and_drafting_tools_V_20170827_0365)

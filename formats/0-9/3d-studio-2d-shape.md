@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["threeDStudio2DShape"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
@@ -47,10 +47,12 @@ No open reader for the full picture was found.
 ## Samples
 
 - [El gran libro del 3D Studio 4](https://archive.org/details/el-gran-libro-del-3-d-studio-4), the CD of a Spanish book of 1995: nine files in `3DS4/SHAPES`, such as `ZAHNRAD.SHP`. They were not opened for this page
+- [3D Studio Release 4](https://archive.org/details/autodesk-3-d-studio-4.1c-3.5): 23 files in `SHAPES` of `3DSTUDIO.ZIP`, dated October and November 1994, such as `APPLE.SHP` and `USA.SHP`. Known from the list of the archive; they were not opened
 
 ## Original software
 
 - 3D Studio Release 3 (1993); DOS; full program
+- [3D Studio Release 4](https://archive.org/details/autodesk-3-d-studio-4.1c-3.5) and 4.1c for DOS (1994), on images of ten disks and as an installed copy. It needs the hardware key that came with it. It was not opened for this page
 
 ## Related formats
 
@@ -75,3 +77,4 @@ None recorded yet.
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `3D Studio Shape`
 - [Inside 3D Studio Release 3, 1994](https://archive.org/details/Inside3DStudioR3)
 - [El gran libro del 3D Studio 4, CD, 1995](https://archive.org/details/el-gran-libro-del-3-d-studio-4)
+- [3D Studio Release 4](https://archive.org/details/autodesk-3-d-studio-4.1c-3.5)

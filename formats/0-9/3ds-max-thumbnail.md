@@ -52,7 +52,7 @@ None found yet.
 
 ## Samples
 
-None recorded yet.
+- [3D Studio MAX 1.0](https://archive.org/details/3dsmax1): 123 scenes that came with the program, such as `3DSMAX/SAMPLES/SCENES/TUT2_1.MAX`. Known from the list of the disc; whether they hold a preview was not looked at
 
 ## Original software
 

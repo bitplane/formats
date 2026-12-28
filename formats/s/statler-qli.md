@@ -7,8 +7,8 @@ extensions: ["qli"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Gammill"]
-first_released: ""
-date_basis: "in a manual of April 2011, which is a limit; no first date found"
+first_released: "<=2009"
+date_basis: "sourced limit: manuals of 2009"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -56,6 +56,7 @@ This comes from the tool's own documentation or format list. Whether the program
 
 - [Galil: command reference for the DMC-40x0](https://loen.ucolick.org/K1DM3/docs/SelectedVendorDocs/Galil/DMC40x0-CmdRef-2017-01.pdf) (PDF), for the commands. It doesn't mention quilting
 - [Art and Stitch: list of changes](https://cdn.sewingmachinesplus.com/media/products/handi_quilter/hq-qm20807-artnstitch-software/moreinfo/artandstitch_versionhistory.pdf) (PDF), on arcs and pauses
+- [CreativeStudio user manual V1.2.0](https://archive.org/details/manualzilla-id-5833243) (2009), [CreativeStudio V2.0.0 complete manual](https://archive.org/details/manualzilla-id-5804335) (May 2009) and [CreativeStudio 6.0 user manual](https://archive.org/details/manualzilla-id-5773291) (January 2015), by Gammill: how to use the program that drives the machine. They explain the ending as "quilt language" and list the other files it takes: `.csq`, `.csqx`, `.dxf`, `.pat` and `.patx`. The layout of the lines isn't described
 
 ## Samples
 
@@ -98,8 +99,11 @@ Galil's controller passes over comments, but the files use a few between sequenc
 
 ## Sources
 
-- Date: <https://www.sewingmachinesplus.com/media/products/handi_quilter/HQ_Pro-Stitcher_User_Manual-04-27-11-WEB.pdf> (the Pro-Stitcher manual of April 2011 has it, which is a limit)
+- Date, as a limit: [CreativeStudio V2.0.0 complete manual](https://archive.org/details/manualzilla-id-5804335), of May 2009
+- <https://www.sewingmachinesplus.com/media/products/handi_quilter/HQ_Pro-Stitcher_User_Manual-04-27-11-WEB.pdf> (the Pro-Stitcher manual of April 2011 has it, which is a limit)
 - [Galil: command reference for the DMC-40x0](https://loen.ucolick.org/K1DM3/docs/SelectedVendorDocs/Galil/DMC40x0-CmdRef-2017-01.pdf) (PDF)
 - [TrID: file types by ending](https://mark0.net/soft-trid-deflist-q.html)
 - [Anne Bright: which file to choose](https://annebrightdesigns.com/product/dan-de-lion/)
 - [Pro-Stitcher Premium: reference manual](https://www.sewingmachinesplus.com/media/products/handi_quilter/pro-stitcher-premium/Pro-Stitcher_PREMIUM_Reference_Manual.pdf) (PDF)
+- [CreativeStudio user manual V1.2.0](https://archive.org/details/manualzilla-id-5833243)
+- [CreativeStudio 6.0 user manual](https://archive.org/details/manualzilla-id-5773291)

@@ -7,15 +7,15 @@ extensions: ["cps"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["PAFEC Ltd."]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1988"
+date_basis: "sourced limit: the date that version 3.1B shows"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions"]
 ---

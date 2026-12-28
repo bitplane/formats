@@ -43,6 +43,7 @@ None recorded.
 No description was found.
 
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/x/xft-3dfont.trid.xml), from 26 files
+- [Expert Software catalog, 1997](https://archive.org/details/1997-expert-software-catalog), by the maker: an advertisement for the program
 
 ## Samples
 
@@ -72,3 +73,4 @@ None recorded yet.
 - Date: [3D Font Creator](https://archive.org/details/3DFont), dated 1997
 - [A second CD](https://archive.org/details/excatv-2): its text files
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/x/xft-3dfont.trid.xml)
+- [Expert Software catalog, 1997](https://archive.org/details/1997-expert-software-catalog)

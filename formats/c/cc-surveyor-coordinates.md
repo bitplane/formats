@@ -7,15 +7,15 @@ extensions: ["ccc", "ccx", "lay", "net", "set", "tic"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["CIVILcomp"]
-first_released: ""
-date_basis: "no source; the shareware copy of version 4 is dated January 1991"
+first_released: "<=1989"
+date_basis: "sourced limit: a magazine lists version 1.008W"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date"]
 ---
@@ -30,7 +30,7 @@ Text. Files of version 4 begin with the line `4,0,0`, and then have lines with a
 
 ## Versions and variants
 
-Only version 4 was seen. The manual doesn't describe others.
+Only version 4 was seen. The manual doesn't describe others. Lists of the PC-SIG disks name 1.008W (1989) and 2.5.
 
 ## What opens it
 
@@ -130,3 +130,5 @@ One point on each line: number, north, east, height, description, with commas. -
 
 - `CC-COGO.TXT` and `CC-PLOT.TXT` of CC-SURVeyor 4, January 1991
 - Surveys made in the shareware version for this page, December 2026
+- Date, as a limit: [PC News, no. 16](https://archive.org/details/pcnews-16), of 1989, lists version 1.008W on PC-SIG disk 926
+- [MUG Copenhagen, 1991, no. 4](https://archive.org/details/mug-copenhagen-1991-4), which lists version 2.5

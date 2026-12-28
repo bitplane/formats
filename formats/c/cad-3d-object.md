@@ -7,8 +7,8 @@ extensions: ["3d2", "3d"]
 mime_types: []
 platforms: ["Atari ST"]
 developers: ["Tom Hudson", "Antic Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1986"
+date_basis: "sourced limit: an advertisement for the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -153,6 +153,7 @@ A triangle is a byte 3, a byte with the sides in the upper half and the colour i
 
 ## Sources
 
+- Date, as a limit: [STart, issue 1, 1986](https://archive.org/details/STart-Magazine-Issue-01), which has an advertisement for CAD-3D. It also says that Tom Hudson was still completing the program
 - <https://paulbourke.net/dataformats/3d2/>
 - <https://discmaster.textfiles.com/search?format=cyberStudioCAD3D>
 - [dexvert](https://github.com/Sembiance/dexvert), which names the format `cyberStudioCAD3D`

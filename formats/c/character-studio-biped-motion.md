@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["characterStudioThumbnail"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -48,10 +48,14 @@ None found yet.
 ## Samples
 
 - [dexvert samples: characterStudioThumbnail](https://sembiance.com/fileFormatSamples/image/characterStudioThumbnail/)
+- [Character Studio 1.0](https://archive.org/details/kinetixcharacterstudio1.0): `BALLET.BIP`, `CATWALK.BIP`, `WALK.BIP` and others in `SAMPLES/CSTUDIO`, and more in `TUTORIAL/CSTUDIO` of its ZIP file. There are also figures (`.FIG`) and footsteps (`.STP`). Known from the list of the archive; they were not opened
 
 ## Original software
 
 - [Character Studio Release 2](https://archive.org/details/Character_Studio_Discreet_Release_2_13902-014831-0011_2000) (2000), Windows, archive.org
+- [Character Studio 1.0](https://archive.org/details/kinetixcharacterstudio1.0) by Kinetix, for 3D Studio MAX 1, and [another copy](https://archive.org/details/characterestudio), dated 1996
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -71,3 +75,5 @@ Not written yet.
 - <https://archive.org/details/Character_Studio_Discreet_Release_2_13902-014831-0011_2000>
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Character Studio Biped motion`
 - [Wikipedia: 3ds Max](https://en.wikipedia.org/wiki/3ds_Max)
+- [Character Studio 1.0](https://archive.org/details/kinetixcharacterstudio1.0)
+- [Another copy](https://archive.org/details/characterestudio)

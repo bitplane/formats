@@ -7,15 +7,15 @@ extensions: ["000", "sym"]
 mime_types: []
 platforms: ["Atari ST"]
 developers: ["GFA"]
-first_released: "~1987"
-date_basis: "estimate, with a sourced limit of <=1988"
+first_released: "<=1987"
+date_basis: "sourced limit: the edition by MichTron"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -51,6 +51,9 @@ None found yet.
 ## Original software
 
 - [GFA Draft 3.13](https://archive.org/details/gfa-draft-v3.13), archive.org
+- [GFA Draft, MichTron](https://archive.org/details/microdeal-price-list) (1987), the edition for the United States: images of the program and data disks, archive.org
+
+Neither was opened for this page.
 
 ## Related formats
 
@@ -92,4 +95,5 @@ That is all a drawing can hold. Circles are saved as straight lines, 36 of them 
 ## Sources
 
 - [GFA Draft plus manual 3.13](https://archive.org/details/gfa-draft-plus-manual-3.13-1990)
-- Date limit: the example of an `.INF` file in the manual is dated 19 September 1988
+- Date, as a limit: [GFA Draft, MichTron](https://archive.org/details/microdeal-price-list), dated 1987
+- The example of an `.INF` file in the manual is dated 19 September 1988

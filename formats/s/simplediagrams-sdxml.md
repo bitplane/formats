@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["sdxml"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS", "Linux"]
 developers: ["McQuillen Interactive"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2009"
+date_basis: "sourced limit: the maker's site"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "platform", "second reader"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # SimpleDiagrams sdxml
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-SimpleDiagrams (McQuillen Interactive).
+SimpleDiagrams (McQuillen Interactive). The [site of 2009](https://web.archive.org/web/2009/http://www.simplediagrams.com/) offers a free and a full version for Mac, Windows and Linux. They need Adobe AIR.
 
 ## Related formats
 
@@ -97,11 +97,11 @@ The shapes of the libraries that come with the program are not in the file. Only
 ## Open questions and notes
 
 - To show a diagram, a program needs the drawings of the program's own shapes
-- The source code is written in ActionScript. Which systems each version ran on was not found
+- The source code is written in ActionScript
 
 ## Sources
 
-- Date: no source
+- Date: the [maker's site](https://web.archive.org/web/2009/http://www.simplediagrams.com/), archived in 2009, as a limit
 - Beginning of the XML: [TrID definitions, S](https://mark0.net/soft-trid-deflist-s.html).
 - [DiagramExporter.as](https://github.com/d00n/mint/blob/95c6603273d01b8bc43c26249862d2e597093c80/projects/infrno_whiteboard/src/com/simplediagrams/business/DiagramExporter.as)
 - [DiagramImporter.as](https://github.com/d00n/mint/blob/95c6603273d01b8bc43c26249862d2e597093c80/projects/infrno_whiteboard/src/com/simplediagrams/business/DiagramImporter.as)

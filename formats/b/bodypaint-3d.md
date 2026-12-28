@@ -60,10 +60,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: b3dImage](https://sembiance.com/fileFormatSamples/image/b3dImage/)
+- [Cinema 4D XL 6.207 with BodyPaint 3D](https://archive.org/details/cinema-4-d-xl-6-ne-boss-anciit-donk): textures such as `BP3D Examples/Candle_Stick/TEX/candle_Color_1.b3d`, `Female_Head` and `Metalfish`, made by Maxon in October 2000, in the second of its two RAR files. Known from the list of the archive; they were not opened
 
 ## Original software
 
 - BodyPaint 3D by Maxon, for Windows and Macintosh; it writes the format. Since R21 it is part of Cinema 4D.
+- [Cinema 4D XL 6.207 with BodyPaint 3D](https://archive.org/details/cinema-4-d-xl-6-ne-boss-anciit-donk) (2000), for Windows, archive.org
+- Maxon's demos of Cinema 4D [R12](https://archive.org/details/C4D-R12.043-DEMO) and [R13](https://archive.org/details/C4D-R13.017-DEMO) (2011), archive.org
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -93,3 +98,6 @@ From PNGCrushCS, which worked it out from ten files; there is no other source ex
 - <https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/BodyPaint3D>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 63
 - [fmt/1181](https://pronom.nationalarchives.gov.uk/fmt/1181)
+- [Cinema 4D XL 6.207 with BodyPaint 3D](https://archive.org/details/cinema-4-d-xl-6-ne-boss-anciit-donk)
+- [Demo of Cinema 4D R12](https://archive.org/details/C4D-R12.043-DEMO)
+- [Demo of Cinema 4D R13](https://archive.org/details/C4D-R13.017-DEMO)

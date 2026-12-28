@@ -30,7 +30,7 @@ The extension is `.mmf`. No signature is known.
 
 ## Versions and variants
 
-The program versions that were found are 0.4e, 0.5 (1993), 0.7e (1994) and 0.8. Whether the file format changed is not known.
+The program versions that were found are 0.4, 0.4e, 0.5 (1993), 0.6 (June 1993), 0.7e (1994) and 0.8. Whether the file format changed is not known.
 
 ## What opens it
 
@@ -48,6 +48,8 @@ None recorded yet.
 
 - mDraw [0.4e](http://cd.textfiles.com/ccbwindows93/GRAPHICS/MDRAW04E.ZIP), [0.7e](http://cd.textfiles.com/cica/cica9404/WIN3/DESKTOP/MDRAW07E.ZIP) and [0.8](http://cd.textfiles.com/sv/svwin2/CDR17/MDRAW08.ZIP)
 - [mDraw 0.7E on archive.org](https://archive.org/details/MDRAW07E_ZIP), dated 1994
+- [mDraw 0.5](https://archive.org/details/MDRAW05_ZIP) (1993) and [mDraw 0.6](https://archive.org/details/MEDLEY_SE130023) (June 1993), which runs in the browser there
+- [Practical PC, April 1993](https://archive.org/details/practical-pc-volume-2-issue-4-april-1993) offers mDraw 0.4 on a disk, with a picture of the program and its file `andy.mmf`
 
 All are shareware that writes the format.
 
@@ -68,3 +70,6 @@ None recorded yet.
 - Date: <http://fileformats.archiveteam.org/wiki/MDraw_(S._Mike_Dierken)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MDraw_(S._Mike_Dierken)), CC0
 - <https://archive.org/details/MDRAW07E_ZIP>
+- [mDraw 0.5](https://archive.org/details/MDRAW05_ZIP)
+- [mDraw 0.6](https://archive.org/details/MEDLEY_SE130023)
+- [Practical PC, April 1993](https://archive.org/details/practical-pc-volume-2-issue-4-april-1993)

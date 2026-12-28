@@ -77,6 +77,10 @@ No open reader that draws all of it was found.
 
 - GEM and its drawing programs, on WinWorld; DOS, Atari ST; full program
 - An archive.org item with a similar name is only a symbol pack
+- [GEM Draw Plus 2.0](https://archive.org/details/digital-research-gem-draw-plus-release-2.0-2.0-1986-10-english-5.25-360-kb) (October 1986) and [GEM Draw 1.2U](https://archive.org/details/GEMDRAW) (1988, Swedish), for DOS, archive.org
+- [GEM Draw Business Library](https://archive.org/details/DRAW_BUSINESS_LIBRARY): a disk of ready-made pictures for GEM Draw, archive.org
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -101,3 +105,6 @@ None recorded yet.
 - <https://winworldpc.com/product/gem>
 - [Atari Forum Wiki: GEM Metafile](https://temlib.org/AtariForumWiki/index.php/GEM_Metafile_file_format)
 - [seasip.info: GEM metafile](http://www.seasip.info/Gem/ff_gem.html)
+- [GEM Draw Plus 2.0](https://archive.org/details/digital-research-gem-draw-plus-release-2.0-2.0-1986-10-english-5.25-360-kb)
+- [GEM Draw 1.2U](https://archive.org/details/GEMDRAW)
+- [GEM Draw Business Library](https://archive.org/details/DRAW_BUSINESS_LIBRARY)

@@ -7,17 +7,17 @@ extensions: ["drw", "seg"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["HIT Systems"]
-first_released: ""
-date_basis: ""
+first_released: "1984"
+date_basis: "sourced: the program's own notes say that it was first published then"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date"]
+needs: ["versions"]
 ---
 
 # T-Square drawing

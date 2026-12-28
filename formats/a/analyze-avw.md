@@ -7,8 +7,8 @@ extensions: ["avw"]
 mime_types: []
 platforms: []
 developers: ["AnalyzeDirect"]
-first_released: "~1995"
-date_basis: "unsourced estimate"
+first_released: "<=1998"
+date_basis: "sourced limit: a report cites AnalyzeAVW 2.5 of 1998"
 registry_ids:
   just_solve: "Analyze AVW"
   pronom: []
@@ -81,7 +81,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [DTIC ADA398560](https://archive.org/details/DTIC_ADA398560), a report that cites "AnalyzeAVW, Ver. 2.5" of the Mayo Foundation in Rochester, 1998
+- An older limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Analyze_AVW), CC0
 - [The AnalyzeAVW Image File Format](https://analyzedirect.com/documents/AD_AnalyzeAVW_File_Format.pdf)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Analyze AVW image`, `Analyze AVW volume`

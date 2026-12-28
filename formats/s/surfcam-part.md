@@ -7,15 +7,15 @@ extensions: ["dsn"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Surfware"]
-first_released: ""
-date_basis: ""
+first_released: "<=1997"
+date_basis: "sourced limit: the CD-ROM with the samples"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date"]
 ---
@@ -33,6 +33,7 @@ Files of the demo end in `.dem` and begin with `55 5E 58 02`. Their head can be 
 ## Versions and variants
 
 25 of the samples have `6.0` and two have `6.1`. No difference was found. Files made from IGES by the maker's converter have the name `NONE`, `IGS2DSN` instead of a serial number, and no views.
+The numbers were used twice: [SURFCAM 6: what's new](https://archive.org/details/manualzilla-id-5706498) is from May 2012, long after the 6.1 of the samples.
 
 ## What opens it
 
@@ -49,6 +50,7 @@ None was found for the file. `DSN2IGS.CFG` beside the samples has the settings f
 ## Original software
 
 - A demo of version 6.1 is in the same folder, with a converter between IGES and `.dsn`. The demo saves only `.dem` files
+- [SURFCAM 7.0](https://archive.org/details/surfcam-70), archive.org: it needs its hardware key and runs as a demo without it. It was not opened for this page
 
 ## Related formats
 
@@ -143,3 +145,6 @@ The converter from IGES changes a flat surface with an outline. The kept one bec
 
 - `DSN2IGS.CFG` and `README61.WRI` in the package named above
 - Layout: worked out for this page from the samples on DiscMaster, from files made with the converter, and from what the demo shows, December 2026
+- Date, as a limit: [CHIP Mart 1997](https://discmaster.textfiles.com/browse/23262/)
+- [SURFCAM 7.0](https://archive.org/details/surfcam-70)
+- [SURFCAM 6: what's new](https://archive.org/details/manualzilla-id-5706498)

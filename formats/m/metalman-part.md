@@ -7,15 +7,15 @@ extensions: ["mmo"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["MetalMan Corporation"]
-first_released: ""
-date_basis: ""
+first_released: "<=1996"
+date_basis: "sourced limit: the demo of a version 2 beta"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date"]
 ---

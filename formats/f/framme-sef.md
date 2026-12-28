@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: []
 developers: ["Intergraph"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the FRAMME Loader Reference Guide is from 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -38,8 +38,9 @@ No program was found that reads it. [FME](https://safe.com/) writes it (commerci
 
 ## Documentation
 
-- FRAMME Loader Reference Guide, Intergraph's own description, as [FME's older page](https://docs.safe.com/fme/2016.0/html/FME_Desktop_Documentation/FME_ReadersWriters/sef/sef.htm) says. It was not found.
+- FRAMME Loader Reference Guide (Huntsville, 1995), Intergraph's own description, as [FME's older page](https://docs.safe.com/fme/2016.0/html/FME_Desktop_Documentation/FME_ReadersWriters/sef/sef.htm) says. It was not found.
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/sef/sef.htm) and its [list of the drawn parts](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/sef/SEF_Components.htm).
+- [Expert Systems, 2002](https://archive.org/details/expertsystemstec0004unse): a chapter by David Russomanno prints a piece of such a file as its figure 23. The book can only be borrowed
 
 ## Samples
 
@@ -86,7 +87,7 @@ Marks for "out of scope" at the beginning and end tell that a component goes on 
 
 ## Sources
 
-- Date: no source
+- Date: [Expert Systems, 2002](https://archive.org/details/expertsystemstec0004unse), as a limit. It gives the guide the year 1995. Only a search result of the book was seen
 - [FME's older page](https://docs.safe.com/fme/2016.0/html/FME_Desktop_Documentation/FME_ReadersWriters/sef/sef.htm)
 - [FME's page on the format](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/sef/sef.htm)
 - [list of the drawn parts](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/sef/SEF_Components.htm)

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples"]
 ---
@@ -62,7 +62,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [NMPlot 4.93](https://web.archive.org/web/2004/http://www.wasmerconsulting.com/nmplot.htm) by Wasmer Consulting, archived: free of charge, for Windows 95 to XP. The page also has a version for MS-DOS and the source code. Whether the downloads were archived was not looked at
 
 ## Related formats
 
@@ -117,3 +117,4 @@ The values go column by column: all points of the first column from south to nor
 - [NMGF standard, version 2.5](https://web.archive.org/web/2004id_/http://www.wasmerconsulting.com/nmgf.htm)
 - [Quick start](https://web.archive.org/web/2004id_/http://www.wasmerconsulting.com/nmgf_quickstart.htm)
 - [ZIP file with the standard and a C library](https://web.archive.org/web/2004id_/http://www.wasmerconsulting.com/nmgf.zip)
+- [NMPlot](https://web.archive.org/web/2004/http://www.wasmerconsulting.com/nmplot.htm), archived
