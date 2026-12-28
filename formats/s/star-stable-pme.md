@@ -6,7 +6,7 @@ kinds: ["3D model or scene"]
 extensions: ["pme"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Star Stable Entertainment"]
 first_released: ""
 date_basis: ""
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # Star Stable Online model (PME)
@@ -51,7 +51,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Star Stable Online](https://www.starstable.com/): the maker's site, where the game of today is offered. By 3D Object Converter's list the files before 2016 were of an older kind
+- [Starshine Legacy 1: Mystery of the Soulriders](https://archive.org/details/starshine-legacy-1-mystery-of-the-soulriders-win-rom-en): disc image, in English
+- [Starshine Legacy: Secret of Pine Hill Mansion](https://archive.org/details/starshine-legacy-secret-of-pine-hill-mansion): 2005, in several languages
+
+The older Starshine Legacy games have models with the same ending, by the same list. Their file lists show only packed files.
+None of them was opened for this page.
 
 ## Related formats
 

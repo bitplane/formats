@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["drl"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Philips POV Entertainment"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # DRL film (Thunder in Paradise)
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The discs linked below have about 200 of these films in the folder `VRL`: on the first `CREDITS.DRL` (4,236,153 bytes) and `CV011010.DRL` (2,266,162 bytes), on the second `N1014010.DRL`.
 
 ## Original software
 
-None recorded yet.
+- [Thunder in Paradise, for DOS](https://archive.org/details/thunder-in-paradise-For-DOS): 1995, images of both discs
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -117,3 +119,4 @@ The film has no value for its speed. The tool divides the length of all sound by
 
 - Date: <https://en.wikipedia.org/wiki/Thunder_in_Paradise_(video_game)>
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
+- Date and maker: <https://en.wikipedia.org/wiki/Thunder_in_Paradise_(video_game)>

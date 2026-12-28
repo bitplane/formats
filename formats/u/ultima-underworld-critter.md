@@ -6,7 +6,7 @@ kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Blue Sky Productions"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Ultima Underworld creature animation
@@ -49,11 +49,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The demo linked below has `CRIT/CR00PAGE.N00` and further pages, and the list `CRIT/DASSOC.ANM`.
 
 ## Original software
 
-None recorded yet.
+- [Ultima Underworld: The Stygian Abyss, demo](https://archive.org/details/UltimaUnderworldTheStygianAbyssDemo): for DOS
+- [Ultima Underworld: The Stygian Abyss](https://archive.org/details/003525-UltimaUnderworldTheStygianAbyss): the full first game
+- [Ultima Underworld II: Labyrinth of Worlds](https://archive.org/details/msdos_Ultima_Underworld_2_-_Labyrinth_of_Worlds_1993): the second game
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -103,3 +107,4 @@ The same packing with 4 bits is used in the `.gr` picture files of these games.
 - [`CrittersLoader.cpp`](https://github.com/vividos/UnderworldAdventures/blob/3a59bbcfeb0b4daf92b4987a861a715477ef2490/uwadv/source/import/CrittersLoader.cpp)
 - [`ImageLoader.cpp`](https://github.com/vividos/UnderworldAdventures/blob/3a59bbcfeb0b4daf92b4987a861a715477ef2490/uwadv/source/import/ImageLoader.cpp)
 - [`CRITXtract.cpp`](https://github.com/Draxinusom/UWXtract/blob/603d0e921fcc5d8eda175706b2b27e3f6b84b96f/UWXtract/CRITXtract.cpp)
+- Date and maker: <https://en.wikipedia.org/wiki/Ultima_Underworld:_The_Stygian_Abyss>

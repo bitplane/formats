@@ -7,8 +7,8 @@ extensions: ["bmx"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2012"
+date_basis: "sourced limit: a forum thread of January 2012 with files of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The game was looked for by name in the titles of archive.org. A forum thread of 2012 names the maker's site, `www.travia2.co.kr`, and the program `Travia2_KOR_Live_20110801.exe` there. The web archive gave no answer for that site when it was asked for this page.
 
 ## Related formats
 
@@ -73,5 +73,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
 - [Noesis plugin](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/Textures/tex_Travia2_bmx.py)
+- Date: [forum thread on Travia 2](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/%5BRequest%5D%20Travia%202_8148.md)

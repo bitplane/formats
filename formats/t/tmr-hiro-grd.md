@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Two of the games that GARbro names with the engine, Dennou Shinpan Kisaragi Sanjikan and Paimega, were looked for in the titles of archive.org.
 
 ## Related formats
 

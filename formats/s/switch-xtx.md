@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The ending was looked for in the titles of archive.org, together with "texture" and "Switch". No program given out by the maker of the format was found.
 
 ## Related formats
 

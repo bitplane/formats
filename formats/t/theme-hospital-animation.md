@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["dat", "tab"]
 mime_types: []
 platforms: ["DOS", "Windows"]
-developers: []
+developers: ["Bullfrog Productions"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Theme Hospital animation
@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Theme Hospital, demo](https://archive.org/details/theme-hospital-demo-1996): for DOS, program of February 1996. Its list shows data files, but none of the six by name
+- [Theme Hospital](https://archive.org/details/Theme_Hospital_CD-ROM_Classics_Europe): the full game, European disc image
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -103,3 +106,4 @@ An element is always drawn if its choice is 0. If not, it is drawn only when the
 - [`th_gfx.cpp`](https://github.com/CorsixTH/CorsixTH/blob/00795b7a4b0448e1b906479fc1615869ae1890f8/CorsixTH/Src/th_gfx.cpp)
 - [`FramesReader.java`](https://github.com/alexandergitter/THViewer/blob/2116ef8c9bc7a531a8e1043fce60372a4e318db4/src/main/java/thv/th/reader/FramesReader.java)
 - [`SpriteElementReader.java`](https://github.com/alexandergitter/THViewer/blob/2116ef8c9bc7a531a8e1043fce60372a4e318db4/src/main/java/thv/th/reader/SpriteElementReader.java)
+- Date and maker: <https://en.wikipedia.org/wiki/Theme_Hospital>

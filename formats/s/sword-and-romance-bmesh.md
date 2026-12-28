@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None found yet.
+Not found. The game was looked for by its Chinese and its English name in the titles of archive.org. The game's own address, `tjqy.wandong.com`, could not be reached on 28 December 2026. The samples of the forum thread are at a file host and were not opened.
 
 ## Related formats
 

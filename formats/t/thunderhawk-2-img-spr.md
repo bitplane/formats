@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["raster", "texture", "game graphics, sprite or bitmap font", "animation"]
 extensions: ["img", "spr"]
 mime_types: []
-platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["DOS"]
+developers: ["Core Design"]
+first_released: "<=1995"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Firestorm: Thunderhawk 2 IMG and SPR pictures
@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Thunderstrike 2](https://archive.org/details/msdos_Thunderstrike_2_1995): 1995, the American name of the game, for DOS
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -87,6 +89,6 @@ A colour of the palette has blue in bits 0 to 4, green in 5 to 9, red in 10 to 1
 
 ## Sources
 
-- Date: no source
 - [Game Extractor, `Viewer_WAD_IMG.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_WAD_IMG.java)
 - [Game Extractor, `Viewer_WAD_SPR.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_WAD_SPR.java)
+- Date and maker: <https://en.wikipedia.org/wiki/Firestorm:_Thunderhawk_2>

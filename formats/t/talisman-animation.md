@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Several games on archive.org have "Talisman" in their title, for example [Legend of the Silver Talisman](https://archive.org/details/msdos_Legend_of_the_Silver_Talisman_1996). None of them could be tied to these films.
 
 ## Related formats
 

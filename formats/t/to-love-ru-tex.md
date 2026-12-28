@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Games of the series for the Nintendo DS were looked for in the titles of archive.org, in Latin and in Japanese letters.
 
 ## Related formats
 

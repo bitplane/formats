@@ -6,9 +6,9 @@ kinds: ["raster", "texture", "document, catalogue or container"]
 extensions: ["mtt"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Milestone"]
+first_released: "<=1999"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Superbike World Championship MTT textures
@@ -47,11 +47,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Demo, linked below: `GFX/BIKES/BIKES.MTT` (4,963,064 bytes), `RIDERS.MTT` and `SHADOW.MTT` beside it, `GFX/TRACKS/MONZA.MTT` and `MENU/3D/BIKES.MTT`, all of 1998
+- Full game, linked below: about 60 files in `Gfx/Bikes` and `Gfx/Tracks`
 
 ## Original software
 
-None recorded yet.
+- [Superbike World Championship, demo](https://archive.org/details/SBIKE): files of 1998
+- [Superbike World Championship](https://archive.org/details/superbike_201911): the full game, disc image
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -99,6 +103,6 @@ The material's fields before the count are `MTDT`, its length less 12 (4 bytes),
 
 ## Sources
 
-- Date: no source
 - [Game Extractor, `Plugin_MTT_MTLB.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_MTT_MTLB.java)
 - [Game Extractor, `Viewer_MTT_MTLB_PIC_MTDT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_MTT_MTLB_PIC_MTDT.java)
+- Date and maker: <https://en.wikipedia.org/wiki/Superbike_World_Championship_(video_game)>

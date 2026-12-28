@@ -50,7 +50,7 @@ The layout comes from RECOIL.
 
 ## Original software
 
-None recorded yet.
+Not found. The name was looked for in the titles of archive.org, together with "Atari".
 
 ## Related formats
 

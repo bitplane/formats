@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: []
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["WizardWorks"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "extension", "samples", "original software"]
+needs: ["extension", "samples"]
 ---
 
 # Packed FLC film (Stargunner)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Stargunner](https://archive.org/details/Stargunner): the full game, given away free later; its data are in one file, `STARGUN.DLT`
+- [Stargunner, shareware](https://archive.org/details/msdos_STARGUNNER_shareware): with a smaller `STARGUN.DLT`
+
+The films are not visible in the file lists; they are probably inside `STARGUN.DLT`.
+None of them was opened for this page.
 
 ## Related formats
 

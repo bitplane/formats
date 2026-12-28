@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["tx"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Akella"]
+first_released: "<=2006"
+date_basis: "sourced limit: the year of Age of Pirates: Caribbean Tales, which uses version 2.5 of the engine"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Storm engine TX texture
@@ -48,11 +48,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The demo of Captain Blood of 2004, linked below, has `Resource/textures/Fonts/Arial.tga.tx` (524,312 bytes) and `SansSerif.tga.tx` (174,784 bytes). Whether they have the layout described here was not checked.
 
 ## Original software
 
-None recorded yet.
+- [Sea Dogs, USA](https://archive.org/details/Nova_SeaDogsUSA): 2000, the first of these games; whether it already has this layout was not checked
+- [Age of Pirates: Caribbean Tales](https://archive.org/details/age-of-pirates-caribbean-tales-usa-en-fr-de-es-it-ru): 2006, with version 2.5 of the engine
+- [Age of Pirates: Captain Blood, demos](https://archive.org/details/captain-blood-ects-2004-demo-improved): several demos, one of 2004, one of 2005. Perhaps a changed copy: the one of 2004 is called "improved", and nothing says what was done to it
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -99,6 +103,7 @@ The levels follow each other, the largest first. Each has half the sides and a q
 
 ## Sources
 
-- Date: no source
 - [Storm engine, `texture.h`](https://github.com/storm-devs/storm-engine/blob/a68f43df197a50c5177f40209abc109f01f4b114/src/libs/renderer/src/texture.h)
 - [Storm engine, `s_device.cpp`](https://github.com/storm-devs/storm-engine/blob/a68f43df197a50c5177f40209abc109f01f4b114/src/libs/renderer/src/s_device.cpp)
+- Date and maker: <https://en.wikipedia.org/wiki/Sea_Dogs_(video_game)>
+- Version of the engine: <https://en.wikipedia.org/wiki/Age_of_Pirates:_Caribbean_Tales>

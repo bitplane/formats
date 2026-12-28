@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Warthog Games", "Digital Anvil"]
 first_released: "<=2000"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # StarLancer texture cache
@@ -48,11 +48,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The full game, as linked below, has both files in its folder `Starlancer`: `TCACHEHW.DAT` (26,081,372 bytes) and `TCACHESW.DAT` (28,489,820 bytes), both of 6 April 2000.
 
 ## Original software
 
-None recorded yet.
+- [StarLancer](https://archive.org/details/starlancer_202511): the full game, with both files unpacked
+- [StarLancer, USA](https://archive.org/details/StarLancerUSA): images of both discs
+- [StarLancer demo](https://archive.org/details/sldemo): 2000
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -112,3 +116,4 @@ The palettes aren't in these files. They are those of TGA files in the game's ar
 - [`Viewer_DAT_124_DATTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_124_DATTEX.java)
 - [`Plugin_DAT_124`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_DAT_124.java)
 - [`tcache.md`](https://github.com/OpenReliant/openreliant/blob/640467c615bc164965a5e6fb4a9c5b41e1c89bba/docs/formats/tcache.md)
+- Date and maker: <https://en.wikipedia.org/wiki/Starlancer>

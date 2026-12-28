@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["stosBank"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # STOS memory bank
@@ -57,7 +57,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [STOS: The Game Creator 1.03](https://archive.org/details/stos-the-game-creator-v1.03di-1988-09-atart-st): 1988; disc images of the language, the accessories and the games
+- [STOS: The Game Creator, user guide](https://archive.org/details/STOS_The_Game_Creator_User_Guide_1988): the manual, 1988
+
+The program was not opened for this page.
 
 ## Related formats
 

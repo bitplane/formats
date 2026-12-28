@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. A [Visual Novel Maker](https://archive.org/details/visualnovelmakerwin) is on archive.org. Whether it is the program that GARbro means by "VnMaker" is not known.
 
 ## Related formats
 

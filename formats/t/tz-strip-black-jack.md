@@ -63,7 +63,7 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (titles and full text) and GitHub. A review of the game was found, but no copy of it and no sample. The web has not been searched for this name alone yet
+- Searched for this name: archive.org (titles and full text) and GitHub. A review of the game was found, but no copy of it and no sample. A search of the web on 28 December 2026 found nothing more
 - [Erotik Digital, May 1996](https://archive.org/details/erotik-digital-05-1996), in German, for adults: an interview with the maker on his games.
 
 ## Sources

@@ -6,9 +6,9 @@ kinds: ["document, catalogue or container", "texture"]
 extensions: ["tpf"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["RS"]
+first_released: "2006"
+date_basis: "sourced: the project page of OpenTexMod gives 2006 for TexMod"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: []
 ---
 
 # TexMod package (TPF)
@@ -37,6 +37,8 @@ None recorded.
 | Program | What it does |
 |---|---|
 | TexMod, OpenTexMod | the programs that use the packages |
+| [TexMod2](https://github.com/SandeMC/TexMod2/blob/d22b2794a66148d79008112b75d0e672c6472135/crates/texmod-core/src/tpf.rs) (Windows, Linux) | a new version of TexMod, reads them; the repository has a file with instructions for AI helpers (`AGENTS.md`) |
+| [MGR-Recompiled](https://github.com/ginnfx/MGR-Recompiled/blob/a9111c65fe92092a281fab77ae509cb7555cff3a/tools/mods/modconv/texmod/tpf.py) (Python) | unpacks them |
 | [TexModTools](https://github.com/JakobPCoder/TexModTools) | writes them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -47,11 +49,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Collection with TexMod packages](https://archive.org/details/texmod-stuff), for example `1-fundacion del futuro.tpf`
 
 ## Original software
 
-None recorded yet.
+- [TexMod by RS](https://www.tombraiderhub.com/tr7/modding/): offered under "TexMod" on this page on changing Tomb Raider: Legend, with instructions. The direct address is <https://www.tombraiderhub.com/tr7/modding/texmod/download/texmod.zip> (594,965 bytes)
+- [uMod 2 alpha, r53](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/texmod/uMod_alpha_v2_r53.zip): August 2012, the open-source successor, first called OpenTexMod; it still takes `.tpf` files
+- [uMod, source, r53](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/texmod/uMod_Source_r53.zip)
+- [OpenTexMod and uMod, all versions](https://code.google.com/archive/p/texmod/downloads)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -75,9 +82,9 @@ The first part is the number of the texture that is to be replaced, as a hexadec
 ## Open questions and notes
 
 - How TexMod works out the number of a texture isn't in the source of the writer: it takes it from the file names that TexMod gives to saved textures.
-- This rests on one writer. No search for a second one was made.
+- The description rests on one writer. The two readers named above were not compared with it.
 
 ## Sources
 
-- Date: no source
 - [TexModTools, `texturesToTpf.py`](https://github.com/JakobPCoder/TexModTools/blob/715dc2b39228855ba8ad07e414a67daf86c14a74/texturesToTpf.py)
+- Date and maker: [OpenTexMod / uMod, project page](https://code.google.com/archive/p/texmod/)

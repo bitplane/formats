@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Iguana Entertainment"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Turok: Dinosaur Hunter texture (Windows)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Turok: Dinosaur Hunter, demo](https://archive.org/details/TUROK_201402): for Windows
+- [Turok: Dinosaur Hunter, German edition](https://archive.org/details/turok-dinosaur-hunter-windows-german): disc image
+- [Turok: Dinosaur Hunter, Europe](https://archive.org/details/turokdinosaurhuntereurope)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -94,3 +98,4 @@ Numbers have the low byte first.
 - Date: <https://en.wikipedia.org/wiki/Turok:_Dinosaur_Hunter>
 - [`Viewer_DAT_98_DATTEX`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAT_98_DATTEX.java)
 - [`Plugin_DAT_98`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_DAT_98.java)
+- Date and maker: <https://en.wikipedia.org/wiki/Turok:_Dinosaur_Hunter>

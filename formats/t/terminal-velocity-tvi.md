@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # TVI video (Terminal Velocity)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Terminal Velocity 1.2, shareware](https://archive.org/details/TerminalVelocity): with `STARTUP.POD` and `SHARE.POD`
+- [Terminal Velocity](https://archive.org/details/msdos_Terminal_Velocity_1995): the full game, with `STARTUP.POD` and `CDROM.POD`
+
+The films are not visible in the file lists; they are probably inside the `.POD` archives.
+None of them was opened for this page.
 
 ## Related formats
 

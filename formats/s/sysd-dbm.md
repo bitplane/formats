@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. GARbro names the game Nakanai Neko with the engine. It and the maker's name LiLiM were looked for in the titles of archive.org.
 
 ## Related formats
 

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The programmer's name was looked for in the titles of archive.org, in Latin and in Japanese letters.
 
 ## Related formats
 

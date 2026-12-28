@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["tr"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Blue Sky Productions"]
 first_released: "<=1992"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Ultima Underworld texture file
@@ -48,11 +48,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The demo linked below has `DATA/DF16.TR`, `DF32.TR`, `DW16.TR` and `DW64.TR`.
 
 ## Original software
 
-None recorded yet.
+- [Ultima Underworld: The Stygian Abyss, demo](https://archive.org/details/UltimaUnderworldTheStygianAbyssDemo): for DOS
+- [Ultima Underworld: The Stygian Abyss](https://archive.org/details/003525-UltimaUnderworldTheStygianAbyss): the full first game
+- [Ultima Underworld II: Labyrinth of Worlds](https://archive.org/details/msdos_Ultima_Underworld_2_-_Labyrinth_of_Worlds_1993): the second game
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -83,3 +87,4 @@ None recorded yet.
 - Date: <https://en.wikipedia.org/wiki/Ultima_Underworld:_The_Stygian_Abyss>
 - [Ultima Underworld formats](https://github.com/vividos/UnderworldAdventures/blob/3a59bbcfeb0b4daf92b4987a861a715477ef2490/uwadv/docs/uw-formats.txt)
 - [`texfile.cpp`](https://github.com/khedoros/uw-engine/blob/3ddd6052ac7725104ed237f4034798fb4702fc11/texfile.cpp)
+- Date and maker: <https://en.wikipedia.org/wiki/Ultima_Underworld:_The_Stygian_Abyss>

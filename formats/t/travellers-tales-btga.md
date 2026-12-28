@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["btga", "lga"]
 mime_types: []
 platforms: ["Nintendo 3DS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["TT Fusion"]
+first_released: "<=2013"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # BTGA texture (Lego games)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [LEGO City Undercover: The Chase Begins, demo for shops](https://archive.org/details/LEGOCityUndercoverTheChaseBegins3DSKioskDemo)
+- [LEGO City Undercover: The Chase Begins](https://archive.org/details/lego-city-undercover-the-chase-begins-n-3-ds.-7z): 2013
+
+The reader names no single game. That this one has such files is likely, but not proven.
+None of them was opened for this page.
 
 ## Related formats
 

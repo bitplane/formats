@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Ultima Online: Outlands animation (.uoo)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Ultima Online: Outlands](https://uooutlands.com/play/): the maker's page on how to install the game
+
+It was not opened for this page.
 
 ## Related formats
 

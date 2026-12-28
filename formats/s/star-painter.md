@@ -7,8 +7,8 @@ extensions: ["gr", "cs", "zs"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "~1986"
-date_basis: "unsourced estimate"
+first_released: "<=1986"
+date_basis: "sourced limit: a list of programs in a magazine of July 1986 names it"
 registry_ids:
   just_solve: "Star Painter"
   pronom: []
@@ -64,7 +64,7 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+Not found. The program was looked for by name in the titles and the full text of archive.org. That found no other copy than the one the ArchiveTeam wiki names (see above).
 
 ## Related formats
 
@@ -78,12 +78,13 @@ A font has 113 characters of 9 bytes each, from offset 2. RECOIL shows the last 
 
 ## Open questions and notes
 
-None recorded yet.
+- A Polish review of 1991 names Sybex as the publisher.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Star_Painter), CC0
 - [dexvert: `src/format/image/starPainter.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/starPainter.js)
 - [recoil: `recoil.fu` line 10686](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10686)
 - [GoDot: Starpainter loader](https://www.godot64.de/german/l_starp.htm)
+- Date: [ASM, July 1986](https://archive.org/details/asm_magazine-1986-07), with the program in a list
+- Publisher: [Bajtek, October 1991](https://archive.org/details/bajtek199110), in Polish

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. GARbro names the game Natsunone -Ring-. A search of the titles of archive.org for Natsunone found only an earlier game, [Natsunone -Overture-](https://archive.org/details/disk_natsunone_overture) of 2003. Whether it uses the same engine is not known.
 
 ## Related formats
 

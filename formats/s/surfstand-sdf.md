@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. SurfStand was looked for by name in the titles of archive.org, and in its full text together with "Huddersfield".
 
 ## Related formats
 

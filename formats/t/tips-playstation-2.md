@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The reader doesn't name the game. Its name for the format was looked for in the titles of archive.org.
 
 ## Related formats
 

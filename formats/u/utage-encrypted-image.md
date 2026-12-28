@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Utage encrypted image
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Utage (宴)](https://madnesslabo.net/utage/): the maker's site, in Japanese: a tool for visual novels in Unity
+
+It was not opened for this page.
 
 ## Related formats
 

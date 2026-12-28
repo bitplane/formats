@@ -5,8 +5,8 @@ also_known_as: ["RMI TMD"]
 kinds: ["scientific or geospatial"]
 extensions: ["tmd"]
 mime_types: []
-platforms: []
-developers: []
+platforms: ["Windows"]
+developers: ["TrueGage"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # TrueMap TMD
@@ -53,7 +53,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [TrueMap 6](https://truegage.com/truemap-6/): 2022, the maker's page of the program, for Windows
+- [TrueMap 6, installer](https://www.truegage.com/wp-content/downloads/tm6setup64.exe): 64 bits
+
+The maker's pages don't name the ending `.tmd`.
+It was not opened for this page.
 
 ## Related formats
 
@@ -83,3 +87,4 @@ None recorded yet.
 - Date: no source
 - [tmd.py](https://github.com/fredericjs/surfalize/blob/565bf8e45766eacca8cba658b319af135cd3913b/surfalize/file/tmd.py)
 - [TMD.py](https://github.com/ContactEngineering/SurfaceTopography/blob/893f322c7539f19dafd3c945a9ffc853fc05a83a/SurfaceTopography/IO/TMD.py)
+- Maker and year of version 6: [TrueGage, news of April 2022](https://truegage.com/truegage-releases-truemap-6/)

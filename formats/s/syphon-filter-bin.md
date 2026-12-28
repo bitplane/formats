@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["bin"]
 mime_types: []
 platforms: ["PlayStation"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Eidetic"]
+first_released: "<=1999"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Syphon Filter BIN textures
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Syphon Filter, USA, 1.0](https://archive.org/details/psx_syphonfa): 1999, disc image
+- [Syphon Filter 2, disc for the press](https://archive.org/details/SyphonFilter2PressDisc20000113): 13 January 2000. That the second game uses the same files is not proven
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -72,5 +75,5 @@ The reader gives the first file of the archive the first palette, the second fil
 
 ## Sources
 
-- Date: no source
 - [Game Extractor, `Viewer_HOG_BIN.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_HOG_BIN.java)
+- Date and maker: <https://en.wikipedia.org/wiki/Syphon_Filter_(video_game)>

@@ -64,7 +64,7 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (titles and full text) and GitHub. The maker's manual and program were found. The web has not been searched for this name alone yet
+- Searched for this name: archive.org (titles and full text) and GitHub. The maker's manual and program were found. A search of the web on 28 December 2026 found nothing more
 - The archive has a [second manual](https://archive.org/details/manualzilla-id-5692944), of the Standard Edition. It was not read for this page.
 
 ## Sources

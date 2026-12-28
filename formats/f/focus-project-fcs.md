@@ -67,7 +67,7 @@ The bytes aren't described anywhere that was found.
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (titles and full text) and GitHub. A program that probably made the file was found, but no sample. The web has not been searched for this name alone yet
+- Searched for this name: archive.org (titles and full text) and GitHub. A program that probably made the file was found, but no sample. A search of the web on 28 December 2026 led to another program that could be meant, FOCUS projects by Franzis; its [manual for version 4](https://transfer.franzis.de/support/70750-5-FOCUS-projects-4-UserManual.pdf) doesn't name the ending
 
 ## Sources
 

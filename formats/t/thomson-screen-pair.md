@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. TGA2Teo was looked for by name in the titles of archive.org.
 
 ## Related formats
 

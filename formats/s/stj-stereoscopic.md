@@ -37,6 +37,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | JPEG readers (libjpeg, Pillow and others) | decodes the picture: the sample is an ordinary JPEG holding both views side by side or alike (header read, not tried) |
+| [StereoPhoto Maker](https://stereo.jpn.org/eng/stphmkr/) (Windows, closed, free) | lists `STJ` in its window for opening files, by a picture in Stereo World |
 | wuimg | opens it as an ordinary JPEG file |
 | konvertor (run by dexvert, win7) | named in its format list, depth unknown |
 
@@ -52,7 +53,12 @@ None found. [wuimg's list](https://codeberg.org/kaleido/wuimg/src/commit/aec302b
 
 ## Original software
 
-None recorded yet.
+Who first used the ending was not found. StereoPhoto Maker by Masuji Suto for Windows names it among the files it opens:
+
+- [StereoPhoto Maker](https://stereo.jpn.org/eng/stphmkr/): the maker's page, with the newest version and older ones, free
+- [StereoPhoto Maker 5.10](https://archive.org/details/stphmkre510)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -71,3 +77,4 @@ None recorded yet.
 - Date: no source
 - [wuimg: `src/comptime.py`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/comptime.py)
 - [dexvert: `src/format/image/stjStereoscopic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/stjStereoscopic.js)
+- StereoPhoto Maker: [Stereo World, volume 42, number 6 (2017)](https://archive.org/details/stereo-world-vol-42-6), an article on the program with a picture of the window

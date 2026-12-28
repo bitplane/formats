@@ -6,7 +6,7 @@ kinds: ["texture", "game graphics, sprite or bitmap font"]
 extensions: ["phd", "tub", "tr2", "tr4", "trc"]
 mime_types: []
 platforms: ["DOS", "Windows"]
-developers: []
+developers: ["Core Design"]
 first_released: "<=1996"
 date_basis: "sourced limit: the year of the first game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Tomb Raider level textures
@@ -55,11 +55,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The demo of the second game, linked below, has `data/BOAT.TR2` (3,503,828 bytes) and `data/title.tr2` (611,892 bytes).
 
 ## Original software
 
-None recorded yet.
+- [Tomb Raider II, demo](https://archive.org/details/TOMBRAI2): 1997, with two level files
+- [Tomb Raider II](https://archive.org/details/TombRaiderIIStarringLaraCroftBySoldOutSoftware): the full game
+- [Tomb Raider Chronicles, demo](https://archive.org/details/trtlt_tr5_demo): 2000, the fifth game
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -101,3 +105,4 @@ Numbers have the low byte first. A square is 256 rows of 256 pixels, in one of t
 - [`l_tr2.cpp`](https://github.com/opentomb/OpenTomb/blob/ae7e07af766a48c7e5b5f2d6e14a5fa64e37e20c/src/vt/l_tr2.cpp)
 - [`l_tr4.cpp`](https://github.com/opentomb/OpenTomb/blob/ae7e07af766a48c7e5b5f2d6e14a5fa64e37e20c/src/vt/l_tr4.cpp)
 - [`l_tr5.cpp`](https://github.com/opentomb/OpenTomb/blob/ae7e07af766a48c7e5b5f2d6e14a5fa64e37e20c/src/vt/l_tr5.cpp)
+- Date and maker: <https://en.wikipedia.org/wiki/Tomb_Raider_(1996_video_game)>

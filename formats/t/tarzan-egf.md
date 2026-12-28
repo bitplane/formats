@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["egf"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Eurocom"]
+first_released: "<=1999"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software", "reverse engineering"]
+needs: ["date", "samples", "documentation", "reverse engineering"]
 ---
 
 # Disney's Tarzan EGF picture
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Disney's Tarzan, demo](https://archive.org/details/tzagdemo): 1999, an installer
+- [Disney's Tarzan, USA](https://archive.org/details/tarzan-usa): 1999, disc image
+- [Disney's Tarzan, installed](https://archive.org/details/disney-tarzan-pc-game): its list shows the archive `TARZAN/tarzan.fsd` (50,587,408 bytes), a kind that Game Extractor opens and takes these pictures from
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -79,5 +83,6 @@ A tile with the length 131,072 is plain: 256 rows of 256 pixels with 2 bytes eac
 
 ## Sources
 
-- Date: no source
 - [Game Extractor, `Viewer_FS_2_EGF_EGF.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_FS_2_EGF_EGF.java)
+- Date and maker: <https://en.wikipedia.org/wiki/Tarzan_(video_game)>
+- Archive: [Game Extractor, `Plugin_FS_2.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/archive/Plugin_FS_2.java)

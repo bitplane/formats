@@ -6,7 +6,7 @@ kinds: ["raster", "texture"]
 extensions: ["pte"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Star Stable Entertainment"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Star Stable Online PTE textures
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Star Stable Online](https://www.starstable.com/): the maker's site, where the game of today is offered. Whether it still uses this layout was not checked
 
 ## Related formats
 

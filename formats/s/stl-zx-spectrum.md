@@ -55,7 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+Not found. The name was looked for in the titles of archive.org, together with "Spectrum". The demos with such pictures are named in zx-image's document above.
 
 ## Related formats
 

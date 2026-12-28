@@ -50,7 +50,7 @@ None found. The layout comes from RECOIL.
 
 ## Original software
 
-None recorded yet.
+Not found. "Texture Maker" was looked for in the titles of archive.org, together with "Atari".
 
 ## Related formats
 

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The program was not found. The computer was looked for in the titles of archive.org. One [collection of games and programs](https://archive.org/details/GameBase_Vector_06C_2019) has packed files such as `spred.zip`, `spraite.zip` and `sespaint.zip`, which may be editors for such pictures. That is a guess from their names.
 
 ## Related formats
 

@@ -64,7 +64,7 @@ Only what the list says is known: greyscale, without formatting. Size and depth 
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (titles and full text) and GitHub. Nothing found is known to be the original program or a sample. The web has not been searched for this name alone yet
+- Searched for this name: archive.org (titles and full text) and GitHub. Nothing found is known to be the original program or a sample. A search of the web on 28 December 2026 found nothing more
 
 ## Sources
 

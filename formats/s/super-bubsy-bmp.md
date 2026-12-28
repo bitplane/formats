@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["bmp"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["ATI Technologies", "Accolade"]
+first_released: "<=1997"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Super Bubsy BMP pictures
@@ -46,11 +46,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The disc linked below has `BUBSY.BMP` (7,222 bytes) and `WOOLIE.BMP` (8,838 bytes) in its main folder, the palettes `ENDMOVIE.PAL`, `MOVIE.PAL` and `TITLE.PAL`, and archives such as `SPRITES/SPR_BUB.FST`. The reader takes the pictures from such archives; whether the two loose files are of the same kind was not checked.
 
 ## Original software
 
-None recorded yet.
+- [Super Bubsy](https://archive.org/details/SBUBSY): disc image, files of 1996
+- [Super Bubsy, USA](https://archive.org/details/super-bubsy-usa): another image of the disc, with its sound tracks
+- [Super Bubsy, Japan](https://archive.org/details/Nova_SuperBubsy_Japan)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -97,5 +101,5 @@ While a code is remembered:
 
 ## Sources
 
-- Date: no source
 - [Game Extractor, `Viewer_FST_4_BMP.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_FST_4_BMP.java)
+- Date and maker: <https://en.wikipedia.org/wiki/Super_Bubsy>

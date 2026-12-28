@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. "Universal bitmap" was looked for in the titles of archive.org.
 
 ## Related formats
 

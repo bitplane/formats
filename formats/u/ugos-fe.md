@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. Two games that GARbro names with the engine, Ippai Shimasho and Minami no Shima ni Furu Yuki, were looked for in the titles of archive.org.
 
 ## Related formats
 

@@ -75,7 +75,7 @@ By [`gbmiax.c`](https://github.com/OS2World/APP-GRAPHICS-GBMV2/blob/ba020e738986
 
 ## Open questions and notes
 
-- Searched for this name: archive.org (titles and full text) and GitHub. The program itself and a sample were not found. The web has not been searched for this name alone yet
+- Searched for this name: archive.org (titles and full text) and GitHub. The program itself and a sample were not found. A search of the web on 28 December 2026 found nothing more
 
 ## Sources
 

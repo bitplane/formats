@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # TI Artist picture
@@ -53,11 +53,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [TOSEC collection for the TI-99/4A](https://archive.org/details/Texas_Instruments_TI-99_4a_TOSEC_2012_04_23): Tigercub disks with TI-Artist pictures, for example numbers 1202 to 1204 and 1211 to 1213
 
 ## Original software
 
-None recorded yet.
+The program itself was not found. TI Artist was looked for in the titles and the full text of archive.org and in the list of the TOSEC collection.
+
+- [TI Artist Plus, manual](https://archive.org/details/inscebot-ti-artist-plus-manual): 1989, by Inscebot
 
 ## Related formats
 

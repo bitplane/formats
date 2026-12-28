@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["v8f"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Jerome Shidel"]
+first_released: "2019"
+date_basis: "sourced: the first commits of VFONT, January 2019"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: []
 ---
 
 # V8FONT (V8F)
@@ -36,6 +36,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
+| [VFONT](https://github.com/LoopZ/V8Power/blob/711a7de08533ad0ecc4707766864822886318181/SOURCE/VFONT.ASM), part of V8Power Tools (DOS, assembler) | loads the fonts, and saves them |
 | [Fontána](https://www.laaca.borec.cz/blocek/) (Free Pascal) | font editor; reads and writes them |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -46,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`CP857.V8F`](https://github.com/LoopZ/V8Power/blob/711a7de08533ad0ecc4707766864822886318181/VNLSTEST/CP857.V8F), [`CP858.V8F`](https://github.com/LoopZ/V8Power/blob/711a7de08533ad0ecc4707766864822886318181/VNLSTEST/CP858.V8F) and [`CP866.V8F`](https://github.com/LoopZ/V8Power/blob/711a7de08533ad0ecc4707766864822886318181/VNLSTEST/CP866.V8F), in the source of V8Power Tools
 
 ## Original software
 
-None recorded yet.
+- [V8Power Tools](http://up.lod.bz/V8Power): the maker's downloads, versions of 2022 to 2026; the tools are for DOS and free. `VFONT` loads the fonts and can save the font of the screen as V8FONT
+- [V8Power Tools, source](https://github.com/LoopZ/V8Power/tree/711a7de08533ad0ecc4707766864822886318181)
+
+The program was not opened for this page.
 
 ## Related formats
 
@@ -84,9 +88,9 @@ If the file doesn't have all letters, Fontána takes the others from its own cop
 ## Open questions and notes
 
 - Fontána's writer makes a mistake if the letter 255 is in the font: it puts the last group of letters into the file without the 11 bytes in front.
-- Who made the format was not found out. Fontána only reads and writes it beside its own formats.
+- The description above rests on Fontána. The source of VFONT was only looked at for the signature.
 
 ## Sources
 
-- Date: no source
 - [Fontána 1.2, source](http://www.laaca.borec.cz/soubory/fontana_1.2_src.zip)
+- Date and maker: [VFONT, state of 17 January 2019](https://github.com/LoopZ/V8Power/blob/b78d1c9f9aed7587f448d755412500bab265516a/SOURCE/VFONT.ASM), which already has the signature
