@@ -3,7 +3,7 @@ id: swf
 name: "SWF"
 also_known_as: ["Shockwave Flash"]
 kinds: ["vector"]
-extensions: ["swf"]
+extensions: ["swf", "spl"]
 mime_types: []
 platforms: []
 developers: ["FutureWave Software", "Macromedia", "Adobe"]
@@ -78,7 +78,7 @@ Low byte first. After the signature and the version comes the length of the unpa
 
 ## Open questions and notes
 
-None recorded yet.
+- `.spl` is the ending for documents of FutureSplash Animator, the program that became Flash, according to [Wikipedia](https://en.wikipedia.org/wiki/SWF).
 
 ## Sources
 

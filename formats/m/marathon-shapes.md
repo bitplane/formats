@@ -57,6 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Aleph One, `shape_definitions.h`](https://github.com/Aleph-One-Marathon/alephone/blob/728bc217f1c74b26804a0a9e7d6fcd4f89628bad/Source_Files/RenderMain/shape_definitions.h): the header of a collection in the file
 - [ShapeFusion, `ShapesElements.cpp`](https://github.com/treellama/shapefusion/blob/d96cf62d5d3e102a46ab12df8c98d1e8e8cbf05c/Shapes/ShapesElements.cpp): an independent reader of the later files
 - [resource_dasm, `Bungie-256.cc`](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/src/SpriteDecoders/Bungie-256.cc): second decoder for the resources of Marathon
+- [Aleph One, `Info.plist`](https://github.com/Aleph-One-Marathon/alephone/blob/728bc217f1c74b26804a0a9e7d6fcd4f89628bad/Xcode/App_Resources/AlephOne/Info.plist): the endings, and the Mac file types `shp2` and `shp∞`
 
 ## Samples
 
@@ -69,6 +70,7 @@ None recorded yet.
 ## Related formats
 
 - [Pathways into Darkness .256 pictures](../p/pathways-into-darkness-256.md): the earlier game of the same maker, with the same resource type but another structure
+- [Marathon images](../m/marathon-images.md): the full-screen pictures of the same games
 
 ## Technical specification
 

@@ -3,7 +3,7 @@ id: magic-lantern-mlv
 name: "Magic Lantern video (MLV)"
 also_known_as: ["MLV"]
 kinds: ["video", "camera raw"]
-extensions: ["mlv", "m00"]
+extensions: ["mlv", "m00", "m01", "m02"]
 mime_types: []
 platforms: ["digital cameras"]
 developers: ["Magic Lantern"]

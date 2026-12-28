@@ -118,6 +118,7 @@ The mask has one bit for each pixel. The order of its bits isn't certain: Jazz²
 
 - OpenJazz starts to read the codes at the place given in block 2 and doesn't step over the 4 bytes with width and height. The other two sources do.
 - The Jazz2Online page mentions a palette of 1,024 bytes after a set's header that is only there for a set called Melk. It isn't clear how a reader can tell.
+- Not checked: a list of file endings gives `.anm` for pictures of Jazz Jackrabbit 2.
 
 ## Sources
 

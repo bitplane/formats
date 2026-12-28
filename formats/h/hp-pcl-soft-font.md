@@ -132,6 +132,7 @@ From the source of monobit. Numbers have the high byte first.
 ## Open questions and notes
 
 - How packed characters work is not in this source.
+- Not checked: lists of file endings name `.sfb` as an HP LaserJet font, `.sfs` as an outline font for PCL 5, `.r8p` as an upright LaserJet font, and `.usl` as a LaserJet font for pages on their side.
 
 ## Sources
 

@@ -107,7 +107,7 @@ Not all of these have been checked against the table above.
 
 ## Related formats
 
-None recorded yet.
+- [Storyboard font](../s/storyboard-font.md): the letters of the same program
 
 ## Technical specification
 

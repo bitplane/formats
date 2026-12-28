@@ -134,6 +134,7 @@ An entry of 2 bytes has the number of the tile in the low 10 bits, then a bit fo
 ## Open questions and notes
 
 - Three formats share this page. The date is the year in which the console came out.
+- Not checked: a list of file endings names a graphics file of the Nintendo DS with the ending `.nbgr`. It may be a slip for `.ncgr`.
 
 ## Sources
 

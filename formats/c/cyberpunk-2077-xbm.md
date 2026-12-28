@@ -97,7 +97,7 @@ The pixels are in a buffer: for each slice all sizes, the largest first.
 
 ## Open questions and notes
 
-None recorded yet.
+- A list of file endings gives the same ending for textures of The Witcher 3: Wild Hunt, an earlier game of the same maker. This was not checked.
 
 ## Sources
 

@@ -57,7 +57,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [zif.photo](https://zif.photo/), the official description
-- [ZIF specification by lovasoa](https://github.com/lovasoa/ZIF/blob/master/SPECIFICATION.md), based on the official one
+- [ZIF specification by lovasoa](https://github.com/lovasoa/ZIF/blob/4a92223a255de390e5589888d816b46fe9e62138/SPECIFICATION.md), based on the official one
 
 ## Samples
 
@@ -78,11 +78,11 @@ The picture is stored in several sizes, each half as large as the one before, st
 
 ## Open questions and notes
 
-None recorded yet.
+- Not checked: a list of file endings names another format with this ending, a picture in several sizes for the program Zoomorama.
 
 ## Sources
 
 - Date: <https://zif.photo/>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Zoomify_ZIF), CC0
 - <https://zif.photo/>
-- <https://github.com/lovasoa/ZIF/blob/master/SPECIFICATION.md>
+- <https://github.com/lovasoa/ZIF/blob/4a92223a255de390e5589888d816b46fe9e62138/SPECIFICATION.md>

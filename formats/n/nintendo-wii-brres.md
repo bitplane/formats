@@ -3,7 +3,7 @@ id: nintendo-wii-brres
 name: "Nintendo Wii BRRES and TEX0"
 also_known_as: ["BRRES", "TEX0", "PLT0"]
 kinds: ["texture", "3D model or scene"]
-extensions: ["brres", "tex0", "plt0"]
+extensions: ["brres", "tex0", "plt0", "brtex", "brplt", "pat0"]
 mime_types: []
 platforms: ["Wii"]
 developers: ["Nintendo"]
@@ -77,12 +77,13 @@ Pixels are stored in blocks, 8 × 8 in the format I4 for example. The formats ar
 
 ## Open questions and notes
 
-None recorded yet.
+- Some games keep the parts as single files. hacktools reads `.brtex` files with textures and `.brplt` files with their palettes. BrawlCrate opens `.pat0` files as texture patterns.
 
 ## Sources
 
 - Date: the Wii came out in 2006 ([Wikipedia](https://en.wikipedia.org/wiki/Wii))
 - <https://mkwiiki.org/wiki/TEX0_(File_Format)>
 - <https://mkwiiki.org/wiki/BRRES_(File_Format)>
-- [FileInfo: PLT0](https://fileinfo.com/extension/plt0), for BrawlBox
+- [BrawlCrate, `SupportedFilesHandler.cs`](https://github.com/soopercool101/BrawlCrate/blob/94677cb603704a10915d36b90d19f2c224745618/BrawlLib/SSBB/SupportedFilesHandler.cs): the endings `.tex0`, `.plt0` and `.pat0`
+- [hacktools, `wii.py`](https://github.com/Illidanz/hacktools/blob/47bcb04da01f68f71bb1df2daff7443bcfab1645/hacktools/wii.py): `.brtex` and `.brplt`
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Mario Kart Wii BRRES model data`

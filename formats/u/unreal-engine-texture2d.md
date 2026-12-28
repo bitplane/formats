@@ -3,7 +3,7 @@ id: unreal-engine-texture2d
 name: "Unreal Engine Texture2D"
 also_known_as: []
 kinds: ["texture"]
-extensions: ["uasset", "texture2d"]
+extensions: ["uasset", "texture2d", "tfc"]
 mime_types: []
 platforms: []
 developers: ["Epic Games"]
@@ -53,6 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 None found from Epic on the bytes in the file.
 
 - [Game Extractor, `Viewer_UCAS_TEXTURE2D.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_UCAS_TEXTURE2D.java): a picture from a `.ucas` archive
+- [UEViewer, `UnTexture3.cpp`](https://github.com/gildor2/UEViewer/blob/a0bfb468d42be831b126632fd8a0ae6b3614f981/Unreal/UnrealMaterial/UnTexture3.cpp): how a texture finds its `.tfc` file
 
 ## Samples
 
@@ -73,7 +74,7 @@ From Game Extractor's source for Unreal Engine 4. The `.uasset` file has lists o
 
 Newer games keep these objects in `.ucas` archives, without the usual start of a package. In one game, Sapphire Safari, Game Extractor finds the picture like this: the number at 48 (4 bytes, the low byte first) leads to the data. After some fields that it only skips come the width, the height, an unknown number and the length of a name, 4 bytes each. The name is the kind of pixel, ended by a zero. After 12 more bytes come the pixels.
 
-Games made with Unreal Engine 3 can keep the larger sizes in `.tfc` files. These hold only pixels, packed in blocks, without width, height or kind. Game Extractor can show them only by guessing: if the length fits a square of DXT5 or DXT1 blocks, it takes that.
+Games made with Unreal Engine 3 can keep the larger sizes in `.tfc` files. These hold only pixels, packed in blocks, without width, height or kind. The texture in the package names its `.tfc` file; on Android the file name can have an addition such as `_DXT`. Game Extractor can show them only by guessing: if the length fits a square of DXT5 or DXT1 blocks, it takes that.
 
 ## Open questions and notes
 
@@ -82,7 +83,7 @@ None recorded yet.
 ## Sources
 
 - Date: <https://en.wikipedia.org/wiki/Gears_of_War_(video_game)>
-- [Game Extractor: `Viewer_UE4_Texture2D_7.java`](https://github.com/wattostudios/GameExtractor/blob/master/src/org/watto/ge/plugin/viewer/Viewer_UE4_Texture2D_7.java)
+- [Game Extractor: `Viewer_UE4_Texture2D_7.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_UE4_Texture2D_7.java)
 - <https://en.wikipedia.org/wiki/Unreal_Engine>
 - <https://github.com/gildor2/UEViewer>
 - [Game Extractor, `Viewer_UCAS_TEXTURE2D.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_UCAS_TEXTURE2D.java)

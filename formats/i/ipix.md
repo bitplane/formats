@@ -66,7 +66,7 @@ The manual also names a second kind of file, `.ips` (IPScript), with the MIME ty
 
 ## Open questions and notes
 
-None recorded yet.
+- Not checked: a list of file endings gives `.bub` for spherical panoramas and "Photobubble" files of iPIX, and `.aut` for another iPIX file.
 
 ## Sources
 

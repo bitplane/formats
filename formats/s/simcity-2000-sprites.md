@@ -86,6 +86,7 @@ The colours are in the palettes of the game, such as `PAL_MSTR.BMP`. Some of the
 - The tables for `NAME` and `SHAP` in the document don't add up, so they aren't repeated here.
 - The number of a building can come twice in the list. The document says that the first one counts. OpenCity2k, partly by the same author, takes the second one. simcity-2000-stuff keeps both.
 - simcity-2000-stuff is independent of the document. It confirms the Windows version, and the byte order comes from it and from OpenCity2k.
+- Not checked: a list of file endings gives `.sc2000` for a tile set of the game.
 
 ## Sources
 

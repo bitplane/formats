@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Genesis3D actor](../g/genesis3d-actor.md): the moving figures of the same engine
 
 ## Technical specification
 
