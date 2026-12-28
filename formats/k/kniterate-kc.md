@@ -59,7 +59,7 @@ None of them has been opened here.
 
 ## Original software
 
-None recorded yet.
+Not found as a file: the editor runs on the maker's website. archive.org has nothing under the name Kniterate. The maker's own site didn't answer, and the web archive's list of it has no program.
 
 ## Related formats
 

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: GARbro's source names the game 4m by Kurumi (2000). archive.org was searched for it. One web search didn't give the address of the maker's site.
 
 ## Related formats
 

@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-Not found: archive.org was searched for software by Ingenient. The maker's own site has not been looked at yet.
+Not found: archive.org was searched for software by Ingenient. In the web archive, the maker's site ingenient.com has only pages about the products and no program.
 
 ## Related formats
 

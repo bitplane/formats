@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Lemmings 2 graphics
@@ -55,11 +55,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Lemmings 2: The Tribes](https://archive.org/details/LEMMING2): `LEMMING2.zip` has the film `L2/ARK.ANM`, sprites in `L2/FRONTEND/GFXIFFS` and `L2/INTRODAT/GFXIFFS` (`.IFF`), and screens in `L2/FRONTEND/SCREENS` and `L2/INTRODAT/BCKGRNDS` (`.DAT`)
 
 ## Original software
 
-None recorded yet.
+- [Lemmings 2: The Tribes](https://archive.org/details/LEMMING2) (Psygnosis, 1993, DOS)
+- [Lemmings 2: The Tribes, demo](https://archive.org/details/Lemmings2TheTribesDemo) (DOS)
+- [Lemmings 2: The Tribes, disk images](https://archive.org/details/000066-Lemmings2TheTribes) (DOS), and [a second set](https://archive.org/details/001208-Lemmings2TheTribes)
+
+None of them was opened for this page.
 
 ## Related formats
 

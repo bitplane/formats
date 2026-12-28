@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Legend of Grimrock model (MODEL)
@@ -53,7 +53,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Legend of Grimrock](https://store.steampowered.com/app/207170/Legend_of_Grimrock/) (Almost Human, 2012, Windows), on Steam
+- [Legend of Grimrock](https://www.gog.com/en/game/legend_of_grimrock) at GOG
+- [Legend of Grimrock 2.1.0](https://archive.org/details/legend-of-grimrock-gog-2.1.0) (2012, Linux)
+- [Legend of Grimrock, beta](https://archive.org/details/legend-of-grimrock-beta-207171-steam2-prototypes)
+- [Legend of Grimrock II](https://archive.org/details/legendofgrimrockii-2014) (2014)
+
+None of them was opened for this page.
 
 ## Related formats
 

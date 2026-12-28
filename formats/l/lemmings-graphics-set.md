@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Lemmings graphics set (VGAGR and GROUND)
@@ -53,11 +53,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Lemmings](https://archive.org/details/lemmings_original_ms-dos_201705): `lemmings.zip` has `vgagr0.dat` to `vgagr4.dat`, `ground0o.dat` to `ground4o.dat` and `main.dat`
 
 ## Original software
 
-None recorded yet.
+- [Lemmings](https://archive.org/details/lemmings_original_ms-dos_201705) (Psygnosis, DOS)
+- [Lemmings, disk images](https://archive.org/details/000067-Lemmings) (DOS); the tracks with the copy protection are missing. There is [a second set](https://archive.org/details/001202-Lemmings)
+- [Oh No! More Lemmings](https://archive.org/details/msdos_Oh_No_More_Lemmings_1992) (DOS)
+- [Xmas Lemmings](https://archive.org/details/msdos_Xmas_Lemmings_1991) (1991, DOS)
+
+None of them was opened for this page.
 
 ## Related formats
 

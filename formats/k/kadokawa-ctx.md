@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-Not found: archive.org was searched for games by Kadokawa Games for the Nintendo 3DS.
+Not found: archive.org was searched for games by Kadokawa Games for the Nintendo 3DS. The web archive's list of kadokawagames.co.jp shows only product pages and pictures.
 
 ## Related formats
 

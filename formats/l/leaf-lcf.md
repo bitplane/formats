@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Leaf LCF picture
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [To Heart PSE](https://archive.org/details/v30616_ToHeart_PSE) (Aquaplus, 2003, Windows): the PC version of the PlayStation game
+
+The program VNLocalization, linked above, reads and writes LCF files for a translation of this game. The pictures are inside its `.pak` archives. It was not opened for this page.
 
 ## Related formats
 

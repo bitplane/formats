@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # SKN and SKL model (League of Legends)
@@ -52,7 +52,15 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [League of Legends 0.9.22.14](https://archive.org/details/league-of-legends-0.9.22.14-beta) (Riot Games, August 2009, Windows): closed beta
+- [League of Legends, DVD](https://archive.org/details/league-of-legends-2009-riot-games-thq-dvd) (THQ, 2009)
+- [League of Legends 1.0.0.106](https://archive.org/details/LOL-1.0.0.106) (2010)
+- [League of Legends 1.0.0.126](https://archive.org/details/LOL-1.0.0.126) (2011)
+- [League of Legends 1.0.0.132](https://archive.org/details/lol-1.0.0.132-client-bundle) (2012)
+- [League of Legends 3.9](https://archive.org/details/league-of-legends-na) (2013, macOS)
+- [League of Legends](https://www.leagueoflegends.com/en-us/download/): the present game, from the maker
+
+None of them was opened for this page.
 
 ## Related formats
 

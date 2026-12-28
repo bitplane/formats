@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # L2D menu layout (Kingdom Hearts)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Kingdom Hearts Birth by Sleep](https://archive.org/details/kingdom-hearts-birth-by-sleep-usa-en-fr-es) (Square Enix, 2010, PlayStation Portable): the American disc
+- [Kingdom Hearts Birth by Sleep Final Mix](https://archive.org/details/kingdom-hearts-birth-by-sleep-final-mix.-psp) (PlayStation Portable): the later Japanese edition
+
+None of them was opened for this page.
 
 ## Related formats
 

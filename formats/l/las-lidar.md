@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # LAS and LAZ point cloud
@@ -62,7 +62,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [LAStools](https://rapidlasso.de/downloads/): the maker's page with the programs for Windows and Linux, and with a viewer
+
+LASzip, the part that packs LAZ files, is [open source on GitHub](https://github.com/LASzip/LASzip). None of them was run for this page.
 
 ## Related formats
 

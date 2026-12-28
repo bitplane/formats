@@ -7,8 +7,8 @@ extensions: ["g1t", "gt1"]
 mime_types: []
 platforms: ["PlayStation 3", "Xbox 360", "Wii U", "Nintendo 3DS", "PlayStation Vita", "PlayStation 4", "Windows", "Nintendo Switch"]
 developers: ["Koei Tecmo", "Gust"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2010"
+date_basis: "sourced limit: the year of Fist of the North Star: Ken's Rage, on its page at archive.org"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # G1T texture (Koei Tecmo)
@@ -59,7 +59,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fist of the North Star: Ken's Rage](https://archive.org/details/fist-of-the-north-star-kens-rage.-7z) (2010, PlayStation 3), made ready for an emulator
+- [Fist of the North Star: Ken's Rage 2](https://archive.org/details/fist-of-the-north-star-kens-rage-2.7z)
+- [Atelier Sophie: The Alchemist of the Mysterious Book](https://archive.org/details/Atelier_Sophie_The_Alchemist_of_the_Mysterious_Book_CSF) (Gust, Windows): the files from Steam, build 4737285
+- [Atelier Firis: The Alchemist and the Mysterious Journey](https://archive.org/details/Atelier_Firis_The_Alchemist_and_the_Mysterious_Journey_CSF) (Gust, Windows): the files from Steam, build 2357263
+- [Hyrule Warriors Legends](https://archive.org/details/hyrule-warriors-legends-usa-decrypted.-3ds) (Nintendo 3DS), decrypted
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -132,7 +138,7 @@ On the Xbox 360 the two bytes of each pair have changed places in the DXT format
 
 ## Sources
 
-- Date: no source
+- Date: [archive.org](https://archive.org/details/fist-of-the-north-star-kens-rage.-7z) gives 2010 for Fist of the North Star: Ken's Rage
 - [Gust tools, `gust_g1t.c`](https://github.com/VitaSmith/gust_tools/blob/35f655c42dff052f0a1b49331611fd5a71a15ae0/gust_g1t.c)
 - [Kuriimu2, `G1t.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/plugins/KoeiTecmo/plugin_koei_tecmo/Images/G1t.cs)
 - [`G1tSupport.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/plugins/KoeiTecmo/plugin_koei_tecmo/Images/G1tSupport.cs)

@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: GARbro's source names two games by spiel, Koimusubi (2000) and The Black Box (2003). archive.org was searched for both. One web search didn't give the address of the maker's site.
 
 ## Related formats
 

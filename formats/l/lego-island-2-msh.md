@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # MSH model (Lego Island 2)
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Lego Insel 2](https://archive.org/details/lego-insel-2) (Silicon Dreams, 2001, Windows), in German
+- [Lego Island 2](https://archive.org/details/lego-island-2-the-bricksters-revenge-g1-1)
+- [Lego Island 2](https://archive.org/details/lego-island-2_202106), in Norwegian
+- [Lego Island 2](https://archive.org/details/lego-island-2-pc-swe), in Swedish
+
+None of them was opened for this page.
 
 ## Related formats
 

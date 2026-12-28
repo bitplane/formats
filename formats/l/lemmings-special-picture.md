@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Lemmings special picture (VGASPEC)
@@ -47,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Lemmings](https://archive.org/details/lemmings_original_ms-dos_201705): `lemmings.zip` has `vgaspec0.dat` to `vgaspec3.dat`
 
 ## Original software
 
-None recorded yet.
+- [Lemmings](https://archive.org/details/lemmings_original_ms-dos_201705) (Psygnosis, DOS)
+- [Lemmings, disk images](https://archive.org/details/000067-Lemmings) (DOS); the tracks with the copy protection are missing. There is [a second set](https://archive.org/details/001202-Lemmings)
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: GARbro's list of games names Inumimi Berserk for this engine. archive.org was searched for it, and so was the web, once. The maker of the engine isn't known, so no site of the maker could be looked at.
 
 ## Related formats
 

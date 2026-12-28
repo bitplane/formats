@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Konami packed tiles (NES)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Konami NES and Famicom Disk System games](https://archive.org/details/konami-nes-and-famicom-disk-system-games): a collection of single games. The NESdev Wiki names Contra (USA), the Japanese Simon's Quest and Blades of Steel for this packing, and all three are in it
+
+It was not opened for this page.
 
 ## Related formats
 

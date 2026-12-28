@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found: archive.org was searched for programs for optical profilers. The maker's page at KLA was read and offers no program, and the web archive's list of zetainstruments.com has no program either.
 
 ## Related formats
 

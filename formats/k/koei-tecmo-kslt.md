@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # KSLT texture atlas (Koei Tecmo)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dead or Alive Xtreme 3: Venus](https://archive.org/details/hp-0106-pcsh-00250-00-doax-300000000000-bg-1-030aa-618e-875348b-346fd-5afb-7edc-7df-01c-12251) (Koei Tecmo and Team Ninja, 2016, PlayStation Vita)
+
+It was not opened for this page.
 
 ## Related formats
 

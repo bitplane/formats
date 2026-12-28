@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-Not found: archive.org was searched for games by Jam Creation. The maker's own site has not been looked at yet.
+Not found: archive.org was searched for games by Jam Creation. The maker's site, jam-creation.com, is gone, and the web archive's list of it has no program.
 
 ## Related formats
 

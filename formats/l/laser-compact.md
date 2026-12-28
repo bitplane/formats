@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Laser Compact packed screen
@@ -55,7 +55,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Laser Compact 4.0](https://vtrd.in/release.php?r=b1d686c95e6fa3ab6e24f1ba842945ce) (Hrumer, 1998, ZX Spectrum with TR-DOS): disk image at Virtual TR-DOS
+- [Laser Compact 5.2](https://vtrd.in/release.php?r=d3edcc8b5c2c452797a83bba3dbe9087) (Hrumer, 2000): disk image at Virtual TR-DOS
+- [Laser Compact 5.2](https://worldofspectrum.org/software?id=0021446) at World of Spectrum, which gives Dmitry Pyankov and 2002
+
+None of them was opened for this page.
 
 ## Related formats
 

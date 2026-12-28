@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # PIC pictures and cutscenes (Legend Entertainment)
@@ -46,11 +46,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Companions of Xanth, CD demo 1.2](https://archive.org/details/XANTH_zip): has `XANTH_90.PIC`, `XANTH_91.PIC`, `XANTH_92.PIC`, `XANTH_98.PIC` and `XANTH_99.PIC`, and `XANTH_00.PIC` to `XANTH_05.PIC`
 
 ## Original software
 
-None recorded yet.
+- [Companions of Xanth, CD demo 1.2](https://archive.org/details/XANTH_zip) (Legend Entertainment, 1993, DOS)
+- [Companions of Xanth, demo](https://archive.org/details/Xanth_demo) (DOS): disc image
+- [Companions of Xanth, disk images](https://archive.org/details/001809-CompanionsOfXanth) (DOS), and [a second set](https://archive.org/details/001336-CompanionsOfXanth)
+- [Legend Entertainment game collection](https://archive.org/details/legend_entertainment_company_game_collection): has versions 1.0, 1.1 and 1.2 of Companions of Xanth
+- [Shannara](https://archive.org/details/msdos_Shannara_1995) (1995, DOS): also has `.PIC` files; whether they have the same layout isn't known
+
+None of them was opened for this page.
 
 ## Related formats
 

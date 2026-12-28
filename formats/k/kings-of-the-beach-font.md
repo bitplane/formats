@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Kings of the Beach font
@@ -47,11 +47,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- The game [Kings of the Beach](https://archive.org/details/msdos_Kings_of_the_Beach_1988) has the programs with the font in the folder `Kingsoft` of its ZIP file: `VBCGA` and `VBEGA`
 
 ## Original software
 
-None recorded yet.
+- [Kings of the Beach](https://archive.org/details/msdos_Kings_of_the_Beach_1988) (Electronic Arts, 1988, DOS)
+- [Kings of the Beach, disk images](https://archive.org/details/000495-KingsOfTheBeach) (1988, DOS), and [a second set](https://archive.org/details/003362-KingsOfTheBeach)
+
+None of them was opened for this page.
 
 ## Related formats
 

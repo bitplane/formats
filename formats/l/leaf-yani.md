@@ -51,7 +51,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found for certain. These are games for Windows by the same maker, but whether they have this format isn't known:
+
+- [To Heart PSE](https://archive.org/details/v30616_ToHeart_PSE) (Aquaplus, 2003, Windows): the PC version of the PlayStation game
+- [Tenerezza](https://archive.org/details/TenerezzaPC) (Aquaplus, 2003, Windows)
+- [Utawarerumono: Prelude to the Fallen](https://archive.org/details/utawarerumono-prelude-to-the-fallen) (Aquaplus, 2021, Windows)
+
+The maker's site aquaplus.jp was looked at, and the web archive's list of leaf.aquaplus.co.jp; neither showed an old game or a trial version. None of them was opened for this page.
 
 ## Related formats
 

@@ -51,7 +51,13 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Space Adventure, Undersea Adventure and Speed](https://archive.org/details/Knowledge_Adventure_Compilation_Space_Adventure_Undersea_Adventure_Speed_Packard) (1994, DOS): a disc that came with Packard Bell computers
+- [3D Body Adventure](https://archive.org/details/3d-body-adventure_202311) (1995)
+- [Science Adventure II](https://archive.org/details/msdos_Isaac_Asimov_-_Science_Adventure_2_1994) (1994, DOS)
+- [3-D Dinosaur Adventure, Anniversary Edition](https://archive.org/details/3DDinosaurAdventureAnniversaryEdition) (1996)
+- [Bug Adventure](https://archive.org/details/6705530001) (1995)
+
+It isn't known which of them have files that begin with `LzH2`. None of them was opened for this page.
 
 ## Related formats
 

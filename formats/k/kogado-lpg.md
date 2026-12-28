@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Kogado Studio LPG picture
@@ -50,11 +50,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Rasetsu 2, trial version](https://archive.org/details/ra-2-demo_20250524): `RA2Demo.zip` has 586 `.lpg` files, such as `ra2_trial/CH/Per/BF01P0.lpg`
 
 ## Original software
 
-None recorded yet.
+- [Rasetsu 2, trial version](https://archive.org/details/ra-2-demo_20250524) (Kogado Studio, 2004, Windows), with an update for the full game
+- [Rasetsu 2](https://archive.org/details/rasetsu-2.7z) (Windows): the DVD
+- [Sequence Palladium 1 to 3](https://archive.org/details/sequence-palladium-1-3) (2004, Windows)
+- [Blue Flow](https://archive.org/details/blue-flow-cht) (2005, Windows), in Chinese
+
+None of them was opened for this page.
 
 ## Related formats
 

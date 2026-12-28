@@ -1566,6 +1566,7 @@
 | <=1994 | [PlayStation TMD model](formats/p/playstation-tmd.md) | tmd | 3D model or scene | open tool |
 | 1994 | [PLY Polygon File Format](formats/p/ply-polygon-file-format.md) | ply | 3D model or scene | open tool |
 | <=1994 | [PTF film (Under a Killing Moon)](formats/u/under-a-killing-moon-ptf.md) | ptf ap | animation | open tool |
+| <=1994 | [Q video (Legend Entertainment)](formats/l/legend-entertainment-q.md) | q | animation | open tool |
 | <=1994 | [Quickstart icon](formats/q/quickstart-icon.md) | icn | icon or cursor | open tool |
 | 1994 | [RAG-D](formats/r/rag-d.md) | rag | raster | open tool |
 | <=1994 | [Raptor pictures](formats/r/raptor-pic.md) | agx pic blk | raster, game graphics, sprite or bitmap font, animation | open tool |
@@ -3987,6 +3988,7 @@
 | 2010 | [Flash and Animate document, XML (XFL, ZIP FLA)](formats/f/flash-xfl.md) | fla xfl | animation, vector, document, catalogue or container | open tool |
 | <=2010 | [FlashCam NCY](formats/f/flashcam-ncy.md) | ncy | camera raw | unproven decoder only |
 | <=2010 | [Fugawi map](formats/f/fugawi-map.md) | fx3 fxf fx4 | scientific or geospatial | unproven decoder only |
+| <=2010 | [G1T texture (Koei Tecmo)](formats/k/koei-tecmo-g1t.md) | g1t gt1 | texture | open tool |
 | <=2010 | [GameMaker data file (data.win)](formats/g/gamemaker-data-win.md) | win | texture, game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | ~2010 | [Garmin JNX tile map](formats/g/garmin-jnx-tile-map.md) | jnx | scientific or geospatial | library |
 | ~2010 | [Generic Tagged Arrays (GTA)](formats/g/generic-tagged-arrays.md) | gta | scientific or geospatial | open tool |
@@ -4534,6 +4536,7 @@
 | <=2017 | [TIC-80 cartridge](formats/t/tic-80-cartridge.md) | tic png | document, catalogue or container, game graphics, sprite or bitmap font | open tool |
 | ~2017 | [TileDB raster](formats/t/tiledb-raster.md) |  | scientific or geospatial | open tool |
 | <=2017 | [Universal Spectroscopic and Imaging Data](formats/u/usid.md) | h5 hdf5 | scientific or geospatial | open tool |
+| <=2017 | [WRC 7 texture (.ptx)](formats/k/kylotonn-ptx.md) | ptx | raster, texture | open tool |
 | 2017 | [ZX Spectrum Next screenshot](formats/z/zx-spectrum-next-screenshot.md) | sl2 slr shr shc | raster | open tool |
 | <=2018 | [Anasys Analysis Studio (AXD, AXZ)](formats/a/anasys-analysis-studio.md) | axd axz | scientific or geospatial | open tool |
 | <=2018 | [ArtCAM font (AFN)](formats/a/artcam-font.md) | afn | vector | original software |
@@ -5427,7 +5430,6 @@
 |  | [Fun Graphics Machine clip art](formats/f/fun-graphics-machine-clip-art.md) |  | raster | open tool |
 |  | [FX film (Elige Tu Muerte)](formats/e/elige-tu-muerte-fx.md) |  | animation | open tool |
 |  | [FXG bitmap ("FXG01")](formats/f/fxg-bitmap.md) | fxg | game graphics, sprite or bitmap font | nothing found |
-|  | [G1T texture (Koei Tecmo)](formats/k/koei-tecmo-g1t.md) | g1t gt1 | texture | open tool |
 |  | [G2 BGRA picture](formats/g/g2-bgra.md) | argb arg | raster | open tool |
 |  | [Gaia hidden JPEG](formats/g/gaia-hidden-jpeg.md) | jpg | raster | open tool |
 |  | [GAMBIT database (DBS)](formats/g/gambit-database.md) | dbs | 3D model or scene, scientific or geospatial | original software |
@@ -6087,7 +6089,6 @@
 |  | [PuzzleART puzzle](formats/p/puzzleart-kpz.md) | kpz | raster | nothing found |
 |  | [PVM and GVM texture archives](formats/s/sega-pvm-gvm.md) | pvm gvm | document, catalogue or container, texture | open tool |
 |  | [PVM volume of the V^3 renderer](formats/p/pvm-dds-volume.md) | pvm | scientific or geospatial | open tool |
-|  | [Q video (Legend Entertainment)](formats/l/legend-entertainment-q.md) | q | animation | open tool |
 |  | [qBittorrent theme](formats/q/qbittorrent-theme.md) | qbtheme | document, catalogue or container, vector | open tool |
 |  | [QCad font (CXF)](formats/q/qcad-cxf.md) | cxf | vector | open tool |
 |  | [qdEngine animation (QDA)](formats/q/qd-engine-qda.md) | qda | raster, animation, game graphics, sprite or bitmap font | open tool |
@@ -6504,7 +6505,6 @@
 |  | [Wokna32 font collections (WFN, WFV)](formats/w/wokna32-font-collection.md) | wfn wfv | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [Woolz object file](formats/w/woolz.md) | wlz | scientific or geospatial, raster, vector | library |
 |  | [WorldPainter world](formats/w/worldpainter-world.md) | world | scientific or geospatial, game graphics, sprite or bitmap font | open tool |
-|  | [WRC 7 texture (.ptx)](formats/k/kylotonn-ptx.md) | ptx | raster, texture | open tool |
 |  | [WTEX texture (Perfect World)](formats/p/perfect-world-wtex.md) | wtex | texture | open tool |
 |  | [WYS texture (With Your Destiny)](formats/w/with-your-destiny-wys.md) | wys | texture | open tool |
 |  | [X Motor Racing texture pack](formats/x/x-motor-racing-trc.md) | trc pnt shd | texture, document, catalogue or container | open tool |

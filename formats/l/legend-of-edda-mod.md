@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. A [magazine disc of 2011](https://archive.org/details/GCGamesCampus9DragonsLegendOfEddaShotOnlineDownloaderOnly) on archive.org has only a small program that fetched the game, not the game. The maker's site eyasoft.com has no content now, and the web archive's list of it shows no program.
 
 ## Related formats
 

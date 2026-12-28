@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # KKnD BLIT picture
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [KKnD demo](https://archive.org/details/kknd-demo) (Beam Software, 1997)
+- [KKnD: Krush, Kill 'n' Destroy](https://archive.org/details/msdos_KKND_-_Krush_Kill_N_Destroy_1997) (1997, DOS)
+- [KKnD Xtreme 1.00.000](https://archive.org/details/kknd-krush-kill-n-destroy-xtreme-us-1997-win-1.00.000) (1997, Windows)
+- [KKND2: Krossfire](https://archive.org/details/kknd-2) (1998, Windows)
+
+The demo's list of files has the archives `LEVELS/640/*.LVL` and `SPRITES.LVL`. None of them was opened for this page.
 
 ## Related formats
 

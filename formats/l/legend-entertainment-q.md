@@ -7,8 +7,8 @@ extensions: ["q"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Legend Entertainment"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1994"
+date_basis: "sourced limit: the dates of the files in the demo of Death Gate"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Q video (Legend Entertainment)
@@ -51,11 +51,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Death Gate, demo](https://archive.org/details/DeathGate_1020): `FINAL2.Q`, `MID.Q`, `OPENCROS.Q`, `THEEND.Q` and others
+- [Mission Critical](https://archive.org/details/mission-critical): folder `MISSION/Q`, such as `MC001.Q`
+- [Callahan's Crosstime Saloon, demo](https://archive.org/details/Callahan_demo): folder `Callahan`, such as `CCS001.Q`
 
 ## Original software
 
-None recorded yet.
+- [Death Gate, demo](https://archive.org/details/DeathGate_1020) (Legend Entertainment, 1994, DOS)
+- [Death Gate](https://archive.org/details/Death_Gate_1995_Legend) (DOS)
+- [Mission Critical](https://archive.org/details/mission-critical) (1995): three discs
+- [Callahan's Crosstime Saloon, demo](https://archive.org/details/Callahan_demo)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -147,5 +154,5 @@ The mode in version 4 is the kind of the last part 6 or 7. In version 5 it is 7 
 
 ## Sources
 
-- Date: no source
+- Date: the `.Q` files in the [demo of Death Gate](https://archive.org/details/DeathGate_1020) are dated 31 October 1994
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

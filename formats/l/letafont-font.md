@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # LETAFONT and UDG fonts
@@ -58,7 +58,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Letafont](https://www.seasip.info/Unix/PSF/Amstrad/Letafont/letafont.zip) (John P Stevenson, Amstrad PCW): the original package, in the public domain
+- [UDG.BAS](https://www.seasip.info/Unix/PSF/Amstrad/UDG/udg.zip) (1987): the older editor, with its fonts
+
+None of them was opened for this page.
 
 ## Related formats
 

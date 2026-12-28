@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-Not found: archive.org was searched for programs by Herb Soft, by title and by maker. The maker's own site has not been looked at yet.
+Not found: archive.org was searched for programs by Herb Soft, by title and by maker. The maker's site, herbsoft.net, is gone, and the web archive's list of it has no program.
 
 ## Related formats
 

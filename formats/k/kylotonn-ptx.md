@@ -7,8 +7,8 @@ extensions: ["ptx"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Kylotonn"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2017"
+date_basis: "sourced limit: the release date of the game on Steam"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # WRC 7 texture (.ptx)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [WRC 7 FIA World Rally Championship](https://store.steampowered.com/app/621830/) (KT Racing, 2017, Windows), on Steam
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -91,6 +93,6 @@ Then come pieces of the pixels, each with `PixI`, its length in 4 bytes and the 
 
 ## Sources
 
-- Date: no source
+- Date: [Steam](https://store.steampowered.com/app/621830/) gives 15 September 2017 for WRC 7
 - <https://en.wikipedia.org/wiki/WRC_7>
 - [Game Extractor, `Viewer_PKG_PPKG_PTX_RIFF.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PKG_PPKG_PTX_RIFF.java)

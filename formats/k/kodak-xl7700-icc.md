@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [KODAK_CC.FRM](http://cd.textfiles.com/graphics16000/FORMATS/KODAK_CC/KODAK_CC.FRM): mail of 10 April 1991 with the source of `hipstoicc` by Nancy Johnston, dated 24 August 1990.
 - [YCC.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FKODAKYCC%2FYCC.TXT): layout of the headers, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
 - [YCC_COD.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FSAMPLE%2FCODE%2FKODAKYCC%2FYCC_COD.TXT): source of a converter from HIPS, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [Kodak XL7700 brochure](https://archive.org/details/kodak-xl-7700-brochure), 1991: about the printer
 
 ## Samples
 
@@ -52,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The converter `hipstoicc` is in the texts linked above, as source code. No program by Kodak for this printer was found: archive.org was searched, and Kodak's own site was not looked at.
 
 ## Related formats
 

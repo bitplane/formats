@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The maker's programs are LCC Studio, LCC Scene Editor, LCC Model Editor and LCC Viewer, as [Radiance Fields](https://radiancefields.com/xgrids/lcc-studio) tells. No copy was found on archive.org. The maker's own site was not looked at, because it refuses automated readers. The maker's [Unity SDK](https://github.com/xgrids/LCC-Unity-SDK/tree/50983abbf6d6030292e034f48cfc7e689bca61ce) is on GitHub.
 
 ## Related formats
 
