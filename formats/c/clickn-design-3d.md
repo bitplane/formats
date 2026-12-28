@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "reverse engineering"]
+needs: ["date", "reverse engineering"]
 ---
 
 # Click'N Design 3D label
@@ -46,7 +46,7 @@ No description was found.
 
 ## Samples
 
-- `CDStomper.tpl` in `MAC.zip` of [Click 'N Design 3D Silver Edition](https://archive.org/details/clickndesign3dsilver)
+- [`CDStomper.tpl`](https://archive.org/download/clickndesign3dsilver/MAC.zip/MAC%2F%20Click%27N%20Design%203D.app%2FContents%2FInstall%20Items%2FClick%27N%20Design%203D%2FClickNDesign3D.app%2FContents%2FResources%2FEnglish.lproj%2FTemplates%2FCDStomper.tpl) (44,824 bytes) in `MAC.zip` of [Click 'N Design 3D Silver Edition](https://archive.org/details/clickndesign3dsilver)
 
 ## Original software
 
@@ -55,8 +55,6 @@ No description was found.
 - [Click'N Design 3D](https://archive.org/details/ClickNDesign3D) (2002)
 - [Version 5](https://archive.org/details/clickn-design-3d-v5) (2004)
 - [Version 5.1.4](https://archive.org/details/clickn-design-3d-5.1.4) for Windows, with 3.4.2 for the Macintosh (2004)
-
-The programs were not run.
 
 ## Related formats
 

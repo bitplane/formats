@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "developer", "software that opens it", "second reader"]
+needs: ["date", "developer", "second reader"]
 ---
 
 # Roleplaying City Map Generator city
@@ -34,7 +34,11 @@ Only version 5.4 of the program is described.
 
 ## What opens it
 
-No program for current systems was found. The description mentions an importer inside NBOS Fractal Mapper.
+| Program | What it does |
+|---|---|
+| [city2shape](https://github.com/belug23/city2shape/blob/e7084b6121a5f1bf62ef789ef1305f48ad59fc78/city_converter.py), Python, with source | turns the files of version 5.4 into Shapefiles |
+
+The description mentions an importer inside NBOS Fractal Mapper.
 
 ## Documentation
 
@@ -42,7 +46,8 @@ No program for current systems was found. The description mentions an importer i
 
 ## Samples
 
-None recorded yet.
+- [`sample.sgs`](https://github.com/belug23/city2shape/raw/e7084b6121a5f1bf62ef789ef1305f48ad59fc78/sample.sgs) (131,907 bytes): version 5.40, a town called Five Lilies
+- [`big.sgs`](https://github.com/belug23/city2shape/raw/e7084b6121a5f1bf62ef789ef1305f48ad59fc78/big.sgs) (3,327,248 bytes)
 
 ## Original software
 
@@ -55,14 +60,14 @@ None known.
 
 ## Technical specification
 
-Text with one value on each line. Coordinates are pairs of x and y. Where they count from is not said. Some values have a space in front.
+Text with one value on each line. Coordinates are pairs of x and y. The description does not say where they count from. The program city2shape turns the sign of y round, so y should count downwards. Some values have a space in front.
 
 ### Start of the file
 
 | Lines | |
 |---|---|
 | 1 | version, for example 5.40 |
-| 1 | not known, 0.9 |
+| 1 | not known, 0.9 in the description and 0.8170851 in a sample |
 | 1 | name of the town |
 | 1 | size of the town |
 | 12 | not known: the first is 1, the others 0 |
@@ -119,7 +124,7 @@ First their number, then x, y and diameter for each tree. The file ends with a l
 
 ## Open questions and notes
 
-- All of this comes from one description. No file was compared with it
+- This comes from one description. city2shape reads the parts in the same order. The start of its sample fits too
 - What the unknown values do is not known. A writer can only copy them from an existing file
 - The maker of the program is not named in the description
 
@@ -128,3 +133,4 @@ First their number, then x, y and diameter for each tree. The file ends with a l
 - [SGS file format](https://paulbourke.net/dataformats/sgs/)
 - Date: [Stargazer's World, 27 February 2009](https://stargazersworld.com/2009/02/27/roleplaying-city-map-generator/)
 - [Inkwell Ideas](https://inkwellideas.com/worldbuilding/roleplaying-city-map-generator): the platform
+- [city_converter.py](https://github.com/belug23/city2shape/blob/e7084b6121a5f1bf62ef789ef1305f48ad59fc78/city_converter.py)

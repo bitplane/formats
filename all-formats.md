@@ -1508,7 +1508,7 @@
 | <=1994 | [ChangeFSI packed portable bitmap (P15)](formats/c/changefsi-p15.md) |  | raster | original software |
 | <=1994 | [Chewy font (TFF)](formats/c/chewy-tff.md) | tff | game graphics, sprite or bitmap font | open tool |
 | <=1994 | [CIF pictures (The Elder Scrolls)](formats/e/elder-scrolls-cif.md) | cif | animation, game graphics, sprite or bitmap font | open tool |
-| <=1994 | [Common Layer Interface (CLI)](formats/c/common-layer-interface.md) | cli | 3D model or scene | closed program only |
+| <=1994 | [Common Layer Interface (CLI)](formats/c/common-layer-interface.md) | cli | 3D model or scene | library |
 | 1994 | [CompuLog](formats/c/compulog.md) | cat dat | scientific or geospatial | nothing found |
 | <=1994 | [CorelFLOW chart (CFL)](formats/c/corel-flow-chart.md) | cfl | vector | original software |
 | ~1994 | [Crayola ART](formats/c/crayola-art.md) | art | raster | closed program only |
@@ -2785,7 +2785,7 @@
 | ?2000 | [Atari 8-bit Texture Editor by Mikey](formats/a/atari-8-bit-texture-editor-by-mikey.md) | txe | texture | open tool |
 | ~2000 | [Becker & Hickl SDT FLIM](formats/b/becker-hickl-sdt-flim.md) | sdt | scientific or geospatial | open tool |
 | <=2000 | [BeOS bitmap font](formats/b/beos-bitmap-font.md) |  | game graphics, sprite or bitmap font | open tool |
-| <=2000 | [BFL car file (Colin McRae Rally 2)](formats/c/colin-mcrae-rally-2-bfl.md) | bfl | texture, document, catalogue or container | closed program only |
+| <=2000 | [BFL car file (Colin McRae Rally 2)](formats/c/colin-mcrae-rally-2-bfl.md) | bfl | texture, document, catalogue or container | open tool |
 | 2000 | [BIF (byLight)](formats/b/bif-bylight.md) | bif | raster | unproven decoder only |
 | <=2000 | [BMF (view3ds and OpenUniverse)](formats/o/openuniverse-bmf.md) | bmf | 3D model or scene | open tool |
 | 2000 | [BodyPaint 3D](formats/b/bodypaint-3d.md) | b3d b2d | raster | unproven decoder only |
@@ -4192,7 +4192,7 @@
 | <=2009 | [Rhea-PV2D plot (PLT)](formats/r/rhea-pv2d-plot.md) | plt | vector, scientific or geospatial | original software |
 | <=2009 | [Rise of Flight model (MGM)](formats/r/rise-of-flight-mgm.md) | mgm | 3D model or scene | open tool |
 | <=2009 | [RMaps, BigPlanet and OsmAnd map database (SQLITEDB)](formats/r/rmaps-sqlitedb.md) | sqlitedb | scientific or geospatial, document, catalogue or container | open tool |
-| <=2009 | [Roleplaying City Map Generator city](formats/c/city-map-generator-sgs.md) | sgs | vector | nothing found |
+| <=2009 | [Roleplaying City Map Generator city](formats/c/city-map-generator-sgs.md) | sgs | vector | open tool |
 | <=2009 | [Scooby-Doo! First Frights HNK textures](formats/s/scooby-doo-first-frights-hnk.md) | hnk | texture | open tool |
 | <=2009 | [Scooby-Doo! First Frights model (RenderModelTemplate)](formats/s/scooby-doo-first-frights-model.md) | rendermodeltemplate | 3D model or scene | open tool |
 | <=2009 | [Sensolytics](formats/s/sensolytics-dat.md) | dat | scientific or geospatial | open tool |
@@ -5057,6 +5057,7 @@
 | 2025 | [a-graph project](formats/a/a-graph-project.md) | agr | raster | original software |
 | 2025 | [A2Z embroidery font (A2Z)](formats/o/oesd-a2z-font.md) | a2z | vector | original software |
 | <=2025 | [Antiryad Gx model (AXA)](formats/a/antiryad-gx-axa.md) | axa | 3D model or scene | closed program only |
+| <=2025 | [Commander X16 sprite video (SPV)](formats/c/commander-x16-spv.md) | spv | video | library |
 | <=2025 | [Dectris Arina HDF5](formats/d/dectris-arina.md) | h5 | scientific or geospatial | open tool |
 | 2025 | [eBraille](formats/e/ebraille.md) | ebrl | document, catalogue or container | documentation only |
 | <=2025 | [Face3d model (3DED)](formats/f/face3d-warp3d-demo.md) | 3ded | 3D model or scene | closed program only |
@@ -5382,7 +5383,6 @@
 |  | [Color Computer PIX picture](formats/c/coco-pix-digitised-picture.md) | pix | raster | open tool |
 |  | [ColorSchemer palette](formats/c/colorschemer-palette.md) | cs | raster | open tool |
 |  | [Comic book archive (CBZ, CBR, CB7, CBT, CBA)](formats/c/comic-book-archive.md) | cbz cbr cb7 cbt cba | raster, document, catalogue or container | open tool |
-|  | [Commander X16 sprite video (SPV)](formats/c/commander-x16-spv.md) | spv | video | nothing found |
 |  | [COMP texture (Sega, Nintendo 3DS)](formats/s/sega-3ds-comp.md) | comp | texture | open tool |
 |  | [Company Logo Designer project](formats/c/company-logo-designer.md) | companylogo | document, catalogue or container, vector | original software |
 |  | [CompressedBG picture](formats/e/ethornell-compressedbg.md) |  | raster | open tool |

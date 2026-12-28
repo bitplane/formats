@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["characterStudioThumbnail"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Character Studio Biped motion (BIP)
@@ -48,14 +48,22 @@ None found yet.
 ## Samples
 
 - [dexvert samples: characterStudioThumbnail](https://sembiance.com/fileFormatSamples/image/characterStudioThumbnail/)
-- [Character Studio 1.0](https://archive.org/details/kinetixcharacterstudio1.0): `BALLET.BIP`, `CATWALK.BIP`, `WALK.BIP` and others in `SAMPLES/CSTUDIO`, and more in `TUTORIAL/CSTUDIO` of its ZIP file. There are also figures (`.FIG`) and footsteps (`.STP`). Known from the list of the archive; they were not opened
+- [Character Studio 1.0](https://archive.org/details/kinetixcharacterstudio1.0): `BALLET.BIP`, `CATWALK.BIP`, `WALK.BIP` and others in `SAMPLES/CSTUDIO`, and more in `TUTORIAL/CSTUDIO` of its ZIP file. There are also figures (`.FIG`) and footsteps (`.STP`).
+
+From Character Studio 1.0:
+
+- [`Kinetix Character Studio 1.0/TUTORIAL/CSTUDIO/FLIP1.BIP`](https://archive.org/download/kinetixcharacterstudio1.0/Kinetix%20Character%20Studio%201.0.zip/Kinetix%20Character%20Studio%201.0%2FTUTORIAL%2FCSTUDIO%2FFLIP1.BIP) (15,918 bytes)
+- [`Kinetix Character Studio 1.0/SAMPLES/CSTUDIO/FLIP.BIP`](https://archive.org/download/kinetixcharacterstudio1.0/Kinetix%20Character%20Studio%201.0.zip/Kinetix%20Character%20Studio%201.0%2FSAMPLES%2FCSTUDIO%2FFLIP.BIP) (19,378 bytes)
+
+From release 2:
+
+- [`CSTUDIO/MOTIONS/FOOTSTEP/RUNLOOPC.BIP`](https://archive.org/download/Character_Studio_Discreet_Release_2_13902-014831-0011_2000/Character%20Studio%20%28Discreet%29%28Release%202%29%2813902-014831-0011%29%282000%29.ISO/CSTUDIO%2FMOTIONS%2FFOOTSTEP%2FRUNLOOPC.BIP) (11,984 bytes)
+- [`CSTUDIO/TUTORIAL/FLIP1.BIP`](https://archive.org/download/Character_Studio_Discreet_Release_2_13902-014831-0011_2000/Character%20Studio%20%28Discreet%29%28Release%202%29%2813902-014831-0011%29%282000%29.ISO/CSTUDIO%2FTUTORIAL%2FFLIP1.BIP) (20,356 bytes)
 
 ## Original software
 
 - [Character Studio Release 2](https://archive.org/details/Character_Studio_Discreet_Release_2_13902-014831-0011_2000) (2000), Windows, archive.org
 - [Character Studio 1.0](https://archive.org/details/kinetixcharacterstudio1.0) by Kinetix, for 3D Studio MAX 1, and [another copy](https://archive.org/details/characterestudio), dated 1996
-
-None of them was opened for this page.
 
 ## Related formats
 

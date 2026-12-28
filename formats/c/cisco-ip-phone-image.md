@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Cisco IP Phone image
@@ -61,13 +61,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`CIP.cip`](https://github.com/a-kaibu/mahou-cli/raw/edc217904567189d998fc7fbbabd8bf820491b34/testdata/read/CIP.cip) (299 bytes): 10 x 10 pixels
+- [`sample.cip`](https://github.com/filestar/File-Type-Sample-Repository/raw/8e9a1105f3ab49539fd312b9d8bd1e04c6a35def/cip/sample.cip) (1,915 bytes): 72 x 48 pixels
+- [`discoderbylogo.xml`](https://github.com/fu-telecom/fuconfig/raw/663a45da4a32b6a332ba7a72db0229ff44a06efa/tftproot/discoderbylogo.xml) (2,747 bytes): 90 x 56 pixels, from the set-up of a real telephone network
 
 ## Original software
 
 - [Cisco IP Phone Services SDK 4.1(1) and 7.1(2)](https://archive.org/details/Cisco-IP-Phone-Services-SDK) (about 10 MB and 9 MB). By the readme in version 7.1(2), `Gif2Cip.exe` and `Cip2Gif.exe` turn GIF into this format and back, `Cip.8bi` lets Photoshop and Paint Shop Pro load and save `.cip` files, and `ImageViewer.exe` shows pictures
-
-Only the readme and `CIPImage.java.txt` were read.
 
 ## Related formats
 

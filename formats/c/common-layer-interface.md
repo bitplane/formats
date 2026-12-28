@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "library"
 status: researched
-needs: ["samples", "date"]
+needs: ["date"]
 ---
 
 # Common Layer Interface (CLI)
@@ -36,6 +36,8 @@ None recorded.
 
 | Program | What it does |
 |---|---|
+| [CommonLayerInterfaceLibrary](https://github.com/princetn/CommonLayerInterfaceLibrary/tree/1bb93a664fde7d9e2abe14c3f00e6a91cb86e6aa), C++, GPL | reads the text and the binary kind |
+| [slice2mesh](https://github.com/mlivesu/slice2mesh/tree/22410198c29649b8983cac7c48a3ac729eea7554), C++, with source | reads the layers and makes a solid mesh from them |
 | 3D Converter | the author of this closed program lists the format |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -47,7 +49,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From slice2mesh, all of the text kind:
+
+- [`torus_coarse.cli`](https://github.com/mlivesu/slice2mesh/raw/22410198c29649b8983cac7c48a3ac729eea7554/data/torus_coarse.cli) (11,950 bytes)
+- [`T_supported.cli`](https://github.com/mlivesu/slice2mesh/raw/22410198c29649b8983cac7c48a3ac729eea7554/data/T_supported.cli) (15,926 bytes)
+- [`torus_dense.cli`](https://github.com/mlivesu/slice2mesh/raw/22410198c29649b8983cac7c48a3ac729eea7554/data/torus_dense.cli) (23,873 bytes)
+- [`joint_l0.02.cli`](https://github.com/mlivesu/slice2mesh/raw/22410198c29649b8983cac7c48a3ac729eea7554/data/joint_l0.02.cli) (51,625 bytes)
 
 ## Original software
 
@@ -108,3 +115,5 @@ The example in the description has the date 7 April 1993. The page itself has be
 
 - Date: [Common Layer Interface (CLI), version 2.0, a copy of the description](http://www.hmilch.net/downloads/cli_format.html). Its appendix names the CLI Development Group
 - [3D Converter: list of formats](http://3dconverter.synology.me/3doc/formats-f.htm)
+- [slice2mesh](https://github.com/mlivesu/slice2mesh/tree/22410198c29649b8983cac7c48a3ac729eea7554)
+- [CommonLayerInterfaceLibrary](https://github.com/princetn/CommonLayerInterfaceLibrary/tree/1bb93a664fde7d9e2abe14c3f00e6a91cb86e6aa)

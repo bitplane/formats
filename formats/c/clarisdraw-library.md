@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "reverse engineering"]
+needs: ["reverse engineering"]
 ---
 
 # ClarisDraw clip art library
@@ -47,14 +47,17 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- [`Ordino2d.clb`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/c/clb2/Ordino2d.clb) (16,231 bytes)
+- [`Bulles.clb`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/c/clb2/Bulles.clb) (18,172 bytes)
+- [`EntrTex1.clb`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/c/clb2/EntrTex1.clb) (18,296 bytes)
+- [`Transprt.clb`](https://github.com/glepore70/pronom-research/raw/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/c/clb2/Transprt.clb) (19,958 bytes)
+
+The last one begins as described above.
 
 ## Original software
 
 - [ClarisDraw 1.0](https://winworldpc.com/product/clarisdraw) for Windows (December 1995) and Macintosh at WinWorld, with manuals
 - [ClarisDraw](https://archive.org/details/claris-claris-draw-1994-07-english-3.5-1.44-mb) (July 1994) at the Internet Archive
-
-They were not opened for this page.
 
 ## Related formats
 

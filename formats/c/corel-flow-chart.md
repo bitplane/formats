@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # CorelFLOW chart (CFL)
@@ -49,12 +49,24 @@ A Microsoft compound file: it starts with `D0 CF 11 E0`. Files of versions 2 and
 
 ## Samples
 
-None recorded yet.
+From the disc [Corel Flow](https://archive.org/details/corel-flow), with dates of June and July 1994:
+
+- [`TUTORIAL/DEFINE.CFL`](https://archive.org/download/corel-flow/Corel%20Flow.ISO/TUTORIAL%2FDEFINE.CFL) (5,632 bytes)
+- [`TUTORIAL/ADVVIEW.CFL`](https://archive.org/download/corel-flow/Corel%20Flow.ISO/TUTORIAL%2FADVVIEW.CFL) (6,656 bytes)
+- [`TUTORIAL/CONNECT.CFL`](https://archive.org/download/corel-flow/Corel%20Flow.ISO/TUTORIAL%2FCONNECT.CFL) (6,656 bytes)
+- [`SAMPLES/DIAGRAMS/FAMTREE.CFL`](https://archive.org/download/corel-flow/Corel%20Flow.ISO/SAMPLES%2FDIAGRAMS%2FFAMTREE.CFL) (236,032 bytes)
+
+From the disc of version 3, which has 110 of them:
+
+- [`FLOW/TUTORIAL/DEFINE.CFL`](https://archive.org/download/corel-flow-3-windows-1995/CorelFLOW-3-Windows-1995.iso/FLOW%2FTUTORIAL%2FDEFINE.CFL) (51,712 bytes)
+- [`FLOW/TUTORIAL/ADDNODE.CFL`](https://archive.org/download/corel-flow-3-windows-1995/CorelFLOW-3-Windows-1995.iso/FLOW%2FTUTORIAL%2FADDNODE.CFL) (61,440 bytes)
+- [`FLOW/DIAGRAMS/FLOWCHRT.CFL`](https://archive.org/download/corel-flow-3-windows-1995/CorelFLOW-3-Windows-1995.iso/FLOW%2FDIAGRAMS%2FFLOWCHRT.CFL) (71,168 bytes)
 
 ## Original software
 
 - [Corel Flow 2.0](https://archive.org/details/cflow_202104) (1994), at the Internet Archive
 - [Corel Flow](https://archive.org/details/corel-flow), a CD image; the version is not given
+- [CorelFLOW 3](https://archive.org/details/corel-flow-3-windows-1995) (1995), version 3.00.332 for Windows
 
 ## Related formats
 
