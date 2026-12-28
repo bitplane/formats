@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "samples", "specification"]
 ---
@@ -44,6 +44,7 @@ Mind maps, time lines and similar charts made with MatchWare MindView, which was
 | Program | What it does |
 |---|---|
 | MindView (closed) | the original program; MindView 9 opens the older endings but cannot save them |
+| [iThoughts](https://www.toketaware.com/ithoughts-faq-compatibility) (closed) | imports and exports `.mvdx` and `.mvd` |
 
 ## Documentation
 
@@ -75,3 +76,4 @@ None recorded yet.
 - Date: no source
 - [Manual of MindView 9 for Mac](https://www.matchware.com/download/manuals/mindview9_mac_en.pdf)
 - [TrID, list of file types](https://mark0.net/soft-trid-deflist-m.html)
+- [iThoughts, compatibility](https://www.toketaware.com/ithoughts-faq-compatibility)

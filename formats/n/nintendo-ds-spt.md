@@ -55,6 +55,7 @@ None recorded yet.
 ## Related formats
 
 - [Nintendo DS textures (NSBTX)](../n/nintendo-ds-nsbtx.md): explains the texture kinds 1 to 7 of the console
+- [SpeedTree tree](../s/speedtree-spt.md) shares the ending `.spt`
 
 ## Technical specification
 

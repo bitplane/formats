@@ -71,6 +71,7 @@ No free source for old versions was looked for.
 ## Related formats
 
 - [Anycubic Photon Workshop slice file](../a/anycubic-photon-workshop.md), [Anycubic Photon Workshop archive (PWSZ)](../a/anycubic-pwsz.md), [Elegoo GOO sliced model](../e/elegoo-goo.md): files with the same purpose by other makers.
+- [CHITUBOX project](../c/chitubox-project.md): the models before they are cut into layers
 
 ## Technical specification
 

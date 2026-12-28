@@ -3,7 +3,7 @@ id: i2-analysts-notebook
 name: "i2 Analyst's Notebook chart (ANB)"
 also_known_as: ["Analyst's Notebook"]
 kinds: ["vector", "document, catalogue or container"]
-extensions: ["anb"]
+extensions: ["anb", "anx"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["i2", "IBM", "Harris Computer"]
@@ -30,13 +30,19 @@ An OLE compound file. Its `SummaryInformation` stream holds the text `Analyst's 
 
 ## Versions and variants
 
-- PRONOM has one entry and tells no versions apart.
+| Ending | What it is |
+|---|---|
+| `.anb` | the chart as the program saves it; PRONOM has one entry and tells no versions apart |
+| `.anx` | exchange file in XML, which Analyst's Notebook opens too |
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | Analyst's Notebook (closed) | the original program |
+| i2 Chart Reader 8 (closed) | a free version that only reads, of May 2012 |
+| [pyanx](https://github.com/pcbje/pyanx/tree/714b7a14ee02ba8c0d11cdaec46b6c5566f16711) (Python, open) | only writes `.anx` |
+| [anx-creator](https://github.com/CAC-NAIAU/anx-creator/tree/c0dfd29ec9e942644f63cdf99502bfe9e6dde72a) (Python, open) | writes `.anx` and checks files it made |
 
 ## Documentation
 
@@ -57,7 +63,8 @@ None known.
 
 ## Technical specification
 
-- No description was found.
+- No description of `.anb` was found.
+- `.anx` files from anx-creator are XML in UTF-16, low byte first. They keep to a small part of the XML of version 7, which version 9 opens as well.
 
 ## Open questions and notes
 
@@ -68,3 +75,5 @@ None known.
 - Date: no source
 - [PRONOM, fmt/893](https://pronom.nationalarchives.gov.uk/fmt/893)
 - [Wikipedia, Analyst's Notebook](https://en.wikipedia.org/wiki/Analyst%27s_Notebook)
+- [pyanx](https://github.com/pcbje/pyanx/tree/714b7a14ee02ba8c0d11cdaec46b6c5566f16711)
+- [anx-creator](https://github.com/CAC-NAIAU/anx-creator/tree/c0dfd29ec9e942644f63cdf99502bfe9e6dde72a)

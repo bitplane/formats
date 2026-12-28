@@ -71,6 +71,7 @@ None recorded yet.
 ## Related formats
 
 - [HDF5](../h/hdf5.md): netCDF-4 files are HDF5 files
+- [Wolfram Computable Document Format](../w/wolfram-cdf.md) shares the ending `.cdf`
 
 ## Technical specification
 

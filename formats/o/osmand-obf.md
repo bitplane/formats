@@ -59,6 +59,7 @@ None recorded yet.
 - [OpenStreetMap PBF](../o/openstreetmap-pbf.md): the source data
 - [Maps.me and Organic Maps map (MWM)](../m/maps-me-mwm.md): maps of a rival app
 - [Imspector MSR / OBF](../i/imspector-msr-obf.md) uses `.obf` for something else
+- [Navitel map](../n/navitel-map.md) and [iGO and NNG map](../i/igo-nng-map.md): maps of other navigation programs
 
 ## Technical specification
 

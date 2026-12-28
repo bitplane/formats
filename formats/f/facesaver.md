@@ -72,7 +72,7 @@ None recorded yet.
 
 ## Related formats
 
-None recorded yet.
+- [FlexiSIGN design](../f/flexisign.md) shares the ending `.fs`
 
 ## Technical specification
 

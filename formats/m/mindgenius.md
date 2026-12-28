@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "samples", "specification"]
 ---
@@ -41,6 +41,7 @@ Mind maps made with MindGenius, a program for business use. The layout changed w
 | Program | What it does |
 |---|---|
 | MindGenius (closed) | the original program; later versions can still save `.mgmf` |
+| [iThoughts](https://www.toketaware.com/ithoughts-faq-compatibility) (closed) | imports `.mgmx` of MindGenius 6 |
 
 ## Documentation
 
@@ -70,3 +71,4 @@ None recorded yet.
 
 - Date: no source
 - [MindGenius, compatibility between versions](https://support.mindgenius.com/hc/en-us/articles/206398789-Compatiblity-Between-Versions)
+- [iThoughts, compatibility](https://www.toketaware.com/ithoughts-faq-compatibility)

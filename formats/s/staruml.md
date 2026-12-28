@@ -67,6 +67,7 @@ None recorded yet.
 ## Related formats
 
 - [UMLet diagram](../u/umlet-uxf.md) and [Astah and JUDE model (ASTA, JUDE)](../a/astah.md) are files of other programs for UML
+- [Visual Paradigm project](../v/visual-paradigm.md) and [Software Ideas Modeler project](../s/software-ideas-modeler.md): files of other programs for UML
 
 ## Technical specification
 

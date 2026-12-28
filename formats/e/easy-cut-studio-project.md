@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Related formats
 
-None known.
+- [Sure Cuts A Lot project](../s/sure-cuts-a-lot.md): files of a program with the former name of this one
 
 ## Technical specification
 

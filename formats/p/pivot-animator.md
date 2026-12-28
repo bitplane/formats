@@ -55,7 +55,7 @@ Figures came with version 2. By the help of version 5.2, a program opens the fil
 
 ## Related formats
 
-None known.
+- [Stick Nodes files](../s/stick-nodes.md): a program for telephones that works in the same way
 
 ## Technical specification
 

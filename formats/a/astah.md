@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
 needs: ["samples", "specification", "versions"]
 ---
@@ -26,7 +26,7 @@ UML and other software diagrams made with Astah, a Japanese program that was cal
 
 ## How to recognise it
 
-- No mark is known. Go by the ending.
+An `.asta` file is a ZIP file (`PK 03 04`) with one entry, `EntityStore`. [The author of a converter](https://github.com/maxbenschop/maben-schema/pull/2) found this in files of Astah Professional 12.0. No mark is known for `.jude`.
 
 ## Versions and variants
 
@@ -37,6 +37,8 @@ UML and other software diagrams made with Astah, a Japanese program that was cal
 | Program | What it does |
 |---|---|
 | Astah (closed) | the original program. The free Community edition ended on 26 September 2018 |
+| [UmlCraft](https://github.com/udvlp/UmlCraft/blob/c82664ecf45f8a0d10ead36e83ccafa91e9de2a5/README.md) (Windows, macOS, Linux; Rust, source on GitHub) | opens and writes `.asta` |
+| [Maben Schema](https://github.com/maxbenschop/maben-schema/pull/2) | only writes `.asta`, with a database diagram |
 
 ## Documentation
 
@@ -53,10 +55,12 @@ None recorded yet.
 ## Related formats
 
 - [StarUML model (MDJ, UML)](../s/staruml.md) and [UMLet diagram](../u/umlet-uxf.md) are files of other programs for UML
+- [Visual Paradigm project](../v/visual-paradigm.md): files of another program for UML
 
 ## Technical specification
 
-- No description was found.
+- `EntityStore` is a stream of Java objects that holds the whole model.
+- Astah does not publish the format. The [notes on the converter](https://github.com/maxbenschop/maben-schema/pull/2) count 63 classes in what Astah writes and name the source files that describe them.
 
 ## Open questions and notes
 
@@ -65,3 +69,5 @@ None recorded yet.
 ## Sources
 
 - [Wikipedia, Astah](https://en.wikipedia.org/wiki/Astah)
+- [UmlCraft](https://github.com/udvlp/UmlCraft/blob/c82664ecf45f8a0d10ead36e83ccafa91e9de2a5/README.md)
+- [Maben Schema, export for Astah](https://github.com/maxbenschop/maben-schema/pull/2)

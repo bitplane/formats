@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "samples", "specification", "versions"]
 ---
@@ -30,13 +30,17 @@ A ZIP file (`PK 03 04`). The eleven files that TrID was made from hold `data.xml
 
 ## Versions and variants
 
-- `.imx` is the ending in iMindMap 7. `.imm` and `.imtx` (templates) are only known from lists of endings.
+- `.imx` is the ending in iMindMap 7. iThoughts knows it from version 5 on.
+- `.imm` is named next to `.imx` as a file of iMindMap itself in [a comparison of mind map programs](https://mindmappingsoftwareblog.com/wp-content/99nc2r/MMS_Import_Export_Comparison.pdf) that covers version 5.5.
+- `.imtx` (templates) is only known from lists of endings.
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | iMindMap (closed) | the original program |
+| [iThoughts](https://www.toketaware.com/ithoughts-faq-compatibility) (closed) | imports and exports `.imx` of version 5 and later |
+| [Curio 10](https://www.zengobi.com/curio/releasenotes/Curio100000.html) (macOS, closed) | imports and exports maps: titles, dates and a few flags, but not all of the look |
 
 ## Documentation
 
@@ -68,3 +72,6 @@ None recorded yet.
 - Date: no source
 - [Quick start guide of iMindMap 7](http://b701d59276e9340c5b4d-ba88e5c92710a8d62fc2e3a3b5f53bbb.r7.cf2.rackcdn.com/supportinfo/guides/imm7/iMindMap%207%20-%20Quick%20Start%20Guide.pdf)
 - [TrID, list of file types](https://mark0.net/soft-trid-deflist-i.html)
+- [iThoughts, compatibility](https://www.toketaware.com/ithoughts-faq-compatibility)
+- [Release notes of Curio 10](https://www.zengobi.com/curio/releasenotes/Curio100000.html)
+- [Mind mapping software, import and export](https://mindmappingsoftwareblog.com/wp-content/99nc2r/MMS_Import_Export_Comparison.pdf) (PDF)

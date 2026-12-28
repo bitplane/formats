@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "documentation only"
+opened_by: "library"
 status: researched
-needs: ["samples", "software that opens it"]
+needs: ["samples"]
 ---
 
 # Ink Markup Language (InkML)
@@ -36,7 +36,10 @@ XML with the root element `ink`.
 
 | Program | What it does |
 |---|---|
-| No program was checked | see the documentation |
+| [InkMLjs](https://github.com/microsoft/InkMLjs/tree/b4f5de01955ced9fe79d43ddc4bb46cbbdd24885) (JavaScript, open) | draws the strokes in a web page |
+| [Universal Ink Library](https://github.com/Wacom-Developer/universal-ink-library/tree/5deec06a4d87d116a74c3f0d52040a77033d40bc) (Python, open, by Wacom) | reads InkML and turns it into Wacom's own ink format |
+| [pinkml](https://github.com/Coderik/pinkml/tree/2a6379050e3919fd8d503ada90a3f11c322894de) (Python, open) | reads only |
+| [InkML Toolkit](https://inkmltk.sourceforge.net/) (open, by HP Labs India) | libraries, converters and viewers; version 0.5.0 is of July 2008, before the standard was final |
 
 ## Documentation
 
@@ -67,3 +70,7 @@ None recorded yet.
 ## Sources
 
 - [Ink Markup Language (InkML)](https://www.w3.org/TR/InkML/)
+- [InkMLjs](https://github.com/microsoft/InkMLjs/tree/b4f5de01955ced9fe79d43ddc4bb46cbbdd24885)
+- [Universal Ink Library](https://github.com/Wacom-Developer/universal-ink-library/tree/5deec06a4d87d116a74c3f0d52040a77033d40bc)
+- [pinkml](https://github.com/Coderik/pinkml/tree/2a6379050e3919fd8d503ada90a3f11c322894de)
+- [InkML Toolkit](https://inkmltk.sourceforge.net/)

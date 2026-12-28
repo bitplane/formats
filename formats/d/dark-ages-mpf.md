@@ -57,6 +57,7 @@ None recorded yet.
 ## Related formats
 
 - [EPF image (Nexus: The Kingdom of the Winds, Dark Ages)](../n/nexustk-epf.md): players and pictures of the screen
+- [Microsoft Clip Gallery package](../m/microsoft-clip-gallery.md) shares the ending `.mpf`
 
 ## Technical specification
 

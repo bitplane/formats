@@ -78,6 +78,7 @@ None of them was opened for this page.
 
 ## Related formats
 
+- [iGrafx document](../i/igrafx-document.md): the files of the same program from version 8 on, under its later name
 - [ABC SnapGraphics graph](../a/abc-snapgraphics-graph.md): from the same maker, with a different header
 
 ## Technical specification

@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "documentation only"
+opened_by: "library"
 status: researched
-needs: ["date", "samples", "software that opens it"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # Ink Serialized Format (ISF)
@@ -36,7 +36,7 @@ Pen strokes from Microsoft's software for tablet computers, packed small. It is 
 
 | Program | What it does |
 |---|---|
-| No program was checked | see the documentation |
+| [libisf-qt](https://github.com/blu-base/libisf-qt/tree/3177f23854aa0ae06f7765ecbc12fb76bd725dd2) (Qt, open) | reads and writes ISF; written from the specification |
 
 ## Documentation
 
@@ -73,3 +73,4 @@ None recorded yet.
 - Date: no source
 - [Ink Serialized Format Specification](https://www.loc.gov/preservation/digital/formats/digformatspecs/InkSerializedFormat%28ISF%29Specification.pdf)
 - [Wikipedia, Ink Serialized Format](https://en.wikipedia.org/wiki/Ink_Serialized_Format)
+- [libisf-qt](https://github.com/blu-base/libisf-qt/tree/3177f23854aa0ae06f7765ecbc12fb76bd725dd2)
