@@ -6,18 +6,18 @@ kinds: ["document, catalogue or container", "animation"]
 extensions: ["plymouth"]
 mime_types: []
 platforms: ["Linux"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Kristian Høgsberg", "Ray Strode", "Peter Jones"]
+first_released: "2009"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "versions"]
+needs: ["versions"]
 ---
 
 # Plymouth theme
@@ -30,7 +30,7 @@ A text file `<name>.plymouth` that begins with `[Plymouth Theme]` and has the li
 
 ## Versions and variants
 
-None recorded.
+The first versions of Plymouth, from May 2008 on, had their pictures in drawing modules. Version 0.7.0 of August 2009 divided these into modules and themes.
 
 ## What opens it
 
@@ -48,11 +48,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Eleven themes](https://github.com/Jolicloud/plymouth/tree/2c591d6da99b47b5293db2ca270649cf01908dc9/themes) in an older copy of the source code, among them `glow`, `solar`, `spinfinity` and `script`
 
 ## Original software
 
-Plymouth, a free program that runs before the desktop.
+[Plymouth](https://www.freedesktop.org/wiki/Software/Plymouth/), a free program that runs before the desktop. Its [packed source code](http://www.freedesktop.org/software/plymouth/releases/) lies beside it.
 
 ## Related formats
 
@@ -110,7 +110,8 @@ The script language looks like C. It has objects for pictures, for sprites that 
 
 ## Sources
 
-- Date: no source
+- Date: [Plymouth: news of version 0.7.0](http://www.freedesktop.org/software/plymouth/releases/plymouth-0.7.0.tar.bz2.NEWS), and [the folder of releases](http://www.freedesktop.org/software/plymouth/releases/), where that version is of 11 August 2009
+- [Plymouth: AUTHORS](https://github.com/Jolicloud/plymouth/blob/2c591d6da99b47b5293db2ca270649cf01908dc9/AUTHORS)
 - [Plymouth: ply-throbber.c](https://github.com/Jolicloud/plymouth/blob/2c591d6da99b47b5293db2ca270649cf01908dc9/src/libply-splash-graphics/ply-throbber.c) and [ply-progress-animation.c](https://github.com/Jolicloud/plymouth/blob/2c591d6da99b47b5293db2ca270649cf01908dc9/src/libply-splash-graphics/ply-progress-animation.c)
 - [Modules script](https://github.com/Jolicloud/plymouth/blob/2c591d6da99b47b5293db2ca270649cf01908dc9/src/plugins/splash/script/plugin.c), [throbgress](https://github.com/Jolicloud/plymouth/blob/2c591d6da99b47b5293db2ca270649cf01908dc9/src/plugins/splash/throbgress/plugin.c), [fade-throbber](https://github.com/Jolicloud/plymouth/blob/2c591d6da99b47b5293db2ca270649cf01908dc9/src/plugins/splash/fade-throbber/plugin.c) and [space-flares](https://github.com/Jolicloud/plymouth/blob/2c591d6da99b47b5293db2ca270649cf01908dc9/src/plugins/splash/space-flares/plugin.c)
 - [Scripts](https://www.freedesktop.org/wiki/Software/Plymouth/Scripts/)

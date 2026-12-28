@@ -8,7 +8,7 @@ mime_types: []
 platforms: ["Windows"]
 developers: ["ABBYY"]
 first_released: "1993"
-date_basis: "sourced"
+date_basis: "sourced; first release of the program"
 registry_ids:
   just_solve: "ABBYY Finereader"
   pronom: []
@@ -26,7 +26,7 @@ The working folder of ABBYY FineReader, a program that turns scanned pages into 
 
 ## How to recognise it
 
-ABBYY Finereader allows scanned images to be converted to editable text and exported to many popular document and PDF formats. The project can be saved within ABBYY for later enhancements and exporting. ABBYY saves the project as a folder package. 
+A folder with the file `_FRBatch.pac`, and one numbered folder for each page. This one was made with FineReader 11: 
 
 ```
 ABBYY FR 11 - Sample/
@@ -65,7 +65,7 @@ ABBYY FR 11 - Sample/
 
 ## Versions and variants
 
-None recorded yet.
+By the help of version 12, the program turns documents of older versions into its own form. This can't be undone.
 
 ## What opens it
 
@@ -76,6 +76,8 @@ None recorded yet.
 No open reader was found.
 
 ## Documentation
+
+- [What is a FineReader document?](https://help.abbyy.com/en-us/finereader/12/batchwork), the maker's help for version 12
 
 ### More links
 
@@ -89,8 +91,13 @@ None recorded yet.
 
 ## Original software
 
-- FineReader Professional 4.0 (2000); Windows 32-bit; not stated
-- FineReader Professional 4.0 on archive.org
+- [FineReader Professional 4.0](https://archive.org/details/fr40pro_zip), installer of 1999
+- [FineReader 5.0 Professional](https://archive.org/details/fr5cd), disc image and key diskette
+- [FineReader Professional 6.0](https://archive.org/details/ABBYY-FineReader-Professional-6), disc image of 2004. Its `Demo` folders hold TIFF pictures to try the program with, no saved documents.
+- [FineReader 10 Home Edition](https://archive.org/details/abbyy-fine-reader-10-home-edition)
+- [FineReader 11](https://archive.org/details/finereader11), the version of the folder shown above
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -109,5 +116,6 @@ Not written yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/ABBYY_Finereader>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ABBYY_Finereader), CC0
-- <https://archive.org/details/fr40pro_zip>
+- [What is a FineReader document?](https://help.abbyy.com/en-us/finereader/12/batchwork)
+- Lists of files: [4.0](https://archive.org/details/fr40pro_zip), [5.0](https://archive.org/details/fr5cd), [6.0](https://archive.org/details/ABBYY-FineReader-Professional-6), [10](https://archive.org/details/abbyy-fine-reader-10-home-edition), [11](https://archive.org/details/finereader11)
 - [ABBYY: FineReader's first 25 years](https://pdf.abbyy.com/blog/finereader-25-years/) (version 1.0 in 1993)

@@ -7,8 +7,8 @@ extensions: ["wmz", "wms"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: ""
-date_basis: "no source"
+first_released: "2000"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples"]
+needs: []
 ---
 
 # Windows Media Player skin
@@ -37,7 +37,7 @@ A `.wmz` file is a ZIP file (`PK`) with a `.wms` file in it. The description in 
 
 | Program | What it does |
 |---|---|
-| - Windows Media Player | shows skins. On Windows 11 from version 24H2 this ends in November 2026 |
+| Windows Media Player | shows skins. On Windows 11 from version 24H2 this ends in November 2026 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -47,16 +47,22 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Windows Media Player Skins Collection](https://archive.org/details/windowsmediaplayerskinscollection): over 160 `.wmz` files with a picture of each
+- [Five skins by Acer](https://archive.org/details/acer-wmp-skins)
 
 ## Original software
 
-- Windows Media Player
+- Windows Media Player, a part of Windows
+- [Version 7.1](https://archive.org/details/mp71_20210304) of May 2001 for Windows 2000, installer
+- [Windows Media Player 9 Series SDK](https://archive.org/details/WMPlayer9SeriesSDK) of 2003, for making skins and other additions
+
+None of them was opened for this page.
 
 ## Related formats
 
 - [BMP](../b/bmp.md), [GIF](../g/gif.md), [JPEG](../j/jpeg.md) and [PNG](../p/png.md), the pictures
 - [Winamp 2 skin](../w/winamp-2-skin.md) and [BSPlayer skin](../b/bsplayer-skin.md)
+- The Bonus Pack for version 7, of December 2000, had a tool that turned Winamp skins into skins for this player.
 
 ## Technical specification
 
@@ -101,7 +107,9 @@ Each `BUTTONELEMENT` names the colour of its area in the map. `transparencyColor
 
 ## Sources
 
-- Date: no source
+- Date: [Microsoft, 17 July 2000](https://news.microsoft.com/source/2000/07/17/microsoft-windows-media-player-7-brings-click-and-play-digital-media-to-millions-around-the-globe/): version 7 is out, with more than 20 skins
+- [Microsoft, 4 December 2000](https://news.microsoft.com/source/2000/12/04/microsoft-releases-new-windows-media-player-7-bonus-pack-with-mp3-converter-for-the-holidays/): the Bonus Pack
+- [Windows Media Player Skins Collection](https://archive.org/details/windowsmediaplayerskinscollection): its list of files
 - [Windows Media Player Skins](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/wmp/windows-media-player-skins)
 - [Skin Files](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/wmp/skin-files)
 - [Skin Definition File](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/wmp/skin-definition-file)

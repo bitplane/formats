@@ -55,7 +55,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- [Amiga applications](https://archive.org/details/CommodoreAmigaApplicationsADF): UltraCard 1.4.2a (1989) on two disks, and UltraCard Plus 1.5 (1989)
+- UltraCard 1.4.2a (1989) for the Amiga, [disk 1](https://archive.org/download/CommodoreAmigaApplicationsADF/UltraCard%20v1.4.2a%20%281989%29%28Intuitive%20Technologies%29%28Disk%201%20of%202%29.zip) and [disk 2](https://archive.org/download/CommodoreAmigaApplicationsADF/UltraCard%20v1.4.2a%20%281989%29%28Intuitive%20Technologies%29%28Disk%202%20of%202%29.zip)
+- [UltraCard Plus 1.5](https://archive.org/download/CommodoreAmigaApplicationsADF/UltraCard%20Plus%20v1.5%20%281989%29%28Intuitive%20Technologies%29.zip) (1989). Both are from [a collection of Amiga applications](https://archive.org/details/CommodoreAmigaApplicationsADF)
 
 None of them was opened for this page. No manual was found.
 

@@ -30,7 +30,9 @@ By the names. In the folder of the database are `Thumb1.fpt`, `Thumb2.fpt` and `
 
 ## Versions and variants
 
-None recorded. ACDSee saves single pictures in formats of its own too, see the related formats.
+By the guide of version 7.0, versions 4.0 and 5.0 kept [Photo Discs](../a/acdsee-photo-disc.md) in files of their own, version 6.0 and later in the database.
+
+ACDSee saves single pictures in formats of its own too, see the related formats.
 
 ## What opens it
 
@@ -46,6 +48,7 @@ None of the programs was run for this page.
 No description of the bytes was found.
 
 - [Article of ACD Systems](https://support.acdsee.com/en/support/solutions/articles/60000475101) on clearing the database: names the files and the folder
+- [ACDSee 7.0 User Guide](https://archive.org/details/manualzilla-id-5644677), which tells what the database is for
 - [Konvertor's list](https://www.logipole.com/formats-g-en.htm), which names the format "ACDSEE Thumbnails"
 
 ## Samples
@@ -54,6 +57,7 @@ None recorded yet.
 
 ## Original software
 
+- [ACDSee 7.0](https://archive.org/details/acdsee_20261212), installer
 - [List of the PsL library, volume 5 number 9](http://cd.textfiles.com/pslv5nv09/FILES.BBS), which has ACDSee 1.5 for 16-bit and 2.1 for 32-bit Windows, both from June 1997. Whether they already kept these files isn't known
 
 ## Related formats
@@ -73,5 +77,6 @@ In ACDSee Ultimate 2026 the folder is `AppData\Local\ACD Systems\Catalogs\190Ult
 ## Sources
 
 - Date: no source
+- [ACDSee 7.0 User Guide](https://archive.org/details/manualzilla-id-5644677)
 - [Article of ACD Systems](https://support.acdsee.com/en/support/solutions/articles/60000475101)
 - [Konvertor's list](https://www.logipole.com/formats-g-en.htm)

@@ -6,18 +6,18 @@ kinds: ["document, catalogue or container"]
 extensions: ["emerald"]
 mime_types: []
 platforms: ["Linux"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Quinnstorm", "David Reveman"]
+first_released: "<=2006"
+date_basis: "sourced limit: the oldest year in the source code"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "developer"]
+needs: ["date"]
 ---
 
 # Emerald theme
@@ -49,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [76 `.emerald` files](https://github.com/compiz-reloaded/emerald-themes/tree/b01e7ed2ccc839bdc9e58c41713021f413f9fa87/themes), a collection for the program
 
 ## Original software
 
-Emerald and Emerald Theme Manager, free. They need Compiz.
+[Emerald](https://github.com/compiz-reloaded/emerald) and Emerald Theme Manager, free. They need Compiz.
 
 ## Related formats
 
@@ -107,7 +107,8 @@ A theme can also hold `theme.screenshot.png`, a picture for the list in the them
 
 ## Sources
 
-- Date: no source
+- Date: the head of [main.c](https://github.com/compiz-reloaded/emerald/blob/826408b829d57b35480e3f53573cf1f1180a4779/src/main.c), which names 2006
+- [Emerald: AUTHORS](https://github.com/compiz-reloaded/emerald/blob/826408b829d57b35480e3f53573cf1f1180a4779/AUTHORS)
 - [Emerald: pixmap.c](https://github.com/compiz-reloaded/emerald/blob/826408b829d57b35480e3f53573cf1f1180a4779/engines/pixmap.c), [zootreeves.c](https://github.com/compiz-reloaded/emerald/blob/826408b829d57b35480e3f53573cf1f1180a4779/engines/zootreeves.c), [emerald.c](https://github.com/compiz-reloaded/emerald/blob/826408b829d57b35480e3f53573cf1f1180a4779/libengine/emerald.c), [titlebar.h](https://github.com/compiz-reloaded/emerald/blob/826408b829d57b35480e3f53573cf1f1180a4779/include/titlebar.h) and [README](https://github.com/compiz-reloaded/emerald/blob/826408b829d57b35480e3f53573cf1f1180a4779/README.md)
 - [Default theme.ini](https://github.com/compiz-reloaded/emerald/blob/826408b829d57b35480e3f53573cf1f1180a4779/defaults/theme/theme.ini)
 - [Theme manager](https://github.com/compiz-reloaded/emerald/blob/826408b829d57b35480e3f53573cf1f1180a4779/themer/main.c)

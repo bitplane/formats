@@ -6,18 +6,18 @@ kinds: ["document, catalogue or container"]
 extensions: ["theme", "skz"]
 mime_types: []
 platforms: ["Linux", "Unix"]
-developers: ["KDE"]
-first_released: ""
-date_basis: "no source"
+developers: ["Hans Karlsson", "Adam Geitgey", "KDE"]
+first_released: "2003"
+date_basis: "sourced; first release of the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples"]
+needs: []
 ---
 
 # SuperKaramba theme
@@ -37,7 +37,7 @@ None recorded.
 
 | Program | What it does |
 |---|---|
-| SuperKaramba | shows the theme and runs its script |
+| [SuperKaramba](https://github.com/KDE/superkaramba) (C++) | shows the theme and runs its script |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -48,14 +48,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [lineparser.cpp](https://github.com/KDE/superkaramba/blob/6122c317bcee7d965dd916adf8d4eb1cfa6a5194/src/lineparser.cpp) takes a line apart.
 - [bar.cpp](https://github.com/KDE/superkaramba/blob/6122c317bcee7d965dd916adf8d4eb1cfa6a5194/src/meters/bar.cpp) and [graph.cpp](https://github.com/KDE/superkaramba/blob/6122c317bcee7d965dd916adf8d4eb1cfa6a5194/src/meters/graph.cpp) draw two of the parts.
 - [The FAQ](https://github.com/KDE/superkaramba/blob/6122c317bcee7d965dd916adf8d4eb1cfa6a5194/doc/faq/faq.txt) of the program.
+- [Create themes](https://netdragon.sourceforge.net/screate.html), the makers' own guide to the theme file
 
 ## Samples
 
 The source code holds small examples, for instance [bar.theme](https://github.com/KDE/superkaramba/blob/6122c317bcee7d965dd916adf8d4eb1cfa6a5194/examples/bar/bar.theme), [image.theme](https://github.com/KDE/superkaramba/blob/6122c317bcee7d965dd916adf8d4eb1cfa6a5194/examples/image/image.theme) and [graph.theme](https://github.com/KDE/superkaramba/blob/6122c317bcee7d965dd916adf8d4eb1cfa6a5194/examples/graph/graph.theme).
+- [All 24 folders of examples](https://github.com/KDE/superkaramba/tree/6122c317bcee7d965dd916adf8d4eb1cfa6a5194/examples)
 
 ## Original software
 
-SuperKaramba, free software of the KDE project.
+- [SuperKaramba](https://github.com/KDE/superkaramba), free software, later a part of KDE
+- [Older versions](https://netdragon.sourceforge.net/sdownload.html) of the makers, 0.36 to 0.39 of 20 March 2006, as source code
+- [Karamba 0.17](https://sourceforge.net/projects/karamba/files/), the older program that SuperKaramba grew from, as source code
 
 ## Related formats
 
@@ -94,11 +98,13 @@ The file `maindata.xml` is optional. It can hold the name, the author, the versi
 
 - **A theme can run programs**: by its script, by `PROGRAM` and by clicks. Look into one before you load it.
 - `MASK`, a picture that gave the theme its outline, is still named in the code but no longer has an effect.
-- Themes for the older program Karamba were not compared.
+- Karamba by Hans Karlsson came first, in spring 2003. SuperKaramba by Adam Geitgey was made from it soon after. The themes of the two were not compared.
 
 ## Sources
 
-- Date: no source
+- Date: [Eye on Karamba: Talking to Hans Karlsson](https://dot.kde.org/2003/05/05/eye-karamba-talking-hans-karlsson/), of 5 May 2003, which says that Karamba came out about a month before
+- [The makers' old site](https://netdragon.sourceforge.net/ssuperkaramba.html)
+- [Create themes](https://netdragon.sourceforge.net/screate.html)
 - [SuperKaramba: karamba.cpp](https://github.com/KDE/superkaramba/blob/6122c317bcee7d965dd916adf8d4eb1cfa6a5194/src/karamba.cpp)
 - [SuperKaramba: themefile.cpp](https://github.com/KDE/superkaramba/blob/6122c317bcee7d965dd916adf8d4eb1cfa6a5194/src/themefile.cpp)
 - [SuperKaramba: lineparser.cpp](https://github.com/KDE/superkaramba/blob/6122c317bcee7d965dd916adf8d4eb1cfa6a5194/src/lineparser.cpp)

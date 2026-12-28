@@ -7,17 +7,17 @@ extensions: ["theme", "icon"]
 mime_types: []
 platforms: ["Linux", "Unix"]
 developers: ["Alexander Larsson", "Frans Englich"]
-first_released: ""
-date_basis: "no source"
+first_released: "2002"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "documentation only"
+opened_by: "open tool"
 status: researched
-needs: ["software that opens it", "date", "samples"]
+needs: []
 ---
 
 # freedesktop.org icon theme
@@ -30,12 +30,15 @@ A folder with a file `index.theme` that begins with `[Icon Theme]`. Below it are
 
 ## Versions and variants
 
+- **Version 0.1** is of 22 April 2002, version 0.13 of 2 July 2013. The specification lists what each one changed.
 - **`Scale` and `ScaledDirectories`** were added for screens with very small pixels. Programs without them see only the other folders.
 - **Groups and keys that begin with `X-`** belong to one desktop, for example `X-KDE Icon Theme`.
 
 ## What opens it
 
-Nothing found.
+| Program | What it does |
+|---|---|
+| [GTK](https://github.com/GNOME/gtk/blob/8b6227d6c169908eb3e8818d0855061f401ae20c/gtk/gtkicontheme.c) (C) | reads |
 
 ## Documentation
 
@@ -43,11 +46,12 @@ Nothing found.
 
 ## Samples
 
-None recorded yet.
+- [Oxygen icons](https://github.com/KDE/oxygen-icons) of KDE
+- [Adwaita icon theme](https://github.com/GNOME/adwaita-icon-theme) of GNOME
 
 ## Original software
 
-None recorded yet.
+None. The format is a rule that several desktops follow.
 
 ## Related formats
 
@@ -110,10 +114,9 @@ A theme can be spread over several places. The program looks in `~/.icons`, in `
 - The specification names SVG as an optional form. A program that can't read it leaves those files out.
 - The names of the icons themselves are set down in another specification, which was not opened for this page.
 - The two developers named here are the authors of the specification.
-- Still to find: a program that reads it, looked up in its source
-- Still to find: the year of the first draft
 
 ## Sources
 
-- Date: no source
+- Date: the list of versions at the end of the specification
+- [GTK: gtkicontheme.c](https://github.com/GNOME/gtk/blob/8b6227d6c169908eb3e8818d0855061f401ae20c/gtk/gtkicontheme.c)
 - [Icon Theme Specification, version 0.13](https://specifications.freedesktop.org/icon-theme-spec/latest/)

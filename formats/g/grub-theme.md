@@ -7,17 +7,17 @@ extensions: ["txt"]
 mime_types: []
 platforms: ["Linux", "Unix"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "2010"
+date_basis: "sourced; first release of the program with graphical menus"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples"]
+needs: []
 ---
 
 # GRUB theme
@@ -30,7 +30,8 @@ A text file, usually called `theme.txt`, with lines `name: "value"` and blocks s
 
 ## Versions and variants
 
-None recorded.
+- **1.98**, of March 2010, was the first version with a graphical menu.
+- **2.00** was the first with an official theme, `starfield`.
 
 ## What opens it
 
@@ -48,11 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [The theme `starfield`](https://github.com/rhboot/grub2/tree/2030abb30f9d37e50225cad7f4015ed4ada39f7c/themes/starfield), text file and pictures
 
 ## Original software
 
-GNU GRUB 2, a free boot loader.
+[GNU GRUB 2](https://www.gnu.org/software/grub/), a free boot loader.
 
 ## Related formats
 
@@ -126,7 +127,7 @@ An entry of the menu has classes, given in GRUB's own settings. For each class i
 
 ## Sources
 
-- Date: no source
+- Date: [GRUB: NEWS](https://github.com/rhboot/grub2/blob/2030abb30f9d37e50225cad7f4015ed4ada39f7c/NEWS)
 - [GRUB: icon_manager.c](https://github.com/rhboot/grub2/blob/2030abb30f9d37e50225cad7f4015ed4ada39f7c/grub-core/gfxmenu/icon_manager.c) and [widget-box.c](https://github.com/rhboot/grub2/blob/2030abb30f9d37e50225cad7f4015ed4ada39f7c/grub-core/gfxmenu/widget-box.c)
 - [List of picture readers in GRUB](https://github.com/rhboot/grub2/tree/2030abb30f9d37e50225cad7f4015ed4ada39f7c/grub-core/video/readers)
 - [GRUB manual, chapter on the theme file](https://github.com/rhboot/grub2/blob/2030abb30f9d37e50225cad7f4015ed4ada39f7c/docs/grub.texi)

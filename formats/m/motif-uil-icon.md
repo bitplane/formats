@@ -6,18 +6,18 @@ kinds: ["icon or cursor"]
 extensions: ["uil"]
 mime_types: []
 platforms: ["Unix"]
-developers: []
-first_released: "~1990"
-date_basis: "unsourced estimate"
+developers: ["Open Software Foundation"]
+first_released: "<=1990"
+date_basis: "sourced limit: the year of the oldest manual found"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "samples"]
+needs: ["date", "versions"]
 ---
 
 # Motif UIL icon
@@ -38,13 +38,15 @@ No program was found that turns such a file into a picture.
 
 | Program | What it does |
 |---|---|
-| Motif's UIL compiler | builds the icon into a program |
+| [Motif's UIL compiler](https://github.com/fjardon/motif/tree/9f0120a4452380af91fe205434849b8a1ae884dc/clients/uil) (C) | builds the icon into a program |
 | ImageMagick | writes only |
 | [Netpbm `pamtouil`](https://netpbm.sourceforge.net/doc/pamtouil.html) | writes only |
 
 ## Documentation
 
-No description by Motif's makers was looked at. ImageMagick's source shows the layout.
+- [UIL, manual page](https://manpages.debian.org/jessie/libmotif-dev/UIL.5.en.html) of Motif, with the functions `ICON` and `COLOR_TABLE`
+- [OSF/Motif Programmer's Reference 1.0](https://ftp.mirrorservice.org/sites/www.bitsavers.org/pdf/openSoftwareFoundation/motif/OSF_Motif_Programmers_Reference_Rev_1.0_1990.pdf) of 1990 (PDF, not read)
+- [ImageMagick's writer](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/uil.c)
 
 ## Samples
 
@@ -53,6 +55,7 @@ No description by Motif's makers was looked at. ImageMagick's source shows the l
 ## Original software
 
 - [Netpbm](https://netpbm.sourceforge.net/) and [ImageMagick](https://imagemagick.org/): both write such files
+- [Motif](https://github.com/fjardon/motif) in source code, free
 
 ## Related formats
 
@@ -60,10 +63,12 @@ No description by Motif's makers was looked at. ImageMagick's source shows the l
 
 ## Technical specification
 
-From ImageMagick's source. The text has two parts:
+From the manual page and ImageMagick's source. The text has two parts:
 
 - `color_table(...)` gives each colour a name and one or more characters. `background color` stands for transparent.
-- `icon(color_table = ..., ...)` has one string per row of pixels, made of those characters.
+- `icon(color_table = ..., ...)` has one string per row of pixels, made of those characters. All rows are as long as the first one, and there are at most 999.
+
+Without a colour table, a space is the background colour and `*` the foreground colour.
 
 ## Open questions and notes
 
@@ -71,7 +76,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [folder of Motif manuals](https://ftp.mirrorservice.org/sites/www.bitsavers.org/pdf/openSoftwareFoundation/motif/), whose oldest is of 1990
+- [UIL, manual page](https://manpages.debian.org/jessie/libmotif-dev/UIL.5.en.html)
 - [im: `coders/uil.c`](https://github.com/ImageMagick/ImageMagick/blob/66f4398441a0cdc08324962a98b0c472f7df0cee/coders/uil.c)
 - <https://man.archlinux.org/man/pamtouil.1.en>
 - [Manual of `pamtouil`](https://netpbm.sourceforge.net/doc/pamtouil.html)

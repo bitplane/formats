@@ -52,7 +52,7 @@ Neither the libsyndicate manual nor FreeSynd's page names a program for these tw
 
 - [Syndicate Plus](https://archive.org/details/msdos_Syndicate_Plus_1994) (1994) for DOS: Syndicate with the extra part American Revolt
 - [Syndicate](https://archive.org/details/syndicate-1993) (1993) for DOS, five floppy disks
-- [A demo](https://archive.org/details/Syndicate_1020) (1993)
+- [A demo](https://archive.org/details/Syndicate_1020) (1993). Its `DATA/HREQ.DAT` has 30,720 bytes, far more than in the full game
 - [GOG](https://www.gog.com/game/syndicate) still sells the game
 
 None of them was opened for this page.

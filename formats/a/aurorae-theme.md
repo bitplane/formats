@@ -6,18 +6,18 @@ kinds: ["document, catalogue or container", "vector"]
 extensions: []
 mime_types: []
 platforms: ["Linux", "Unix"]
-developers: ["KDE"]
-first_released: ""
-date_basis: "no source"
+developers: ["Martin Gräßlin", "KDE"]
+first_released: "<=2009"
+date_basis: "sourced limit: the oldest year in the source code"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Aurorae window decoration
@@ -44,14 +44,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Aurorae window decorations](https://develop.kde.org/docs/plasma/aurorae/), the makers' guide
 - [auroraetheme.cpp](https://github.com/KDE/aurorae/blob/5d77b2e3d38840ffdfaed6be0b9c07d4d025927d/v1/lib/auroraetheme.cpp) and [themeconfig.cpp](https://github.com/KDE/aurorae/blob/5d77b2e3d38840ffdfaed6be0b9c07d4d025927d/v1/lib/themeconfig.cpp), the reader
+- [Aurorae](https://techbase.kde.org/User:Mgraesslin/Aurorae), an older description by the author
 
 ## Samples
 
-None recorded yet.
+- [Plastik](https://github.com/KDE/aurorae/tree/5d77b2e3d38840ffdfaed6be0b9c07d4d025927d/v1/themes/plastik), a theme of the kind written in QML, in the source code of the program
 
 ## Original software
 
-KDE Plasma. Aurorae is a part of its window manager.
+- KDE Plasma. [Aurorae](https://github.com/KDE/aurorae) is a part of its window manager.
 
 ## Related formats
 
@@ -135,7 +136,8 @@ A letter stands for each button: `X` close, `I` minimize, `A` maximize and resto
 
 ## Sources
 
-- Date: no source
+- Date: the head of [auroraetheme.cpp](https://github.com/KDE/aurorae/blob/5d77b2e3d38840ffdfaed6be0b9c07d4d025927d/v1/lib/auroraetheme.cpp), which names Martin Gräßlin and the years 2009, 2010 and 2012
+- [Aurorae](https://techbase.kde.org/User:Mgraesslin/Aurorae), the author's own page
 - [Aurorae: themeconfig.h](https://github.com/KDE/aurorae/blob/5d77b2e3d38840ffdfaed6be0b9c07d4d025927d/v1/lib/themeconfig.h)
 - [Aurorae window decorations](https://develop.kde.org/docs/plasma/aurorae/)
 - [auroraetheme.cpp](https://github.com/KDE/aurorae/blob/5d77b2e3d38840ffdfaed6be0b9c07d4d025927d/v1/lib/auroraetheme.cpp)

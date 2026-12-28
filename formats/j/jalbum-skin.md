@@ -5,10 +5,10 @@ also_known_as: ["jalbum project settings"]
 kinds: ["document, catalogue or container", "raster"]
 extensions: ["jaskin", "jap"]
 mime_types: []
-platforms: []
-developers: ["jAlbum"]
-first_released: ""
-date_basis: "no source"
+platforms: ["Windows", "macOS", "Linux"]
+developers: ["David Ekholm"]
+first_released: "2002"
+date_basis: "sourced; first release of the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["documentation", "specification", "samples", "platform"]
+needs: ["specification"]
 ---
 
 # jAlbum skin
@@ -31,7 +31,9 @@ The look of a picture album made with jAlbum, a program that turns folders of ph
 
 ## Versions and variants
 
-None recorded.
+- **1.0**, of 20 February 2002, was the first version of the program.
+- **2.4.1**, of October 2002, brought `hints.jap` in the folder of a skin, a part of an album project.
+- **4.2**, of January 2004, first tied `.jap` files to the program on Windows.
 
 ## What opens it
 
@@ -45,14 +47,20 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Base skin, `readme.txt`](https://github.com/Laza/base-skin/blob/537b74faf66078c31972d35c476e0dd0b8077ab3/readme.txt), a guide to the files of a skin by one of the skin makers
+- [Extending JAlbum with new skins](https://www.cs.columbia.edu/cs25/JAlbum/help/skincreation.html), the maker's own guide of 2004 to the files of a skin and the words in the templates
 
 ## Samples
 
 - [Base skin](https://github.com/Laza/base-skin), an unpacked skin
+- [Mik Skin 1.1](https://archive.org/details/ja-mik-skin-11) of 2003, a packed skin of an early version
 
 ## Original software
 
-jAlbum.
+- [jAlbum](https://jalbum.net/en/software/download), the newest version, for Windows, macOS and Linux
+- JAlbum, copies of July 2004: [for Windows](https://archive.org/details/tucows_292092_JAlbum), [for Mac OS X](https://archive.org/details/tucows_292093_JAlbum), [a third package, `jalbum.bin`](https://archive.org/details/tucows_292094_JAlbum)
+- [JAlbum 5.2](https://archive.org/details/jalbum52) of 2004 for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -91,12 +99,13 @@ A Java properties file: a line with the date starting with `#`, then `name=value
 ## Open questions and notes
 
 - The skin that was read is of 2012 and asks for jAlbum 10.4. The `.jap` files in it set start values for a skin. A whole album project should have more lines; none was seen.
-- The help pages of jalbum.net that were tried no longer exist at their old addresses.
+- The help pages of jalbum.net that were tried no longer exist at their old addresses. The copy linked above is of 2004.
 - Still to find: the full list of settings in an album project
 
 ## Sources
 
-- Date: no source
+- Date: [JAlbum: release history](https://www.cs.columbia.edu/cs25/JAlbum/help/history.html)
+- [Extending JAlbum with new skins](https://www.cs.columbia.edu/cs25/JAlbum/help/skincreation.html)
 - [Base skin, `skin.properties`](https://github.com/Laza/base-skin/blob/537b74faf66078c31972d35c476e0dd0b8077ab3/skin.properties)
 - [Base skin, `slide.htt`](https://github.com/Laza/base-skin/blob/537b74faf66078c31972d35c476e0dd0b8077ab3/slide.htt)
 - [Base skin, `styles/Pure.jap`](https://github.com/Laza/base-skin/blob/537b74faf66078c31972d35c476e0dd0b8077ab3/styles/Pure.jap)

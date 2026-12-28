@@ -7,17 +7,17 @@ extensions: []
 mime_types: []
 platforms: ["Linux", "Unix"]
 developers: ["KDE"]
-first_released: ""
-date_basis: "no source"
+first_released: "2008"
+date_basis: "sourced; first release of the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["specification"]
 ---
 
 # Plasma style
@@ -37,7 +37,7 @@ A folder below `plasma/desktoptheme` with a file `metadata.json` or, in older on
 
 | Program | What it does |
 |---|---|
-| KDE Plasma (C++) | reads |
+| [KDE Plasma](https://github.com/KDE/libplasma/blob/143839927ad5b566b616326163f6cc2451e1d5cd/src/plasma/private/theme_p.cpp) (C++) | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Four styles](https://github.com/KDE/libplasma/tree/143839927ad5b566b616326163f6cc2451e1d5cd/src/desktoptheme) of KDE: `breeze`, `breeze-dark`, `breeze-light` and `oxygen`
 
 ## Original software
 
@@ -115,12 +115,13 @@ If the SVG has a style element with the name `current-color-scheme`, the desktop
 
 ## Open questions and notes
 
-- Only the guide was read, not the program that loads the files.
+- The guide was read. Of the program only the part that finds the folder was looked at.
 - Still to find: differences between KDE 4, 5 and 6
 
 ## Sources
 
-- Date: no source
+- Date: [KDE 4.0 released](https://kde.org/announcements/4/4.0/), of 11 January 2008, which calls Plasma the new desktop shell
+- [libplasma: theme_p.cpp](https://github.com/KDE/libplasma/blob/143839927ad5b566b616326163f6cc2451e1d5cd/src/plasma/private/theme_p.cpp)
 - [Location, structure and definition](https://develop.kde.org/docs/plasma/theme/theme-details/)
 - [Theme elements](https://develop.kde.org/docs/plasma/theme/theme-elements/)
 - [Background SVG format](https://develop.kde.org/docs/plasma/theme/background-svg/)

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "reverse engineering", "software that opens it"]
 ---
@@ -30,11 +30,11 @@ The name `tn.4.cache`, in a folder beside the catalogue (`My Catalog.psa`). No s
 
 ## Versions and variants
 
-- Seen with version 3.0 and 3.2 of the program
+- Seen with version 3.0 and 3.2 of the program. Version 1 came out in February 2003, and 3.2.0 was the last one.
 
 ## What opens it
 
-Nothing found. Programs that search a file for JPEG pictures can take them out.
+Only Photoshop Album itself. Programs that search a file for JPEG pictures can take them out.
 
 ## Documentation
 
@@ -46,7 +46,10 @@ None recorded yet.
 
 ## Original software
 
-- Adobe Photoshop Album
+- [Photoshop Album 3.0 Starter Edition](https://archive.org/details/Adobe_PhotoshopAlbum-3), installer
+- [Photoshop Album 2.0](https://archive.org/details/adobe-photoshop-album-v-2.0-90050716-2003), disc image with a manual. Whether this version has the cache isn't known.
+
+None of them was opened for this page. The discs of version 2.0 have no catalogue on them.
 
 ## Related formats
 
@@ -69,4 +72,5 @@ None recorded yet.
 ## Sources
 
 - Date: the PDF is marked 2009
+- [Wikipedia: Adobe Photoshop](https://en.wikipedia.org/wiki/Adobe_Photoshop_Album), the part on Photoshop Album
 - [Proprietary Embedded Data: Case Study of an Adobe Photoshop Album Cache File](https://paradigmsolutions.wordpress.com/wp-content/uploads/2009/12/carving-data-structures-from-files-case-study-adobe-photoshop-album.pdf)

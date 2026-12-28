@@ -7,17 +7,17 @@ extensions: []
 mime_types: []
 platforms: ["Linux", "Unix"]
 developers: ["Olivier Fourdan"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the year of the oldest package of the program that was found"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Xfwm4 theme
@@ -30,7 +30,11 @@ A folder with a subfolder `xfwm4`. It holds pictures with fixed names, such as `
 
 ## Versions and variants
 
-None recorded.
+- **4.0**: XPM pictures only.
+- **From 4.2 on** a PNG picture of the same name, if there is one, is laid over the XPM picture.
+- **From 4.6 on** a button can have a further picture for the time when the mouse is over it.
+- **From 4.14.1 on** `frame_border_top` in the text file cuts off part of the upper edge of a window that fills the screen.
+- **From 4.20 on** pictures with `-stretch` at the end of the name are stretched. Before that, all were repeated.
 
 ## What opens it
 
@@ -44,14 +48,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [settings.c](https://github.com/xfce-mirror/xfwm4/blob/24e2847ffa78172ee86d0a379e2229c053a1ed38/src/settings.c) and [mypixmap.c](https://github.com/xfce-mirror/xfwm4/blob/24e2847ffa78172ee86d0a379e2229c053a1ed38/src/mypixmap.c), the program's readers
 - [The default theme](https://github.com/xfce-mirror/xfwm4/blob/24e2847ffa78172ee86d0a379e2229c053a1ed38/themes/default/themerc)
+- [Xfwm4 Window Component and Theming how-to](https://wiki.xfce.org/howto/xfwm4_theme), the makers' guide
 
 ## Samples
 
-None recorded yet.
+- [Six themes](https://github.com/xfce-mirror/xfwm4/tree/24e2847ffa78172ee86d0a379e2229c053a1ed38/themes) that come with the program: `daloa`, `default`, two larger forms of `default`, `kokodi` and `moheli`
 
 ## Original software
 
-Xfwm4, the free window manager of Xfce.
+[Xfwm4](https://github.com/xfce-mirror/xfwm4), the free window manager of Xfce.
 
 ## Related formats
 
@@ -119,7 +124,8 @@ A line may be up to about 250 characters long.
 
 ## Sources
 
-- Date: no source
+- Date: [Debian: list of changes of the package xfwm4](https://tracker.debian.org/media/packages/x/xfwm4/changelog-4.18.0-1), whose oldest entry is of 27 November 2002
+- [Xfwm4 Window Component and Theming how-to](https://wiki.xfce.org/howto/xfwm4_theme)
 - [Xfwm4: display.h](https://github.com/xfce-mirror/xfwm4/blob/24e2847ffa78172ee86d0a379e2229c053a1ed38/src/display.h), [parserc.c](https://github.com/xfce-mirror/xfwm4/blob/24e2847ffa78172ee86d0a379e2229c053a1ed38/src/parserc.c) and [frame.c](https://github.com/xfce-mirror/xfwm4/blob/24e2847ffa78172ee86d0a379e2229c053a1ed38/src/frame.c)
 - [settings.c](https://github.com/xfce-mirror/xfwm4/blob/24e2847ffa78172ee86d0a379e2229c053a1ed38/src/settings.c)
 - [mypixmap.c](https://github.com/xfce-mirror/xfwm4/blob/24e2847ffa78172ee86d0a379e2229c053a1ed38/src/mypixmap.c)

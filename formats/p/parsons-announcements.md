@@ -3,7 +3,7 @@ id: parsons-announcements
 name: "Announcements card and banner"
 also_known_as: []
 kinds: ["document, catalogue or container"]
-extensions: ["ltr", "ban", "env", "bus", "cer"]
+extensions: ["crd", "car", "pcd", "pcr", "ltr", "env", "pos", "ban", "cer", "bus", "bro", "cln"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Parsons Technology"]
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["specification", "samples", "software that opens it"]
+needs: ["specification", "software that opens it"]
 ---
 
 # Announcements card and banner
@@ -30,15 +30,20 @@ From TrID's sample files. The first byte is the kind of file. ASCII `Announcemen
 
 | Ending | Kind | First byte |
 |---|---|---|
+| `.crd` | card | 0 |
+| `.pcd` | postcard | 1 |
 | `.ltr` | letterhead | 2 |
 | `.env` | envelope | 3 |
+| `.pos` | poster | 4; in version 1 it is 1 |
 | `.ban` | banner | 5; in version 1 it is 2 |
 | `.cer` | gift certificate | 6 |
 | `.bus` | business card | 7 |
 
 ## Versions and variants
 
-None recorded.
+- **1.0** is of 1992, for Windows 3.0.
+- **2.0** has more kinds of document.
+- **5.0**, the Deluxe Edition, is of 1996. Its disc has other endings beside the old ones: `.car` and `.pcr`, which by their names are cards and postcards, `.bro` for brochures and `.cln` for calendars. Whether these files begin in the same way isn't known.
 
 ## What opens it
 
@@ -54,11 +59,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Folder `DOCUMENT` on the disc of [Deluxe Edition Announcements 5.0](https://archive.org/details/announcements_202401): 431 documents, among them 116 `.car`, 98 `.pos`, 45 `.ltr`, 31 `.bus` and 29 `.ban`
 
 ## Original software
 
-- [WinWorld: Announcements 1.0](https://winworldpc.com/product/announcements)
+- [WinWorld: Announcements 1.0](https://winworldpc.com/product/announcements) of 1992
+- [Deluxe Edition Announcements 5.0](https://archive.org/details/announcements_202401) of 1996, disc image
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -75,3 +83,5 @@ None recorded yet.
 ## Sources
 
 - [TrID's list](https://mark0.net/soft-trid-deflist.html)
+- [WinWorld: Announcements 1.0](https://winworldpc.com/product/announcements)
+- [Deluxe Edition Announcements 5.0](https://archive.org/details/announcements_202401): its list of files

@@ -39,7 +39,7 @@ Some versions use other files. Chaos Strikes Back for the Atari ST keeps its pic
 | Program | What it does |
 |---|---|
 | [Animation File Decoder](http://dmweb.free.fr/community/tools/dm-csb-and-dmii-data-files-and-animations-decoders-for-pc/) 1.1 | takes the animations of most versions of the games apart. A script for Windows (VBScript), by the author of the description. It can take several minutes |
-| [ReDMCSB](http://dmweb.free.fr/community/redmcsb/) | the source code of the first two games, worked out again from the programs. Whether it covers the animations was not checked |
+| [ReDMCSB](http://dmweb.free.fr/community/redmcsb/) | the source code of the first two games, worked out again from the programs. Its page doesn't say whether it covers the animations |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -49,12 +49,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Dungeon Master 3.4 for DOS](https://archive.org/download/dungeon-master-i-ii-skullkeep/Dungeon-Master_DOS_EN_Version-34.zip), a ZIP file: `TITLE` (12,002 bytes) and `END` (364,196 bytes), both of October 1991
 
 ## Original software
 
 - [Dungeon Master II for the Amiga](http://dmweb.free.fr/games/dungeon-master-ii/editions/amiga/): six disks
-- [Dungeon Master and Dungeon Master II for DOS](https://archive.org/details/dungeon-master-i-ii-skullkeep)
+- [Dungeon Master 3.4 for DOS](https://archive.org/download/dungeon-master-i-ii-skullkeep/Dungeon-Master_DOS_EN_Version-34.zip) (1992) and, in the same place, [Dungeon Master II](https://archive.org/details/dungeon-master-i-ii-skullkeep)
 - The [Dungeon Master Encyclopaedia](http://dmweb.free.fr/) has disks and discs of the other versions
 
 None of them was opened for this page.

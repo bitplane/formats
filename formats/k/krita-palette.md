@@ -7,17 +7,17 @@ extensions: ["kpl"]
 mime_types: ["application/x-krita-palette"]
 platforms: ["Linux", "Windows", "macOS"]
 developers: ["KDE"]
-first_released: ""
-date_basis: "no source"
+first_released: "2018"
+date_basis: "sourced"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["samples", "date"]
+needs: ["samples"]
 ---
 
 # Krita palette
@@ -30,7 +30,8 @@ A ZIP file. Its entry `mimetype` holds `application/x-krita-palette`, in older f
 
 ## Versions and variants
 
-None recorded.
+- **Krita 4.0**: the first version with this form. Before it Krita had only the [GIMP palette](../g/gimp-palette.md).
+- **Version 1.0 of the file** has wrong Lab values, see below.
 
 ## What opens it
 
@@ -44,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [KoColorSet.cpp](https://github.com/KDE/krita/blob/dd8726dc78dcababb9ac6f884be5d8abd2db27a1/libs/pigment/resources/KoColorSet.cpp) of Krita
+- [The Krita Palette format KPL](https://docs.krita.org/en/untranslatable_pages/kpl_defintion.html), the makers' description
 
 ## Samples
 
@@ -51,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-Krita.
+[Krita](https://krita.org/), free.
 
 ## Related formats
 
@@ -74,7 +76,7 @@ Krita.
 
 | Element | Attributes |
 |---|---|
-| `ColorSet` | `version`, `name`, `comment`, `columns`, `rows` |
+| `ColorSet` | `version`, `name`, `comment`, `columns`, `rows`, `readonly` |
 | `Group` | `name`, `rows` |
 | `ColorSetEntry` | `name`, `id`, `spot`, `bitdepth` |
 | `Position` in an entry | `row`, `column` |
@@ -96,9 +98,11 @@ Lab has L from 0 to 100 and a, b from -128 to 127. Files of version 1.0 wrongly 
 
 ## Open questions and notes
 
-- The table of colour elements comes from GIMP's reader. Krita's own code for them lies in another file that was not opened.
+- The makers' description writes the outer element `Colorset`. It says that the colour elements are those of Create Swatch, an older form of several free programs, and that Krita reads `YCrCb` only in theory. The table of their attributes comes from GIMP's reader.
+- The palettes in Krita's own source code are GIMP palettes. No single `.kpl` file was found.
 
 ## Sources
 
-- Date: no source
+- Date: [Krita 4.0 release notes](https://krita.org/en/posts/2018/krita-4-0-release-notes/), of 2018
+- [The Krita Palette format KPL](https://docs.krita.org/en/untranslatable_pages/kpl_defintion.html)
 - [KoColorSet.cpp](https://github.com/KDE/krita/blob/dd8726dc78dcababb9ac6f884be5d8abd2db27a1/libs/pigment/resources/KoColorSet.cpp)

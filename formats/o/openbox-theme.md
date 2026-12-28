@@ -1,23 +1,23 @@
 ---
 id: openbox-theme
 name: "Openbox theme"
-also_known_as: ["themerc"]
+also_known_as: ["themerc", "OBT"]
 kinds: ["document, catalogue or container"]
-extensions: []
+extensions: ["obt"]
 mime_types: []
 platforms: ["Linux", "Unix"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Mikael Magnusson", "Dana Jansens"]
+first_released: "<=2003"
+date_basis: "sourced limit: the date of the oldest package of the program that was found"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date"]
 ---
 
 # Openbox theme
@@ -28,9 +28,11 @@ The look of Openbox, a window manager for the X desktop. A text file names colou
 
 A folder with a subfolder `openbox-3`, and in that a file `themerc` without an ending. The file has lines `key: value` with keys such as `window.active.title.bg` and `menu.items.bg`. The pictures beside it are `.xbm` files named `close.xbm`, `max.xbm` and so on.
 
+Themes are passed on as one file with the ending `.obt`, a tar archive packed with gzip.
+
 ## Versions and variants
 
-None recorded.
+The [list of changes](https://github.com/danakj/openbox/blob/3a2fbc65186c54855915490ec3d0b4b2ddc079ea/CHANGELOG) names the version in which each new key came.
 
 ## What opens it
 
@@ -39,6 +41,7 @@ None recorded.
 | [Openbox](https://github.com/danakj/openbox/blob/3a2fbc65186c54855915490ec3d0b4b2ddc079ea/obrender/theme.c) (C) | reads |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
+| [ObConf](https://github.com/danakj/obconf/blob/d2f60d25b43d9f8ac221d2f82c81fa51bb01d738/src/archive.c) (C) | packs, unpacks and installs `.obt` files |
 
 ## Documentation
 
@@ -47,11 +50,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Eleven themes](https://github.com/danakj/openbox/tree/3a2fbc65186c54855915490ec3d0b4b2ddc079ea/themes) that come with the program
 
 ## Original software
 
-Openbox, a free window manager.
+- [Openbox](https://github.com/danakj/openbox), a free window manager
+- [ObConf](https://github.com/danakj/obconf), its settings program, free; it packs and installs themes
 
 ## Related formats
 
@@ -116,16 +120,18 @@ Each is an XBM file whose set bits are painted in a colour from the text file, s
 | `bullet.xbm` | arrow of a menu entry with a menu behind it |
 
 For the buttons more pictures can follow, with `_toggled`, `_pressed`, `_disabled`, `_hover`, `_pressed_toggled` or `_hover_toggled` before the dot. A missing one of these falls back to the plain picture or the toggled one. If the plain picture is missing too the program has its own signs of 6 by 6 pixels, and an arrow of 4 by 7 pixels for `bullet`.
+### The packed form
+
+An `.obt` file is made with `tar -c -z` from the folder above the theme. It holds only `<name>/openbox-3/` and what lies in it. When a theme is installed, only folders of this name are taken out of the archive.
 
 ## Open questions and notes
 
-- The program's list of changes doesn't give dates, so no year is stated here.
-- Themes are also passed on as one packed file. How that is built was not looked up.
-- Still to find: the packed form that the settings program installs
+- The program's list of changes doesn't give dates. Version 3.0 was packed for Debian in November 2003, so the form is at least that old.
 
 ## Sources
 
-- Date: no source
+- Date: [Debian: list of changes of the package openbox](https://tracker.debian.org/media/packages/o/openbox/changelog-3.6.1-12), whose oldest entry of version 3.0 is of 18 November 2003
+- [ObConf: archive.c](https://github.com/danakj/obconf/blob/d2f60d25b43d9f8ac221d2f82c81fa51bb01d738/src/archive.c)
 - [Openbox: CHANGELOG](https://github.com/danakj/openbox/blob/3a2fbc65186c54855915490ec3d0b4b2ddc079ea/CHANGELOG)
 - [theme.c](https://github.com/danakj/openbox/blob/3a2fbc65186c54855915490ec3d0b4b2ddc079ea/obrender/theme.c)
 - [The theme Bear2](https://github.com/danakj/openbox/blob/3a2fbc65186c54855915490ec3d0b4b2ddc079ea/themes/Bear2/openbox-3/themerc)

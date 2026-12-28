@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["specification", "samples", "software that opens it"]
+needs: ["specification", "software that opens it"]
 ---
 
 # 3M Printscape document
@@ -52,11 +52,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- Folder `Plugins` on the disc of [version 2.0](https://archive.org/details/3MPrintscapeSoftwareVersion2.070-0710-5481-42002): 169 `.psc` files of April 2002, cards, banners and more
 
 ## Original software
 
-- [Version 1.01](https://archive.org/details/3MPrintscapeSoftwareVersion1.01) and [version 2](https://archive.org/details/3MPrintscapeSoftwareVersion2.070-0710-5481-42002), Internet Archive
+- [Version 1.01](https://archive.org/details/3MPrintscapeSoftwareVersion1.01) for Windows, of February 2001, disc image
+- [Version 2.0](https://archive.org/details/3MPrintscapeSoftwareVersion2.070-0710-5481-42002), of April 2002, disc image
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -74,3 +77,4 @@ None recorded yet.
 
 - [ArchiveTeam wiki: 3M Printscape](http://fileformats.archiveteam.org/wiki/3M_Printscape)
 - [Tyler Thorsted: 3M Printscape](https://preservation.tylerthorsted.com/2023/05/19/3m-printscape/)
+- [Version 1.01](https://archive.org/details/3MPrintscapeSoftwareVersion1.01) and [version 2.0](https://archive.org/details/3MPrintscapeSoftwareVersion2.070-0710-5481-42002): lists of files

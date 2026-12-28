@@ -7,17 +7,17 @@ extensions: ["kvconfig"]
 mime_types: []
 platforms: ["Linux", "Unix"]
 developers: ["Pedram Pourang"]
-first_released: ""
-date_basis: "no source"
+first_released: "2014"
+date_basis: "sourced; first release of the program"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples"]
+needs: []
 ---
 
 # Kvantum theme
@@ -47,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [37 themes](https://github.com/tsujan/Kvantum/tree/7997ca9c264f51b515163357abd75694ab5fc813/Kvantum/themes/kvthemes) in the source code of the program
 
 ## Original software
 
@@ -115,10 +115,12 @@ A control that can stand or lie is drawn only once, scroll bars upright and tabs
 ## Open questions and notes
 
 - Only the two guides were read, not the source of the program.
+- Kvantum began as a changed copy of QuantumStyle, says its list of changes. Whether that program had the same form of theme was not looked up.
 
 ## Sources
 
-- Date: no source
+- Date: [first entries of the source code](https://github.com/tsujan/Kvantum/commits/7997ca9c264f51b515163357abd75694ab5fc813/Kvantum/COPYING), of 8 August 2014
+- [Kvantum: ChangeLog](https://github.com/tsujan/Kvantum/blob/7997ca9c264f51b515163357abd75694ab5fc813/Kvantum/ChangeLog)
 - [Kvantum: README](https://github.com/tsujan/Kvantum/blob/7997ca9c264f51b515163357abd75694ab5fc813/Kvantum/README.md)
 - [Making new themes](https://github.com/tsujan/Kvantum/blob/7997ca9c264f51b515163357abd75694ab5fc813/Kvantum/doc/Theme-Making.pdf)
 - [Theme-Config](https://github.com/tsujan/Kvantum/blob/7997ca9c264f51b515163357abd75694ab5fc813/Kvantum/doc/Theme-Config)
