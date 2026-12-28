@@ -6,7 +6,7 @@ kinds: ["scientific or geospatial"]
 extensions: ["dat", "hdr"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["M. G. M. Cawson"]
 first_released: "<=1993"
 date_basis: "first version of Starlink's converter"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "developer", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # GASP image
@@ -82,3 +82,4 @@ None recorded yet.
 - [gasp2ndf.f](https://github.com/Starlink/starlink/blob/0c8585183907e6a9b78f5b0478c736ad8db57aca/applications/convert/gasp2ndf.f)
 - [con_rgasp.f](https://github.com/Starlink/starlink/blob/0c8585183907e6a9b78f5b0478c736ad8db57aca/applications/convert/libcon/con_rgasp.f)
 - [con_wgasp.f](https://github.com/Starlink/starlink/blob/0c8585183907e6a9b78f5b0478c736ad8db57aca/applications/convert/libcon/con_wgasp.f)
+- Maker: [Schombert and Smith, The Structure of Galaxies: I](https://archive.org/details/arxiv-1203.2578), 2012, which speaks of "the original GASP package of Cawson"

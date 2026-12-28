@@ -6,7 +6,7 @@ kinds: ["font"]
 extensions: ["glfont"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Dream Design Entertainment Software"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # GLBasic font settings
@@ -41,7 +41,8 @@ None recorded.
 ## Documentation
 
 - [TrID: GLBasic font](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/g/glfont.trid.xml): the first bytes and the words in the file
-- [Wikipedia: GLBasic](https://en.wikipedia.org/wiki/GLBasic): the language and its versions
+- [Wikipedia: GLBasic](https://en.wikipedia.org/wiki/GLBasic): the language, its maker and its versions
+- [GLBasic Programmers Reference Guide, second edition](https://archive.org/details/glbasic-programmers-reference-guide-second-edition), Nicholas J. Kingsley, 2011: a book on the language. Whether it describes the font files was not checked
 
 ## Samples
 

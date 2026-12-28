@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font", "vector"]
 extensions: ["bene"]
 mime_types: []
 platforms: ["any"]
-developers: []
+developers: ["Danilo Bargen", "U. Bruhin"]
 first_released: "2017"
 date_basis: "sourced"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer"]
+needs: []
 ---
 
 # FontoBene
@@ -91,5 +91,5 @@ The width of the stroke is not in the file. In a font with `monospace_width`, ea
 
 ## Sources
 
-- Date: [history of the specification](https://github.com/fontobene/fontobene/commits/66cf3214be672ef16fd86e2e16c7c414cbf2248d/SPECIFICATION.md): first draft in September 2017
+- Date: [history of the specification](https://github.com/fontobene/fontobene/commits/66cf3214be672ef16fd86e2e16c7c414cbf2248d/SPECIFICATION.md): first draft in September 2017. It also names the two writers
 - [The FontoBene font format, version 1.0.0](https://github.com/fontobene/fontobene/blob/66cf3214be672ef16fd86e2e16c7c414cbf2248d/SPECIFICATION.md)

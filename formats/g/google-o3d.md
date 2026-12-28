@@ -5,7 +5,7 @@ also_known_as: ["O3D transmission format", "o3dtgz"]
 kinds: ["3D model or scene", "animation"]
 extensions: ["o3dtgz", "o3d"]
 mime_types: []
-platforms: []
+platforms: ["any"]
 developers: ["Google"]
 first_released: "<=2009"
 date_basis: "sourced limit: Wikipedia names a report on it of 21 April 2009, [O3D](https://en.wikipedia.org/wiki/O3D)"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "platform"]
+needs: ["samples"]
 ---
 
 # Google O3D scene (o3dtgz)
@@ -111,7 +111,7 @@ Little-endian. Each piece starts with four letters and a version of 4 bytes, whi
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/O3D>
+- Date and platform: [Wikipedia: O3D](https://en.wikipedia.org/wiki/O3D)
 - [archive_request.cc](https://github.com/rwatson/chromium-capsicum/blob/b03da8e897f897c6ad2cda03ceda217b760fd528/o3d/import/cross/archive_request.cc), [targz_generator.cc](https://github.com/rwatson/chromium-capsicum/blob/b03da8e897f897c6ad2cda03ceda217b760fd528/o3d/import/cross/targz_generator.cc) and [field.h](https://github.com/rwatson/chromium-capsicum/blob/b03da8e897f897c6ad2cda03ceda217b760fd528/o3d/core/cross/field.h)
 - [converter.cc](https://github.com/rwatson/chromium-capsicum/blob/b03da8e897f897c6ad2cda03ceda217b760fd528/o3d/converter/cross/converter.cc) and [converter_main.cc](https://github.com/rwatson/chromium-capsicum/blob/b03da8e897f897c6ad2cda03ceda217b760fd528/o3d/converter/cross/converter_main.cc), the converter
 - [math.js](https://github.com/petersont/o3d/blob/1a13ccf12a349e13212401bfe81d5166e84e79c5/samples/o3djs/math.js), order of the matrices

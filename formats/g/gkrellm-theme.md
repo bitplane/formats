@@ -6,7 +6,7 @@ kinds: ["document, catalogue or container"]
 extensions: []
 mime_types: []
 platforms: ["Linux", "Unix"]
-developers: []
+developers: ["Bill Wilson", "Stefan Gehn"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date", "samples"]
+needs: ["date", "samples"]
 ---
 
 # GKrellM theme
@@ -119,3 +119,4 @@ Four numbers for a border or a margin are in the order left, right, top, bottom.
 - [Dracula theme: README](https://github.com/dracula/gkrellm/blob/7fa39ac9cf145cd62d5caa8c5286a07af0de4a58/README.md)
 - [GKrellM Themes Reference](https://github.com/pete4abw/gkrellm/blob/daaa09fc20140bb1dc57773925fd7c808c09edda/Themes.html)
 - [Changelog of the themes](https://github.com/pete4abw/gkrellm/blob/daaa09fc20140bb1dc57773925fd7c808c09edda/Changelog-themes.html)
+- [Wikipedia: GKrellM](https://en.wikipedia.org/wiki/GKrellM): the makers

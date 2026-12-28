@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Home page of Glopus](http://www.glopus.de): the last version for handheld computers, for the PC and for Android. The program is no longer supported
 
 ## Related formats
 

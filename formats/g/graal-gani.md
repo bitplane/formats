@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["gani"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Stefan Knorr"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer"]
+needs: ["date"]
 ---
 
 # Graal animation (GANI)
@@ -60,8 +60,6 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [GraalOnline Classic 1.7](https://archive.org/details/graalonline_classic__1_7_android_2_1), Android
 - [GraalOnline Classic 1.13](https://archive.org/details/GraalOnline_Classic__1.13_ios_3.0), iOS
 - [GraalOnline](https://graalonline.com/download/), the maker's download page
-
-None of them was opened for this page.
 
 ## Related formats
 
@@ -106,3 +104,4 @@ An empty line ends the frame.
 - [`gani.go`](https://github.com/heckin-dev/gani/blob/11147e1ebddf0a5b7cf9d44dbf46e4bc30bbad40/gani.go)
 - [`frame.go`](https://github.com/heckin-dev/gani/blob/11147e1ebddf0a5b7cf9d44dbf46e4bc30bbad40/frame.go)
 - [`settings.go`](https://github.com/heckin-dev/gani/blob/11147e1ebddf0a5b7cf9d44dbf46e4bc30bbad40/settings.go)
+- Maker: [Graal 1.41](https://archive.org/details/graal-v141), which names Stefan Knorr as lead programmer

@@ -6,9 +6,9 @@ kinds: ["game graphics, sprite or bitmap font", "raster"]
 extensions: ["rsrc"]
 mime_types: []
 platforms: ["Classic Mac OS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Stairways Software"]
+first_released: "<=1997"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Greebles GSIF picture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Greebles](https://www.macintoshrepository.org/5473-greebles), Stairways Software, 1997, Classic Mac OS
+- [Greebles, copy from Tucows](https://archive.org/details/tucows_205596_Greebles), 1998, `greebles.sit` (1,242,708 bytes)
 
 ## Related formats
 
@@ -86,6 +87,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [TidBITS, 10 November 1997](https://tidbits.com/1997/11/10/stairways-software-releases-greebles-2/). Also the maker
 - [resource_dasm, `README.md`](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/README.md): resource type and colour table
 - [resource_dasm, `Greebles-GSIF.cc`](https://github.com/fuzziqersoftware/resource_dasm/blob/fc793422dd3cb5740aca4a7a81307de028c888f7/src/SpriteDecoders/Greebles-GSIF.cc)

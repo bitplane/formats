@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["ftc"]
 mime_types: []
 platforms: ["Web"]
-developers: []
+developers: ["FluxTime"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "software that opens it", "specification"]
+needs: ["date", "samples", "software that opens it", "specification"]
 ---
 
 # FluxTime clip
@@ -51,8 +51,6 @@ None recorded yet.
 
 - [FluxTime Studio](https://fluxtime.com/), the web page itself; it says that support will end soon
 
-It was not opened for this page.
-
 ## Related formats
 
 - [Falcon True Color](../f/falcon-true-color.md): another format with this extension
@@ -64,10 +62,11 @@ Not described in the sources opened here.
 
 ## Open questions and notes
 
-The program was not opened for this page.
+The site and its terms name the maker only as FluxTime, with no firm behind it.
 
 ## Sources
 
 - Date: no source
 - [FluxTime Studio](http://www.fluxtime.com)
 - [TrID: FluxTime Clip](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/f/ftc.trid.xml)
+- [Terms of FluxTime](https://www.fluxtime.com/terms.htm): the maker

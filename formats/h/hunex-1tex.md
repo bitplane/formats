@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: []
 mime_types: []
 platforms: ["PlayStation 2"]
-developers: []
+developers: ["HuneX"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "extension", "developer", "second reader"]
+needs: ["date", "extension", "second reader"]
 ---
 
 # huneX 1tex
@@ -83,9 +83,10 @@ A second head of 32 bytes follows the pixels, with the size of the palette, in u
 - Three files in Koi suru Otome to Shugo no Tate hold several pictures: the number of pictures, then the start and the size of each.
 - The place of the files on the disc is in a table inside the program.
 - No other reader was found under this name in GARbro or Verviewer.
-- Still to find: proof of the maker
+- Wikipedia lists Tsuki wa Higashi ni Hi wa Nishi ni among the games of HuneX. For the other games the maker rests on the reader alone
 
 ## Sources
 
 - Date: no source
 - [PS2 Visual Novel Tool, `huneX.gd`](https://github.com/punk7890/PS2-Visual-Novel-Tool/blob/e27f4f940af07f46ae1dbed7cdefd9e4be5cf667/src/scenes/huneX.gd)
+- Maker: [Wikipedia: HuneX](https://en.wikipedia.org/wiki/HuneX)

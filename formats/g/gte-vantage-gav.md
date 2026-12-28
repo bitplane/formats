@@ -22,7 +22,7 @@ needs: ["date"]
 
 # GAV film (GTE Vantage)
 
-Films with 256 colours and up to 320 × 200 pixels. They are known from a trial version of the game NCAA Championship Basketball. Each frame is packed on its own with simple runs.
+Films with 256 colours and up to 320 × 200 pixels. They are known from a trial version of the game NCAA Championship Basketball (1996, DOS). Each frame is packed on its own with simple runs.
 
 ## How to recognise it
 
@@ -90,3 +90,4 @@ Numbers have the low byte first.
 
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)
 - [Demo disc of GTE](https://archive.org/details/PC_CD-ROM_Demo_Disc_Titanic_NCAA_Championship_Basketball_Timelapse_GTE_Vantage_1): names, sizes and dates of the films
+- [VGTimes: NCAA Championship Basketball](https://vgtimes.com/games/ncaa-championship-basketball/): year and platform of the game

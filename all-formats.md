@@ -479,6 +479,7 @@
 | <=1988 | [Freedom of Press](formats/f/freedom-of-press.md) | 001 fop | raster, vector | closed program only |
 | 1988 | [FreeHand](formats/f/freehand.md) | fh3 fh4 fh5 fh7 fh8 fh9 fh10 fh11 fh fh2 agd1 | vector | open tool |
 | <=1988 | [GigaPaint (C64)](formats/g/gigapaint.md) | gih gig | raster | open tool |
+| <=1988 | [GIMMS vector font](formats/g/gimms-font.md) | bin | vector | open tool |
 | <=1988 | [Glyph Bitmap Distribution Format (BDF)](formats/g/glyph-bitmap-distribution-format.md) | bdf | game graphics, sprite or bitmap font | open tool |
 | <=1988 | [GRF (Amstrad)](formats/g/grf-amstrad.md) | grf | raster | unproven decoder only |
 | <=1988 | [GX1](formats/g/gx1.md) | gx1 | raster | open tool |
@@ -2249,6 +2250,7 @@
 | ~1997 | [GIMP Brush](formats/g/gimp-brush.md) | gbr gpb | raster | library |
 | ~1997 | [GIMP Pattern](formats/g/gimp-pattern.md) | pat | raster | open tool |
 | <=1997 | [GMS VISSR archive data](formats/g/gms-vissr-archive.md) | img | raster, scientific or geospatial | library |
+| <=1997 | [Greebles GSIF picture](formats/g/greebles-gsif.md) | rsrc | game graphics, sprite or bitmap font, raster | open tool |
 | <=1997 | [Hanagumi Taisen Columns picture (Saturn)](formats/h/hanagumi-columns-picture.md) |  | raster, game graphics, sprite or bitmap font | closed program only |
 | <=1997 | [Hollywood Monsters pictures](formats/h/hollywood-monsters-graphics.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 | 1997 | [HP PPA (Printing Performance Architecture)](formats/h/hp-ppa.md) | ppa | raster | open tool |
@@ -2831,6 +2833,7 @@
 | <=2000 | [Generations family tree chart](formats/g/generations-easychart.md) | cht | vector | original software |
 | 2000 | [Geography Markup Language](formats/g/gml-geography-markup-language.md) | gml xml | vector, scientific or geospatial | library |
 | ~2000 | [GetRight skin](formats/g/getright-skin.md) | grs | document, catalogue or container | open tool |
+| <=2000 | [GINI satellite image](formats/g/goes-gini.md) | gini | scientific or geospatial | open tool |
 | <=2000 | [Glacier engine texture (Hitman: Codename 47)](formats/g/glacier-texture.md) | tex 1txd 3txd abgr nlap | texture | open tool |
 | <=2000 | [GTX uncompressed runlength raster (RNL)](formats/g/gtx-runlength-raster.md) | rnl | raster, fax or scanned page | original software |
 | ?2000 | [HCI](formats/h/hci.md) | hci hr2 | raster | open tool |
@@ -2993,6 +2996,7 @@
 | <=2001 | [Granny 3D model, version 1 (GRN)](formats/g/granny-grn.md) | grn | 3D model or scene, animation | open tool |
 | ~2001 | [GraphicsGale GAL](formats/g/graphicsgale-gal.md) | gal | raster, animation | open tool |
 | <=2001 | [GrayPaint](formats/g/graypaint.md) | pdb | raster | original software |
+| <=2001 | [HotHouse picture file (EGG)](formats/h/hothouse-egg.md) | egg | game graphics, sprite or bitmap font | open tool |
 | <=2001 | [HP Photo Album](formats/h/hp-photo-album.md) | albm | document, catalogue or container | closed program only |
 | <=2001 | [Hyperspace Delivery Boy! graphics (MPC)](formats/h/hyperspace-delivery-boy-graphics.md) | mpc msd | raster, game graphics, sprite or bitmap font | open tool |
 | <=2001 | [IBM KIPS bitmap](formats/i/ibm-kips-bitmap.md) | kps pal kpl | raster | open tool |
@@ -4704,6 +4708,7 @@
 | <=2015 | [EGO Engine resource package (ERP)](formats/e/ego-engine-erp.md) | erp | document, catalogue or container, texture | open tool |
 | <=2015 | [FARO FLS laser scan](formats/f/faro-fls.md) | fls fws lsproj | 3D model or scene | open tool |
 | <=2015 | [Fit2D mask](formats/f/fit2d-mask.md) | msk | scientific or geospatial | open tool |
+| <=2015 | [Flickerstrip Lightwork pattern](formats/f/flickerstrip-pattern.md) | pattern | animation | open tool |
 | <=2015 | [ForeUI plot (4UI)](formats/f/foreui-plot.md) | 4ui | vector, document, catalogue or container | original software |
 | <=2015 | [FOREVER Artisan project](formats/f/forever-artisan-project.md) | a6proj | document, catalogue or container | original software |
 | 2015 | [glTF](formats/g/gltf.md) | gltf glb | 3D model or scene | open tool |
@@ -5586,7 +5591,6 @@
 |  | [FlexiSIGN design (FS)](formats/f/flexisign.md) | fs | vector | original software |
 |  | [FLIC film of Compedia](formats/c/compedia-flic.md) | flc fli | animation | open tool |
 |  | [Flicker animation](formats/f/flicker-animation.md) |  | animation | nothing found |
-|  | [Flickerstrip Lightwork pattern](formats/f/flickerstrip-pattern.md) | pattern | animation | open tool |
 |  | [Flipper Zero bitmap](formats/f/flipper-zero-bitmap.md) | bm | raster, icon or cursor, animation | open tool |
 |  | [FLIR FFF](formats/f/flir-fff.md) | fff seq fcf csq | raster, scientific or geospatial | open tool |
 |  | [FLK film](formats/f/flk-lzw-film.md) | flk | animation | open tool |
@@ -5648,10 +5652,8 @@
 |  | [Geosoft project (GPF)](formats/g/geosoft-project.md) | gpf | document, catalogue or container, scientific or geospatial | original software |
 |  | [Gertrudis (SRD, GST)](formats/g/gertrudis-srd.md) | srd gst | raster | closed program only |
 |  | [GFG (GPU Friendly Graphics)](formats/g/gfg-gpu-friendly-graphics.md) | gfg | 3D model or scene | library |
-|  | [GIMMS vector font](formats/g/gimms-font.md) | bin | vector | open tool |
 |  | [GIMP gradient](formats/g/gimp-gradient.md) | ggr | raster, vector | open tool |
 |  | [GIMP palette](formats/g/gimp-palette.md) | gpl | raster, vector | open tool |
-|  | [GINI satellite image](formats/g/goes-gini.md) | gini | scientific or geospatial | open tool |
 |  | [GIPL (Guy's Image Processing Lab)](formats/g/gipl.md) | gipl gipl.gz | scientific or geospatial | open tool |
 |  | [Girls & Poker picture](formats/g/girls-and-poker-picture.md) | pok | game graphics, sprite or bitmap font | closed program only |
 |  | [GiS BasePac embroidery](formats/g/gis-basepac-embroidery.md) | gis | vector | original software |
@@ -5688,7 +5690,6 @@
 |  | [GraphWorX32 display (GDF, TDF)](formats/g/graphworx32-display.md) | gdf tdf sdf | vector | unproven decoder only |
 |  | [Grasshopper Manufacture GCT0 texture](formats/g/grasshopper-gct0.md) | bin | texture | open tool |
 |  | [Gravit Designer drawing (GVDESIGN)](formats/g/gravit-designer.md) | gvdesign | vector | open tool |
-|  | [Greebles GSIF picture](formats/g/greebles-gsif.md) | rsrc | game graphics, sprite or bitmap font, raster | open tool |
 |  | [Greenfish Icon Editor Pro document](formats/g/greenfish-icon-editor.md) | gfi gfie | icon or cursor, raster | open tool |
 |  | [Greeting Card Factory project (FSN)](formats/g/greeting-card-factory.md) | fsn fsg fan feg | document, catalogue or container | original software |
 |  | [GRF graphics file of grit and BlocksDS](formats/n/nds-homebrew-grf.md) | grf | game graphics, sprite or bitmap font, texture | open tool |
@@ -5716,7 +5717,6 @@
 |  | [HOOPS Stream File (HSF)](formats/h/hoops-stream-file.md) | hsf | 3D model or scene, vector | original software |
 |  | [Hoppe mesh (M)](formats/h/hoppe-mesh.md) | m | 3D model or scene | open tool |
 |  | [Horde3D geometry and animation (GEO, ANIM)](formats/h/horde3d-geometry-and-animation.md) | geo anim | 3D model or scene | open tool |
-|  | [HotHouse picture file (EGG)](formats/h/hothouse-egg.md) | egg | game graphics, sprite or bitmap font | open tool |
 |  | [Hotkey 2.1 (PCZ)](formats/h/hotkey-pcz.md) | pcz | raster | closed program only |
 |  | [Houdini picture](formats/h/houdini-pic.md) | pic picnc pic.gz pic.Z | raster | original software |
 |  | [Houdini Random Access Texture](formats/h/houdini-rat.md) | rat ratnc | texture | original software |

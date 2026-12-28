@@ -5,10 +5,10 @@ also_known_as: ["Lightwork pattern"]
 kinds: ["animation"]
 extensions: ["pattern"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "macOS", "Linux", "Android", "iOS"]
 developers: ["Flickerstrip"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2015"
+date_basis: "sourced limit: the first release of the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform"]
+needs: ["date"]
 ---
 
 # Flickerstrip Lightwork pattern
@@ -52,7 +52,8 @@ Text. Files begin with `name:` or with `pixels:`, by TrID definitions made from 
 
 ## Original software
 
-None recorded yet.
+- [FlickerstripApp 0.7.0](https://github.com/Flickerstrip/FlickerstripApp/releases/tag/v0.7.0), October 2016, for Windows, macOS, Linux and Android
+- [FlickerstripApp 0.5.4](https://github.com/Flickerstrip/FlickerstripApp/releases/tag/v0.5.4), February 2016, also for iOS
 
 ## Related formats
 
@@ -68,7 +69,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [first release of FlickerstripApp](https://github.com/Flickerstrip/FlickerstripApp/releases/tag/v0.1.0), 13 November 2015
+- Platform: [releases of FlickerstripApp](https://github.com/Flickerstrip/FlickerstripApp/releases)
 - [FlickerstripApp, `Pattern.js`](https://github.com/Flickerstrip/FlickerstripApp/blob/d7c727ffee7aac001a572d3555defcc931a4a4fb/src/shared/Pattern.js)
 - [TrID: Lightwork Pattern](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/pattern-lw.trid.xml)
 - [the kind with the name first](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/p/pattern-lw-nf.trid.xml)

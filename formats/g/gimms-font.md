@@ -5,10 +5,10 @@ also_known_as: ["GIMMS.BIN"]
 kinds: ["vector"]
 extensions: ["bin"]
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["VMS"]
+developers: ["Thomas C. Waugh", "GIMMS Ltd"]
+first_released: "<=1988"
+date_basis: "sourced limit: the year of the manual of release 5"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "samples"]
+needs: ["date", "samples"]
 ---
 
 # GIMMS vector font
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Graham Toal's page of vector fonts](https://gtoal.com/vectrex/vector_fonts/gimms/), with a [reader in the language Imp](https://gtoal.com/vectrex/vector_fonts/gimms/GIMMS.imp.html)
 - monobit, [`gimms.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/vector/gimms.py)
+- [GIMMS Reference Manual, release 5](https://archive.org/details/gimms-reference-manual-release-5), A. W. Carruthers and T. C. Waugh, 1988: tables of the fonts and how to add new ones as text. It is not a description of `GIMMS.BIN`
 
 ## Samples
 
@@ -93,7 +94,7 @@ None recorded yet.
 ## Sources
 
 - About the program: [Thomas C. Waugh, Interactive Compilation Using GIMMS](https://cartogis.org/docs/proceedings/archive/auto-carto-4-vol-1/pdf/interactive-compilation-using-gimms.pdf)
-- Date: no source
+- Date, makers and platform: [GIMMS Reference Manual, release 5](https://archive.org/details/gimms-reference-manual-release-5). Its pictures were made on a VAX 11/750
 - [gtoal.com, GIMMS](https://gtoal.com/vectrex/vector_fonts/gimms/)
 - [GIMMS.imp](https://gtoal.com/vectrex/vector_fonts/gimms/GIMMS.imp.html)
 - [monobit, `gimms.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/vector/gimms.py)

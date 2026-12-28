@@ -7,8 +7,8 @@ extensions: ["gini"]
 mime_types: []
 platforms: []
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2000"
+date_basis: "sourced limit: a manual of July 2000 names the format"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["date", "original software", "developer"]
 
 # GINI satellite image
 
-GINI is the format in which the American weather service sends out remapped satellite pictures. It is a header block of 512 bytes with 8-bit pixels behind it, often with a line of telegram text in front, and often compressed.
+GINI (GOES Ingest NOAAPORT Interface) is the format in which the American weather service sends out remapped satellite pictures. It is a header block of 512 bytes with 8-bit pixels behind it, often with a line of telegram text in front, and often compressed.
 
 ## How to recognise it
 
@@ -104,7 +104,7 @@ The **pixels** start after the header block: records × record length bytes, one
 
 ## Sources
 
-- Date: no source
+- Date and full name: [SDI Operator's Manual](https://www.ssec.wisc.edu/mcidas/doc/sdi_man/jul00/SDIHTML-99.HTML), July 2000
 - [McIDAS-V: data formats and sources](https://www.ssec.wisc.edu/mcidas/doc/mcv_guide/current/data/DataSources.html)
 - [gini.py](https://github.com/Unidata/MetPy/blob/db468230546b0f2b382d23ef13a5088fc498398c/src/metpy/io/gini.py)
 - [Giniheader.java](https://github.com/Unidata/netcdf-java/blob/60ca3e4ea28774c3a653ed4d27e26e86211c0103/cdm/image/src/main/java/ucar/nc2/iosp/gini/Giniheader.java)

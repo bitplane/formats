@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["gmspr", "gmbck"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["YoYo Games"]
 first_released: "<=2009"
 date_basis: "sourced limit: the date of a copy of Game Maker 8.0, December 2009"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "second reader"]
+needs: ["date", "samples", "second reader"]
 ---
 
 # Game Maker sprite and background files (GMSPR, GMBCK)
@@ -51,8 +51,6 @@ None recorded yet.
 
 - [Game Maker 8.0](https://archive.org/details/game-maker-8), YoYo Games, for Windows
 
-It was not opened for this page.
-
 ## Related formats
 
 None known.
@@ -70,3 +68,4 @@ None recorded yet.
 - Date: [Game Maker 8.0](https://archive.org/details/game-maker-8), the date of the item
 - [instance: file formats of Game Maker](https://github.com/groverburger/instance/blob/cac87f1f4b166e07b729c181c96f1b4e0888df97/specs/file-formats.md)
 - [Game Maker 8 manual in Portuguese](https://archive.org/details/documentacao-game-maker-8-portugues)
+- [Wikipedia: GameMaker](https://en.wikipedia.org/wiki/GameMaker): begun by Mark Overmars, developed by YoYo Games since 2007

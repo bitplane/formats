@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["egg"]
 mime_types: []
-platforms: []
-developers: []
-first_released: ""
-date_basis: "no source"
+platforms: ["Windows", "PlayStation"]
+developers: ["Hothouse Creations"]
+first_released: "<=2001"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date", "specification", "second reader"]
+needs: ["date", "specification", "second reader"]
 ---
 
 # HotHouse picture file (EGG)
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Collection of the European versions](https://archive.org/details/MillionaireEuropeanPCCollection) for Windows, Eidos. It has disc images of the French and the German Junior Edition
+- [Wer wird Millionär: Junior Edition](https://archive.org/details/wer-wird-millionar-junior-edition), PlayStation, 2001, in German
 
 ## Related formats
 
@@ -74,11 +75,12 @@ After the tables come the pictures one after the other, without gaps. A pixel ha
 ## Open questions and notes
 
 - "HotHouse" is the name in the format list of the tool.
-- Still to find: whether HotHouse is the developer of the game
+- The game came out for Windows and for the PlayStation. The tool does not say which of them the files are from.
 - Still to find: content of the second table
 
 ## Sources
 
-- Date: no source
+- Date: [PSX Data Center: the PlayStation version](https://psxdatacenter.com/games/P/W/SLES-03592.html), 6 July 2001. Also the maker
+- [My Abandonware: the Windows version](https://www.myabandonware.com/game/who-wants-to-be-a-millionaire-junior-tfs), 2001
 - [NihAV game tool](https://nihav.org/game_tool.html)
 - [NihAV game tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

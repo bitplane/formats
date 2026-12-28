@@ -5,7 +5,7 @@ also_known_as: ["Cube file"]
 kinds: ["scientific or geospatial"]
 extensions: ["cube", "cub"]
 mime_types: []
-platforms: []
+platforms: ["Unix", "Linux", "macOS", "Windows"]
 developers: ["Gaussian"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "platform", "samples"]
+needs: ["date", "samples"]
 ---
 
 # Gaussian cube file
@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-- Gaussian
+- Gaussian. The maker's [page of Gaussian 16](https://gaussian.com/gaussian16/) names Unix, Linux, macOS and Windows
 
 ## Related formats
 
@@ -93,3 +93,4 @@ None recorded yet.
 - [cubegen](https://gaussian.com/cubegen/)
 - [Gaussian CUBE File Format](https://h5cube-spec.readthedocs.io/en/latest/cubeformat.html)
 - [`gausscubeformat.cpp`](https://github.com/openbabel/openbabel/blob/9be528bcdb31a219637ae3d1699170a8aaa5be6d/src/formats/gausscubeformat.cpp)
+- Platforms: [Gaussian 16](https://gaussian.com/gaussian16/)
