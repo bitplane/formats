@@ -65,7 +65,7 @@ No copy of the first Saturn game was found by its name at the Internet Archive.
 
 ## Open questions and notes
 
-None recorded yet.
+- The edition of the game for the PSP keeps its pictures in files that begin with `SEGA SPRED`, by a [project that translates it](https://github.com/snake7594/sakura-taisen-1-2-psp-korean/blob/367abf6b4a5cf424aefe8f4baab45bea4e84cf1e/tools/spr.py). See [Sega Saturn Sprite Editor file](sega-saturn-sprite-editor.md). Whether the Saturn game has the same files was not found.
 
 ## Sources
 

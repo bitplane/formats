@@ -7,8 +7,8 @@ extensions: ["dat"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Photodex"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: `SEA.DAT` of 15 December 1996 in the archive of [SEA 1.3](https://archive.org/details/photodex_sea)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples"]
+needs: ["date", "documentation"]
 ---
 
 # SEA data file
@@ -44,11 +44,11 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- `SEA.DAT` (131,335 bytes, by the name) in `SEA13.RAR` of [SEA 1.3](https://archive.org/details/photodex_sea)
 
 ## Original software
 
-- [SEA 1.3, 1997](https://archive.org/details/photodex_sea). It was not opened for this page
+- [SEA 1.3, 1997](https://archive.org/details/photodex_sea).
 
 ## Related formats
 
@@ -65,5 +65,5 @@ No description was found. Only the first bytes are known.
 
 ## Sources
 
-- Date: no source
+- Date: the file list of [SEA 1.3 on archive.org](https://archive.org/details/photodex_sea)
 - [TrID: `dat-sea`](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/d/dat-sea.trid.xml)

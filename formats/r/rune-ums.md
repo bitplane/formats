@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["3D model or scene", "animation", "game graphics, sprite or bitmap font"]
 extensions: ["ums"]
 mime_types: []
-platforms: ["Windows", "Linux"]
+platforms: ["Windows", "Classic Mac OS", "Linux"]
 developers: ["Human Head Studios"]
 first_released: "2000"
 date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Rune_%28video_game%29) gives 2000 for the game"
@@ -48,6 +48,9 @@ None recorded yet.
 
 ## Original software
 
+- [Rune 1.00 for Windows](https://archive.org/details/rune-us-2000-win-1.00-build-13) (2000), images of both CDs
+- [Rune for the Macintosh](https://archive.org/details/rune-macintosh-nov-13-2000), a build of 13 November 2000
+- [Demo for Windows](https://archive.org/details/RuneDemo) (2000), one installer of 91 MB
 - [Rune and Halls of Valhalla for Linux](https://archive.org/details/Rune_Halls_of_Valhalla_Linux) (2001) at the Internet Archive
 
 ## Related formats

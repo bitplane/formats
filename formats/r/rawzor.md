@@ -6,9 +6,9 @@ kinds: ["camera raw"]
 extensions: ["rwz"]
 mime_types: []
 platforms: ["Windows", "macOS"]
-developers: []
-first_released: "~2008"
-date_basis: "sourced limit: the copyright year on the maker's home page"
+developers: ["Sachin Garg"]
+first_released: "2008"
+date_basis: "sourced: the makers' [note on the first public test version](https://web.archive.org/web/20080905070925/http://www.rawzor.com/blog/2008/09/02/first-beta-release-gui-speed-and-more/), 2 September 2008"
 registry_ids:
   just_solve: "Rawzor"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "reverse engineering"]
+needs: ["samples", "specification", "reverse engineering"]
 ---
 
 # Rawzor RWZ
@@ -52,11 +52,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-- The makers' page for developers had sample files; the live page is gone
+The makers' [page for developers](http://web.archive.org/web/20091221140215/http://www.rawzor.com/developers/) had two sets of five pictures: `samples_rawzored.zip` (52 MB; Canon, Nikon, Fuji and Olympus) and `samples2_rawzored.zip` (70 MB; Hasselblad, Epson, Imacon, Mamiya and Sinar). The web archive didn't keep them under these addresses.
 
 ## Original software
 
 - Rawzor, a free test version for Windows and Mac OS X. The [archived home page](https://web.archive.org/web/20091017072124/http://www.rawzor.com/) shows version 0.45. The site now sells other services.
+- [`rawzor_windows.zip`](http://web.archive.org/web/20091221140215/http://www.rawzor.com/downloads/rawzor_windows.zip), the test version for Windows, kept in the web archive
 
 ## Related formats
 
@@ -86,7 +87,8 @@ None recorded yet.
 
 ## Sources
 
-- Date, from the copyright line of the [archived home page](https://web.archive.org/web/20091017072124/http://www.rawzor.com/)
+- Date: [the makers' blog, 2 September 2008](https://web.archive.org/web/20080905070925/http://www.rawzor.com/blog/2008/09/02/first-beta-release-gui-speed-and-more/)
+- [Archived home page](https://web.archive.org/web/20091017072124/http://www.rawzor.com/)
 - <https://github.com/exiftool/exiftool/blob/e326221318b6a720bc2009e9594a32975968f3da/lib/Image/ExifTool/Rawzor.pm>
 - <https://en.wikipedia.org/wiki/Rawzor>
 - Checked against the [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Rawzor)

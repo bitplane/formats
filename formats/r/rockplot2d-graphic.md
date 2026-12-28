@@ -53,14 +53,14 @@ The 3D drawings of RockWorks are other files: `.Rw3D`, and `.R3DXML` in older ve
 
 ## Samples
 
-None recorded yet.
+No sample to download by itself was found. RockWorks puts some into its project folder, among them `Tutorial_PointMap.Rw2D` and `Tutorial_ContourMap.Rw2D`, by [RockWare's own lesson](https://help.rockware.com/rockworks/WebHelp/tut_rp2d_openzoom.htm). The free trial below should have them.
 
 ## Original software
 
 - [Free trial of RockWorks](https://www.rockware.com/downloads/rockware-freetrial-downloads/), two weeks, for Windows
 - RockWare also keeps [older versions](https://www.rockware.com/support/rockworks-support/rockworks-downloads/rockworks-archived-versions/), from RockWorks17 (build of January 2020) on
 
-These are of the time of `.Rw2D`. No copy of a program that wrote `.rkw` or `.rk6` was found. None of them was opened for this page.
+These are of the time of `.Rw2D`. No copy of a program that wrote `.rkw` or `.rk6` was found.
 
 ## Related formats
 

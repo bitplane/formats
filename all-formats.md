@@ -2117,8 +2117,9 @@
 | <=1996 | [S-57 (electronic navigational chart)](formats/s/s-57.md) | 000 001 | vector, scientific or geospatial | open tool |
 | <=1996 | [Sced scene (SCN, BASE)](formats/s/sced-scene.md) | scn base | 3D model or scene | closed program only |
 | <=1996 | [Screamer 2 and Screamer Rally BKK pictures](formats/s/screamer-2-bkk.md) | bkk | raster, game graphics, sprite or bitmap font | open tool |
+| <=1996 | [SEA data file](formats/s/sea-graphics-viewer-data.md) | dat | icon or cursor, document, catalogue or container | original software |
 | <=1996 | [Sega Saturn DGT and DGT2](formats/s/sega-saturn-dgt.md) |  | raster | original software |
-| <=1996 | [Sega Saturn Sprite Editor file](formats/s/sega-saturn-sprite-editor.md) | cl cg map anm pat | game graphics, sprite or bitmap font | original software |
+| <=1996 | [Sega Saturn Sprite Editor file](formats/s/sega-saturn-sprite-editor.md) | spr cl cg map anm pat | game graphics, sprite or bitmap font | open tool |
 | 1996 | [Sega SJ-1 DIGIO](formats/s/sega-sj-1-digio.md) | sj1 | camera raw | closed program only |
 | <=1996 | [SEGA2D (Sega Saturn scroll data)](formats/s/sega2d-saturn-scroll.md) | s2d | game graphics, sprite or bitmap font | original software |
 | <=1996 | [SFS4 Soaring Simulator model (DDD)](formats/s/sfs4-soaring-ddd.md) | ddd | 3D model or scene | closed program only |
@@ -2514,6 +2515,7 @@
 | <=1998 | [Railroad Tycoon II picture](formats/r/railroad-tycoon-ii-imb.md) | imb | raster, game graphics, sprite or bitmap font | open tool |
 | <=1998 | [Raw Bitmap Font (RBF)](formats/r/raw-bitmap-font.md) | rbf | game graphics, sprite or bitmap font | open tool |
 | <=1998 | [RealiMation RealiBase (RBS)](formats/r/realimation-realibase.md) | rbs | 3D model or scene, animation | closed program only |
+| <=1998 | [RealPix presentation](formats/r/realpix.md) | rp | animation, document, catalogue or container | original software |
 | 1998 | [Red Storm RSB](formats/r/red-storm-rsb.md) | rsb | texture | open tool |
 | <=1998 | [Redguard model (3D, 3DC)](formats/r/redguard-3d-3dc.md) | 3d 3dc | 3D model or scene | open tool |
 | <=1998 | [Redguard palette (COL)](formats/r/redguard-col.md) | col | raster | open tool |
@@ -2893,11 +2895,11 @@
 | <=2000 | [Ragnarok Online SPR sprite](formats/r/ragnarok-spr.md) | spr | game graphics, sprite or bitmap font | open tool |
 | <=2000 | [Raw bitmap](formats/r/raw-bitmap.md) | raw rgb yuv mono cmyk cmyka ycbcr ycbcra | raster | library |
 | ~2000 | [RealLive PDT / G00](formats/r/reallive-pdt-g00.md) | pdt g00 | raster | open tool |
-| <=2000 | [RealPix presentation](formats/r/realpix.md) | rp | animation, document, catalogue or container | original software |
 | 2000 | [Ritual Entertainment texture (FTX)](formats/r/ritual-ftx.md) | ftx | texture | open tool |
 | <=2000 | [Rocko's Quest BMP picture](formats/r/rockos-quest-bmp.md) | bmp | raster, game graphics, sprite or bitmap font | open tool |
 | 2000 | [Rune model package (UMS)](formats/r/rune-ums.md) | ums | 3D model or scene, animation, game graphics, sprite or bitmap font | closed program only |
 | <=2000 | [SBIG CCDOPS image](formats/s/sbig-ccdops-image.md) | sbig | scientific or geospatial | library |
+| <=2000 | [Schlumberger PDS (well log picture)](formats/s/schlumberger-pds-well-log-picture.md) | pds | raster, vector | original software |
 | ~2000 | [ScreenShot Hack](formats/s/screenshot-hack.md) | pdb | raster | original software |
 | 2000 | [SketchUp model (SKP)](formats/s/sketchup.md) | skp | 3D model or scene | open tool |
 | <=2000 | [SKS video (Ascaron)](formats/a/ascaron-sks.md) | sks | animation | open tool |
@@ -3240,6 +3242,7 @@
 | <=2002 | [Ragnarok Online model (RSM)](formats/r/ragnarok-rsm.md) | rsm rsm2 | 3D model or scene | open tool |
 | <=2002 | [RalliSport Challenge RCT texture](formats/r/rallisport-rct.md) | rct | raster, texture | open tool |
 | <=2002 | [Raven ROFF (rotation and origin file)](formats/r/raven-roff.md) | rof | animation | open tool |
+| <=2002 | [Real-DRAW project](formats/r/real-draw-project.md) | rdw jpg | vector, raster | original software |
 | <=2002 | [Red Faction 2 PEG textures](formats/r/red-faction-2-peg.md) | peg | texture, document, catalogue or container | open tool |
 | <=2002 | [Regrips PRG and BRG picture](formats/r/regrips-prg.md) | prg brg | raster | open tool |
 | <=2002 | [Revolution3D Graphics Engine model (DXE)](formats/r/revolution3d-dxe.md) | dxe | 3D model or scene | closed program only |
@@ -4062,7 +4065,7 @@
 | <=2008 | [QLIE ARGB picture](formats/q/qlie-argb.md) |  | raster | open tool |
 | <=2008 | [Quick Chart map (QCT, QC3)](formats/q/quick-chart-qct.md) | qct qc3 | raster | open tool |
 | 2008 | [RAGE texture dictionary](formats/r/rage-texture-dictionary.md) | wtd xtd ctd ytd dtd otd | texture | open tool |
-| ~2008 | [Rawzor RWZ](formats/r/rawzor.md) | rwz | camera raw | closed program only |
+| 2008 | [Rawzor RWZ](formats/r/rawzor.md) | rwz | camera raw | closed program only |
 | <=2008 | [RIEGL scan data (RXP, 3DD) and RiSCAN PRO project](formats/r/riegl-rxp.md) | rxp 3dd rsp | 3D model or scene, scientific or geospatial | open tool |
 | <=2008 | [S-PLUS graph sheet](formats/s/s-plus-graph-sheet.md) | sgr | vector | original software |
 | ?2008 | [SAMAR Hires Interlace](formats/s/samar-hires-interlace.md) | shc | raster | open tool |
@@ -4891,6 +4894,7 @@
 | <=2019 | [NeoX mesh](formats/n/neox-mesh.md) | mesh gim mtg | 3D model or scene | open tool |
 | ~2019 | [Pixelorama PXO](formats/p/pixelorama-pxo.md) | pxo | animation | open tool |
 | <=2019 | [Poly-Raster image](formats/p/poly-raster.md) | pri | raster, animation | open tool |
+| 2019 | [SBAnimation text animation](formats/s/sbanimation.md) | sbanim | animation | open tool |
 | 2019 | [Scratch 3 project and sprite](formats/s/scratch-3-project-and-sprite.md) | sb3 sprite3 | document, catalogue or container, raster, vector, animation | open tool |
 | ~2019 | [SF3 (Simple File Format Family)](formats/s/sf3-simple-file-format-family.md) | sf3 | raster | library |
 | 2019 | [Simple Timed Wallpaper](formats/s/simple-timed-wallpaper.md) | stw | animation | library |
@@ -6243,7 +6247,6 @@
 |  | [RAPTOR flowchart](formats/r/raptor-flowchart.md) | rap | vector | open tool |
 |  | [Raster3D scene](formats/r/raster3d-scene.md) | r3d | 3D model or scene | open tool |
 |  | [Rave RCG picture](formats/r/rave-rcg.md) | rcg | raster | open tool |
-|  | [Real-DRAW project](formats/r/real-draw-project.md) | rdw jpg | vector, raster | original software |
 |  | [Real-Time 3D scene and object (Amiga)](formats/r/real-time-3d-amiga.md) | mov obj | 3D model or scene | original software |
 |  | [Relisys TEFAX page](formats/r/relisys-tefax.md) | 001 tef | fax or scanned page | closed program only |
 |  | [Remote Desktop bitmap cache](formats/r/rdp-bitmap-cache.md) | bmc bin | raster, document, catalogue or container | open tool |
@@ -6285,21 +6288,18 @@
 |  | [Samsung mobile phone theme (THM)](formats/s/samsung-mobile-theme.md) | thm | raster, document, catalogue or container | open tool |
 |  | [Samsung SMART printer data (SmartGDI)](formats/s/samsung-smartgdi.md) | prn | raster | open tool |
 |  | [Sangduck sprite](formats/s/sangduck-sprite.md) | spr | game graphics, sprite or bitmap font | nothing found |
-|  | [SBAnimation text animation](formats/s/sbanimation.md) | sbanim | animation | nothing found |
 |  | [SCANCO AIM](formats/s/scanco-aim.md) | aim | scientific or geospatial, raster | library |
 |  | [SCANCO ISQ and RAD](formats/s/scanco-isq.md) | isq rsq rad | scientific or geospatial, raster | library |
 |  | [ScanIt document (SID)](formats/s/scanit-sid.md) | sid | raster, document, catalogue or container | original software |
 |  | [Scarlet Legacy texture](formats/s/scarlet-legacy-pkt.md) | pkt | texture | open tool |
 |  | [Scenario-Kun SJ1 picture](formats/s/scenario-kun-sj1.md) | sj1 | raster | open tool |
 |  | [Sceplayer G24A and G2408 picture](formats/s/sceplayer-g24.md) | g24a g2408a g2408b | raster | open tool |
-|  | [Schlumberger PDS (well log picture)](formats/s/schlumberger-pds-well-log-picture.md) | pds | raster, vector | original software |
 |  | [Scoop SCP picture](formats/s/scoop-scp.md) |  | raster | open tool |
 |  | [Screamer 4x4 textures](formats/s/screamer-4x4-texture.md) | 32 32a tex | raster, texture | open tool |
 |  | [ScreenBuilder image](formats/s/screenbuilder-image.md) | img | raster | original software |
 |  | [Scribus colour swatches](formats/s/scribus-color-swatches.md) | xml | vector | open tool |
 |  | [ScrPlayer picture](formats/s/scrplayer-img.md) | i img | raster | open tool |
 |  | [SDR2 recording](formats/s/sdr2-recording.md) | sdr2 | video | open tool |
-|  | [SEA data file](formats/s/sea-graphics-viewer-data.md) | dat | icon or cursor, document, catalogue or container | original software |
 |  | [Second Life texture cache](formats/s/second-life-texture-cache.md) | cache entries texture | texture, document, catalogue or container | open tool |
 |  | [SEF embroidery](formats/s/sef-embroidery.md) | sef | vector | closed program only |
 |  | [Sega CD film of The Amazing Spider-Man vs. The Kingpin](formats/s/spider-man-kingpin-film.md) | bin | animation | open tool |

@@ -3,9 +3,9 @@ id: sega-saturn-sprite-editor
 name: "Sega Saturn Sprite Editor file"
 also_known_as: ["SEGA SPRED"]
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: ["cl", "cg", "map", "anm", "pat"]
+extensions: ["spr", "cl", "cg", "map", "anm", "pat"]
 mime_types: []
-platforms: ["Classic Mac OS", "Sega Saturn"]
+platforms: ["Classic Mac OS", "Sega Saturn", "PlayStation Portable"]
 developers: ["Sega"]
 first_released: "<=1996"
 date_basis: "sourced limit: Sega's Sprite Editor manual, 1996"
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "software that opens it", "second reader"]
+needs: ["date", "samples"]
 ---
 
 # Sega Saturn Sprite Editor file
@@ -26,16 +26,22 @@ The sprites of a Sega Saturn game, saved by Sega's Sprite Editor for the Macinto
 
 ## How to recognise it
 
-The text `SEGA SPRED 01.00` at the start of the binary file.
+The text `SEGA SPRED 01.00` at the start of the binary file. Later files begin with `SEGA SPRED 02.00` or `SEGA SPRED 02.0M`.
 
 ## Versions and variants
 
-- Binary file: everything in one file.
+- Binary file, version 01.00: everything in one file. This is the one that Sega describes.
+- Binary file, versions 02.00 and 02.0M: in the Sakura Wars games, with the ending `.spr`. The pictures can be packed.
 - Source code: separate text files for a C or assembler program. The endings are `.cl` for the colours, `.cg` for the pixels, `.map` for the patterns, and `.anm` and `.pat` for animations.
 
 ## What opens it
 
-No program for current systems was found. The text files can be read in any text editor.
+| Program | What it does |
+|---|---|
+| [Plugin for the Sakura Wars games in dexvert](https://github.com/Sembiance/dexvert/blob/9bf9cc42f2bd7f02c18d07bf0de8919cda49c876/bin/gameViewerLinux/plugins/g_sakura_wars.py) (Python, source code) | shows the pictures in files of versions 02.00 and 02.0M |
+| [`spr.py`](https://github.com/snake7594/sakura-taisen-1-2-psp-korean/blob/367abf6b4a5cf424aefe8f4baab45bea4e84cf1e/tools/spr.py) from a Korean translation of Sakura Wars 1 and 2 for the PSP (Python, source code) | saves them as PNG |
+
+No reader for version 01.00 was found. The text files can be read in any text editor.
 
 ## Documentation
 
@@ -119,12 +125,25 @@ An entry has 32 bytes:
 
 The corners are counted from the origin of the pattern.
 
+### Versions 02.00 and 02.0M
+
+From the source of `spr.py`. The table at offset 16 has more rows, each of four numbers of 4 bytes: offset, size, kind of the part, and one that is not used. The headers of the pictures are as in version 01.00, but the colour mode has two halves:
+
+- low half: 0 or 1 for 4 bits, 2 to 4 for 8 bits, 5 for 16 bits per pixel. In 16-bit pictures the low byte comes first, and red has the high bits
+- high half: 0 for plain pixels, anything else for packed ones
+
+The packing is LZSS with a window of 4,096 zero bytes, filled from place FEE hexadecimal on. The bits of a control byte are used from the lowest up. A 1 stands for one byte as it is. A 0 stands for two bytes with a copy: the first byte and the high half of the second are the place in the window, the low half plus 3 is the length.
+
+In the palette, the second number of 2 bytes is 4 when a colour has 4 bytes (alpha, red, green, blue). Otherwise a colour has 2 bytes, as in version 01.00.
+
 ## Open questions and notes
 
-- No file and no second reader was seen.
+- No file was seen.
 
 ## Sources
 
 - [Sprite Editor binary format](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_sprt.htm)
 - [text format, version 1.32](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_132f.htm)
 - [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): the list of files and the manual
+- [dexvert: `g_sakura_wars.py`](https://github.com/Sembiance/dexvert/blob/9bf9cc42f2bd7f02c18d07bf0de8919cda49c876/bin/gameViewerLinux/plugins/g_sakura_wars.py)
+- [`spr.py`](https://github.com/snake7594/sakura-taisen-1-2-psp-korean/blob/367abf6b4a5cf424aefe8f4baab45bea4e84cf1e/tools/spr.py) of a Korean translation of Sakura Wars 1 and 2 for the PSP

@@ -7,8 +7,8 @@ extensions: ["rdw", "jpg"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["MediaChance"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: `realdraw15.exe` on [K-CD 16/2002](https://archive.org/details/k-cd-16-2002) is dated 25 April 2002"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -58,8 +58,7 @@ None recorded yet.
 ## Original software
 
 - [Real-DRAW](https://www.mediachance.com/realdraw/) at the maker's site, with trial versions of both
-
-It was not opened for this page.
+- Real-DRAW 1.5, `RealDraw/realdraw15.exe` (8,505,025 bytes, April 2002) on the Finnish magazine disc [K-CD 16/2002](https://archive.org/details/k-cd-16-2002)
 
 ## Related formats
 
@@ -76,7 +75,7 @@ The layout isn't known. Where the project stands in an E-JPG isn't known either.
 
 ## Sources
 
-- Date: no source
+- Date: [K-CD 16/2002](https://archive.org/details/k-cd-16-2002): list of files
 - [Export](http://www.mediachance.com/realdraw/help/export.htm)
 - [Object Library](http://www.mediachance.com/realdraw/help/objlib.htm)
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/r/rdw.trid.xml)

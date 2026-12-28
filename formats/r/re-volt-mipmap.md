@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Re-Volt BMQ
@@ -44,7 +44,10 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+In the [demo given out by IGN](https://archive.org/details/re-volt-pc-demos-1999) (June 1999), one beside the texture of each car, all of 49,208 bytes:
+
+- [`Car.bmq` of the car Beatall](https://archive.org/download/re-volt-pc-demos-1999/Demo%2Fv0.01ign.pc.zip/ign/cars/beatall/Car.bmq)
+- [`car.bmq` of the car Mite](https://archive.org/download/re-volt-pc-demos-1999/Demo%2Fv0.01ign.pc.zip/ign/cars/mite/car.bmq)
 
 ## Original software
 

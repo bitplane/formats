@@ -7,8 +7,8 @@ extensions: ["pds"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Schlumberger"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2000"
+date_basis: "sourced limit: [Oil & Gas Online](https://www.oilandgasonline.com/doc/schlumberger-releases-log-data-software-for-c-0001), March 2000, about a new version of PDSView"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples"]
+needs: ["date", "specification"]
 ---
 
 # Schlumberger PDS (well log picture)
@@ -47,7 +47,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+Drilling expedition 314 at sea off Japan, by JAMSTEC. The same logs are there as PDF and TIFF too:
+
+- Hole C0004B, on the scale [1:100](https://www.jamstec.go.jp/sio7/well-logging/314/C0004B/Plots/Standard/C0004B_standard_100.pds) (294 KB) and [1:20](https://www.jamstec.go.jp/sio7/well-logging/314/C0004B/Plots/Standard/C0004B_standard_20.pds) (321 KB), from the [list of its plots](https://www.jamstec.go.jp/sio7/well-logging/314/C0004B/Plots/Index_plots_File.htm)
+- Hole C0001D, on the scale [1:100](https://www.jamstec.go.jp/sio7/well-logging/314/C0001D/Plots/Standard/C0001D_standard_100.pds) and [1:20](https://www.jamstec.go.jp/sio7/well-logging/314/C0001D/Plots/Standard/C0001D_standard_20.pds), from the [list of its plots](https://www.jamstec.go.jp/sio7/well-logging/314/C0001D/Plots/Index_plots_File.htm)
 
 ## Original software
 
@@ -67,5 +70,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Oil & Gas Online: Schlumberger releases log data software](https://www.oilandgasonline.com/doc/schlumberger-releases-log-data-software-for-c-0001), 1 March 2000
 - [JAMSTEC: digital log data and graphics formats](https://www.jamstec.go.jp/sio7/well-logging/documents/log_format.html)
+- [JAMSTEC: plots of hole C0004B](https://www.jamstec.go.jp/sio7/well-logging/314/C0004B/Plots/Index_plots_File.htm)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Rayce scene (R)
@@ -46,11 +46,15 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+More than 20 scenes come with Rayce 2.7 on the CD [Stars of Shareware: Raytrace & Morphing](https://archive.org/details/sos-raytrace), in `PROGRAMM/RAYTRACE/RAYCE27`:
+
+- [`BALLS.R`](https://archive.org/download/sos-raytrace/SOS-RAYTRACE.ISO/PROGRAMM/RAYTRACE/RAYCE27/BALLS.R) (1,233 bytes)
+- [`PAPERCL.R`](https://archive.org/download/sos-raytrace/SOS-RAYTRACE.ISO/PROGRAMM/RAYTRACE/RAYCE27/PAPERCL.R) (2,465 bytes)
+- [`LAMP.R`](https://archive.org/download/sos-raytrace/SOS-RAYTRACE.ISO/PROGRAMM/RAYTRACE/RAYCE27/LAMP.R) (1,860 bytes)
 
 ## Original software
 
-- [Stars of Shareware: Raytrace & Morphing](https://archive.org/details/sos-raytrace) (CD, December 1994): Rayce 2.7 is said to be on it, in `programm/raytrace/rayce27`. The disc was not opened for this page.
+- [Stars of Shareware: Raytrace & Morphing](https://archive.org/details/sos-raytrace) (CD, December 1994): Rayce 2.7 for DOS of February 1994, unpacked in `PROGRAMM/RAYTRACE/RAYCE27`, and its source code in `PROGRAMM/SOURCE/RAYCE27S`
 
 ## Related formats
 
@@ -68,3 +72,4 @@ The language has sphere, quadric, plane, box, torus, algebraic surface, superqua
 
 - [Ray Tracing News 7, number 3](https://github.com/erich666/RayTracingNews/blob/4098669809ad88cc09edd087ae8b6cedb5a6ceca/text/RTNv7n3.txt)
 - [Ray Tracing News 7, number 1](https://github.com/erich666/RayTracingNews/blob/4098669809ad88cc09edd087ae8b6cedb5a6ceca/text/RTNv7n1.txt)
+- [Stars of Shareware: Raytrace & Morphing](https://archive.org/details/sos-raytrace): list of files

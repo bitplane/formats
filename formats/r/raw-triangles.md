@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "developer", "samples"]
+needs: ["date", "developer"]
 ---
 
 # RAW triangles (RAW)
@@ -50,11 +50,14 @@ No mark: the file is only numbers, sometimes with names between them. The ending
 
 ## Samples
 
-None recorded yet.
+On the CD [Stars of Shareware: Raytrace & Morphing](https://archive.org/details/sos-raytrace) (1994), in the folder `PROGRAMM/SCRIPTS/RAW`:
+
+- [`BOX_SML.RAW`](https://archive.org/download/sos-raytrace/SOS-RAYTRACE.ISO/PROGRAMM/SCRIPTS/RAW/CLAYRAW/BOX_SML.RAW) (1,362 bytes), with a cone, a sphere and three figures beside it
+- [`A.RAW`](https://archive.org/download/sos-raytrace/SOS-RAYTRACE.ISO/PROGRAMM/SCRIPTS/RAW/3DFONT/A.RAW) (8,734 bytes), one of a set of letters
 
 ## Original software
 
-- RAW2POV: `PROGRAMM/RAY_PROG/RAW2POV.ZIP` (122,127 bytes, October 1993) on the CD-ROM [Pegasus Grafik 2.0](https://archive.org/details/pegasus_grafik_2). The archive was not opened.
+- RAW2POV: `PROGRAMM/RAY_PROG/RAW2POV.ZIP` (122,127 bytes, October 1993) on the CD-ROM [Pegasus Grafik 2.0](https://archive.org/details/pegasus_grafik_2).
 
 ## Related formats
 
@@ -74,3 +77,4 @@ None recorded yet.
 - [POV-Ray RAW triangle format](https://paulbourke.net/dataformats/povraw)
 - [Rhino: Raw Triangles](https://docs.mcneel.com/rhino/8/help/en-us/fileio/raw_triangles_raw_import_export.htm)
 - [Pegasus Grafik 2.0](https://archive.org/details/pegasus_grafik_2): list of files
+- [Stars of Shareware: Raytrace & Morphing](https://archive.org/details/sos-raytrace): list of files
