@@ -78,4 +78,3 @@ The layout is not described anywhere that was found. By the manual, a fax machin
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/BfxBitware`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/BfxBitware)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Bitware BitFax page`
 - [BitFax/SR user's manual](https://archive.org/details/bit-fax-sr-users-manual), 1990
-- [Complete list of all file extensions](https://archive.org/details/manualzz-id-808546): `BFX`

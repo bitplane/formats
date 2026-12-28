@@ -7,8 +7,8 @@ extensions: ["ico"]
 mime_types: ["image/vnd.microsoft.icon", "image/x-icon"]
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: "<=1999"
-date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1990"
+first_released: "<=1990"
+date_basis: "sourced limit: Microsoft's reference for Windows 3.0 describes it"
 registry_ids:
   just_solve: "ICO"
   pronom: ["x-fmt/418"]
@@ -45,7 +45,7 @@ As PRONOM lists them:
 | Version | Date | What changed | Source |
 |---|---|---|---|
 | Windows 1.0 | | one black-and-white picture, without a list | [Wikipedia: ICO (file format)](https://en.wikipedia.org/wiki/ICO_%28file_format%29) |
-| Windows 3.0 | | several pictures in one file, with a list | [Wikipedia: ICO (file format)](https://en.wikipedia.org/wiki/ICO_%28file_format%29) |
+| Windows 3.0 | 1990 | several pictures in one file, with a list | [Wikipedia: ICO (file format)](https://en.wikipedia.org/wiki/ICO_%28file_format%29) |
 | Windows 95 | | sizes up to 256 pixels, 32 bits per pixel | [Wikipedia: ICO (file format)](https://en.wikipedia.org/wiki/ICO_%28file_format%29) |
 | Windows Vista | | PNG pictures | [Wikipedia: ICO (file format)](https://en.wikipedia.org/wiki/ICO_%28file_format%29) |
 
@@ -81,6 +81,7 @@ Many image viewers and web browsers support ICO format.
 ## Documentation
 
 - [Wikipedia](https://en.wikipedia.org/wiki/ICO_(file_format))
+- [Windows Programmer's Reference](https://archive.org/details/bitsavers_microsoftwgrammersReference1990_37374895) for Windows 3.0, Microsoft, 1990: section 9.2 describes the files with several pictures
 
 ## Samples
 
@@ -89,7 +90,7 @@ Many image viewers and web browsers support ICO format.
 
 ## Original software
 
-None recorded yet.
+- [Windows 3.0 Software Development Kit](https://archive.org/details/windows-3-0-sdk), 1990, ten disks. By its description three of them have read errors. It was not opened for this page.
 
 ## Related formats
 
@@ -135,7 +136,7 @@ None recorded yet.
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
+- Date, as a limit: [Windows Programmer's Reference](https://archive.org/details/bitsavers_microsoftwgrammersReference1990_37374895), Microsoft, 1990, section 9.2
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ICO), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 815
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)

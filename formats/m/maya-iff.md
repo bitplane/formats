@@ -7,8 +7,8 @@ extensions: ["iff", "tdi"]
 mime_types: []
 platforms: []
 developers: ["Alias", "Autodesk"]
-first_released: "<=1999"
-date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1990"
+first_released: "<=1997"
+date_basis: "sourced limit: the copyright line of a reader and writer by Mike Taylor, 1997 to 1999; our estimate without a source: about 1990"
 registry_ids:
   just_solve: "Maya IFF"
   pronom: ["fmt/1169"]
@@ -45,8 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found that is still open to the public.
-
+- [File Formats](https://download.autodesk.com/us/support/files/fileformats.pdf), Autodesk: chapter 3 gives an overview of the format
+- [`iffReader.cpp`](https://learn.foundry.com/nuke/developers/63/ndkdevguide/examples/iffReader.cpp), an example in the guide for makers of Nuke plug-ins
 - [OpenImageIO: IFF](https://openimageio.readthedocs.io/en/latest/builtinplugins.html#iff)
 - OpenImageIO's source names its own sources: a PDF of Maya's "File Formats" manual on a University of Washington server, which now needs a login, and the Affine Toolkit by Thomas E. Burge.
 
@@ -96,7 +96,7 @@ None recorded yet.
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
+- Date, as a limit: [`iffReader.cpp`](https://learn.foundry.com/nuke/developers/63/ndkdevguide/examples/iffReader.cpp) in Foundry's guide for Nuke, with a copyright line that begins in 1997
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Maya_IFF), CC0
 - [oiio: `src/iff.imageio/iffinput.cpp`](https://github.com/AcademySoftwareFoundation/OpenImageIO/blob/3aa2025971b79c644a14ff031d049bf1a44dbd5b/src/iff.imageio/iffinput.cpp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 144

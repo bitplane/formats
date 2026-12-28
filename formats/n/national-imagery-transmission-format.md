@@ -7,8 +7,8 @@ extensions: ["ntf", "nitf", "nsf"]
 mime_types: ["application/vnd.nitf"]
 platforms: []
 developers: ["United States Department of Defense"]
-first_released: "<=2002"
-date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1989"
+first_released: "1987"
+date_basis: "sourced: version 1.0 was approved in 1987, by MIL-HDBK-1300"
 registry_ids:
   just_solve: "National Imagery Transmission Format"
   pronom: ["fmt/364", "fmt/365", "fmt/366"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date"]
+needs: []
 ---
 
 # National Imagery Transmission Format
@@ -32,8 +32,8 @@ Begins with `NITF` and the version as text, such as `NITF02.10`. The NATO versio
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
-| 1.0 | not found | | [PRONOM fmt/364](https://pronom.nationalarchives.gov.uk/fmt/364) |
-| 1.1 | not found | Files begin with `NITF01.10` | [GDAL](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/nitf.rst) |
+| 1.0 | 1987 | Approved as a demonstration | [PRONOM fmt/364](https://pronom.nationalarchives.gov.uk/fmt/364), [MIL-HDBK-1300](https://geospatialintelligencetechnology.emilspec.com/MIL-HDBK-1300/page43.html) |
+| 1.1 | March 1989 | Files begin with `NITF01.10` | [MIL-HDBK-1300](https://geospatialintelligencetechnology.emilspec.com/MIL-HDBK-1300/page43.html), [GDAL](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/nitf.rst) |
 | 2.0 | not found | MIL-STD-2500A | [PRONOM fmt/365](https://pronom.nationalarchives.gov.uk/fmt/365), [NTB list](https://web.archive.org/web/20161228001648/http://www.gwg.nga.mil/ntb/baseline/format.html) |
 | 2.1 | not found | MIL-STD-2500B, later MIL-STD-2500C | [PRONOM fmt/366](https://pronom.nationalarchives.gov.uk/fmt/366), [NTB list](https://web.archive.org/web/20161228001648/http://www.gwg.nga.mil/ntb/baseline/format.html) |
 | NSIF 1.0 | not found | The NATO standard STANAG 4545 | [NTB list](https://web.archive.org/web/20161228001648/http://www.gwg.nga.mil/ntb/baseline/format.html) |
@@ -54,6 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wikipedia: National Imagery Transmission Format](https://en.wikipedia.org/wiki/National_Imagery_Transmission_Format), with a list of the standards
 - [Reference library for NITFS users: format](https://web.archive.org/web/20161228001648/http://www.gwg.nga.mil/ntb/baseline/format.html) (archived copy; the old web address is gone)
 - [GDAL's page on NITF](https://gdal.org/en/stable/drivers/raster/nitf.html)
+- [MIL-HDBK-1300](https://geospatialintelligencetechnology.emilspec.com/MIL-HDBK-1300/page43.html), a handbook on the standards around it: how the format came about
 
 ## Samples
 
@@ -80,7 +81,7 @@ Extra data goes in named fields called tagged record extensions. GDAL reads came
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
+- Date: [MIL-HDBK-1300](https://geospatialintelligencetechnology.emilspec.com/MIL-HDBK-1300/page43.html), the page on the history of the standard
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/National_Imagery_Transmission_Format), CC0
 - [gdal: `doc/source/drivers/raster/nitf.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/nitf.rst)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 291

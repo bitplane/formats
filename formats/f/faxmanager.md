@@ -78,4 +78,3 @@ The header of one sample reads as a little-endian TIFF directory for a page of 1
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (FaxMan/ImageMan image)
 - [FaxMan SDK](https://web.archive.org/web/20050324020536/http://data-tech.com:80/content/faxmansdk.aspx), archived page of 2005
 - [FaxMan update for Windows 10](https://web.archive.org/web/20160110131732/http://www.data-tech.com:80/blog/post/FaxMan-SDK-FaxMan-Jr-Update-for-Windows-10.aspx), 2015
-- [Complete list of all file extensions](https://archive.org/details/manualzz-id-808546): `FMF`

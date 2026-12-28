@@ -7,8 +7,8 @@ extensions: ["v"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "<=2010"
-date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: about 1993"
+first_released: "<=1999"
+date_basis: "sourced limit: the change log of libvips names .v files in August 1999; our estimate without a source: about 1993"
 registry_ids:
   just_solve: "VIPS"
   pronom: ["fmt/1811"]
@@ -48,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 
 - [VIPS](https://en.wikipedia.org/wiki/VIPS_%28software%29)
+- [History of VIPS](https://github.com/libvips/libvips/wiki/VIPS-History): the work on the library began in July 1989, and the first paper on it is of 1996
 
 ## Samples
 
@@ -79,7 +80,8 @@ None recorded yet.
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
+- Date, as a limit: [change log of libvips](https://github.com/libvips/libvips/blob/f9e434e05e10520c27eb8f65263aac6cb7547675/ChangeLog), line 4378, in the notes for August 1999
+- [History of VIPS](https://github.com/libvips/libvips/wiki/VIPS-History)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VIPS), CC0
 - [dexvert: `src/format/image/vips.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/vips.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 454

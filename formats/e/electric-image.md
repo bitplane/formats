@@ -7,8 +7,8 @@ extensions: ["ei", "eidi"]
 mime_types: []
 platforms: ["Classic Mac OS", "Windows"]
 developers: ["Electric Image"]
-first_released: "<=2000"
-date_basis: "sourced limit: XnView's format list of January 2000 names it; our estimate without a source: about 1990"
+first_released: "<=1991"
+date_basis: "sourced limit: the program was used for a film of 1991, by Wikipedia"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -55,6 +55,7 @@ None found yet.
 ## Original software
 
 - ElectricImage Animation System, Macintosh and Windows, commercial
+- [Electric Image Animation System 6.5](https://archive.org/details/eias65F), 2006. It was not opened for this page.
 
 ## Related formats
 
@@ -106,7 +107,7 @@ With 1 or 8 bits follow the number of the first colour (1 byte), that of the las
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/20000118231501/http://perso.wanadoo.fr:80/pierre.g/html/formatsgb.html), archived 18 January 2000
+- Date, as a limit: [Wikipedia](https://en.wikipedia.org/wiki/Electric_Image_Animation_System), which cites Cinefex 47, August 1991, for the use of the program in Terminator 2
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/ElectricImage`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ElectricImage)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 136
 - [NihAV EOFDEC 0.1.5, source archive](https://nihav.org/na_eofdec-0.1.5.tar.bz2), file `src/input/decoders/electric.rs`

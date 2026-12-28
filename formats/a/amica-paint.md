@@ -7,8 +7,8 @@ extensions: ["ami"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: ["Oliver Stiller"]
-first_released: "<=2002"
-date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1990"
+first_released: "<=1988"
+date_basis: "sourced limit: printed in a special issue of the magazine 64'er in 1988"
 registry_ids:
   just_solve: "Amica Paint"
   pronom: []
@@ -50,6 +50,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 
 - [Amica Paint v1.8](https://csdb.dk/release/?id=21508)
+- [64'er Sonderheft 27](https://archive.org/details/64er_sonderheft_27), 1988 (in German): the program with its manual, which says that pictures are saved packed
+- [How Amica Paint protected tampering with its credits](https://www.pagetable.com/?p=860), pagetable.com: the versions of 1988 and 1990
 
 ## Samples
 
@@ -57,7 +59,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Amica Paint 1.8](https://archive.org/details/d64_Amica_Paint_v1.8_1986_Oliver_Stiller), Commodore 64, 1986 by its title. It was not opened for this page.
+- [Amica Paint 1.5](https://archive.org/details/d64_Amica_Paint_v1.5_1986_Oliver_Stiller), 1986 by its title. It was not opened for this page.
 
 ## Related formats
 
@@ -85,7 +88,7 @@ On disk the name of a picture starts with `[B]`. Names with `[A]` belong to bloc
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
+- Date, as a limit: [64'er Sonderheft 27](https://archive.org/details/64er_sonderheft_27), 1988, and [pagetable.com](https://www.pagetable.com/?p=860) on the program
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Amica_Paint), CC0
 - [dexvert: `src/format/image/ami.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/ami.js)
 - [recoil: `recoil.fu` line 10888](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10888)

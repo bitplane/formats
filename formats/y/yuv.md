@@ -7,8 +7,8 @@ extensions: ["yuv", "qtl", "uyvy", "pal"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "<=1999"
-date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1980"
+first_released: "<=1987"
+date_basis: "sourced limit: a manual of Abekas for raw 4:2:2 frames, August 1987; our estimate without a source: about 1980"
 registry_ids:
   just_solve: "YUV"
   pronom: []
@@ -78,6 +78,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [YCbCr 4:2:2](https://wiki.multimedia.cx/index.php/UYVY), MultimediaWiki
 - [NV12](https://fourcc.org/pixel-format/yuv-nv12/), fourcc.org
 - [Planar YUV formats](https://docs.kernel.org/userspace-api/media/v4l/pixfmt-yuv-planar.html), Linux kernel
+- [Abekas A60 and A64, preliminary interface manual](https://archive.decromancer.ca/bitsavers.org/pdf/abekas/Abekas_A60_A64_Digital_Disk_Recorder_Preliminary_Interface_Manual_Aug87.pdf), August 1987: raw 4:2:2 frames of digital disk recorders
 
 ## Samples
 
@@ -109,7 +110,7 @@ None recorded yet.
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
+- Date, as a limit: [Abekas A60 and A64, preliminary interface manual](https://archive.decromancer.ca/bitsavers.org/pdf/abekas/Abekas_A60_A64_Digital_Disk_Recorder_Preliminary_Interface_Manual_Aug87.pdf), August 1987
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/YUV), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 495

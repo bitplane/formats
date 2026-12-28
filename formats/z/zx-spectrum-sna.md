@@ -7,8 +7,8 @@ extensions: ["sna"]
 mime_types: []
 platforms: ["ZX Spectrum"]
 developers: []
-first_released: "<=2000"
-date_basis: "sourced limit: XnView's format list of January 2000 names it; our estimate without a source: about 1987"
+first_released: "<=1992"
+date_basis: "sourced limit: the emulator JPP, whose last version is of 1992, loads and saves it; our estimate without a source: about 1987"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -59,7 +59,9 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None; many emulators write SNA files.
+The Sinclair FAQ ties the format to the Mirage Microdrive, a device for the Spectrum. Many emulators write SNA files too.
+
+- [Sinclair ZX Spectrum Emulator 1.45](https://archive.org/details/SPEC14_ZIP), DOS, 1993. It was not opened for this page.
 
 ## Related formats
 
@@ -78,7 +80,7 @@ None recorded yet.
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/20000118231501/http://perso.wanadoo.fr:80/pierre.g/html/formatsgb.html), archived 18 January 2000
+- Date, as a limit: [the Sinclair FAQ: emulators for DOS](https://oldwww.nvg.ntnu.no/sinclair/faq/emu_dos.html), under JPP
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 499
 - <https://worldofspectrum.org/faq/reference/formats.htm>
 - [The Sinclair FAQ: emulator file formats](https://rk.nvg.ntnu.no/sinclair/faq/fileform.html)

@@ -7,8 +7,8 @@ extensions: ["clp"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: "<=1999"
-date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1990"
+first_released: "<=1990"
+date_basis: "sourced limit: Microsoft's reference for Windows 3.0 describes it"
 registry_ids:
   just_solve: "Windows clipboard"
   pronom: []
@@ -58,6 +58,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Microsoft: Standard clipboard formats](https://learn.microsoft.com/en-us/windows/win32/dataxchg/standard-clipboard-formats), the numbers of the forms
 - [Getting an image out of the clipboard without losing the alpha channel](https://stackoverflow.com/questions/998655/how-can-i-get-an-image-out-of-the-clipboard-without-losing-the-alpha-channel-in) (not checked: the site refuses automated readers)
 - [Reading a JPEG or PNG from the Windows clipboard in Python](https://stackoverflow.com/questions/7045264/how-do-i-read-a-jpg-or-png-from-the-windows-clipboard-in-python-and-vice-versa) (not checked: the site refuses automated readers)
+- [Windows Programmer's Reference](https://archive.org/details/bitsavers_microsoftwgrammersReference1990_37374895) for Windows 3.0, Microsoft, 1990: section 9.4 describes the file
+- [Windows 3.0 User's Guide](https://archive.org/details/microsoft-windows-3.0-manual_1990), Microsoft, 1990: names `.clp` as the usual ending
 
 ## Samples
 
@@ -86,7 +88,7 @@ None recorded yet.
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
+- Date, as a limit: [Windows Programmer's Reference](https://archive.org/details/bitsavers_microsoftwgrammersReference1990_37374895), Microsoft, 1990, section 9.4
 - <https://en.wikipedia.org/wiki/Windows_2.0>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Windows_clipboard), CC0
 - [deark: `modules/clp.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/clp.c)

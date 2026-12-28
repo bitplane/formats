@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["iph", "ipt"]
 mime_types: []
 platforms: ["Commodore 64"]
-developers: []
-first_released: "<=2002"
-date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1986"
+developers: ["InterActivision"]
+first_released: "<=1992"
+date_basis: "sourced limit: the title of a disk with version 1.0; our estimate without a source: about 1986"
 registry_ids:
   just_solve: "Interpaint"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["interpaint"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Interpaint
@@ -60,7 +60,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found yet.
+- [InterPaint 1.0](https://archive.org/details/d64_InterPaint_v1.0_1992_InterActivision_cr_Rebels), Commodore 64, 1992 by its title. Changed copy: cracked by Rebels, by its title; no unchanged copy was found. It was not opened for this page.
 
 ## Related formats
 
@@ -85,7 +85,7 @@ The `.ipt` kind has the same parts as a [KoalaPainter](../k/koalapainter.md) pic
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
+- Date, as a limit: [InterPaint 1.0, 1992](https://archive.org/details/d64_InterPaint_v1.0_1992_InterActivision_cr_Rebels), the title of a disk
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Interpaint), CC0
 - [dexvert: `src/format/image/interpaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/interpaint.js)
 - [recoil: `recoil.fu` line 10710](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10710)

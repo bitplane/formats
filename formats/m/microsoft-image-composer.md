@@ -7,8 +7,8 @@ extensions: ["mic"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: "<=2010"
-date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: about 1996"
+first_released: "1996"
+date_basis: "sourced: version 1.0 came with FrontPage 97, by Microsoft's announcement of October 1996"
 registry_ids:
   just_solve: "Microsoft Image Composer"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["microsoftImageComposer"]
 opened_by: "library"
 status: researched
-needs: ["date", "versions", "specification"]
+needs: ["versions", "specification"]
 ---
 
 # Microsoft Image Composer
@@ -32,7 +32,12 @@ Names other tools give it: `Microsoft Image Composer graphics`.
 
 ## Versions and variants
 
-None recorded yet.
+| Version of the program | Date | Source |
+|---|---|---|
+| 1.0 | 1996 | [Microsoft](https://news.microsoft.com/source/1996/10/29/microsoft-frontpage-97-beta-exceeds-230000-downloads-in-first-three-weeks-of-availability-extends-lead-as-top-internet-and-intranet-web-authoring-and-management-tool/), in the Bonus Pack of FrontPage 97 |
+| 1.5 | 1997 | [Internet Archive](https://archive.org/details/MSIC15), with FrontPage 98 |
+
+Whether the files differ was not found.
 
 ## What opens it
 
@@ -54,7 +59,7 @@ None found. Pillow's source shows where the sprites are.
 
 ## Original software
 
-None recorded yet.
+- [Microsoft Image Composer 1.5](https://archive.org/details/MSIC15), Windows, 1997. It was not opened for this page.
 
 ## Related formats
 
@@ -72,7 +77,7 @@ From Pillow's source. Every part named `<something>.ACI/Image` is a complete [TI
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
+- Date: [Microsoft on FrontPage 97](https://news.microsoft.com/source/1996/10/29/microsoft-frontpage-97-beta-exceeds-230000-downloads-in-first-three-weeks-of-availability-extends-lead-as-top-internet-and-intranet-web-authoring-and-management-tool/), 29 October 1996
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Microsoft_Image_Composer), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 277
 - [dexvert: `src/format/image/microsoftImageComposer.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/microsoftImageComposer.js)

@@ -74,4 +74,3 @@ Not written yet.
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/WorldportFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/WorldportFax)
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), pages 9-19 and 9-20
 - [AutoVue 19.3.2 release notes](https://archive.org/details/manualzilla-id-5667932), April 2009: list of dropped formats
-- [Complete list of all file extensions](https://archive.org/details/manualzz-id-808546): `WFX` and `WPF`

@@ -7,8 +7,8 @@ extensions: ["tny", "tn1", "tn2", "tn3", "tn4"]
 mime_types: []
 platforms: ["Atari ST", "Atari STE"]
 developers: ["David Mumper"]
-first_released: "<=1999"
-date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1986"
+first_released: "1986"
+date_basis: "sourced: the year given by Atarimania"
 registry_ids:
   just_solve: "Tiny Stuff"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["tinyStuff"]
 opened_by: "open tool"
 status: researched
-needs: ["date"]
+needs: []
 ---
 
 # Tiny Stuff
@@ -60,6 +60,7 @@ Not all of these have been checked against the table above.
 ### More links
 
 - [MultimediaWiki article](http://wiki.multimedia.cx/index.php?title=Tiny_Stuff)
+- [Art Gallery](https://atarimagazines.com/st-log/issue19/47_1_ART_GALLERY.php), ST-Log, May 1988: an article that speaks of the packing
 
 ## Samples
 
@@ -71,7 +72,8 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Tiny Stuff](https://www.atarimania.com/utility-atari-st-tiny-stuff_36585.html) at Atarimania, 1986. It was not opened for this page.
+- [Tiny Stuff 3.4](https://atariuptodate.de/en/13172/tiny-stuff) at Atari UpToDate, 1 January 1988, shareware
 
 ## Related formats
 
@@ -113,7 +115,9 @@ None recorded yet.
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
+- Date: [Atarimania](https://www.atarimania.com/utility-atari-st-tiny-stuff_36585.html)
+- [Tiny Stuff at Atari UpToDate](https://atariuptodate.de/en/13172/tiny-stuff)
+- [Art Gallery](https://atarimagazines.com/st-log/issue19/47_1_ART_GALLERY.php), ST-Log, May 1988
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Tiny_Stuff), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 798
 - [dexvert: `src/format/image/tinyStuff.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/tinyStuff.js)

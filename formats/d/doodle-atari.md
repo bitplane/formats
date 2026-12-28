@@ -7,8 +7,8 @@ extensions: ["doo"]
 mime_types: []
 platforms: ["Atari ST", "Atari STE"]
 developers: []
-first_released: "<=1999"
-date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1985"
+first_released: "<=1991"
+date_basis: "sourced limit: a list of ST picture formats of 18 November 1991; our estimate without a source: about 1985"
 registry_ids:
   just_solve: "Doodle (Atari)"
   pronom: []
@@ -57,6 +57,7 @@ A decoder in [bitplane/datatypes](https://github.com/bitplane/datatypes/blob/a9a
 - [Doodle file format](https://temlib.org/AtariForumWiki/index.php/Doodle_file_format), in the Atari Forum wiki's [list of picture formats](https://temlib.org/AtariForumWiki/index.php/ST_Picture_Formats): the size, and that the format is for high resolution only.
 - [Doodle in the MultimediaWiki](https://wiki.multimedia.cx/index.php?title=Doodle): the size, and that other programs also saved the two colour resolutions.
 - [The Atari ST screen decoder of bitplane/datatypes](https://github.com/bitplane/datatypes/blob/a9aebd50abb6149a4df771b0d15ed7701d3a28a6/formats/stscreen/decode.c): reads the black and white kind.
+- [ST picture formats](https://st-news.com/issues/st-news-volume-7-issue-3/ed-lit/st-picture-formats) by David Baggett, 1991, in ST News: names it for high resolution only
 
 ## Samples
 
@@ -95,7 +96,7 @@ None recorded yet.
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
+- Date, as a limit: [ST picture formats](https://st-news.com/issues/st-news-volume-7-issue-3/ed-lit/st-picture-formats) by David Baggett, version of 18 November 1991, in ST News
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Doodle_(Atari)), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 219
 - [dexvert: `src/format/image/doodleAtari.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/doodleAtari.js)

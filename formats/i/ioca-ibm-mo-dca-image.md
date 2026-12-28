@@ -7,8 +7,8 @@ extensions: ["ica", "ioca", "mod", "ioc"]
 mime_types: []
 platforms: []
 developers: ["IBM"]
-first_released: "<=2002"
-date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1987"
+first_released: "1989"
+date_basis: "sourced: IBM announced it on 16 May 1989"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["iocaCCITT"]
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["samples", "original software"]
 ---
 
 # IOCA / IBM MO:DCA image
@@ -48,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [IOCA Reference, 9th edition](https://www.afpconsortium.org/uploads/1/1/8/4/118458708/ioca-reference-09.pdf) (2024): the full specification, free from the AFP Consortium
 - [Wikipedia: MO:DCA](https://en.wikipedia.org/wiki/MODCA)
 - [MO:DCA Reference, 11th edition](https://www.afpconsortium.org/uploads/1/1/8/4/118458708/modca-reference-10.pdf) (2023): the fields around the picture in a MO:DCA file. It is free from the AFP Consortium
+- [The Image Object Content Architecture](https://archive.org/details/bitsavers_ibmIBMSyst903E_1004121) by Y. Hakeda, IBM Systems Journal, volume 29, no. 3, 1990
 
 ## Samples
 
@@ -114,7 +115,7 @@ None recorded yet.
 
 ## Sources
 
-- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
+- Date: [The Image Object Content Architecture](https://archive.org/details/bitsavers_ibmIBMSyst903E_1004121) by Y. Hakeda, IBM Systems Journal, volume 29, no. 3, 1990
 - [IOCA Reference, 9th edition](https://www.afpconsortium.org/uploads/1/1/8/4/118458708/ioca-reference-09.pdf)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Ioca`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Ioca)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 199
