@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # Harvard Montage album
@@ -34,15 +34,19 @@ None were found.
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Harvard Montage (Windows, closed) | the program itself |
+
 No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+- [User manual of version 1.0](https://archive.org/details/harvard-montage-for-windows-v-1.0-user-manual-spc-software-1995) (1995). Albums are saved as `.ABM`. The user chooses the size of the small pictures and how they are packed, and can make an album read-only
 
 ## Samples
 
-- The program disks on archive.org have albums (not opened)
+- [Harvard Montage Albums](https://archive.org/details/harvard-montage-albums), a disc with 88 albums, for example [BANNER2P.ABX](https://archive.org/download/harvard-montage-albums/Harvard%20Montage%20Albums.iso/ALBUMS%2FBANNER2P.ABX) and [ARCHITEC.ABM](https://archive.org/download/harvard-montage-albums/Harvard%20Montage%20Albums.iso/ALBUMS%2FCLIPART%2FARCHITEC.ABM)
 
 ## Original software
 
@@ -65,3 +69,5 @@ None recorded yet.
 - Date: no source
 - Date limit: [archive.org: Harvard Montage 1.0](https://archive.org/details/harvard-montage-v-1.0-spc-software-1995)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Harvard Montage Album)
+- [Harvard Montage 1.0 user manual](https://archive.org/details/harvard-montage-for-windows-v-1.0-user-manual-spc-software-1995)
+- File list of the disc [Harvard Montage Albums](https://archive.org/details/harvard-montage-albums)

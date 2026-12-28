@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q48912069"]
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
@@ -38,6 +38,10 @@ As PRONOM lists them:
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Aldus IntelliDraw (Windows, Classic Mac OS; closed) | the program itself |
+
 No open reader for the full picture was found.
 
 ### Software listed by the ArchiveTeam wiki
@@ -57,7 +61,7 @@ Not all of these have been checked against the table above.
 
 ## Samples
 
-None recorded yet.
+- On the disks of [IntelliDraw 2.0](https://archive.org/details/disk-2_202104), packed by the installer: files with the ending `.ID_`, such as `BASICDRW.ID_` in `DISK1.zip`. No unpacked file was found
 
 ## Original software
 
@@ -80,5 +84,5 @@ None recorded yet.
 
 - Date: <http://fileformats.archiveteam.org/wiki/IDW_(IntelliDraw)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/IDW_(IntelliDraw)), CC0
-- <https://archive.org/details/disk-2_202104>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Aldus IntelliDraw Drawing)
+- File list of the disks of [IntelliDraw 2.0](https://archive.org/details/disk-2_202104)

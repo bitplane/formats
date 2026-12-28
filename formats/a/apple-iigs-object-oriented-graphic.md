@@ -6,16 +6,16 @@ kinds: ["vector"]
 extensions: []
 mime_types: []
 platforms: ["Apple IIGS"]
-developers: []
-first_released: "~1988"
-date_basis: "unsourced estimate"
+developers: ["Claris"]
+first_released: "<=1988"
+date_basis: "sourced limit: the year of the manual of AppleWorks GS"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -34,11 +34,15 @@ None recorded yet.
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| AppleWorks GS (Apple IIGS, closed) | the program itself |
+
 No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+- [AppleWorks GS reference manual](https://archive.org/details/Claris_AppleWorks_GS_Reference_Manual_1988) (Claris, 1988), for users. It names the kinds of pictures that the program takes in and gives out
 
 ## Samples
 
@@ -46,8 +50,11 @@ None recorded yet.
 
 ## Original software
 
-- AppleWorks GS 1.1, Draw Plus; Apple IIgs; full program
-- AppleWorks GS 1.1, Draw Plus and GraphicWriter III disks on archive.org
+- [AppleWorks GS 1.1](https://archive.org/details/wozaday_AppleWorks_GS_v11_IIgs) (1989) by Claris
+- [GraphicWriter III, system disk](https://archive.org/details/e2gs_0820_GraphicWriter_III_System_Disk)
+- Draw Plus
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -65,3 +72,4 @@ Not written yet.
 
 - Date: no source
 - <https://archive.org/details/wozaday_AppleWorks_GS_v11_IIgs>
+- [AppleWorks GS reference manual](https://archive.org/details/Claris_AppleWorks_GS_Reference_Manual_1988)

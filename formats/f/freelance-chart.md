@@ -44,6 +44,7 @@ No description was found.
 
 - [WinWorld](https://winworldpc.com/product/freelance-graphics): the versions of the program
 - FILExt's lists, which name [`.ch1`](https://filext.com/list/c) and [`.gph`](https://filext.com/list/g) (not checked: the site refuses automated readers)
+- [Lotus Guide to Freelance Plus](https://archive.org/details/lotusguidetofree0000wain), a book of 1989 about release 3. Not opened for this page
 
 ## Samples
 
@@ -53,6 +54,9 @@ None recorded yet.
 
 - [Freelance 1.0](https://winworldpc.com/product/freelance-graphics) (1985) at WinWorld, with manuals. Later versions for DOS, OS/2 and Windows are there too
 - [Using Freelance Plus](https://archive.org/details/usingfreelancepl0000mead), a book of 1989, at the Internet Archive. It can be read online with an account there
+
+- [Freelance Plus 3.0](https://archive.org/details/lotus-freelance-plus-3.0-1989) (1989) for DOS, nine disks
+- [Freelance 2 for DOS](https://archive.org/details/LotusFreelanceGraphics), with versions for Windows
 
 They were not opened for this page.
 

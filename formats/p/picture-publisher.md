@@ -65,10 +65,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [PPF Sample File](https://archive.org/download/micro-grafx-picture-publisher-8-1998/MicroGrafx_PicturePublisher8_1998.iso/Tutorial%2FAR1.PPF)
 - [dexvert samples: picturePublisher](https://sembiance.com/fileFormatSamples/image/picturePublisher/)
+- [Picture Publisher 6.0](https://archive.org/details/mgx-picpub): `LOGO.PP5` and `SPACE.PP5` in `ENGLISH/WIN31/INSTALL`
 
 ## Original software
 
-None recorded yet.
+- Picture Publisher [4.0](https://archive.org/details/micrografx-picture-publisher-4.0) (1993), [4.0a](https://archive.org/details/picture_202308) (1994), [LE](https://archive.org/details/micrografx-picture-publisher-le-1994-01-english-3.5-1.44-mb) (1994), [5.0](https://archive.org/details/micrografx-picture-publisher-5.0_202407) (1994), [6.0](https://archive.org/details/mgx-picpub) (1996) and [8](https://archive.org/details/mgfx-pp8) (2000), all for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -93,3 +96,4 @@ No official description was found. PNGCrushCS says a version 4 file has a pointe
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PicturePublisher`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PicturePublisher)
 - [dexvert: `src/format/image/picturePublisher.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/picturePublisher.js)
 - <https://en.wikipedia.org/wiki/Picture_Publisher>
+- File list of the disc of [Picture Publisher 6.0](https://archive.org/details/mgx-picpub)

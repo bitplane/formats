@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: ["af3", "abc", "af2", "aft", "afp", "afw"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["Micrografx", "iGrafx"]
-first_released: "~1994"
-date_basis: "estimate, with a sourced limit of <=1995"
+developers: ["Roykore", "Micrografx", "iGrafx"]
+first_released: "<=1990"
+date_basis: "sourced limit: the year of the oldest copy of the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: ["abcFlowCharterChart"]
 opened_by: "closed program only"
 status: researched
-needs: ["date", "specification", "samples", "reverse engineering"]
+needs: ["date", "specification", "reverse engineering"]
 ---
 
 # ABC FlowCharter chart
 
-Flowcharts from ABC FlowCharter, a Windows diagram program by Micrografx that later became iGrafx FlowCharter.
+Flowcharts from ABC FlowCharter, a Windows diagram program. Roykore sold version 1, Micrografx the later ones, and it then became iGrafx FlowCharter.
 
 ## How to recognise it
 
@@ -66,12 +66,15 @@ None found yet.
 
 ## Samples
 
-None recorded yet.
+- [CD of ABC FlowCharter 4](https://archive.org/details/abc-flowcharter-4): 33 `.af3` files in `ABC/SAMPLES`, such as [BICYCLE.AF3](https://archive.org/download/abc-flowcharter-4/ABC_Flowcharter_4.iso/ABC%2FSAMPLES%2FBICYCLE.AF3), and palettes in `ABC/NETWORK`, such as [AUDIT.AFP](https://archive.org/download/abc-flowcharter-4/ABC_Flowcharter_4.iso/ABC%2FNETWORK%2FAUDIT.AFP)
 
 ## Original software
 
-- ABC FlowCharter 4 (1995); Windows 16-bit; full program
-- ABC FlowCharter 4 is on archive.org
+- [ABC FlowCharter 1.03](https://archive.org/details/roykore-abc-flowcharter-1.03) (1990) by Roykore, for Windows 2
+- [ABC FlowCharter 2.0, 3.0 and 4.0](https://archive.org/details/micrografx-abc-flow-charter), disks
+- [ABC FlowCharter 4](https://archive.org/details/abc-flowcharter-4) (1995), a CD for 16-bit Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -90,7 +93,8 @@ Not written yet.
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (ABC FlowCharter chart)
-- <https://archive.org/details/abc-flowcharter-4>
 - <https://doc.igrafx.com/docs/desktop-client/desktop-client-igrafx-cannot-open-an-abc-file>
 - [Wikipedia: ABC FlowCharter](https://en.wikipedia.org/wiki/ABC_FlowCharter)
 - [TrID definitions](https://mark0.net/soft-trid-e.html)
+- [ABC FlowCharter 1.03](https://archive.org/details/roykore-abc-flowcharter-1.03) by Roykore, the description
+- File list of the CD of [ABC FlowCharter 4](https://archive.org/details/abc-flowcharter-4)

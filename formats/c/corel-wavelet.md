@@ -59,10 +59,16 @@ No open reader for the full picture was found.
 
 - [Sample WI file](https://archive.org/download/cg1000000disk01/CG1000000Disk01.iso/Photos%2FAfrica%2F16000.wi)
 - [dexvert samples: corelWavelet](https://sembiance.com/fileFormatSamples/image/corelWavelet/)
+- [624003.wi](https://archive.org/download/cd10_pgrm/CD10_PHOTOS.ISO/Photos%2FAnimals%2FBirds%2F624003.wi), one of 1,096 photos on a disc of [CorelDRAW 10](https://archive.org/details/cd10_pgrm)
+- [Corel Print House Magic 4](https://archive.org/details/printhm4c02): 10,097 photos in the folder `PHOTOS` of the second disc
+- No `.wvl` file was found on these discs
 
 ## Original software
 
-- CorelDRAW and Photo-Paint for Windows, which read and write the format. No copy was found under these names on archive.org
+- CorelDRAW and Photo-Paint for Windows, which read and write the format. The disc of photos in [CorelDRAW 10](https://archive.org/details/cd10_pgrm) has 1,096 `.wi` files
+- [Corel Print House Magic 4](https://archive.org/details/printhm4c02) (1999) for Windows, with photos in this format
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -83,3 +89,5 @@ Not published. Corel's help says a picture is grey with 8 bits or colour with 24
 - [dexvert: `src/format/image/corelWavelet.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/corelWavelet.js)
 - <https://pronom.nationalarchives.gov.uk/x-fmt/202>
 - <https://product.corel.com/help/CorelDRAW/540229932/Main/EN/Documentation/CorelDRAW-Wavelet-Compressed-Bitmap-WI.html>
+- [TrID definitions](https://mark0.net/soft-trid-e.html)
+- File lists of the discs of [CorelDRAW 10](https://archive.org/details/cd10_pgrm) and [Print House Magic 4](https://archive.org/details/printhm4c02)

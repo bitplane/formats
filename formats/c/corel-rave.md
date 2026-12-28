@@ -15,9 +15,9 @@ registry_ids:
   wikidata: ["Q59820771"]
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "specification"]
+needs: ["specification"]
 ---
 
 # Corel R.A.V.E. animation (CLK)
@@ -42,15 +42,20 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found.
+- [CorelDRAW 11 and Corel R.A.V.E. 2 User Guide](https://archive.org/details/isbn_0735163091922) (2002), the printed guide. The same guide is a PDF on the first disc of [CorelDRAW 11](https://archive.org/details/CorelDRAW-Graphics-Suite-11), in `Documentation`
+- `CorelRave_paper_manual.pdf`, the guide of the first version, in `Documentation` on the disc of [CorelDRAW 10](https://archive.org/details/cd10_pgrm)
 
 ## Samples
 
-None recorded yet.
+- On the disc of [CorelDRAW 10](https://archive.org/details/cd10_pgrm), folder `Corel/Graphics10/Rave/Samples`: [raveintro.clk](https://archive.org/download/cd10_pgrm/cd10_pgrm.iso/Corel%2FGraphics10%2FRave%2FSamples%2Fraveintro.clk) and [webbutton.clk](https://archive.org/download/cd10_pgrm/cd10_pgrm.iso/Corel%2FGraphics10%2FRave%2FSamples%2Fwebbutton.clk)
+- On the first disc of [CorelDRAW 11](https://archive.org/details/CorelDRAW-Graphics-Suite-11), folder `Rave/Samples`: `Sample1.clk`, `Sample2.clk` and `Sample3.clk`; and `rollover.clk` in `Tutorials/Sample Files`
 
 ## Original software
 
-None recorded yet.
+- [CorelDRAW 10](https://archive.org/details/cd10_pgrm) (2000) for Windows: `Rave.exe` in `Corel/Graphics10/Programs`
+- [CorelDRAW Graphics Suite 11](https://archive.org/details/CorelDRAW-Graphics-Suite-11) (2002) for Windows, with R.A.V.E. 2
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -68,3 +73,4 @@ None recorded yet.
 
 - [Just Solve the File Format Problem: Corel R.A.V.E.](http://fileformats.archiveteam.org/wiki/Corel_R.A.V.E.)
 - Date: <https://en.wikipedia.org/wiki/CorelDRAW>
+- File lists of the discs of [CorelDRAW 10](https://archive.org/details/cd10_pgrm) and [CorelDRAW 11](https://archive.org/details/CorelDRAW-Graphics-Suite-11)

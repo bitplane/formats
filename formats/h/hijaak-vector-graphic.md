@@ -7,15 +7,15 @@ extensions: ["pdw"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Inset Systems"]
-first_released: "~1993"
-date_basis: "estimate, with a sourced limit of <=1993"
+first_released: "<=1992"
+date_basis: "sourced limit: the file date of a sample"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["hiJaakVectorGraphic"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---
@@ -49,12 +49,15 @@ None found yet.
 ## Samples
 
 - [dexvert samples: hiJaakVectorGraphic](https://sembiance.com/fileFormatSamples/image/hiJaakVectorGraphic/)
+- [HiJaak Graphics Suite 3](https://archive.org/details/HiJaakGraphicsSuiteV3): six files, such as `INSET/SAMPLES/COFFEE.PDW` (41,180 bytes, 15 April 1992), `BIKE.PDW` (157,680 bytes) and `INSET/TUTORIAL/CARDTEXT.PDW`
 
 ## Original software
 
 - [HiJaak Express](https://archive.org/details/hijaak-express) (1998), Windows, archive.org
 - [HiJaak Graphics Suite 3.0](https://archive.org/details/inset-systems-hijaak-graphics-suite-3.0-3.0-1995-06-english-cd) (1995), Windows, archive.org
 - [HiJaak Pro 2.0](https://archive.org/details/HiJaakProV2.0Windows3.5), Windows, archive.org
+- [HiJaak 95](https://archive.org/details/HiJaak_95_-_The_Way_It_Should_Be_Inset_Systems_1995) (1995), Inset Systems
+- [HiJaak Pro for Windows 95](https://archive.org/details/Hijaak_Pro_For_Windows_95_Quarterdeck_100US-HJP40M_1996) (1996), Quarterdeck
 
 ## Related formats
 
@@ -70,7 +73,8 @@ Not written yet.
 
 ## Sources
 
-- Date: <https://archive.org/details/HiJaakProV2.0Windows3.5>
+- Date and samples: file list of [HiJaak Graphics Suite 3](https://archive.org/details/HiJaakGraphicsSuiteV3)
+- <https://archive.org/details/HiJaakProV2.0Windows3.5>
 - [dexvert: `src/format/image/hiJaakVectorGraphic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/hiJaakVectorGraphic.js)
 - <https://archive.org/details/hijaak-express>
 - <https://archive.org/details/inset-systems-hijaak-graphics-suite-3.0-3.0-1995-06-english-cd>

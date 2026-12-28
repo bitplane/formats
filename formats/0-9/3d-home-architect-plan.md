@@ -3,19 +3,19 @@ id: 3d-home-architect-plan
 name: "3D Home Architect plan"
 also_known_as: []
 kinds: ["vector", "3D model or scene"]
-extensions: ["pl0", "pl1", "pl2", "pl3", "pb1", "pb2", "pb3", "pb4"]
+extensions: ["pl0", "pl1", "pl2", "pl3", "pl4", "pb1", "pb2", "pb3", "pb4"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Broderbund"]
-first_released: ""
-date_basis: "unknown"
+first_released: "<=1994"
+date_basis: "sourced limit: the year of the first version at the Internet Archive"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "developer", "versions"]
 ---
@@ -60,10 +60,15 @@ None found.
 ## Samples
 
 - Shared plans from 1995 and 1996 in `10000.zip`, folder `AOLDLs/3D Home Architect Trading Post`, on [DiscMaster](https://discmaster.textfiles.com/browse/12771)
+- [3D Home Architect Deluxe 3.0](https://archive.org/details/3D-Home-Architect-Deluxe-30): 987 files, such as [A167DS.PL1](https://archive.org/download/3D-Home-Architect-Deluxe-30/3dhome_dlx.iso/SAMPLES%2FA167DS.PL1) (50,210 bytes). Most are `.pl1`, `.pl2` and `.pl3`; 16 are `.pl4`
 
 ## Original software
 
-Not looked for.
+- 3D Home Architect [1](https://archive.org/details/3D_Home_Architect) (1994), [2](https://archive.org/details/3D_Home_Architect_2_win31) (1996), [Deluxe 3.0](https://archive.org/details/3D-Home-Architect-Deluxe-30) (1999) and [Professional 5.0](https://archive.org/details/3dha-pro-5.0) (2002)
+- [Demo](https://archive.org/details/3DARCH_zip) (1994)
+- [Furniture Library, volume 1](https://archive.org/details/3D_Home_Architect_Furniture_Library_Series_Volume_1) (1996)
+
+All are for Windows. None of them was opened for this page.
 
 ## Related formats
 
@@ -178,3 +183,5 @@ In one sample the size at 4 and the offsets of all symbols are too small by the 
 ## Sources
 
 - <https://discmaster.textfiles.com/browse/12771>
+- File list of [3D Home Architect Deluxe 3.0](https://archive.org/details/3D-Home-Architect-Deluxe-30)
+- [3D Home Architect](https://archive.org/details/3D_Home_Architect) (1994)

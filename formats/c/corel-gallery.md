@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["corelGallery"]
 opened_by: "nothing found"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # Corel Gallery
@@ -73,12 +73,18 @@ No open reader for the full picture was found.
 
 - [ArtShow 6](https://archive.org/details/corel-art-show-6-1995) GAL examples found in ALBUMS subdirectry of ARTSHOW6 directory.
 - [dexvert samples: corelGallery](https://sembiance.com/fileFormatSamples/image/corelGallery/)
+- [CorelFLOW 2](https://archive.org/details/corel-flow-2-windows-1994): 1,470 `.bmf` drawings in the folder `CLIPART`, such as `AIRCRAFT/737PER.BMF`
 
 ## Original software
 
 - [Corel Gallery Magic](https://archive.org/details/corel-gallery-magic-disc-2), for Windows 95
 - [Corel Gallery 380,000](https://archive.org/details/Corel_Gallery_380000_Images_Corel_Corporation_1999) (1999)
 - [Corel Gallery with 10,000 drawings](https://archive.org/details/Corel_Gallery_10000_Cliparts_for_Win31), for Windows 3.1
+- [CorelFLOW 2](https://archive.org/details/corel-flow-2-windows-1994) (1994) for Windows, a program for diagrams with BMF clip art
+- [Corel Gallery 1.0 for the Macintosh](https://archive.org/details/Corel_Gallery_v1.0_Macintosh_Version_1994) (1994)
+- [Corel Gallery 2](https://archive.org/details/corel-gallery-2_202309) for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -91,7 +97,7 @@ Only the start of a BMF file is understood. PNGCrushCS found 69 bytes of text in
 
 ## Open questions and notes
 
-- XnView and TrID give the format other names, "Corel Flow" and "Corel Binary Material Format". The ArchiveTeam wiki found no evidence for either.
+- XnView and TrID give the format other names, "Corel Flow" and "Corel Binary Material Format". The ArchiveTeam wiki found no evidence for either. The first name has a good reason, though: the clip art of CorelFLOW 2 is 1,470 `.bmf` files. CorelFLOW 3 has `.cmx` files instead.
 
 ## Sources
 
@@ -101,5 +107,6 @@ Only the start of a BMF file is understood. PNGCrushCS found 69 bytes of text in
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 101
 - <https://archive.org/details/corel-gallery-magic-disc-2>
 - <https://archive.org/details/Corel_Gallery_380000_Images_Corel_Corporation_1999>
-- <https://github.com/Hawkynt/PNGCrushCS/tree/main/Hawkynt.FileFormats.Images/Formats/CorelGallery>
+- <https://github.com/Hawkynt/PNGCrushCS/tree/d71e3ebfd2e1db695fcac0cf06757fd4875ea342/Hawkynt.FileFormats.Images/Formats/CorelGallery>
 - [dexvert: `src/format/image/corelGallery.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/corelGallery.js)
+- File lists of the discs of [CorelFLOW 2](https://archive.org/details/corel-flow-2-windows-1994) and [CorelFLOW 3](https://archive.org/details/corel-flow-3-windows-1995)

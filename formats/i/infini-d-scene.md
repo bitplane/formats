@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "documentation only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "original software"]
+needs: ["versions"]
 ---
 
 # Infini-D scene and object library
@@ -36,23 +36,33 @@ The file starts with a block of type `elmo`. After its 16 bytes of header comes 
 | 3.1 | October 1995 | `qtsp`, and a correction for models with 65,535 or more faces |
 | 3.5 | August 1996 | `lnsf`, `lfev`, `obx1`, `vwx2`, `sprf` |
 
-Versions before 3.0 used another format, which is not described there. The ending `.id4`, which the program dexvert lists, may belong to version 4. We found no description of its files.
+Versions before 3.0 used another format, which is not described there. The ending `.id4` belongs to version 4: the discs of 4.1 and 4.5 have such files. We found no description of what changed in them.
 
 ## What opens it
 
 No open program that reads these files was found.
 
+| Program | What it does |
+|---|---|
+| Infini-D (Classic Mac OS, Windows, closed) | the original program |
+
 ## Documentation
 
 - [The Infini-D file format for versions 3.0 to 3.5, Specular, 6 September 1996, converted by Paul Bourke](https://paulbourke.net/dataformats/infini/)
+- [Addendum for Infini-D 3.1](https://archive.org/details/InfiniD31Addendum) and [manual of Infini-D 4.5](https://archive.org/details/InfiniD45Manual), for users
 
 ## Samples
 
-None recorded yet.
+- [Infini-D 4.1](https://archive.org/details/infini-d-4.1): 46 `.ids` files, such as [Teapot.ids](https://archive.org/download/infini-d-4.1/Infini-D_4.1.iso/Models%2F3%20Name%203D%2FTeapot%2FTeapot.ids) (238,028 bytes), and 11 `.id4`, such as [Text Trick #1.ID4](https://archive.org/download/infini-d-4.1/Infini-D_4.1.iso/Samples%20%27n%27%20Examples%2FText%20Tricks%2FText%20Trick%20%231.ID4) (81,716 bytes)
+- [Infini-D 4.5](https://archive.org/details/infini-d-4.5): six `.id4`, in `infinid/Tutorial Files`
 
 ## Original software
 
-None recorded yet.
+- [Infini-D 4.0](https://archive.org/details/InfiniDTM4.0CD) (1997), Macintosh
+- [Infini-D 4.1](https://archive.org/details/infini-d-4.1) (1997), Windows
+- [Infini-D 4.5](https://archive.org/details/infini-d-4.5) (1998), Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -105,3 +115,4 @@ A file of the object library has one `pmdl`, one `ppro`, five `ol3d` (the path a
 ## Sources
 
 - [The Infini-D file format for versions 3.0 to 3.5, Specular, 6 September 1996, converted by Paul Bourke](https://paulbourke.net/dataformats/infini/)
+- File lists of [Infini-D 4.1](https://archive.org/details/infini-d-4.1) and [4.5](https://archive.org/details/infini-d-4.5)

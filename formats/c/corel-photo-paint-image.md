@@ -5,7 +5,7 @@ also_known_as: ["CPT"]
 kinds: ["raster"]
 extensions: ["cpt"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Corel"]
 first_released: "1992"
 date_basis: "sourced"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["corelPhotoPaint"]
 opened_by: "unproven decoder only"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # Corel Photo-Paint image
@@ -54,16 +54,24 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Corel: exporting from Photo-Paint](https://product.corel.com/help/PHOTO-PAINT/540227992/Main/EN/Documentation/Corel-PHOTO-PAINT-Exporting-images-to-other-file-formats.html)
 ### More links
 - [Corel Photo-Paint](https://en.wikipedia.org/wiki/Corel_Photo-Paint) on Wikipedia
+- [Paper manual of Photo-Paint 10](https://archive.org/details/Corel_Photo_Paint_10_-_Paper_Manual)
 
 ## Samples
 
 - [Gallery 3 Software and CPT samples in directory IMGLISTS](https://archive.org/details/cg1000000disk01)
 - [dexvert samples: corelPhotoPaint](https://sembiance.com/fileFormatSamples/image/corelPhotoPaint/)
+- [Photo-Paint 7](https://archive.org/details/Corel_Photo_Paint_7): 224 files on the program disc, for example [AGATE.CPT](https://archive.org/download/Corel_Photo_Paint_7/PP7_Program.iso/BRSH_TEX%2FAGATE.CPT)
+- [CorelDRAW 10](https://archive.org/details/cd10_pgrm): many in `Corel/Graphics10/Custom`, for example [Bricks.cpt](https://archive.org/download/cd10_pgrm/cd10_pgrm.iso/Corel%2FGraphics10%2FCustom%2FBumpmap%2FBricks.cpt), 3 KB
 
 ## Original software
 
 - [Photo-Paint 8](https://archive.org/details/pp8images), for Windows 95
+- [Photo-Paint 5 Plus](https://archive.org/details/Corel_Photo-Paint_5_Plus) (1994), with its manual as a PDF; from before the format was given a mark of its own
+- [Photo-Paint 7](https://archive.org/details/Corel_Photo_Paint_7), files of 1996
+- [Photo-Paint 10](https://archive.org/details/cd10_pgrm), in CorelDRAW 10 (2000)
 - By Corel's help, Photo-Paint can also save TIFF, PNG and PSD, among others
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -94,3 +102,4 @@ The draft gives these numbers for the colours: 1 is RGB, 3 CMYK, 5 grey, 6 black
 - <https://archive.org/details/pp8images>
 - <https://product.corel.com/help/PHOTO-PAINT/540227992/Main/EN/Documentation/Corel-PHOTO-PAINT-Exporting-images-to-other-file-formats.html>
 - [dexvert: `bin/vibe2png/corelPhotoPaint/corelPhotoPaint.py`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2png/corelPhotoPaint/corelPhotoPaint.py)
+- File lists of the discs of [Photo-Paint 7](https://archive.org/details/Corel_Photo_Paint_7) and [CorelDRAW 10](https://archive.org/details/cd10_pgrm)

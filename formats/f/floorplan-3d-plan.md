@@ -7,15 +7,15 @@ extensions: ["bmf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["IMSI"]
-first_released: ""
-date_basis: ""
+first_released: "<=2001"
+date_basis: "sourced limit: the disc of version 6"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification"]
 ---
@@ -57,6 +57,7 @@ None found.
 ## Original software
 
 - FloorPlan 3D Home Design 6.0 is on [archive.org](https://archive.org/details/Floor_Plan_3D_Home_Design_v6.0_Windows_2001)
+- [FloorPlan 3D 11](https://archive.org/details/fp11_20260809) (2006), Windows. Not opened for this page
 
 ## Related formats
 
@@ -324,3 +325,5 @@ No path for walking through the house was found.
 ## Sources
 
 - Layout: worked out for this page from the samples on DiscMaster and from plans made in FloorPlan 3D 7.0.289, December 2026
+- [FloorPlan 3D 6.0](https://archive.org/details/Floor_Plan_3D_Home_Design_v6.0_Windows_2001), for the date
+- [FloorPlan 3D 11](https://archive.org/details/fp11_20260809)

@@ -6,7 +6,7 @@ kinds: ["vector", "3D model or scene"]
 extensions: ["fp3"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Computer Easy", "IMSI"]
 first_released: "1993"
 date_basis: "file dates of the samples, from October 1993"
 registry_ids:
@@ -15,14 +15,14 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["floorPlanPlus3DDrawing"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "developer"]
+needs: ["date", "original software"]
 ---
 
 # FloorPlan Plus/3D drawing
 
-House plans from FloorPlan Plus 3D for Windows. A plan is made of walls, doors, windows, stairs and furniture with sizes in inches, on up to 20 levels, and the program makes a 3D view from it.
+House plans from FloorPlan Plus 3D for Windows, first by Computer Easy and later sold by IMSI. A plan is made of walls, doors, windows, stairs and furniture with sizes in inches, on up to 20 levels, and the program makes a 3D view from it.
 
 ## How to recognise it
 
@@ -51,6 +51,7 @@ None found.
 ## Original software
 
 - On [several discs at DiscMaster](https://discmaster.textfiles.com/search?format=floorPlanPlus3DDrawing), beside the samples
+- The flat programs before it: [FloorPlan Plus for Windows](https://archive.org/details/floorplan-plus-for-windows-1992) (1992, Computer Easy) and [FloorPlan Plus 2](https://archive.org/details/FloorPlan-Plus2) (1995, IMSI). Their files end in `.fpw` and `.fp2`
 
 ## Related formats
 
@@ -164,3 +165,5 @@ The pieces have their points in the drawing, already turned. In a third of the c
 
 - <https://discmaster.textfiles.com/search?format=floorPlanPlus3DDrawing>
 - [dexvert](https://github.com/Sembiance/dexvert), which names the format `floorPlanPlus3DDrawing`
+- Makers: [Home improvement](https://archive.org/details/homeimprovementt0000neib) (1995) names Computer Easy, and [a later book on building](https://archive.org/details/constructioncomp0000feld) names IMSI
+- File lists of [FloorPlan Plus for Windows](https://archive.org/details/floorplan-plus-for-windows-1992) and [FloorPlan Plus 2](https://archive.org/details/FloorPlan-Plus2)

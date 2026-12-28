@@ -26,7 +26,7 @@ Pictures from Corel Photo House, a photo editor and paint program that came with
 
 ## How to recognise it
 
-The files are Microsoft Compound Files, a kind of file that holds others. PRONOM can tell them by what is inside, but does not publish how.
+The files are Microsoft Compound Files, a kind of file that holds others. PRONOM can tell them by what is inside, but does not publish how. TrID looks for `D0 CF 11 E0 A1 B1 1A E1` at the start and entries with the names `Thumbnail`, `Header` and `CGOContents` in the list of files inside. It learned that from 12 files.
 
 ## Versions and variants
 
@@ -63,6 +63,10 @@ None recorded yet.
 
 - [Corel Photo House 1.0](https://archive.org/details/ph-4-class) (1997), on the Dutch disc of Print House 2
 - [Corel Print Office](https://archive.org/details/Corel_Print_Office_Limited_Edition_Corel_25PRP0ENG2K_2000) (2000), with Photo House 5
+- [Corel Print Office 2000](https://archive.org/details/corelprintoffice2000cd2of3), the full version: `photohse.exe` of August 1999 on the first disc, in `Setup/Win/Common/Programs`
+- [Corel Print House Magic 4](https://archive.org/details/printhm4c02) (1999), which came with Photo House 3 by the wiki's account
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -75,6 +79,7 @@ Not written yet.
 ## Open questions and notes
 
 - The date is that of Photo House 1.0. The wiki says `.cps` came later, with version 3, so the format is probably somewhat younger.
+- No `.cps` file is on the discs of Print Office 2000 and Print House Magic 4 that were looked through.
 
 ## Sources
 
@@ -83,3 +88,5 @@ Not written yet.
 - <https://en.wikipedia.org/wiki/Corel_Photo_House>
 - <https://pronom.nationalarchives.gov.uk/fmt/1422>
 - <https://archive.org/details/ph-4-class>
+- [TrID definitions](https://mark0.net/soft-trid-e.html)
+- File list of the first disc of [Corel Print Office 2000](https://archive.org/details/corelprintoffice2000cd2of3)

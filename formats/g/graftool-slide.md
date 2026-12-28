@@ -7,8 +7,8 @@ extensions: ["scf"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["3-D Visions"]
-first_released: "<=1990"
-date_basis: "sourced limit: version 3.3"
+first_released: "<=1989"
+date_basis: "sourced limit: a test of version 1.1 in March 1989"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -81,3 +81,4 @@ Only the first bytes are known.
 - [TrID's definition of the slide](https://mark0.net/soft-trid-deflist-s.html), `scf-graftool.trid.xml` in its pack of definitions
 - [TrID's definition of the display file](https://mark0.net/soft-trid-deflist-d.html), `dcf-graftool.trid.xml` in its pack of definitions
 - [TrID's definition of the macro](https://mark0.net/soft-trid-deflist-m.html), `mcf-graftool.trid.xml` in its pack of definitions
+- [PC Magazine, 14 March 1989](https://archive.org/details/PC-Mag-1989-03-14), a test of version 1.1

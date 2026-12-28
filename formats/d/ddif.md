@@ -83,7 +83,7 @@ No reader for current systems was found. The source of some of DEC's own readers
 
 ## Related formats
 
-None recorded yet.
+- [DTIF](../d/dtif.md): tables of the same architecture
 
 ## Technical specification
 

@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["lotusFreelancePresentation", "freelanceGraphicsSmartmaster"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date", "versions", "samples", "documentation", "specification", "reverse engineering"]
+needs: ["date", "versions", "documentation", "specification", "reverse engineering"]
 ---
 
 # Lotus Freelance presentation
@@ -52,12 +52,18 @@ None found.
 
 ## Samples
 
-None found yet.
+- [CD of the magazine PC Plus, December 1998](https://archive.org/details/lotus-freelance-97-for-windows-pc-plus-super-cd-edition-december-1998-issue-146-1998-12-english-cd), with a trial of Freelance: 12 `.prz` and 125 `.mas` files, for example [CAPITALS.PRZ](https://archive.org/download/lotus-freelance-97-for-windows-pc-plus-super-cd-edition-december-1998-issue-146-1998-12-english-cd/PCPLUS146B.iso/trial%2Fmilleni%2FLOTUS%2FFLG%2FCAPITALS.PRZ) and [3LINE.MAS](https://archive.org/download/lotus-freelance-97-for-windows-pc-plus-super-cd-edition-december-1998-issue-146-1998-12-english-cd/PCPLUS146B.iso/trial%2Fmilleni%2FLOTUS%2FSMASTERS%2FFLG%2F3LINE.MAS)
 
 ## Original software
 
 - [Freelance Graphics 1.0 for Windows](https://archive.org/details/lotusfreelancegraphics1.0forwindows1.0199110english3.51.44mb) (1991) on archive.org
 - [Freelance Graphics](https://winworldpc.com/product/freelance-graphics) at WinWorld, in several versions
+- Freelance Graphics for Windows [2.0](https://archive.org/details/lotus-freelance-graphics-for-windows-2.0-2.0-1993-01-english-3.5-1.44-mb) (1993) and [2.1](https://archive.org/details/lotusfreelancegraphics2.1forwindows3.0199408english3.51.44mb) (1994)
+- [SmartMaster set for version 2.0](https://archive.org/details/lotus-freelance-graphics-2.0-smartmaster-set-1993-03-english-3.5-720-k) (1993)
+- [Demo of version 1](https://archive.org/details/FGW1_ZIP) (1991), which can not save
+- [Trial on the CD of PC Plus](https://archive.org/details/lotus-freelance-97-for-windows-pc-plus-super-cd-edition-december-1998-issue-146-1998-12-english-cd) (1998)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -80,3 +86,4 @@ Not known.
 - <https://pptfaq.com/FAQ00345_Converting_from_Freelance_to_PowerPoint.htm>
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (Lotus Freelance Graphics Presentation; Freelance Graphics Smartmaster)
 - [dexvert's list of formats it cannot open](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/UNSUPPORTED.md)
+- File list of the [CD of PC Plus, December 1998](https://archive.org/details/lotus-freelance-97-for-windows-pc-plus-super-cd-edition-december-1998-issue-146-1998-12-english-cd)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering"]
+needs: ["date", "versions", "specification", "reverse engineering"]
 ---
 
 # Crayola ART
@@ -46,15 +46,18 @@ None found yet.
 
 ## Samples
 
-None recorded yet.
+- [Crayola Art](https://archive.org/details/CRAYOLAART_WIN): about 107 `.ART` files of 1994, for example [BOARDW01.ART](https://archive.org/download/CRAYOLAART_WIN/CRAYOLAART.zip/PROGRAM%2FFILES%2FBOARDW01.ART)
 
 ## Original software
 
 - Crayola Art Studio 1.0 (1994), described on [WinWorld](https://winworldpc.com/product/crayola-art-studio/10)
+- [Crayola Art Studio](https://archive.org/details/CrayolaArtStudio) (1994) and [Crayola Art Studio 2](https://archive.org/details/crayolaartstudio2)
+
+None of them was opened for this page.
 
 ## Related formats
 
-None recorded yet.
+- [Picture Publisher](../p/picture-publisher.md): version 4 of its files starts in a similar way
 
 ## Technical specification
 
@@ -69,3 +72,4 @@ None recorded yet.
 - Date: [WinWorld](https://winworldpc.com/product/crayola-art-studio/10) (Crayola Art Studio 1.0 is from 1994)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 106
 - [TrID definitions](https://mark0.net/soft-trid-e.html)
+- File list of [Crayola Art](https://archive.org/details/CRAYOLAART_WIN)

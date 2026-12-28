@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [NeoBook 4.1](https://archive.org/details/tucows_247926_NeoBook) (2003), Windows
+- [NeoBook Professional](https://archive.org/details/nbp_20210531) (1997), DOS
+
+Neither was opened for this page. Which versions use this format is not known.
 
 ## Related formats
 

@@ -15,9 +15,9 @@ registry_ids:
   wikidata: ["Q3780669"]
   loc: []
   dexvert: ["aldusPersuasionPlayerFile"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["samples", "specification"]
+needs: ["specification"]
 ---
 
 # Persuasion presentation
@@ -65,14 +65,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Just Solve wiki: Persuasion](http://fileformats.archiveteam.org/wiki/Persuasion), with the kinds of file and their endings
+- [Adobe Persuasion 4.0](https://archive.org/details/adobepersuasionv00adob), the manual, and [Classroom in a Book](https://archive.org/details/adobe-persuasion-4-classroom-in-abook-1996) (1996). Not opened for this page
 
 ## Samples
 
-None recorded yet.
+- CD of [Adobe Persuasion 4.0](https://archive.org/details/adobe-persuasion-4.0): 214 `.atf` files, such as [3DBOX35.ATF](https://archive.org/download/adobe-persuasion-4.0/adobe-persuasion-4.0-cd1.iso/TEMPLATE%2F35MM%2F3DBOX35.ATF); three `.pn4`, such as [WLAYERS.PN4](https://archive.org/download/adobe-persuasion-4.0/adobe-persuasion-4.0-cd1.iso/WELCOME%2FTUTORIAL%2F1LAYERS%2FWLAYERS.PN4); and one `.prf`, [COLORPAL.PRF](https://archive.org/download/adobe-persuasion-4.0/adobe-persuasion-4.0-cd1.iso/TECHINFO%2FCOLORPAL%2FCOLORPAL.PRF)
 
 ## Original software
 
 - [WinWorld: Aldus Persuasion](https://winworldpc.com/product/aldus-persuasion), about version 2.0 for Windows
+- [Adobe Persuasion 4.0](https://archive.org/details/adobe-persuasion-4.0) (1996)
+- [Aldus Persuasion 2.1 for Windows](https://archive.org/details/aldus-persuasion-v-2.1-for-windows-aldus-1992) (1992), nine disks, with a player for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -94,3 +99,4 @@ Not known. The wiki gives no layout, and dexvert only reads the player files.
 - [Just Solve wiki: Persuasion](http://fileformats.archiveteam.org/wiki/Persuasion): kinds, endings, PRONOM numbers
 - First bytes: [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
 - [WinWorld: Aldus Persuasion](https://winworldpc.com/product/aldus-persuasion)
+- File list of the CD of [Adobe Persuasion 4.0](https://archive.org/details/adobe-persuasion-4.0)

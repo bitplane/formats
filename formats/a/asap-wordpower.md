@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
@@ -52,6 +52,7 @@ None recorded yet.
 ## Original software
 
 - [Alan Zisman: ASAP does a lot with less](https://zisman.ca/Articles/1996/Asap.html), a test of version 1.95
+- [ASAP WordPower 1.95](https://archive.org/details/wordpower_202106) (1996). Only a small `SETUP.EXE` was seen in it, so the copy may not be complete. It was not opened
 
 ## Related formats
 

@@ -52,6 +52,10 @@ None recorded yet.
 ## Original software
 
 - [Corel Snapfire Plus 2006](https://archive.org/details/corel-snapfire-plus-2006-corel-cd) (2006) for Windows. The package was not unpacked for this page.
+- [Corel Snapfire Plus](https://archive.org/details/corel-snapfire-plus), files of 14 November 2006, and [another copy of the CD-ROM](https://archive.org/details/corel_202609)
+- [Corel Snapfire 1.2](https://archive.org/details/snapfire-120-en-corel), a small installer
+
+None of them was opened for this page.
 
 ## Related formats
 

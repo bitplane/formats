@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # Autodesk Animator palette (COL)
@@ -52,11 +52,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Image Collection CD of Animator Pro 1.3](https://archive.org/details/autodeskanimatorpror13imagecollectioncd_102595) (1992): 19 palettes in `PALETTES`, such as `CASSATT.COL` and `MONET1.COL`. Those looked up have 776 bytes, the newer kind
 
 ## Original software
 
-[Source of Animator Pro](https://github.com/AnimatorPro/Animator-Pro/blob/b1e3c5abcdaa757bdd758975e83cf088b4290b06/README.markdown)
+- [Source of Animator Pro](https://github.com/AnimatorPro/Animator-Pro/blob/b1e3c5abcdaa757bdd758975e83cf088b4290b06/README.markdown)
+- [Animator Pro 1.3a](https://archive.org/details/aa-13a), DOS, five disks. Not opened for this page
 
 ## Related formats
 
@@ -98,3 +99,4 @@ The number of colours is the length minus 8, divided by 3. It is usually 256, bu
 - [`palread.c`](https://github.com/AnimatorPro/Animator-Pro-C/blob/b38e313891cebd43dfcab1bc72d05c587cfd4104/src/PJ/pjhigh/palread.c)
 - [`palwrite.c`](https://github.com/AnimatorPro/Animator-Pro-C/blob/b38e313891cebd43dfcab1bc72d05c587cfd4104/src/PJ/pjhigh/palwrite.c)
 - [Corion's description](https://www.fileformat.info/format/animator-col/corion.htm)
+- File list of the [Image Collection CD](https://archive.org/details/autodeskanimatorpror13imagecollectioncd_102595)

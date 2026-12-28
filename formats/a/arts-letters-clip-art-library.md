@@ -7,15 +7,15 @@ extensions: ["yal"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Computer Support Corporation"]
-first_released: "~1988"
-date_basis: "unsourced estimate"
+first_released: "<=1994"
+date_basis: "sourced limit: file dates on the Warbirds and Express discs"
 registry_ids:
   just_solve: "Arts & Letters clip art library"
   pronom: ["fmt/1660"]
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
@@ -53,12 +53,19 @@ This comes from an independent secondary source. No files have been opened to te
 ## Samples
 
 - [Warbirds CD](http://cd.textfiles.com/warbirds/) → [draw/instcust/](http://cd.textfiles.com/warbirds/draw/instcust/), etc.
+- [Arts & Letters Express 6.0](https://archive.org/details/express_202609): 587 `.yal` files, such as [BAKGRNDP.YAL](https://archive.org/download/express_202609/Arts%20Letters%20Express%206.0%2FEXPRESS.ISO/EXPRESS%2FACTIVITY%2FBAKGRNDP.YAL)
+- [Arts & Letters Express](https://archive.org/details/arts-and-letters-express), another copy: 507
+- [Warbirds](https://archive.org/details/arts-letters-warbirds-draw-series-cd-rom): 249
+- [Space Age](https://archive.org/details/spaceage_202411): 106
 
 ## Original software
 
-- Arts & Letters Express; Windows; full program; the format owner's own
-- Arts And Letters Express on archive.org
-- Whether it writes libraries was not checked
+- [Arts & Letters Express 6.0](https://archive.org/details/express_202609)
+- [Arts & Letters Express](https://archive.org/details/arts-and-letters-express), another copy
+- [Warbirds](https://archive.org/details/arts-letters-warbirds-draw-series-cd-rom) (1994) and [Space Age](https://archive.org/details/spaceage_202411) (1996), of the Draw series
+- [Picture Wizard](https://archive.org/details/arts-letters-picture-wizard-1992) (1992), [Picture Perfect](https://archive.org/details/ArtsLettersPicturePerfect) (1996) and [Jurassic Art](https://archive.org/details/jurassic-art) (1998)
+
+All are for Windows. None of them was opened for this page, and whether they write libraries was not checked.
 
 ## Related formats
 
@@ -74,10 +81,10 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Arts_%26_Letters_clip_art_library), CC0
 - <http://cd.textfiles.com/warbirds/draw/instcust/>
 - <https://archive.org/details/arts-and-letters-express>
 - [PRONOM: fmt/1660](https://pronom.nationalarchives.gov.uk/fmt/1660)
 - [Arts & Letters DRAW user's guide](https://web.archive.org/web/20100917165021/http://arts-letters.com/draw/dl/ug_draw.pdf), archived copy
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Arts and Letters clip art library`
+- File lists of the discs of [Express 6.0](https://archive.org/details/express_202609), [Warbirds](https://archive.org/details/arts-letters-warbirds-draw-series-cd-rom) and [Space Age](https://archive.org/details/spaceage_202411)

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["abcSnapGraphixGraph"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -46,12 +46,14 @@ None found yet.
 
 ## Samples
 
-None recorded yet.
+- Palettes on the [CD of ABC FlowCharter 4](https://archive.org/details/abc-flowcharter-4), in `ABC/NETWORK`: for example [ARROWS.SGP](https://archive.org/download/abc-flowcharter-4/ABC_Flowcharter_4.iso/ABC%2FNETWORK%2FARROWS.SGP). No graph (`.sg`) was found
 
 ## Original software
 
-- ABC SnapGraphics 2.0 (1994); Windows 16-bit; full program
-- ABC SnapGraphics 2.0 is on archive.org
+- [ABC SnapGraphics 2.0](https://archive.org/details/ABCSnapGraphics2) (1994) for 16-bit Windows, three disks
+- [ABC SnapGraphics](https://archive.org/details/snapgrap-1), another copy
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -70,3 +72,4 @@ None recorded yet.
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (ABC SnapGraphix Graph)
 - <https://archive.org/details/ABCSnapGraphics2>
+- File list of the CD of [ABC FlowCharter 4](https://archive.org/details/abc-flowcharter-4)

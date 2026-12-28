@@ -7,22 +7,22 @@ extensions: ["pic"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Micrografx"]
-first_released: "1986"
-date_basis: "sourced"
+first_released: "<=1985"
+date_basis: "sourced limit: the file dates of version 1.01"
 registry_ids:
   just_solve: "In-A-Vision"
   pronom: ["fmt/1481"]
   wikidata: ["Q105864576"]
   loc: []
   dexvert: ["inAVisionDrawing"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
 
 # In-A-Vision
 
-Micrografx first drawing programs were called In-A-Vision/Draw, which was renamed to [Designer](https://fileformats.archiveteam.org/wiki/Micrografx_Draw). Later bought by Corel. (source: <https://en.wikipedia.org/wiki/Corel_Designer)>
+Drawings from In-A-Vision (also written In\*a\*Vision), the first drawing program of Micrografx and one of the first programs for Windows. Its followers are Micrografx Draw and [Designer](../c/corel-designer.md), which Corel later bought.
 
 ## How to recognise it
 
@@ -62,12 +62,17 @@ None found yet.
 ## Samples
 
 - [dexvert samples: inAVisionDrawing](https://sembiance.com/fileFormatSamples/image/inAVisionDrawing/)
+- [In-A-Vision 1.23](https://archive.org/details/invision): `ENGINE.PIC`, `F-18.PIC`, `GRFXDSGN.PIC` and `HOUSE.PIC`
 
 ## Original software
 
 - [In-A-Vision](https://winworldpc.com/product/in-a-vision/123), Windows 1.x, WinWorld; writes the format
 - [Micrografx Draw](https://winworldpc.com/product/micrografx-draw/104), WinWorld
 - [Micrografx Windows Convert 2](https://winworldpc.com/product/micrografx-windows-convert/2x), WinWorld; reads the format and writes DXF
+- [In-A-Vision 1.01](https://archive.org/details/win-1.0-in-a-vision-release) with the run-time part of Windows 1.0; files of September 1985
+- [In-A-Vision 1.23](https://archive.org/details/invision), files of November 1986
+
+The two at archive.org were not opened for this page.
 
 ## Related formats
 
@@ -97,3 +102,6 @@ PIC files begin with the hex values `01FF0104 03060001 000401FF FFFF0020` (sourc
 - [dexvert: `src/format/image/inAVisionDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/inAVisionDrawing.js)
 - <https://pronom.nationalarchives.gov.uk/fmt/1481>
 - <https://winworldpc.com/product/in-a-vision>
+- File lists of [In-A-Vision 1.01](https://archive.org/details/win-1.0-in-a-vision-release) and [1.23](https://archive.org/details/invision)
+- [Wikipedia: Corel Designer](https://en.wikipedia.org/wiki/Corel_Designer)
+- [ArchiveTeam wiki: Micrografx Draw](https://fileformats.archiveteam.org/wiki/Micrografx_Draw)

@@ -1,6 +1,6 @@
 # All formats
 
-5641 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5642 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@
 | 1983 | [Oric HIRES screen](formats/o/oric-hires-screen.md) | hrs hir tap | raster | open tool |
 | 1983 | [Paint Magic](formats/p/paint-magic.md) | pmg | raster | open tool |
 | ~1983 | [PCBoard display file](formats/p/pcboard-display-file.md) | pcb | text or character art | open tool |
-| <=1983 | [PFS:Graph chart](formats/p/pfs-graph-chart.md) |  | vector | closed program only |
+| <=1983 | [PFS:Graph chart](formats/p/pfs-graph-chart.md) |  | vector | original software |
 | 1983 | [SEG P1](formats/s/seg-p1.md) |  | vector, scientific or geospatial | closed program only |
 | 1983 | [Sixel](formats/s/sixel.md) | six sixel ln03 | raster | library |
 | 1983 | [Standard Linear Format](formats/s/standard-linear-format.md) | slf | vector, scientific or geospatial | closed program only |
@@ -197,6 +197,7 @@
 | <=1985 | [IFF PLBM (planar bitmap)](formats/i/iff-plbm.md) | plbm | raster | nothing found |
 | 1985 | [Ikon](formats/i/ikon.md) |  | raster | nothing found |
 | 1985 | [ILBM](formats/i/ilbm.md) | iff lbm bbm ilbm pic ham ham6 ham8 sham dhr mp beam ehb bl1 bl2 bl3 dr | raster | library |
+| <=1985 | [In-A-Vision](formats/i/in-a-vision.md) | pic | vector | original software |
 | <=1985 | [Intergraph SIF](formats/i/intergraph-sif.md) | sif | vector, scientific or geospatial | original software |
 | >=1985 | [KC 85 picture (PIC, PIP/PIF, HIP/HIF)](formats/k/kc85-picture.md) | pic pip pif hip hif | raster | open tool |
 | 1985 | [KSS-Paint](formats/k/kss-paint.md) | kss | raster | open tool |
@@ -287,7 +288,6 @@
 | 1986 | [IFF ACBM (continuous bitmap)](formats/i/iff-acbm.md) | acbm iff | raster | open tool |
 | 1986 | [IHO CEDD format](formats/i/iho-cedd.md) |  | vector, scientific or geospatial | open tool |
 | 1986 | [Image System](formats/i/image-system.md) | ish ism | raster | open tool |
-| 1986 | [In-A-Vision](formats/i/in-a-vision.md) | pic | vector | closed program only |
 | <=1986 | [Inset PIX](formats/i/inset-pix.md) | pix | raster | open tool |
 | 1986 | [Intergraph Raster](formats/i/intergraph-raster.md) | cot cit rle rgb | raster | open tool |
 | ~1986 | [Interpaint](formats/i/interpaint.md) | iph ipt | raster | open tool |
@@ -435,9 +435,7 @@
 | <=1988 | [ANBM (IFF animated bitmap)](formats/i/iff-anbm-animated-bitmap.md) |  | animation | original software |
 | 1988 | [AnimBrush](formats/a/animbrush.md) | anmb anbr | animation | open tool |
 | <=1988 | [Applause chart](formats/a/applause-chart.md) | g w | vector | original software |
-| ~1988 | [Apple IIgs Object Oriented Graphic](formats/a/apple-iigs-object-oriented-graphic.md) |  | vector | nothing found |
-| ~1988 | [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md) | yal | vector | closed program only |
-| ~1988 | [Arts & Letters graphics file](formats/a/arts-letters-graphics-file.md) | ged | vector | nothing found |
+| <=1988 | [Apple IIgs Object Oriented Graphic](formats/a/apple-iigs-object-oriented-graphic.md) |  | vector | original software |
 | ?1988 | [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md) | bil obj | raster | open tool |
 | ~1988 | [Atari ST GFA Raytrace](formats/a/atari-st-gfa-raytrace.md) | sul scl suh sch sal sah | raster | open tool |
 | 1988 | [AVATAR](formats/a/avatar.md) | avt | text or character art | open tool |
@@ -503,7 +501,7 @@
 | ?1988 | [Palette Master](formats/p/palette-master.md) | art | raster | open tool |
 | 1988 | [PBM / PGM / PPM (Netpbm)](formats/p/pbm-pgm-ppm.md) | pbm pgm ppm pnm | raster | library |
 | ~1988 | [PC-Draft-CAD drawing](formats/p/pc-draft-cad-drawing.md) | dwg | vector | closed program only |
-| 1988 | [Persuasion presentation](formats/p/persuasion-presentation.md) | pr2 pr3 pn4 prf ppf at2 at3 at4 atf | document, catalogue or container | closed program only |
+| 1988 | [Persuasion presentation](formats/p/persuasion-presentation.md) | pr2 pr3 pn4 prf ppf at2 at3 at4 atf | document, catalogue or container | original software |
 | 1988 | [PHIGS archive](formats/p/phigs-archive.md) |  | 3D model or scene | library |
 | 1988 | [PICS (Macintosh animation)](formats/p/pics-macintosh-animation.md) | pics | animation | open tool |
 | 1988 | [Presentation Manager Metafile](formats/p/presentation-manager-metafile.md) | met | vector | open tool |
@@ -564,6 +562,7 @@
 | 1989 | [Autodesk Animator palette (COL)](formats/a/animator-pro-col.md) | col | raster | original software |
 | 1989 | [Autodesk Animator polygon (PLY)](formats/a/animator-polygon.md) | ply | vector | original software |
 | <=1989 | [BannerMania banner](formats/b/bannermania-banner.md) | bnr | vector | closed program only |
+| <=1989 | [BannerMania font](formats/b/bannermania-font.md) | fnt | vector | original software |
 | <=1989 | [BitFax](formats/b/bitfax.md) | bfx | fax or scanned page | closed program only |
 | ~1989 | [C64 FLI Editor](formats/c/c64-fli-editor.md) | fed | raster | open tool |
 | ~1989 | [Canvas (Atari)](formats/c/canvas-atari.md) | cpt ful cnv img pal hbl | raster | open tool |
@@ -571,7 +570,7 @@
 | 1989 | [CDU-Paint](formats/c/cdu-paint.md) | cdu | raster | open tool |
 | <=1989 | [Cinématique pictures (Future Wars, Operation Stealth)](formats/c/cinematique-graphics.md) | pi1 ani msk spl set | raster, game graphics, sprite or bitmap font | open tool |
 | ~1989 | [Command Simulations ILBM](formats/c/command-simulations-ilbm.md) |  | raster | open tool |
-| 1989 | [Corel WFN font](formats/c/corel-wfn-font.md) | wfn | vector | closed program only |
+| 1989 | [Corel WFN font](formats/c/corel-wfn-font.md) | wfn | vector | original software |
 | 1989 | [CorelDRAW](formats/c/coreldraw.md) | cdr cdt cdx cpx csl pat cdrt | vector | open tool |
 | ~1989 | [Crack Art](formats/c/crack-art.md) | ca1 ca2 ca3 | raster | open tool |
 | <=1989 | [Cubicomp PictureMaker](formats/c/cubicomp-picturemaker.md) | r8 g8 b8 a8 pix | raster, texture | closed program only |
@@ -580,6 +579,7 @@
 | <=1989 | [dexNET fax (Fujitsu)](formats/d/dexnet-fax.md) | 001 dxn | fax or scanned page | original software |
 | 1989 | [Drafix Windows CAD](formats/d/drafix-windows-cad.md) | cad slb hom por | vector | closed program only |
 | <=1989 | [DraftChoice](formats/d/draftchoice.md) | dch dcw sym | vector | unproven decoder only |
+| <=1989 | [DTIF](formats/d/dtif.md) | dtif | document, catalogue or container | original software |
 | 1989 | [Dungeon Master champion portrait (CMP)](formats/d/dungeon-master-portrait.md) | cmp | raster, game graphics, sprite or bitmap font | open tool |
 | ~1989 | [DynaCADD](formats/d/dynacadd.md) | dpt prt def fnt | vector, 3D model or scene | closed program only |
 | <=1989 | [Dynamix pictures (BMP, SCR)](formats/d/dynamix-bmp.md) | bmp scr blk map | raster, game graphics, sprite or bitmap font | open tool |
@@ -592,6 +592,7 @@
 | 1989 | [FLI Graph](formats/f/fli-graph.md) | bml fli | raster | open tool |
 | ~1989 | [FRA (Fractint)](formats/f/fra-fractint.md) | fra | raster | open tool |
 | 1989 | [Game Boy tile data (2bpp)](formats/g/game-boy-tile-data.md) | 2bpp 1bpp gb tilemap attrmap pal | game graphics, sprite or bitmap font | open tool |
+| <=1989 | [GrafTool slide](formats/g/graftool-slide.md) | scf | vector | original software |
 | 1989 | [Graph Saurus](formats/g/graph-saurus.md) | sr5 sr6 sr7 sr8 srs sri gl5 gl7 gl8 gls pl5 pl7 | raster | open tool |
 | <=1989 | [GraphOn compressed raster](formats/g/graphon-compressed-raster.md) | go | raster | nothing found |
 | ~1989 | [ICN (FM Towns)](formats/i/icn-fm-towns.md) | icn | raster | open tool |
@@ -640,7 +641,7 @@
 | <=1989 | [TeX virtual font (VF)](formats/t/tex-virtual-font.md) | vf | document, catalogue or container | open tool |
 | 1989 | [TheDraw COM File](formats/t/thedraw-com-file.md) | com | text or character art | open tool |
 | 1989 | [tUME map](formats/t/tume-map.md) | map | game graphics, sprite or bitmap font | open tool |
-| 1989 | [TypeStyler](formats/t/typestyler.md) | tsdx tsx | vector | closed program only |
+| 1989 | [TypeStyler](formats/t/typestyler.md) | tsdx tsx | vector | original software |
 | <=1989 | [UltraCard stack](formats/u/ultracard-stack.md) |  | document, catalogue or container | original software |
 | ~1989 | [UltraDesign drawing](formats/u/ultradesign-drawing.md) | uvw ulb | vector | nothing found |
 | 1989 | [Vivid scene](formats/v/vivid-scene.md) | v vc vo vs | 3D model or scene | open tool |
@@ -653,6 +654,7 @@
 | <=1989 | [YBM](formats/y/ybm.md) | bm | raster | library |
 | <=1989 | [Zenographics Mirage picture](formats/z/zenographics-mirage.md) | ima zgm | vector | nothing found |
 | ~1990 | [3D Studio 2D shape](formats/0-9/3d-studio-2d-shape.md) | shp | vector | closed program only |
+| <=1990 | [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md) | af3 abc af2 aft afp afw | vector | closed program only |
 | <=1990 | [Adobe TypeAlign document](formats/a/adobe-typealign-document.md) | tal | vector | original software |
 | <=1990 | [AdTech perfectfax](formats/a/adtech-perfectfax.md) | f01 adt | fax or scanned page | closed program only |
 | <=1990 | [AGOS graphics (VGA)](formats/a/agos-vga.md) | vga out pkd | raster, game graphics, sprite or bitmap font | open tool |
@@ -737,7 +739,6 @@
 | ?1990 | [Gephard Hires Graphics](formats/g/gephard-hires-graphics.md) | ghg | raster | open tool |
 | ~1990 | [GOCA (IBM MO:DCA graphics object)](formats/g/goca-ibm-mo-dca-graphics-object.md) | goca | vector | open tool |
 | <=1990 | [Gould scanner image](formats/g/gould-scanner-image.md) | gould | raster | library |
-| <=1990 | [GrafTool slide](formats/g/graftool-slide.md) | scf | vector | original software |
 | ?1990 | [GRFX](formats/g/grfx.md) | grfx grf | raster | open tool |
 | 1990 | [GROB](formats/g/grob.md) | grb gro | raster | open tool |
 | ?1990 | [GRS16](formats/g/grs16.md) | g16 | raster | closed program only |
@@ -915,7 +916,7 @@
 | 1991 | [Graphic Workshop self-displaying picture](formats/g/graphic-workshop-self-displaying-picture.md) | exe | raster | open tool |
 | 1991 | [GST ART](formats/g/gst-art.md) | art | vector | closed program only |
 | ~1991 | [GXF (Grid eXchange File)](formats/g/gxf-grid-exchange-file.md) | gxf | scientific or geospatial | open tool |
-| 1991 | [Harvard Draw](formats/h/harvard-draw.md) | hdw | vector | closed program only |
+| 1991 | [Harvard Draw](formats/h/harvard-draw.md) | hdw | vector | original software |
 | <=1991 | [Hires FLI Designer](formats/h/hires-fli-designer.md) | hfc | raster | open tool |
 | <=1991 | [HP Paintjet](formats/h/hp-paintjet.md) | pjxl pj | raster | library |
 | <=1991 | [HS2 (POSTERING)](formats/h/hs2-postering.md) | hs2 | raster | open tool |
@@ -939,7 +940,7 @@
 | <=1991 | [Lemmings graphics set (VGAGR and GROUND)](formats/l/lemmings-graphics-set.md) | dat | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | <=1991 | [Lemmings special picture (VGASPEC)](formats/l/lemmings-special-picture.md) | dat | game graphics, sprite or bitmap font, raster | open tool |
 | 1991 | [LEONARD's Sketch](formats/l/leonard-s-sketch.md) | ogf | vector | nothing found |
-| ~1991 | [Lotus Freelance presentation](formats/l/lotus-freelance-presentation.md) | prz mas pre | document, catalogue or container | closed program only |
+| ~1991 | [Lotus Freelance presentation](formats/l/lotus-freelance-presentation.md) | prz mas pre | document, catalogue or container | original software |
 | 1991 | [Macromedia Action! presentation](formats/m/macromedia-action.md) | acp act sta tpl | document, catalogue or container, animation | closed program only |
 | <=1991 | [MAKIchan Graphics](formats/m/makichan-graphics.md) | mag max mki | raster | open tool |
 | ~1991 | [Mapletown Network](formats/m/mapletown-network.md) | ml1 mx1 nl3 | raster | open tool |
@@ -1014,6 +1015,7 @@
 | ~1992 | [Applixware Graphics](formats/a/applixware-graphics.md) | ag | vector | nothing found |
 | <=1992 | [ARN (Astronomical Research Network)](formats/a/arn-astronomical-research-network.md) | arn | scientific or geospatial | unproven decoder only |
 | ?1992 | [Artisan ART](formats/a/artisan-art.md) | art | raster | closed program only |
+| <=1992 | [Arts & Letters graphics file](formats/a/arts-letters-graphics-file.md) | ged | vector | original software |
 | 1992 | [Astound presentation](formats/a/astound-presentation.md) | asd smp asv asn ast | document, catalogue or container, animation | closed program only |
 | ~1992 | [Async Professional Fax](formats/a/async-professional-fax.md) | apf | fax or scanned page | open tool |
 | ?1992 | [Atari ST Grafix GRX](formats/a/atari-st-grafix-grx.md) | grx | raster | open tool |
@@ -1034,7 +1036,8 @@
 | ?1992 | [CImage DSI](formats/c/cimage-dsi.md) | dsi | raster | unproven decoder only |
 | <=1992 | [Continuous Edge Graphic (CEG)](formats/c/continuous-edge-graphic.md) | ceg | raster | original software |
 | 1992 | [Corel Photo-Paint image](formats/c/corel-photo-paint-image.md) | cpt | raster | unproven decoder only |
-| 1992 | [CorelChart](formats/c/corelchart.md) | cch | vector | nothing found |
+| 1992 | [CorelChart](formats/c/corelchart.md) | cch | vector | original software |
+| <=1992 | [CorelDRAW two-colour patterns (BPT)](formats/c/coreldraw-pattern-list.md) | bpt | raster, document, catalogue or container | closed program only |
 | 1992 | [CorelSHOW presentation](formats/c/corelshow.md) | shw shr shb | document, catalogue or container | open tool |
 | <=1992 | [Dark Seed pictures (PIC, NSP, IMG)](formats/d/dark-seed-graphics.md) | pic nsp img pal | raster, game graphics, sprite or bitmap font | open tool |
 | 1992 | [DEFF (Data Exchange File Format)](formats/d/deff.md) | aci cri pdi | scientific or geospatial | open tool |
@@ -1067,10 +1070,11 @@
 | ?1992 | [GPFax](formats/g/gpfax.md) |  | fax or scanned page | open tool |
 | 1992 | [Graphic Workshop Thumbnail](formats/g/graphic-workshop-thumbnail.md) | thn | raster | open tool |
 | <=1992 | [GRN film (Microids)](formats/m/microids-grn.md) | grn | video | open tool |
+| <=1992 | [HiJaak vector graphic](formats/h/hijaak-vector-graphic.md) | pdw | vector | original software |
 | 1992 | [Hires-Bitmap](formats/h/hires-bitmap.md) | hbm hir hpi gih fgs | raster | open tool |
 | <=1992 | [HyperSPOT picture (TIX)](formats/h/hyperspot-tix.md) | tix | raster | original software |
 | <=1992 | [IBM 3852 Jetprinter raster](formats/i/ibm-3852-jetprinter.md) |  | raster | nothing found |
-| 1992 | [IDW (IntelliDraw)](formats/i/idw-intellidraw.md) | idw | vector | nothing found |
+| 1992 | [IDW (IntelliDraw)](formats/i/idw-intellidraw.md) | idw | vector | original software |
 | 1992 | [IFF YUVN](formats/i/iff-yuvn.md) | yuvn | raster | open tool |
 | <=1992 | [ILDA image data transfer format](formats/i/ilda-image-data-transfer-format.md) | ild ilda | vector, animation | library |
 | <=1992 | [Imagemaster film strip](formats/i/imagemaster-film-strip.md) | flm | raster, animation | library |
@@ -1125,7 +1129,7 @@
 | ?1992 | [Portfolio catalog](formats/p/portfolio-catalog.md) | fdb | document, catalogue or container | nothing found |
 | 1992 | [PowerAlbum](formats/p/poweralbum.md) | alb | document, catalogue or container | nothing found |
 | 1992 | [Print Artist](formats/p/print-artist.md) | gfx pa pra hcdx ban bc cal cer crf env gc lbl lth pc qot sgn dsy sbk gfs pts | raster, vector | closed program only |
-| ~1992 | [Print Shop Deluxe library](formats/p/print-shop-deluxe-library.md) | psg pbk pbr pcg prg | vector | nothing found |
+| <=1992 | [Print Shop Deluxe library](formats/p/print-shop-deluxe-library.md) | psg pbk pbr pcg prg | vector | original software |
 | ~1992 | [Print-Technik](formats/p/print-technik.md) | hir pir | raster | open tool |
 | ~1992 | [PrintPartner borders](formats/p/printpartner-borders.md) | bdr | icon or cursor | original software |
 | 1992 | [PROmotion (Macintosh)](formats/p/promotion-mac.md) | mw | animation | closed program only |
@@ -1243,7 +1247,7 @@
 | <=1993 | [Film of Innocent Until Caught and Guilty](formats/i/innocent-until-caught-film.md) | dat | animation | open tool |
 | 1993 | [FLI Profi](formats/f/fli-profi.md) | fpr | raster | open tool |
 | 1993 | [FLIP](formats/f/flip.md) | fbi | animation | open tool |
-| 1993 | [FloorPlan Plus/3D drawing](formats/f/floorplan-plus-3d-drawing.md) | fp3 | vector, 3D model or scene | nothing found |
+| 1993 | [FloorPlan Plus/3D drawing](formats/f/floorplan-plus-3d-drawing.md) | fp3 | vector, 3D model or scene | original software |
 | <=1993 | [FM Towns HEL](formats/f/fm-towns-hel.md) | hel | raster, animation | open tool |
 | 1993 | [Fontastic COM format](formats/f/fontastic-com-format.md) | com | text or character art | closed program only |
 | ~1993 | [Funny Paint](formats/f/funny-paint.md) | fun | raster | open tool |
@@ -1255,7 +1259,7 @@
 | <=1993 | [Graphic Works vector drawing (Data Becker)](formats/g/graphic-works-vector-drawing.md) | dvg klb | vector | nothing found |
 | <=1993 | [Halloween Harry tiles and sprites (CHR, HSB, ICO)](formats/h/halloween-harry-graphics.md) | chr hsb ico | raster, game graphics, sprite or bitmap font | open tool |
 | 1993 | [Hanzi Bitmap Font (HBF)](formats/h/hanzi-bitmap-font.md) | hbf | game graphics, sprite or bitmap font | open tool |
-| ~1993 | [HiJaak vector graphic](formats/h/hijaak-vector-graphic.md) | pdw | vector | closed program only |
+| <=1993 | [Harvard F/X drawing and effects](formats/h/harvard-f-x-drawing-and-effects.md) | hdp hfx | vector | original software |
 | 1993 | [HomeBrew / Gateworld icon](formats/h/homebrew-gateworld-icon.md) | hic | game graphics, sprite or bitmap font | nothing found |
 | 1993 | [HomeBrew / Gateworld palette](formats/h/homebrew-gateworld-palette.md) | hpa | document, catalogue or container | nothing found |
 | 1993 | [HomeBrew / Gateworld picture](formats/h/homebrew-gateworld-picture.md) | hpi | game graphics, sprite or bitmap font | nothing found |
@@ -1377,11 +1381,11 @@
 | 1993 | [ZMF (Zoner)](formats/z/zmf-zoner.md) | zmf | vector | open tool |
 | <=1993 | [Zone 66 graphics](formats/z/zone-66-graphics.md) | z66 | raster, game graphics, sprite or bitmap font | open tool |
 | <=1993 | [Zork PMV film](formats/z/zork-pmv.md) | pmv | video | open tool |
+| <=1994 | [3D Home Architect plan](formats/0-9/3d-home-architect-plan.md) | pl0 pl1 pl2 pl3 pl4 pb1 pb2 pb3 pb4 | vector, 3D model or scene | original software |
 | ~1994 | [3D Systems SLC](formats/0-9/3d-systems-slc.md) | slc | vector | closed program only |
 | <=1994 | [3DO cel and image files](formats/0-9/3do-cel.md) | cel anim imag img | raster, animation, game graphics, sprite or bitmap font | open tool |
 | <=1994 | [A/X-101 film](formats/a/ax-101-film.md) | bin | animation | open tool |
-| ~1994 | [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md) | af3 abc af2 aft afp afw | vector | closed program only |
-| ~1994 | [ABC SnapGraphics graph](formats/a/abc-snapgraphics-graph.md) | sg sgp sgw | vector | closed program only |
+| ~1994 | [ABC SnapGraphics graph](formats/a/abc-snapgraphics-graph.md) | sg sgp sgw | vector | original software |
 | <=1994 | [Actor98 PIC picture](formats/a/actor98-pic.md) | pic | raster | open tool |
 | 1994 | [AFNI BRIK / HEAD](formats/a/afni-brik-head.md) | BRIK HEAD | scientific or geospatial | open tool |
 | <=1994 | [American Laser Games film (MM)](formats/a/american-laser-games-mm.md) | mm | video | open tool |
@@ -1389,6 +1393,7 @@
 | <=1994 | [Arena font (FONT_x.DAT)](formats/a/arena-font.md) | dat | game graphics, sprite or bitmap font | open tool |
 | <=1994 | [Argonaut AVS (Creature Shock)](formats/a/argonaut-avs.md) | avs | animation, game graphics, sprite or bitmap font | open tool |
 | ~1994 | [ART (AOL compressed image)](formats/a/art-aol-compressed-image.md) | art | raster | open tool |
+| <=1994 | [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md) | yal | vector | original software |
 | <=1994 | [Atari ST GEMView MGF](formats/a/atari-st-gemview-mgf.md) | mgf | raster | original software |
 | <=1994 | [Before Dawn animation](formats/b/before-dawn-animation.md) | bdi bds 16 img | animation | closed program only |
 | <=1994 | [Blender file](formats/b/blender-blend.md) | blend blend1 | 3D model or scene, animation, document, catalogue or container | open tool |
@@ -1411,7 +1416,6 @@
 | <=1994 | [CIF pictures (The Elder Scrolls)](formats/e/elder-scrolls-cif.md) | cif | animation, game graphics, sprite or bitmap font | open tool |
 | ~1994 | [ColorViewSquash](formats/c/colorviewsquash.md) | rgb | raster | open tool |
 | 1994 | [CompuLog](formats/c/compulog.md) | cat dat | scientific or geospatial | nothing found |
-| <=1994 | [CorelDRAW two-colour patterns (BPT)](formats/c/coreldraw-pattern-list.md) | bpt | raster, document, catalogue or container | closed program only |
 | ~1994 | [Crayola ART](formats/c/crayola-art.md) | art | raster | closed program only |
 | <=1994 | [Crystal Rinal picture](formats/c/crystal-rinal-picture.md) |  | raster, game graphics, sprite or bitmap font | closed program only |
 | <=1994 | [Cyberia film (C93)](formats/c/cyberia-c93.md) | c93 | video | open tool |
@@ -1441,7 +1445,6 @@
 | 1994 | [Gifpress](formats/g/gifpress.md) | gps | raster | closed program only |
 | <=1994 | [God of Thunder tiles](formats/g/god-of-thunder-tiles.md) |  | raster, game graphics, sprite or bitmap font | open tool |
 | <=1994 | [Gunpaint](formats/g/gunpaint.md) | gun ifl | raster | open tool |
-| ~1994 | [Harvard F/X drawing and effects](formats/h/harvard-f-x-drawing-and-effects.md) | hdp hfx | vector | nothing found |
 | 1994 | [Harvard Spotlight presentation](formats/h/harvard-spotlight.md) | ply dtp | document, catalogue or container | original software |
 | 1994 | [Hires Interlace](formats/h/hires-interlace.md) | hlf | raster | open tool |
 | ?1994 | [Hires Manager](formats/h/hires-manager.md) | him | raster | open tool |
@@ -1633,7 +1636,7 @@
 | 1995 | [GodPaint](formats/g/godpaint.md) | god | raster | open tool |
 | <=1995 | [GRX font](formats/g/grx-font.md) | fnt fna | game graphics, sprite or bitmap font | library |
 | ~1995 | [Hamamatsu HIS](formats/h/hamamatsu-his.md) | his | scientific or geospatial | open tool |
-| <=1995 | [Harvard Montage album](formats/h/harvard-montage-album.md) | abx abm | document, catalogue or container | nothing found |
+| <=1995 | [Harvard Montage album](formats/h/harvard-montage-album.md) | abx abm | document, catalogue or container | original software |
 | ?1995 | [HF heightfield image](formats/h/hf-heightfield-image.md) | hf | raster | closed program only |
 | <=1995 | [HG picture](formats/h/hgs-hg-picture.md) | hg | raster | original software |
 | <=1995 | [Hi-Octane texture atlas](formats/h/hi-octane-texture-atlas.md) | dat tab | raster, game graphics, sprite or bitmap font, texture | nothing found |
@@ -1645,7 +1648,7 @@
 | 1995 | [Icon library (Easy Icons)](formats/i/icon-library-easy-icons.md) | icl | icon or cursor | open tool |
 | 1995 | [IFSAF fractal image](formats/i/ifsaf.md) | ifs | raster | original software |
 | ~1995 | [ImageMagick TXT pixel enumeration](formats/i/imagemagick-txt-pixel-enumeration.md) | txt | text or character art | library |
-| 1995 | [Infini-D scene and object library](formats/i/infini-d-scene.md) | ids id4 | 3D model or scene, animation | documentation only |
+| 1995 | [Infini-D scene and object library](formats/i/infini-d-scene.md) | ids id4 | 3D model or scene, animation | original software |
 | ~1995 | [INT95a](formats/i/int95a.md) | int | raster | open tool |
 | 1995 | [Interlace Graphics Editor](formats/i/interlace-graphics-editor.md) | ige | raster | open tool |
 | ~1995 | [JEOL TEM image](formats/j/jeol-tem-image.md) | dat img par | scientific or geospatial | open tool |
@@ -1791,7 +1794,7 @@
 | <=1996 | [Arcsoft Album/Slide Show](formats/a/arcsoft-album-slide-show.md) | abm sld | document, catalogue or container | closed program only |
 | 1996 | [ART (Duke Nukem 3D)](formats/a/art-duke-nukem-3d.md) | art | game graphics, sprite or bitmap font | open tool |
 | 1996 | [ArtWorx Data Format](formats/a/artworx-data-format.md) | adf | text or character art | open tool |
-| <=1996 | [ASAP WordPower presentation](formats/a/asap-wordpower.md) | asp | document, catalogue or container | closed program only |
+| <=1996 | [ASAP WordPower presentation](formats/a/asap-wordpower.md) | asp | document, catalogue or container | original software |
 | ?1996 | [Atari Falcon Music Compile 2 (RAGC)](formats/a/atari-falcon-music-compile-2.md) | ragc | raster | open tool |
 | ~1996 | [AutoFX PhotoGraphic Edges AFX](formats/a/autofx-photographic-edges-afx.md) | afx | raster | closed program only |
 | <=1996 | [BeBox screen dump](formats/b/bebox-screen-dump.md) |  | raster | open tool |
@@ -2473,7 +2476,7 @@
 | <=2000 | [CD Box Labeler Pro label](formats/c/cd-box-labeler-pro.md) | cbl cbp | document, catalogue or container | original software |
 | 2000 | [CHP!](formats/c/chp-kita.md) | chp | raster | original software |
 | ~2000 | [Corel 10 texture](formats/c/corel-10-texture.md) | tex | raster | open tool |
-| 2000 | [Corel R.A.V.E. animation (CLK)](formats/c/corel-rave.md) | clk | animation, vector | closed program only |
+| 2000 | [Corel R.A.V.E. animation (CLK)](formats/c/corel-rave.md) | clk | animation, vector | original software |
 | <=2000 | [Cosmi Business Card Maker (BCD)](formats/c/cosmi-business-card-maker.md) | bcd | document, catalogue or container | closed program only |
 | ~2000 | [CPA (PRISM)](formats/c/cpa-prism.md) | cpa | scientific or geospatial | open tool |
 | >=2000 | [Cybiko font](formats/c/cybiko-font.md) | cyf fnt fntz fnty | game graphics, sprite or bitmap font | open tool |
@@ -2608,6 +2611,7 @@
 | 2001 | [Embedded Vector Editor](formats/e/embedded-vector-editor.md) | eve eve.exe | vector | open tool |
 | <=2001 | [ERocket Skin](formats/e/erocket-skin.md) | skn | raster | open tool |
 | <=2001 | [FazeX FGP picture](formats/f/fazex-fgp.md) | fgp | raster | open tool |
+| <=2001 | [FloorPlan 3D plan](formats/f/floorplan-3d-plan.md) | bmf | vector, 3D model or scene | original software |
 | 2001 | [Freedesktop.org thumbnail](formats/f/freedesktop-thumbnail.md) | png | raster, document, catalogue or container | open tool |
 | 2001 | [FTEX (Independence War 2)](formats/f/ftex-independence-war-2.md) | ftc ftu | texture | library |
 | <=2001 | [Game Boy Advance tile](formats/g/game-boy-advance-tile.md) |  | game graphics, sprite or bitmap font | open tool |
@@ -2789,7 +2793,7 @@
 | <=2003 | [Cadifra UML Editor diagram](formats/c/cadifra-uml.md) | cdd | vector | closed program only |
 | 2003 | [CebraText](formats/c/cebratext.md) | ttx | text or character art | open tool |
 | <=2003 | [Cheetah3D scene (JAS)](formats/c/cheetah3d-jas.md) | jas | 3D model or scene, animation | open tool |
-| 2003 | [Corel Designer](formats/c/corel-designer.md) | des | vector | nothing found |
+| 2003 | [Corel Designer](formats/c/corel-designer.md) | des | vector | closed program only |
 | 2003 | [Debugmode Wink tutorial](formats/d/debugmode-wink.md) | wnk wtp wfc | animation, document, catalogue or container | closed program only |
 | 2003 | [Diagram Designer drawing and template palette](formats/d/diagram-designer.md) | ddd ddt | vector | open tool |
 | <=2003 | [Digital Monkey PKT picture](formats/d/digital-monkey-pkt.md) | pkt msk | raster | open tool |
@@ -4017,7 +4021,6 @@
 |  | [3D Editor scene (Acorn)](formats/0-9/3d-editor-acorn-scene.md) |  | 3D model or scene | closed program only |
 |  | [3D GameStudio terrain (HMP)](formats/0-9/3d-gamestudio-hmp.md) | hmp | 3D model or scene | open tool |
 |  | [3D Gaussian splats (KSPLAT)](formats/k/ksplat-gaussian-splats.md) | ksplat | 3D model or scene | open tool |
-|  | [3D Home Architect plan](formats/0-9/3d-home-architect-plan.md) | pl0 pl1 pl2 pl3 pb1 pb2 pb3 pb4 | vector, 3D model or scene | closed program only |
 |  | [3D Slicer colour table (CTBL)](formats/s/slicer-color-table.md) | ctbl txt csv tsv | scientific or geospatial | open tool |
 |  | [3D Tiles tile files](formats/0-9/3d-tiles.md) | b3dm i3dm pnts cmpt | 3D model or scene, scientific or geospatial | open tool |
 |  | [3DO stream](formats/0-9/3do-stream.md) | str film stream | video | open tool |
@@ -4189,7 +4192,6 @@
 |  | [Bakemonogatari Portable model (AMO)](formats/b/bakemonogatari-portable-amo.md) | amo | 3D model or scene | open tool |
 |  | [Ballad of Solar ZIMG texture](formats/b/ballad-of-solar-zimg.md) | zimg | raster, texture | open tool |
 |  | [Bandai Namco TXP texture package (NSTP, VTXP)](formats/b/bandai-namco-txp.md) | txp | texture | open tool |
-|  | [BannerMania font](formats/b/bannermania-font.md) | fnt | vector | closed program only |
 |  | [BarTender document](formats/b/bartender-label.md) | btw | document, catalogue or container | closed program only |
 |  | [Barudan DAT embroidery](formats/b/barudan-dat-embroidery.md) | dat | vector | open tool |
 |  | [Barudan DSB embroidery](formats/b/barudan-dsb-embroidery.md) | dsb t03 | vector | open tool |
@@ -4529,7 +4531,7 @@
 |  | [EVA (HP palmtop animation)](formats/h/hp-palmtop-eva.md) | eva | animation, video | open tool |
 |  | [Event Horizons MOV film](formats/e/event-horizons-mov.md) | mov | animation | open tool |
 |  | [Evil Dead mesh (PC_MESH)](formats/e/evil-dead-pc-mesh.md) | pc_mesh | 3D model or scene | open tool |
-|  | [Expert Home Design plan](formats/e/expert-home-design-plan.md) |  | vector | nothing found |
+|  | [Expert Home Design plan](formats/e/expert-home-design-plan.md) |  | vector | original software |
 |  | [Extra! for Windows snapshot](formats/e/extra-for-windows-snapshot.md) | pss psa | raster, document, catalogue or container | original software |
 |  | [Eye CSF bitmap](formats/e/eye-csf.md) | csf | raster | open tool |
 |  | [F&C ACD picture](formats/f/f-and-c-acd.md) | acd | raster | open tool |
@@ -4569,7 +4571,6 @@
 |  | [Flipper Zero bitmap](formats/f/flipper-zero-bitmap.md) | bm | raster, icon or cursor, animation | open tool |
 |  | [FLIR FFF](formats/f/flir-fff.md) | fff seq fcf csq | raster, scientific or geospatial | open tool |
 |  | [FLK film](formats/f/flk-lzw-film.md) | flk | animation | open tool |
-|  | [FloorPlan 3D plan](formats/f/floorplan-3d-plan.md) | bmf | vector, 3D model or scene | nothing found |
 |  | [FlossCross pattern (FCJSON)](formats/f/flosscross-fcjson.md) | fcjson | vector | closed program only |
 |  | [Fluke IS2 thermal image](formats/f/fluke-is2.md) | is2 | raster, scientific or geospatial, document, catalogue or container | library |
 |  | [Fluke IS3 thermal video](formats/f/fluke-is3.md) | is3 | video, scientific or geospatial | closed program only |
@@ -7252,6 +7253,7 @@
 - Digital Orthophoto Quadrangle: see [USGS DOQ](formats/u/usgs-doq.md)
 - Digital Publishing Suite folio: see [Adobe Folio](formats/a/adobe-folio.md)
 - Digital Research GEM resource: see [GEM resource file (RSC)](formats/g/gem-resource-rsc.md)
+- Digital Table Interchange Format: see [DTIF](formats/d/dtif.md)
 - Digital Terrain Image: see [Laser-Scan DTI](formats/l/laser-scan-dti.md)
 - DigitalPaper: see [Common Ground Digital Paper](formats/c/common-ground.md)
 - Dirac: see [Dirac and VC-2](formats/d/dirac-vc2.md)

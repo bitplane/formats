@@ -5,10 +5,10 @@ also_known_as: ["BPT"]
 kinds: ["raster", "document, catalogue or container"]
 extensions: ["bpt"]
 mime_types: []
-platforms: ["Windows"]
+platforms: ["Windows", "OS/2"]
 developers: ["Corel"]
-first_released: "<=1994"
-date_basis: "sourced limit: CorelDRAW 5"
+first_released: "<=1992"
+date_basis: "sourced limit: a file of August 1992 on the disc of CorelDRAW 2.5 for OS/2"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -45,6 +45,8 @@ No description was found. The layout below comes from the files themselves.
 ## Samples
 
 - [CorelDRAW 5](https://archive.org/details/CorelDraw5), first disc, folder `CUSTOM`: `CORELDRW.BPT` (51 patterns) and `CORELCHT.BPT` (6 patterns)
+- [CORELDRW.BPT](https://archive.org/download/coreldraw2.5foros2-cdrom/DRAW_OS2_CD.ISO/CORELDRW%2FCORELDRW.BPT) of 24 August 1992, from [CorelDRAW 2.5 for OS/2](https://archive.org/details/coreldraw2.5foros2-cdrom); 191,826 bytes, not opened
+- [coreldrw.bpt](https://archive.org/download/cd10_pgrm/cd10_pgrm.iso/Corel%2FGraphics10%2FCustom%2Fcoreldrw.bpt) from [CorelDRAW 10](https://archive.org/details/cd10_pgrm); 137,074 bytes, not opened. CorelDRAW 11 has a file of the same size
 
 ## Original software
 
@@ -93,5 +95,5 @@ None recorded yet.
 
 ## Sources
 
-- Date: the disc of [CorelDRAW 5](https://archive.org/details/CorelDraw5) (1994)
-- The layout: the two files of that disc
+- Date: the disc of [CorelDRAW 2.5 for OS/2](https://archive.org/details/coreldraw2.5foros2-cdrom)
+- The layout: the two files on the first disc of [CorelDRAW 5](https://archive.org/details/CorelDraw5)

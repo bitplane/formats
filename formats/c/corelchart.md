@@ -5,7 +5,7 @@ also_known_as: ["CCH"]
 kinds: ["vector"]
 extensions: ["cch"]
 mime_types: []
-platforms: ["Windows"]
+platforms: ["Windows", "OS/2"]
 developers: ["Corel"]
 first_released: "1992"
 date_basis: "sourced"
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: ["Q48806624"]
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["specification", "reverse engineering", "samples"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # CorelChart
@@ -41,6 +41,10 @@ As PRONOM lists them:
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| CorelCHART (Windows, OS/2; closed) | the program itself |
+
 No open reader for the full picture was found.
 
 ## Documentation
@@ -50,11 +54,16 @@ No open reader for the full picture was found.
 
 ## Samples
 
-None recorded yet.
+- Version 3: [ADVER.CCH](https://archive.org/download/coreldraw2.5foros2-cdrom/DRAW_OS2_CD.ISO/LIBRARY%2FCHART%2FSAMPLES%2FADVER.CCH), one of 301 on the disc of [CorelDRAW 2.5 for OS/2](https://archive.org/details/coreldraw2.5foros2-cdrom)
+- Version 5: [COMPUTER.CCH](https://archive.org/download/CorelDraw5/CorelDraw5_Disc1.iso/CHART%2FSAMPLES%2FCOMPUTER.CCH), one of 295 on the first disc of [CorelDRAW 5](https://archive.org/details/CorelDraw5)
 
 ## Original software
 
 - [CorelDRAW 4](https://archive.org/details/corel-corel-draw-4-4.0-1994-02-english-cd) (1994), for Windows
+- [CorelDRAW 5](https://archive.org/details/CorelDraw5) (1994), for Windows
+- [CorelDRAW 2.5 for OS/2](https://archive.org/details/coreldraw2.5foros2-cdrom), with files of 1992
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -73,11 +82,6 @@ CCH files have a [TIFF](../t/tiff.md) header, but are incompatible with the [TIF
 - Version 5 have the header values "`49 49 2A 00 56 FA 00 00 43 6F 72 65 6C 43 48 41 52 54 20 56 35 2E 30 00`" "CorelCHART V5.0".
 - Adobe also released a Chart program with the [Persuasion](https://fileformats.archiveteam.org/wiki/Persuasion) software, 3DF files have the same format at versions 3 & 4 of CorelCHART. Including a Mac version with big-endian `4D 4D` at BOF.
 
-#### Sample Files
-
-- [CorelCHART v3 Sample](https://archive.org/download/coreldraw2.5foros2-cdrom/DRAW_OS2_CD.ISO/LIBRARY%2FCHART%2FSAMPLES%2FADVER.CCH)
-- [CorelCHART version 5 sample file](https://archive.org/download/CorelDraw5/CorelDraw5_Disc1.iso/CHART%2FSAMPLES%2FCOMPUTER.CCH)
-
 ## Open questions and notes
 
 - The wiki says CorelCHART was dropped in 1994 with CorelDRAW 6. [Wikipedia](https://en.wikipedia.org/wiki/CorelDRAW) dates CorelDRAW 6 to 24 August 1995. PRONOM gives 1992 to 1994 for the time it was sold.
@@ -88,3 +92,4 @@ CCH files have a [TIFF](../t/tiff.md) header, but are incompatible with the [TIF
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CorelChart), CC0
 - <https://archive.org/details/corel-corel-draw-4-4.0-1994-02-english-cd>
 - <https://pronom.nationalarchives.gov.uk/x-fmt/310>
+- File lists of the discs of [CorelDRAW 2.5 for OS/2](https://archive.org/details/coreldraw2.5foros2-cdrom) and [CorelDRAW 5](https://archive.org/details/CorelDraw5)

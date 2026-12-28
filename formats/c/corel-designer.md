@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "reverse engineering"]
 ---
 
 # Corel Designer
@@ -26,7 +26,7 @@ Technical drawings from Corel DESIGNER. The program was [Micrografx Designer](..
 
 ## How to recognise it
 
-- Versions 10 to 12: the files start with `RIFF`, with `DES` and a letter for the version at 8
+- Versions 10 to 12: the files start with `RIFF`, with `DES` and a letter for the version at 8, then `vrsn`
 - Version X4 and later: a ZIP file whose first entry is named `mimetype`
 
 ## Versions and variants
@@ -52,6 +52,10 @@ From the ArchiveTeam wiki. The letters are at byte 8 of the RIFF file; from X4 o
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Corel DESIGNER, in CorelDRAW Technical Suite (Windows, closed) | the program itself; still sold |
+
 No open reader for the full picture was found.
 
 ## Documentation
@@ -67,11 +71,12 @@ No open reader for the full picture was found.
 
 ## Samples
 
-None recorded yet.
+- [Sample files](https://github.com/thorsted/PRONOM_Research/tree/1da3769e7a1c3596b0746edbaa9e67a271b8fd28/Submissions/Designer/Samples) in Tyler Thorsted's repository: `.des` files from versions 10, 10.5, 12, X4 to X7 and 2020 to 2022. Files with the ending `.ds4` in the same folder are of the older [Micrografx Draw](../m/micrografx-draw.md) kind
 
 ## Original software
 
-- Corel DESIGNER for Windows, sold as part of a CorelDRAW package. No old copy was found
+- Corel DESIGNER for Windows, sold as part of a CorelDRAW package. No old copy was found on its own
+- [CorelDRAW Technical Suite 2017](https://archive.org/details/corel-drawtechnical-suite-2017-installer-en-de-fr-it-nl-es-br-cz-pl-ru-ct-cs-jp-tr), the installer. That DESIGNER is in it follows from the name of the package; it was not opened
 - [Micrografx Designer 9](https://archive.org/details/designer9) (2001), the last version before Corel's; it writes the older `.dsf` files
 
 ## Related formats

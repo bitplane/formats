@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions"]
 ---
@@ -47,6 +47,7 @@ None found.
 ## Original software
 
 - In the same folders on that disc
+- Programs of the same name for other systems: [Expert 3D Home Design for Windows](https://archive.org/details/expert-3d-home-design-for-windows-1994) (1994) and [Expert Home Design for DOS](https://archive.org/details/expert-home-design), whose [manual](https://archive.org/details/expert-home-design-user-manual-expert-software) is there too. Whether they use this format is not known, and they were not opened
 
 ## Related formats
 

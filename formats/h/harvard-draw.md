@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
@@ -67,6 +67,7 @@ None recorded yet.
 
 ## Sources
 
+- [Lotus Magazine, November 1991](https://archive.org/details/lotus-magazine-v7i11), a notice about a copy from before the release
 - Date: <https://winworldpc.com/product/harvard-draw-for-win/10> (1991)
 - [COMPUTE!, December 1991](https://www.atarimagazines.com/compute/issue136/121_Harvard_Draw.php), a review
 - [TrID definitions](https://mark0.net/soft-trid-e.html): the definition for `.hdw`, from 28 files
