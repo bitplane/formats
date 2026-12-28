@@ -7,8 +7,8 @@ extensions: ["uv2", "wve", "tgq", "tgv"]
 mime_types: []
 platforms: ["DOS", "Windows", "PlayStation", "game consoles"]
 developers: ["Electronic Arts"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the [demo of Wing Commander: Prophecy](https://archive.org/details/WCPDEMO) is of December 1997; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) says that the game uses the format"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Electronic Arts TQI
@@ -47,11 +47,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [MPlayer samples: ea-wve](http://samples.mplayerhq.hu/game-formats/ea-wve/): `asceticVirtues.wve` and `networkBackbone.wve` from Alpha Centauri
 
 ## Original software
 
-None recorded yet.
+- [Wing Commander: Prophecy, demo](https://archive.org/details/WCPDEMO), Origin, December 1997, for Windows
+- [Sid Meier's Alpha Centauri, demo](https://archive.org/details/SidMeiersAlphaCentauri_1020), Firaxis, 1999, for Windows
 
 ## Related formats
 
@@ -90,7 +91,7 @@ The transform back is the one described on [Electronic Arts TGQ](../e/electronic
 
 ## Sources
 
-- Date: no source
+- Date: the [demo of Wing Commander: Prophecy](https://archive.org/details/WCPDEMO) is of December 1997; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) says that the game uses the format
 - [`eatqi.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/eatqi.c)
 - [`mpeg12.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/mpeg12.c)
 - [`eaidct.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/eaidct.c)

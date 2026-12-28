@@ -7,8 +7,8 @@ extensions: ["rpl"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Eidos"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the files of the [demo of Big Red Racing](https://archive.org/details/BigRedRacingDemo) are of March 1996"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Escape video (Eidos)
@@ -56,11 +56,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [MPlayer samples: rpl](http://samples.mplayerhq.hu/game-formats/rpl/): the folders `bigredracing-escape122` and `escape124`, with `ESCAPE.RPL` and `PYRAMID.RPL`
 
 ## Original software
 
-None recorded yet.
+- [Big Red Racing, demo](https://archive.org/details/BigRedRacingDemo), Eidos, March 1996, for DOS
+- [Tomb Raider](https://archive.org/details/TombRaiderOEMThrustmaster1997.iso), an edition of 1997 that came with Thrustmaster hardware, for DOS
+- [Tomb Raider II, demo](https://archive.org/details/TOMBRAI2), November 1997, for Windows
+- [Tomb Raider II](https://archive.org/details/TombRaiderIIStarringLaraCroftBySoldOutSoftware), a later cheap edition, for Windows
+- [Tomb Raider III, demo](https://archive.org/details/TombRaiderIiiAdventuresOfLaraCroftDemo), for Windows
+- [Joint Strike Fighter](https://archive.org/details/jointstrikefightereuropesoldoutsoftware), a later cheap edition, for Windows
 
 ## Related formats
 
@@ -173,7 +178,7 @@ For the usual 8 bits Y is multiplied by 4. U and V stand for these values: 20, 2
 
 ## Sources
 
-- Date: no source
+- Date: the files of the [demo of Big Red Racing](https://archive.org/details/BigRedRacingDemo) are of March 1996
 - [`escape.rs`](https://git.nihav.org/?p=nihav.git;a=blob;f=nihav-acorn/src/codecs/escape.rs)
 - [`escape124.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/escape124.c)
 - [`escape130.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/escape130.c)

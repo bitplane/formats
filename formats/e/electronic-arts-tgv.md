@@ -7,8 +7,8 @@ extensions: ["tgv"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Electronic Arts"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1995"
+date_basis: "sourced limit: the [demo of CyberMage](https://archive.org/details/cybermage-shareware-mission-us-1995-dos-2.03) is of 1995; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) says that the game uses the format"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Electronic Arts TGV
@@ -46,11 +46,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Demo of Privateer 2](https://archive.org/details/P2DEMO_201407): `MOVIES/ORIGIN.TGV`, `INTEL_S.TGV`, `HERMES_L.TGV`, `1_S.TGV` and others
+- [MPlayer samples: ea-tgv](http://samples.mplayerhq.hu/game-formats/ea-tgv/): films of several games
 
 ## Original software
 
-None recorded yet.
+- [Privateer 2: The Darkening, demo](https://archive.org/details/P2DEMO_201407), Origin, 1996, for DOS
+- [NBA Live 96](https://archive.org/details/NBA_Live_96_1996_Electronic_Arts), for DOS
+- [CyberMage: Darklight Awakening, demo](https://archive.org/details/cybermage-shareware-mission-us-1995-dos-2.03), Origin, 1995, for DOS
 
 ## Related formats
 
@@ -101,5 +104,5 @@ All bits are read from the lowest bit of a byte on, and a number has its lowest 
 
 ## Sources
 
-- Date: no source
+- Date: the [demo of CyberMage](https://archive.org/details/cybermage-shareware-mission-us-1995-dos-2.03) is of 1995; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) says that the game uses the format
 - [`eatgv.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/eatgv.c)

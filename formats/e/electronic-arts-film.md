@@ -7,8 +7,8 @@ extensions: ["wve", "uv", "uv2", "tgq", "tgv", "mad", "dct", "mpc", "cmv"]
 mime_types: []
 platforms: ["DOS", "Windows", "PlayStation", "game consoles"]
 developers: ["Electronic Arts"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1994"
+date_basis: "sourced limit: [NHL 95](https://archive.org/details/nhl-hockey-95-0mhz) is of 1994; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Electronic Arts film
@@ -53,11 +53,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Demo of Privateer 2](https://archive.org/details/P2DEMO_201407): `MOVIES/ORIGIN.TGV`, `INTEL_S.TGV` and others
+- [NHL 98](https://archive.org/details/nhl-98): `NHL98/VIDEO/ANA_HEBE.DCT`, `BOS_LACH.DCT` and others
+- [MPlayer samples: ea-mad](http://samples.mplayerhq.hu/game-formats/ea-mad/): films of Need for Speed 3 to 6
+- [MPlayer samples: ea-cmv](http://samples.mplayerhq.hu/game-formats/ea-cmv/): `TITLE.CMV` from NHL 95
 
 ## Original software
 
-None recorded yet.
+- [NHL 95](https://archive.org/details/nhl-hockey-95-0mhz), Electronic Arts, 1994, the CD-ROM, for DOS
+- [Privateer 2: The Darkening, demo](https://archive.org/details/P2DEMO_201407), Origin, 1996, for DOS
+- [Need for Speed II, demo](https://archive.org/details/NFS2SEA), 1997, for Windows
+- [Wing Commander: Prophecy, demo](https://archive.org/details/WCPDEMO), Origin, December 1997, for Windows
+- [NHL 98](https://archive.org/details/nhl-98), 1997, for Windows
+- [Need for Speed III: Hot Pursuit](https://archive.org/details/need-for-speed-iii-hot-pursuit-cdrom), 1998, for Windows
 
 ## Related formats
 
@@ -123,5 +131,5 @@ After an end block another part of the film can follow. FFmpeg looks for the nex
 
 ## Sources
 
-- Date: no source
+- Date: [NHL 95](https://archive.org/details/nhl-hockey-95-0mhz) is of 1994; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) names it
 - [`electronicarts.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/electronicarts.c)

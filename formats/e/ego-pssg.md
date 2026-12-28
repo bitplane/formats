@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["texture", "3D model or scene"]
 extensions: ["pssg"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Codemasters"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2011"
+date_basis: "sourced limit: the [disc of DiRT 3](https://archive.org/details/dirt-3_MDIR3CDEU00) is of May 2011"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "platform", "original software"]
+needs: ["date", "samples"]
 ---
 
 # PSSG (EGO engine)
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DiRT 3](https://archive.org/details/dirt-3_MDIR3CDEU00), Codemasters, May 2011, the disc for Windows
 
 ## Related formats
 
@@ -100,7 +100,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: the [disc of DiRT 3](https://archive.org/details/dirt-3_MDIR3CDEU00) is of May 2011
 - [`pssg.bt`](https://github.com/ptasev/Ego-Engine-Modding/blob/f3fe9ee0f6e8379c64bc4a29e1d1b586bba5d1c1/src/010%20Templates/pssg.bt)
 - [`PssgFile.cs`](https://github.com/ptasev/Ego-Engine-Modding/blob/f3fe9ee0f6e8379c64bc4a29e1d1b586bba5d1c1/src/EgoEngineLibrary/Graphics/Pssg/PssgFile.cs)
 - [`PssgTexture.cs`](https://github.com/ptasev/Ego-Engine-Modding/blob/f3fe9ee0f6e8379c64bc4a29e1d1b586bba5d1c1/src/EgoEngineLibrary/Graphics/Pssg/Elements/PssgTexture.cs)

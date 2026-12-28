@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Elf GP4 (GP4, ADA)
@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Words Worth](https://archive.org/details/words-worth-pc98), elf, 22 July 1993, for the PC-98. Whether it holds pictures of this kind was not checked
 
 ## Related formats
 

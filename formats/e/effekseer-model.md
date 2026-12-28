@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # Effekseer model
@@ -53,11 +53,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Cube.efkmodel](https://github.com/effekseer/Effekseer/blob/b5700082b49bc5f919610880dafddc90211a9a4e/Examples/Resources/Model/Cube.efkmodel), [block.efkmodel](https://github.com/effekseer/Effekseer/blob/b5700082b49bc5f919610880dafddc90211a9a4e/Dev/Cpp/Test/Resource/Model/block.efkmodel), [LongSword_Blade.efkmodel](https://github.com/effekseer/Effekseer/blob/b5700082b49bc5f919610880dafddc90211a9a4e/Release/Sample/01_Pierre02/Model/LongSword_Blade.efkmodel) and [ball2.efkmodel](https://github.com/effekseer/Effekseer/blob/b5700082b49bc5f919610880dafddc90211a9a4e/Release/Sample/01_Suzuki01/001_magma_effect/mqo/ball2.efkmodel) in the repository of the program
 
 ## Original software
 
-None recorded yet.
+- [Releases of the maker](https://github.com/effekseer/Effekseer/releases), all versions since 2015, among them 1.80.8, for Windows, macOS and Linux
+- [Effekseer 1.7.3.0](https://archive.org/details/effekseer-1.7.3.0-win), for Windows
 
 ## Related formats
 

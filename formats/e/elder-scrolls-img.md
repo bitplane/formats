@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # IMG picture (The Elder Scrolls)
@@ -55,11 +55,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Demo of Arena](https://archive.org/details/TheElderScrollsArena_1020): `A00.IMG` to `A06.IMG` and `TITLE.IMG`
+- [Demo of Daggerfall](https://archive.org/details/TheElderScrollsDaggerfall_1020): `ARENA2/AMAP00I0.IMG` and `BANK00I0.IMG`
 
 ## Original software
 
-None recorded yet.
+- [The Elder Scrolls: Arena, demo](https://archive.org/details/TheElderScrollsArena_1020), Bethesda Softworks, 1994, for DOS
+- [The Elder Scrolls: Arena 1.06](https://archive.org/details/arena-106), the floppy version that the maker gives away, for DOS
+- [The Elder Scrolls: Arena](https://archive.org/details/TheElderScrollsChapterOneArenaUSA), the CD-ROM
+- [The Elder Scrolls II: Daggerfall, demo](https://archive.org/details/TheElderScrollsDaggerfall_1020), 1996, for DOS
+- [The Elder Scrolls II: Daggerfall](https://archive.org/details/daggerfall_202001), 1996, for DOS
 
 ## Related formats
 

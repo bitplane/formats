@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Eltac and nothing was found. No site of the maker is known.
 
 ## Related formats
 

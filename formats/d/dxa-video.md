@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "platform"]
+needs: ["date", "samples", "platform"]
 ---
 
 # DXA film (The Feeble Files)
@@ -52,7 +52,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ScummVM Tools, `encode_dxa.cpp`](https://github.com/scummvm/scummvm-tools/blob/bb4c90c16c7ae7b081f5acdc11f7ff00819ff9ce/encode_dxa.cpp), the free program that packs films of games into DXA for ScummVM
+- [The Feeble Files](https://archive.org/details/the-feeble-files-uk-1999-win), the edition for Windows of 1999. On [disc 1 of a PC edition](https://archive.org/details/gcdef) the films are Smacker files, not DXA
 
 ## Related formats
 

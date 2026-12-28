@@ -7,8 +7,8 @@ extensions: ["ffn", "sfn", "xfn", "mfn"]
 mime_types: []
 platforms: ["Windows", "PlayStation", "PlayStation 2", "Xbox", "PlayStation Portable", "GameCube", "Wii", "Game Boy Advance"]
 developers: ["Electronic Arts"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the disc of [NHL 98](https://archive.org/details/nhl-98) has such files, the latest of 1997"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Electronic Arts font (FFN, SFN, XFN, MFN)
@@ -59,11 +59,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [NHL 98](https://archive.org/details/nhl-98): `NHL98/REQUIRED/FONT.FFN`, `GAMEFNT1.FFN`, `HUGENUMS.FFN`, `M7.FFN`, `SMALL.FFN` and `EURO10BI.FFN`
 
 ## Original software
 
-None recorded yet.
+- [NHL 98](https://archive.org/details/nhl-98), 1997, for Windows
+- [SSX](https://archive.org/details/ssx-usa), for the PlayStation 2
+- [NHL 2000, demo](https://archive.org/details/NHL2000), 1999, for Windows
 
 ## Related formats
 
@@ -125,7 +127,7 @@ So an entry has 11, 12 or 16 bytes.
 
 ## Sources
 
-- Date: no source
+- Date: the disc of [NHL 98](https://archive.org/details/nhl-98) has such files, the latest of 1997
 - EA Font Manager: [`ea_font_file.py`](https://github.com/bartlomiejduda/EA-Font-Manager/blob/5ae9b17ef02b0a630697208e29620f0f59ff2ccf/src/EA_Font/ea_font_file.py), [`dir_entry.py`](https://github.com/bartlomiejduda/EA-Font-Manager/blob/5ae9b17ef02b0a630697208e29620f0f59ff2ccf/src/EA_Font/dir_entry.py), [`constants.py`](https://github.com/bartlomiejduda/EA-Font-Manager/blob/5ae9b17ef02b0a630697208e29620f0f59ff2ccf/src/EA_Font/constants.py), [`common_ea_dir.py`](https://github.com/bartlomiejduda/EA-Font-Manager/blob/5ae9b17ef02b0a630697208e29620f0f59ff2ccf/src/EA_Font/common_ea_dir.py)
 - [Template for a hex editor](https://github.com/bartlomiejduda/Tools/blob/7f7ce0095177186f61635c70153d746dac9f23d5/Binary%20Templates/EA_FONT_SFN_FFN_XFN_MFN.bt)
 - [Reverse Engineering Wiki](https://rewiki.miraheze.org/wiki/EA_FFN_SFN_Font)

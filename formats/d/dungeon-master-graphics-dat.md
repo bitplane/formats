@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Dungeon Master GRAPHICS.DAT
@@ -59,7 +59,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dungeon Master](https://archive.org/details/001008-DungeonMaster), FTL Games, 1989, floppy image for DOS
+- [Dungeon Master, Sharp X68000](https://archive.org/details/dungeon_master_1989_ftl_disk_1_x68k), 1989, disk 1
+- [Dungeon Master, Apple IIGS](https://archive.org/details/a2gs_Dungeon_Master_1989_FTL_a), 1989
+- [Dungeon Master II: The Legend of Skullkeep](https://archive.org/details/003093-DungeonMaster2TheLegendOfSkullkeep), 1994, floppy images for DOS
 
 ## Related formats
 

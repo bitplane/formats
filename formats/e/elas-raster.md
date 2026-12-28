@@ -7,8 +7,8 @@ extensions: ["elas"]
 mime_types: []
 platforms: []
 developers: ["NASA"]
-first_released: "~1980"
-date_basis: "unsourced estimate"
+first_released: "<=1981"
+date_basis: "sourced limit: [NASA's report on the program](https://archive.org/details/NASA_NTRS_Archive_19820014705) is of September 1981; our estimate without a source: about 1980"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for ELAS and had only reports by NASA, such as those of [1981](https://archive.org/details/NASA_NTRS_Archive_19820014705) and [1991](https://archive.org/details/NASA_NTRS_Archive_19920013473).
 
 ## Related formats
 
@@ -66,5 +66,5 @@ GDAL's change log lists ELAS among the raster drivers taken out in version 3.11.
 
 ## Sources
 
-- Date: no source
+- Date: [NASA's report on the program](https://archive.org/details/NASA_NTRS_Archive_19820014705) is of September 1981; our estimate without a source: about 1980
 - [gdal: `NEWS.md`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/NEWS.md)

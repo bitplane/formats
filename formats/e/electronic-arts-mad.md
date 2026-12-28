@@ -7,8 +7,8 @@ extensions: ["mad"]
 mime_types: []
 platforms: ["Windows", "PlayStation 2", "game consoles"]
 developers: ["Electronic Arts"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1998"
+date_basis: "sourced limit: [Need for Speed III](https://archive.org/details/need-for-speed-iii-hot-pursuit-cdrom) is of 1998; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) says that it uses the format"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "platform"]
+needs: ["date", "documentation", "platform"]
 ---
 
 # Electronic Arts MAD
@@ -49,11 +49,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [MPlayer samples: ea-mad](http://samples.mplayerhq.hu/game-formats/ea-mad/): `NFS3Title.mad`, `NFS4Demo1.mad`, `NFS5Ch6.mad`, `NFS6LogoE.mad`, `THX_logo.mad` and others
 
 ## Original software
 
-None recorded yet.
+- [Need for Speed III: Hot Pursuit](https://archive.org/details/need-for-speed-iii-hot-pursuit-cdrom), 1998, for Windows
+- [Need for Speed: Hot Pursuit 2, demo](https://archive.org/details/nfs-hot-pursuit-2-demo), October 2002, for Windows
+- [Demos of Need for Speed](https://archive.org/details/need-for-speed-demo-coll-windows), a collection for Windows, with the demo of the third part
+- [FIFA 99, German demo](https://archive.org/details/fifa-99-demo-windows-ger), for Windows
 
 ## Related formats
 
@@ -104,6 +107,6 @@ The transform back is the one described on [Electronic Arts TGQ](../e/electronic
 
 ## Sources
 
-- Date: no source
+- Date: [Need for Speed III](https://archive.org/details/need-for-speed-iii-hot-pursuit-cdrom) is of 1998; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) says that it uses the format
 - [`eamad.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/eamad.c)
 - [`eaidct.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/eaidct.c)

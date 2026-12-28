@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Earthsiege DBM, DBA and DCI bitmaps
@@ -59,7 +59,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Earthsiege, demo](https://archive.org/details/esdemo-eng), Dynamix, December 1994, for DOS
+- [Earthsiege](https://archive.org/details/earthsiege-1996-sierra-online-ms-dos-cd-rom), the CD-ROM in the edition of 1996, for DOS, with a demo of Earthsiege 2
+- [Earthsiege 2](https://archive.org/details/earthsiege2-dynamixsierra-pc), 1996, for Windows
+
+The files stand inside the `.VOL` archives of the games.
 
 ## Related formats
 

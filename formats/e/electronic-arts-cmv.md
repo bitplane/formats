@@ -7,8 +7,8 @@ extensions: ["cmv"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Electronic Arts"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1994"
+date_basis: "sourced limit: [NHL 95](https://archive.org/details/nhl-hockey-95-0mhz) is of 1994; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) says that it uses the format"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Electronic Arts CMV
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [MPlayer samples: ea-cmv](http://samples.mplayerhq.hu/game-formats/ea-cmv/): `TITLE.CMV` from NHL 95
 
 ## Original software
 
-None recorded yet.
+- [NHL 95](https://archive.org/details/nhl-hockey-95-0mhz), Electronic Arts, 1994, the CD-ROM, for DOS
+- [NHL 95](https://archive.org/details/msdos_NHL_95_1994), 1994, for DOS; its file list shows no `.CMV` film
 
 ## Related formats
 
@@ -100,5 +101,5 @@ The byte of a copy holds the way to go: x = lower half − 7, y = upper half −
 
 ## Sources
 
-- Date: no source
+- Date: [NHL 95](https://archive.org/details/nhl-hockey-95-0mhz) is of 1994; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) says that it uses the format
 - [`eacmv.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/eacmv.c)

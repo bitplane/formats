@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Eternity SGF picture
@@ -50,7 +50,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Changed copy: Shinsetsu Ryouki no Ori](https://archive.org/details/shinsetsu-ryouki-no-ori), Caligula, 2004, for Windows. By its description it was patched for newer and for non-Japanese versions of Windows; no unchanged copy was found. Whether it holds pictures of this kind was not checked
+- [Changed copy: Shinsetsu Ryouki no Ori 2](https://archive.org/details/shinsetsu-ryouki-no-ori-2), 2009, changed in the same way
 
 ## Related formats
 

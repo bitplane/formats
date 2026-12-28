@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for the maker, and one web search was made. The [maker's site](https://www.emake3d.com/) shows its printers but no download of a program on the pages looked at.
 
 ## Related formats
 

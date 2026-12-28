@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # ShareData ESI font
@@ -47,11 +47,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Jeopardy!](https://archive.org/details/sharedatajeopardy5.25floppy): `MICPRINT.ESI` and `MONO.ESI`
+- [Family Feud](https://archive.org/details/msdos_Family_Feud_1987): `famifeud/MICPRINT.ESI` and `famifeud/MONO.ESI`
+- [Tracon](https://archive.org/details/msdos_Tracon_Air_Traffic_Control_Simulator_1989): `TraconAi/TRACON.ESI`
 
 ## Original software
 
-None recorded yet.
+- [Jeopardy!](https://archive.org/details/sharedatajeopardy5.25floppy), ShareData, 1987, for DOS
+- [Family Feud](https://archive.org/details/msdos_Family_Feud_1987), ShareData, 1987, for DOS
+- [Tracon](https://archive.org/details/msdos_Tracon_Air_Traffic_Control_Simulator_1989), Wesson International, 1989, for DOS
+- [Sesame Street: First Writer](https://archive.org/details/FIRSTWRITER), 1989, for DOS
 
 ## Related formats
 

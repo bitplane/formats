@@ -55,7 +55,7 @@ No description by Elna was found.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Elna and nothing fitting was found. The maker's [page of updates of 2001](https://web.archive.org/web/20010301210455/http://www.elna.com/updates/updates.html) has only DreamVision and EnVision, which use other formats. One web search named the programs Xquisit II and Xpressive II but gave no copy.
 
 ## Related formats
 

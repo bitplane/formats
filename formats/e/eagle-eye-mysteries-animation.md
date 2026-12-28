@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Eagle Eye Mysteries animation (ANM)
@@ -50,11 +50,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [CD-ROM with Peter Pan](https://archive.org/details/eagle-eye-mysteries-peter-pan-cd): `BOLT.ANM`, `TITLE.ANM` and `SCRAPBK.ANI`
+- [Eagle Eye Mysteries in London](https://archive.org/details/msdos_Eagle_Eye_Mysteries_in_London_1994): `eagle2/BOLT.ANM` and `eagle2/MOVIE.ANM`
+- [CD-ROM with Scooter's Magic Castle](https://archive.org/details/SCOOTCD): `BOLT.ANM`, `MOVIE.ANM`, `SCRAP.ANM`, `TRAVEL00.ANM` and others
 
 ## Original software
 
-None recorded yet.
+- [Eagle Eye Mysteries, with Peter Pan](https://archive.org/details/eagle-eye-mysteries-peter-pan-cd), the CD-ROM of 1994, for DOS
+- [Eagle Eye Mysteries](https://archive.org/details/eagle-eye-mysteries), 1993, for DOS
+- [Eagle Eye Mysteries in London](https://archive.org/details/msdos_Eagle_Eye_Mysteries_in_London_1994), 1994, for DOS
+- [Eagle Eye Mysteries, with Scooter's Magic Castle](https://archive.org/details/SCOOTCD), the CD-ROM of 1994, for DOS
 
 ## Related formats
 

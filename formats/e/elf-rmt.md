@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # elf AI6WIN RMT
@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Elf in Wonderland](https://archive.org/details/elf-in-wonderland), elf, August 2011, a game that the maker gave away, for Windows. Whether it holds files of this kind was not checked
 
 ## Related formats
 

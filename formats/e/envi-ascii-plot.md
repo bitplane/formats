@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["txt", "asc"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["NV5 Geospatial Solutions"]
 first_released: ""
 date_basis: "no source"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # ENVI ASCII plot file
@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [ENVI 3.1](https://archive.org/details/1998-envi-31), Research Systems, 1998, for Windows, with IDL 5.1.1. Whether this version already saved such files was not checked
 
 ## Related formats
 

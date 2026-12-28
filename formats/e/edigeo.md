@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # EDIGéO
@@ -46,14 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [ogredigeodatasource.cpp](https://github.com/OSGeo/gdal/blob/d9e7fa1d62b59ead99e2ed80ad85f69f34937e52/ogr/ogrsf_frmts/edigeo/ogredigeodatasource.cpp), GDAL's reader. The description here is taken from it
 - The standard is AFNOR Z 52000. The French land register offers a copy on its site, which couldn't be opened
+- [Standard EDIGéO of the land register, version 1.3](https://static.data.gouv.fr/resources/plan-cadastral-informatise/20250825-085949/standard-edigeo-modifie-2025-f-v1.3.pdf), 2025, in French, linked from [the page of the land register](https://cadastre.data.gouv.fr/datasets/plan-cadastral-informatise) (the PDF was not checked: its site refuses automated readers)
 
 ## Samples
 
-None recorded yet.
+- [Test files of GeoTools](https://github.com/geotools/geotools/tree/affa340d16681f1bb78673d23fb38a6c1eb2b38a/modules/unsupported/edigeo/src/test/resources/org/geotools/data/edigeo/test-data): one data set of the land register, `E000AB01.THF` with `EDAB01S1.VEC`, `EDAB01SE.GEO` and others
+- [The whole French land register](https://cadastre.data.gouv.fr/data/dgfip-pci-vecteur/2026-09-01/edigeo/feuilles/) in this format, state of September 2026 (not checked: the site refuses automated readers)
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for EDIGéO and nothing fitting was found. Many programs write this standard form. The best known source of files is the French land register.
 
 ## Related formats
 

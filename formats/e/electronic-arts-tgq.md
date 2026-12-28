@@ -7,8 +7,8 @@ extensions: ["tgq", "uv"]
 mime_types: []
 platforms: ["DOS", "PlayStation", "game consoles"]
 developers: ["Electronic Arts"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1997"
+date_basis: "sourced limit: the [demo of Need for Speed II](https://archive.org/details/NFS2SEA) is of 1997; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) says that it uses the format"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # Electronic Arts TGQ
@@ -46,11 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [MPlayer samples: ea-tgq-uv](http://samples.mplayerhq.hu/game-formats/ea-tgq-uv/): `TITLEAV_truncated.UV` and the folder `tgq`
 
 ## Original software
 
-None recorded yet.
+- [Need for Speed II, demo](https://archive.org/details/NFS2SEA), 1997, for Windows
+- [Darklight Conflict, demo](https://archive.org/details/dcdemo), 1997, for Windows
 
 ## Related formats
 
@@ -109,7 +110,7 @@ The transform back is the cosine transform of 8 × 8 in the quick form by Arai, 
 
 ## Sources
 
-- Date: no source
+- Date: the [demo of Need for Speed II](https://archive.org/details/NFS2SEA) is of 1997; the [list of games in the MultimediaWiki](https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats) says that it uses the format
 - [`eatgq.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/eatgq.c)
 - [`eaidct.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/eaidct.c)
 - [`aandcttab.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/aandcttab.c)

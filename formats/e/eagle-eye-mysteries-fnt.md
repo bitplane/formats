@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Eagle Eye Mysteries font (FNT)
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [CD-ROM with Peter Pan](https://archive.org/details/eagle-eye-mysteries-peter-pan-cd): `FONT.FNT` and `TINY.FNT`
+- [Eagle Eye Mysteries in London](https://archive.org/details/msdos_Eagle_Eye_Mysteries_in_London_1994): `eagle2/FONT.FNT`
+- [CD-ROM with Scooter's Magic Castle](https://archive.org/details/SCOOTCD): `FONT.FNT` and `TINY.FNT`
 
 ## Original software
 
-None recorded yet.
+- [Eagle Eye Mysteries, with Peter Pan](https://archive.org/details/eagle-eye-mysteries-peter-pan-cd), the CD-ROM of 1994, for DOS
+- [Eagle Eye Mysteries](https://archive.org/details/eagle-eye-mysteries), 1993, for DOS
+- [Eagle Eye Mysteries in London](https://archive.org/details/msdos_Eagle_Eye_Mysteries_in_London_1994), 1994, for DOS
+- [Eagle Eye Mysteries, with Scooter's Magic Castle](https://archive.org/details/SCOOTCD), the CD-ROM of 1994, for DOS
 
 ## Related formats
 

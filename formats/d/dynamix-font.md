@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Dynamix font
@@ -60,7 +60,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Rise of the Dragon](https://archive.org/details/000340-RiseOfTheDragon), Dynamix, floppy images, for DOS
+- [Betrayal at Krondor, demo](https://archive.org/details/msdos_KRONDORZ_shareware), Dynamix, for DOS
+- [Betrayal at Krondor 1.02](https://archive.org/details/betrayal-at-krondor-us-1996-dos-1.02-sierraoriginals), the CD-ROM of 1996, for DOS
+- [Front Page Sports: Football](https://archive.org/details/fpsf-92), 1992, the original disks, for DOS
 
 ## Related formats
 

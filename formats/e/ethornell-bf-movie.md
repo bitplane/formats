@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # BF_Movie frame sequence
@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Sen no Hatou, Tsukisome no Kouki, trial](https://august-soft.com/hatou/trial.html), August, 2016, the maker's page with the trial, for Windows
+- [Fortune Arterial, trial](https://august-soft.com/fa/download.html), August, 2011, the maker's page with the trial, for Windows
+- [Aokana: Four Rhythms Across the Blue at Steam](https://store.steampowered.com/app/1044620/Aokana__Four_Rhythms_Across_the_Blue/), Sprite, for Windows, for sale. Whether they hold films of this kind was not checked
 
 ## Related formats
 

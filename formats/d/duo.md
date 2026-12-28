@@ -84,7 +84,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for DUO and its author, whose [own site](http://ae.dhs.nu/) was looked at too. It lists his other programs but no drawing program for this format.
 
 ## Related formats
 

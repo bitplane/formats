@@ -39,7 +39,6 @@
 | 1979 | [Prestel and CEPT-3 videotex frame](formats/p/prestel-frame.md) | vtx bin pst cpt car | text or character art | closed program only |
 | 1980 | [Apple II character set (HRCG)](formats/a/apple-ii-hrcg-font.md) | set | game graphics, sprite or bitmap font | open tool |
 | 1980 | [CCITT Group 3](formats/c/ccitt-group-3.md) | g3 gp3 | fax or scanned page | library |
-| ~1980 | [ELAS raster (NASA Earth Resources Laboratory)](formats/e/elas-raster.md) | elas | scientific or geospatial | open tool |
 | 1980 | [Epson Printer Bitmaps](formats/e/epson-printer-bitmaps.md) |  | raster | open tool |
 | 1980 | [Gerber format](formats/g/gerber-format.md) | gbr | vector | open tool |
 | 1980 | [IGES](formats/i/iges.md) | igs iges | vector | open tool |
@@ -53,6 +52,7 @@
 | ~1980 | [ZMap Plus grid](formats/z/zmap-plus-grid.md) | dat | scientific or geospatial | open tool |
 | 1981 | [BBC Micro mode image](formats/b/bbc-micro-mode-image.md) | bb0 bb1 bb2 bb4 bb5 | raster | open tool |
 | ~1981 | [BSAVE Image](formats/b/bsave-image.md) | pic scn bsv cgx | raster | open tool |
+| <=1981 | [ELAS raster (NASA Earth Resources Laboratory)](formats/e/elas-raster.md) | elas | scientific or geospatial | open tool |
 | 1981 | [Flexible Image Transport System](formats/f/flexible-image-transport-system.md) | fits fts fit | scientific or geospatial | library |
 | <=1981 | [imPRESS (Imagen printer language)](formats/i/impress-imagen.md) | imp | raster, vector | documentation only |
 | 1981 | [PPDS (Personal Printer Data Stream)](formats/p/ppds-personal-printer-data-stream.md) |  | document, catalogue or container | nothing found |
@@ -1520,6 +1520,8 @@
 | <=1994 | [Duck video of Star Control II (3DO)](formats/s/star-control-2-duck-video.md) | duk hdr frm tbl | video | open tool |
 | 1994 | [DuneGraph](formats/d/dunegraph.md) | dc1 dg1 | raster | open tool |
 | <=1994 | [EGS-SpectraPaint stencil and palette](formats/s/spectrapaint-stencil.md) | stencil palette | raster | original software |
+| <=1994 | [Electronic Arts CMV](formats/e/electronic-arts-cmv.md) | cmv | video, animation | open tool |
+| <=1994 | [Electronic Arts film](formats/e/electronic-arts-film.md) | wve uv uv2 tgq tgv mad dct mpc cmv | video | open tool |
 | <=1994 | [Elf GP4 (GP4, ADA)](formats/e/elf-gp4.md) | gp4 ada | raster, animation | open tool |
 | ~1994 | [ENVI labelled raster](formats/e/envi-labelled-raster.md) | hdr img dat | scientific or geospatial | open tool |
 | 1994 | [EZ-Art Professional](formats/e/ez-art-professional.md) | eza | raster | open tool |
@@ -1718,6 +1720,7 @@
 | <=1995 | [Dynaware picture (PIF, PIF/II)](formats/d/dynaware-pif.md) | pif | raster | original software |
 | ~1995 | [ECAT7 PET volume](formats/e/ecat7-pet-volume.md) | v | raster | open tool |
 | <=1995 | [EGS RW24 picture (boot logo)](formats/e/egs-rw24-picture.md) |  | raster | original software |
+| <=1995 | [Electronic Arts TGV](formats/e/electronic-arts-tgv.md) | tgv | video, animation | open tool |
 | <=1995 | [emTeX font library (FLI)](formats/e/emtex-font-library.md) | fli | document, catalogue or container | open tool |
 | ?1995 | [FastSpr sprite file](formats/f/fastspr-sprite-file.md) |  | game graphics, sprite or bitmap font | open tool |
 | ~1995 | [FEI / Philips SEM IMG](formats/f/fei-philips-sem-img.md) | img | scientific or geospatial | open tool |
@@ -1987,6 +1990,7 @@
 | <=1996 | [EDGE Diagrammer](formats/e/edge-diagrammer.md) | edg | vector | original software |
 | ~1996 | [EFax](formats/e/efax.md) | efx | fax or scanned page | original software |
 | <=1996 | [ERDAS MapSheets map](formats/m/mapsheets-map.md) | mmp | document, catalogue or container | original software |
+| <=1996 | [Escape video (Eidos)](formats/e/eidos-escape.md) | rpl | video | open tool |
 | 1996 | [EVA](formats/e/eva.md) | eva | vector | original software |
 | 1996 | [Expression Design](formats/e/expression-design.md) | xpr design | vector | original software |
 | 1996 | [FBX](formats/f/fbx.md) | fbx | 3D model or scene, animation | open tool |
@@ -2201,6 +2205,9 @@
 | <=1997 | [ECC animation](formats/e/ecc-animation.md) | ecc | animation | closed program only |
 | <=1997 | [Ecchi image](formats/e/ecchi-image.md) | ecc | raster | closed program only |
 | <=1997 | [EGG and YQS video (Independence Day)](formats/i/independence-day-egg-yqs.md) | yqs egg | animation | open tool |
+| <=1997 | [Electronic Arts font (FFN, SFN, XFN, MFN)](formats/e/electronic-arts-font.md) | ffn sfn xfn mfn | game graphics, sprite or bitmap font, texture | open tool |
+| <=1997 | [Electronic Arts TGQ](formats/e/electronic-arts-tgq.md) | tgq uv | video | open tool |
+| <=1997 | [Electronic Arts TQI](formats/e/electronic-arts-tqi.md) | uv2 wve tgq tgv | video | open tool |
 | ~1997 | [Elf GPH](formats/e/elf-gph.md) | gph | raster | open tool |
 | 1997 | [Empty Picture](formats/e/empty-picture.md) |  | raster | open tool |
 | ~1997 | [EPOC AIF](formats/e/epoc-aif.md) | aif | icon or cursor | open tool |
@@ -2391,6 +2398,7 @@
 | <=1998 | [Dune 2000 font](formats/d/dune-2000-font.md) |  | game graphics, sprite or bitmap font | open tool |
 | <=1998 | [Dune 2000 R8 and R16](formats/d/dune-2000-r8.md) | r8 r16 | raster, game graphics, sprite or bitmap font | open tool |
 | 1998 | [ECW](formats/e/ecw.md) | ecw | scientific or geospatial | open tool |
+| <=1998 | [Electronic Arts MAD](formats/e/electronic-arts-mad.md) | mad | video | open tool |
 | <=1998 | [elf AI5WIN animation (S4, A)](formats/e/elf-ai5-animation.md) | s4 a | animation | open tool |
 | <=1998 | [EPF image (Nexus: The Kingdom of the Winds, Dark Ages)](formats/n/nexustk-epf.md) | epf | raster, game graphics, sprite or bitmap font, animation | open tool |
 | <=1998 | [Eroiica EIF](formats/e/eroiica-eif.md) | eif | fax or scanned page | unproven decoder only |
@@ -2702,6 +2710,7 @@
 | <=1999 | [Soul Reaver texture file (textures.big, textures.vq)](formats/s/soul-reaver-textures-big.md) | big vq | raster, texture | open tool |
 | <=1999 | [Sprite Artist sprite](formats/s/sprite-artist-sprite.md) | spr | game graphics, sprite or bitmap font | original software |
 | <=1999 | [SSChart page layout](formats/s/sschart-page.md) | ssc | vector | original software |
+| <=1999 | [Star Wars Episode I: Racer textures and sprites](formats/e/episode-1-racer-textures.md) | bin | raster, texture, game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | <=1999 | [Start Me Up model (HCR)](formats/s/start-me-up-hcr.md) | hcr | 3D model or scene | closed program only |
 | <=1999 | [Sun TAAC image](formats/s/sun-taac-image.md) | iff suniff taac vff | raster, scientific or geospatial | open tool |
 | <=1999 | [Superbike World Championship MTT textures](formats/s/superbike-mtt.md) | mtt | raster, texture, document, catalogue or container | open tool |
@@ -4346,6 +4355,7 @@
 | 2011 | [PlayStation GXT (Vita)](formats/p/playstation-gxt.md) | gxt | texture | open tool |
 | <=2011 | [PMesh model of the University of Edinburgh (OBJ)](formats/p/pmesh-edinburgh-obj.md) | obj | 3D model or scene | closed program only |
 | 2011 | [Procreate](formats/p/procreate.md) | procreate | raster | open tool |
+| <=2011 | [PSSG (EGO engine)](formats/e/ego-pssg.md) | pssg | texture, 3D model or scene | open tool |
 | <=2011 | [PWN points with normals](formats/p/pot-pwn.md) | pwn | 3D model or scene | closed program only |
 | <=2011 | [Reaction Engine model (G3D)](formats/r/reaction-engine-g3d.md) | g3d | 3D model or scene | closed program only |
 | <=2011 | [Rusty Hearts model (MGM)](formats/r/rusty-hearts-mgm.md) | mgm | 3D model or scene | open tool |
@@ -5461,13 +5471,6 @@
 |  | [EGN packed bitmap](formats/e/egn-bitmap.md) | egn | raster | open tool |
 |  | [Egon animation](formats/e/egon-animation.md) | egon | animation | original software |
 |  | [Electromask / Mann pattern generator (PAT)](formats/e/electromask-pat.md) | pat | vector | closed program only |
-|  | [Electronic Arts CMV](formats/e/electronic-arts-cmv.md) | cmv | video, animation | open tool |
-|  | [Electronic Arts film](formats/e/electronic-arts-film.md) | wve uv uv2 tgq tgv mad dct mpc cmv | video | open tool |
-|  | [Electronic Arts font (FFN, SFN, XFN, MFN)](formats/e/electronic-arts-font.md) | ffn sfn xfn mfn | game graphics, sprite or bitmap font, texture | open tool |
-|  | [Electronic Arts MAD](formats/e/electronic-arts-mad.md) | mad | video | open tool |
-|  | [Electronic Arts TGQ](formats/e/electronic-arts-tgq.md) | tgq uv | video | open tool |
-|  | [Electronic Arts TGV](formats/e/electronic-arts-tgv.md) | tgv | video, animation | open tool |
-|  | [Electronic Arts TQI](formats/e/electronic-arts-tqi.md) | uv2 wve tgq tgv | video | open tool |
 |  | [Elegoo GOO sliced model](formats/e/elegoo-goo.md) | goo prz | raster | open tool |
 |  | [elf AI5WIN GPX](formats/e/elf-gpx.md) | gpx | raster | open tool |
 |  | [elf AI5WIN mask (MSK)](formats/e/elf-msk.md) | msk | raster | open tool |
@@ -5503,7 +5506,6 @@
 |  | [Epson GL/2](formats/e/epson-gl2.md) |  | vector | library |
 |  | [ERDAS IMAGINE raw header](formats/e/erdas-imagine-raw.md) | raw bl bqw blw bpw | raster, scientific or geospatial | library |
 |  | [ERMaster diagram](formats/e/ermaster-erm.md) | erm | vector | open tool |
-|  | [Escape video (Eidos)](formats/e/eidos-escape.md) | rpl | video | open tool |
 |  | [Eschalon compressed font (ECMP)](formats/e/eschalon-compressed-font.md) | ecmp | font | original software |
 |  | [ESO-MIDAS image](formats/e/eso-midas-bdf.md) | bdf | raster, scientific or geospatial | original software |
 |  | [ESPN National Hockey Night texture](formats/e/espn-national-hockey-night-texture.md) | bin | texture | open tool |
@@ -6196,7 +6198,6 @@
 |  | [PSF2AMS font](formats/p/psf2ams-font.md) | com | game graphics, sprite or bitmap font | open tool |
 |  | [PSI-LOGIC font file](formats/p/psi-logic-fontfile.md) | drv | font | nothing found |
 |  | [PSM picture](formats/p/psm-png.md) | psm | raster | open tool |
-|  | [PSSG (EGO engine)](formats/e/ego-pssg.md) | pssg | texture, 3D model or scene | open tool |
 |  | [PSY image (PSY)](formats/p/psy-image.md) | psy | raster | closed program only |
 |  | [Psychonauts texture](formats/p/psychonauts-texture.md) | 1tx ppf | raster, texture, animation | open tool |
 |  | [PTGui project](formats/p/ptgui-project.md) | pts ptgbatch | document, catalogue or container | original software |
@@ -6374,7 +6375,6 @@
 |  | [STALCRAFT texture array](formats/s/stalcraft-texarr.md) | texarr | texture, document, catalogue or container | open tool |
 |  | [Star Stable Online model (PME)](formats/s/star-stable-pme.md) | pme | 3D model or scene | open tool |
 |  | [Star Stable Online PTE textures](formats/s/star-stable-pte.md) | pte | raster, texture | open tool |
-|  | [Star Wars Episode I: Racer textures and sprites](formats/e/episode-1-racer-textures.md) | bin | raster, texture, game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 |  | [StarCraft II map file (S2MV)](formats/s/starcraft-2-s2mv.md) | s2mv | game graphics, sprite or bitmap font | unproven decoder only |
 |  | [StarOffice chart](formats/s/starchart-chart.md) | sds | vector | original software |
 |  | [StarView Metafile](formats/s/starview-metafile.md) | svm | raster, vector | library |

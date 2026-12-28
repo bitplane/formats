@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["raster"]
 extensions: ["gph"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Elf"]
 first_released: "~1997"
 date_basis: "unsourced estimate"
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["elfGPHImage"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Elf GPH
@@ -52,7 +52,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- [Nonomura Byouin no Hitobito](https://archive.org/details/nonowin31), Silky's, the edition for Windows 3.1. Whether it holds pictures of this kind was not checked
 
 ## Related formats
 

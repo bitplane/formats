@@ -7,8 +7,8 @@ extensions: ["bin"]
 mime_types: []
 platforms: ["Windows", "Nintendo 64"]
 developers: ["LucasArts"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1999"
+date_basis: "sourced limit: the [CD-ROM of the game](https://archive.org/details/star-wars-episode-i-racer-v1.0.0-4-27-1999-lucasarts-cd) is of April 1999"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Star Wars Episode I: Racer textures and sprites
@@ -56,7 +56,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Star Wars Episode I: Racer, French demo](https://archive.org/details/star-wars-episode-i-racer-france-demo), LucasArts, 1999, for Windows
+- [Star Wars Episode I: Racer 1.0](https://archive.org/details/star-wars-episode-i-racer-v1.0.0-4-27-1999-lucasarts-cd), April 1999, the CD-ROM for Windows
+- [Star Wars Episode I: Racer at Steam](https://store.steampowered.com/app/808910/STAR_WARS_Episode_I_Racer/), for Windows, for sale
 
 ## Related formats
 
@@ -102,7 +104,7 @@ Each entry of the list of tiles has the width (2 bytes), the height (2 bytes) an
 
 ## Sources
 
-- Date: no source
+- Date: the [CD-ROM of the game](https://archive.org/details/star-wars-episode-i-racer-v1.0.0-4-27-1999-lucasarts-cd) is of April 1999
 - [swe1r-tools, `out_spriteblock.py`](https://github.com/OpenSWE1R/swe1r-tools/blob/239911513834e19d1530fc908b6dc40eabea25fc/out_spriteblock.py)
 - [swe1r-tools, `out_textureblock.py`](https://github.com/OpenSWE1R/swe1r-tools/blob/239911513834e19d1530fc908b6dc40eabea25fc/out_textureblock.py)
 - [swe1r-assets, `Sprite.cs`](https://github.com/akopetsch/swe1r-assets/blob/922ef535f6598a1330ff93d6b07258956f990b34/src/SWE1R.Assets.Blocks/SpriteBlock/Sprite.cs)

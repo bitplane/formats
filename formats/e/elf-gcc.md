@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # elf GCC (G24n, G24m, R24n, R24m)
@@ -57,7 +57,8 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Changed copy: Kawarazaki-ke no Ichizoku](https://archive.org/details/kawarazakike-no-ichizoku), elf, the edition of 2003 for Windows XP, with `GCC.ARC`. By its description it was made to run without an installation and patched for newer and for non-Japanese versions of Windows; no unchanged copy of this edition was found
+- [Kawarazaki-ke no Ichizoku](https://archive.org/details/Kawarazaki-ke_no_Ichizoku_Japan), elf, 1997, the CD-ROM for Windows 95. Whether it holds files of this kind was not checked
 
 ## Related formats
 

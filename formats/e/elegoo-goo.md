@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Elegoo GOO sliced model
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [SatelLite](https://www.elegoo.com/en-gb/pages/satellite-3d-slicer), Elegoo's own free program that prepares models for its resin printers (not checked: the site refuses automated readers)
 
 ## Related formats
 

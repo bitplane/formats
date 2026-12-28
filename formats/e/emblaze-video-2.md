@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for Emblaze and nothing fitting was found. The maker's site refuses automated readers, so it was not looked at.
 
 ## Related formats
 
