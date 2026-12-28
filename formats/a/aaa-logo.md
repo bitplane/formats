@@ -51,8 +51,9 @@ None recorded yet.
 ## Original software
 
 - [AAA Logo 1.10](https://archive.org/details/tucows_361033_AAA_Logo) for Windows, of October 2004. Whether this version already wrote `.bpr` files is not known
+- [AAA Logo, a later version](https://archive.org/details/AAALogo_201902): the archive holds the installer `Setup.exe` of February 2010 (8 MB). Its version number isn't given
 
-It was not opened for this page.
+None of them was opened for this page.
 
 ## Related formats
 

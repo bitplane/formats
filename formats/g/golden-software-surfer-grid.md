@@ -5,7 +5,7 @@ also_known_as: []
 kinds: ["scientific or geospatial"]
 extensions: ["grd"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["Golden Software"]
 first_released: "~1985"
 date_basis: "estimate, with a sourced limit of >=1983"
@@ -54,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-- Surfer, Golden Software, commercial
+- [Surfer 6](https://archive.org/details/surfer-6) (1996), five disks, and [Surfer 6.04](https://archive.org/details/SurferforWindowsVer604271997) (1997), for Windows
+- [Surfer 7](https://archive.org/details/surfer-7) (1999), a CD image
+- [Surfer 9](https://archive.org/details/surfer-9) (2009), the installer of version 9.1.352
+
+None of them was opened for this page. The maker sells the current version and has a [trial for 14 days](https://www.goldensoftware.com/products/surfer/).
 
 ## Related formats
 
@@ -72,4 +76,4 @@ None recorded yet.
 
 - Date: <https://en.wikipedia.org/wiki/Golden_Software>
 - [gdal: `doc/source/drivers/raster/gs7bg.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/gs7bg.rst)
-- [GDAL: `frmts/gsg`](https://github.com/OSGeo/gdal/tree/master/frmts/gsg)
+- [GDAL: `frmts/gsg`](https://github.com/OSGeo/gdal/tree/4fa84be0af2fa200b497b3084f7c554043bb47d7/frmts/gsg)

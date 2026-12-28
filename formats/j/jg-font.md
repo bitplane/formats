@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # JG vector font (FN0, FN1, FN2)
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None found. By Wikipedia the fonts were given away on the web in 1997, together with the paint program SUPER KiD FE.
+- JG 3.0 for the PC-98 is in the [Neo Kobe set](https://archive.org/details/NeoKobe-NecPc-98012017-11-17) at the Internet Archive: [the disks](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FJG%20Ver.%203.0%2FJG%20Ver.%203.0%20%5BFD%5D.zip) (11,041,338 bytes) and [extras](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FJG%20Ver.%203.0%2FJG%20Ver.%203.0%20%5Bextras%5D.zip) (3,717,155 bytes). Neither was opened for this page
+
+By Wikipedia the fonts were given away on the web in 1997, together with the paint program SUPER KiD FE.
 
 ## Related formats
 
@@ -91,6 +93,7 @@ In other numbers the low 11 bits are the value v. The highest bit of x tells how
 ## Sources
 
 - Date: [VFlib, `jg.c`](https://kakugawa.math.ryukoku.ac.jp/VFlib/src-browse/VFlib3-3.6.12/HTML/S/src%20jg.c.html), whose first version is dated 3 December 1996
+- [Neo Kobe set for the PC-98](https://archive.org/details/NeoKobe-NecPc-98012017-11-17): list of the files in `Utility.zip`
 - [`jg.h`](https://kakugawa.math.ryukoku.ac.jp/VFlib/src-browse/VFlib3-3.6.12/HTML/S/src%20jg.h.html)
 - [Technical guide of dviout and dviprt 2.43.2](https://www.ms.u-tokyo.ac.jp/~oshima/dviout/doszip/texjman.pdf)
 - [Wikipedia on Zeit](https://ja.wikipedia.org/wiki/%E3%83%84%E3%82%A1%E3%82%A4%E3%83%88)

@@ -66,6 +66,7 @@ By the page of JPIFV: 8 digital colours in planes, packed with run lengths. The 
 ## Open questions and notes
 
 - Which version of Dynapix wrote the format first. The program itself is older than the date above: [Hacker no. 1, September 1986](https://archive.org/details/hacker-no.-1-sepember-4th-1986), a Japanese magazine, has a Dynapix V system in a list, with the date 1 February 1986
+- In November 1991 Dynaware sold Dynacolor256, a board for 256 colours, only in sets with DYNAPERS 3, DYNAPIX 3 and DynaCAD2. Whether that Dynapix has a format of its own for 256 colours isn't known
 
 ## Sources
 
@@ -74,3 +75,4 @@ By the page of JPIFV: 8 digital colours in planes, packed with run lengths. The 
 - [PIF2BMP at Vector](https://www.vector.co.jp/soft/dos/art/se029529.html)
 - [Verbum, 1988](https://archive.org/details/verbum202unse)
 - [Hacker no. 1, September 1986](https://archive.org/details/hacker-no.-1-sepember-4th-1986)
+- [micomBASIC, November 1991](https://archive.org/details/micomBASIC_1991-11)

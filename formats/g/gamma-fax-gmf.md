@@ -48,6 +48,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), WordStar International, 1992: a table on pages 9-19 and 9-20 names the maker of each fax format, the ending of its files and the ending that WordStar wants
 - [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards": a review of the GammaFax NA
 - [Ardent Tool of Capitalism: GammaLink](https://ardent-tool.com/comms/Gammalink.html): the boards for Micro Channel PCs
+- [Microsoft Knowledge Base, article Q138548](https://infania.net/misc/kbarchive/kb/138/Q138548/index.html): how to set up the later boards CP, XP, CPi and XPi, with the names of their programs
+- [PC Magazine, 23 June 1987](https://archive.org/details/PC-Mag-1987-06-23), "PCs and Fax Get It Together": a review of the GammaFax system
 
 ## Samples
 

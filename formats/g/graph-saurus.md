@@ -1,14 +1,14 @@
 ---
 id: graph-saurus
 name: "Graph Saurus"
-also_known_as: []
+also_known_as: ["グラフサウルス"]
 kinds: ["raster"]
 extensions: ["sr5", "sr6", "sr7", "sr8", "srs", "sri", "gl5", "gl7", "gl8", "gls", "pl5", "pl7"]
 mime_types: []
-platforms: ["MSX"]
-developers: []
-first_released: "~1988"
-date_basis: "unsourced estimate"
+platforms: ["MSX2"]
+developers: ["Bit²"]
+first_released: "1989"
+date_basis: "sourced; version 1.0 of the program"
 registry_ids:
   just_solve: "Graph Saurus"
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: ["graphSaurus"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: []
 ---
 
 # Graph Saurus
 
-Graph Saurus is a paint program for the MSX2 computers. It has one format for each of the computer's graphics modes.
+Graph Saurus is a paint program for the MSX2 computers by Bit². Version 1.0 came out in November 1989, version 2.0 in 1991, and version 2.1 with a tool for interlaced pictures in July 1993. It has one format for each of the computer's graphics modes.
 
 ## How to recognise it
 
@@ -78,7 +78,12 @@ A decoder in [bitplane/datatypes](https://github.com/bitplane/datatypes/blob/a9a
 
 ## Original software
 
-None found yet.
+In the [TOSEC set for the MSX2](https://archive.org/details/MSX_MSX2_TOSEC_2012_04_23) at the Internet Archive:
+
+- [Graph Saurus 1.0](https://archive.org/download/MSX_MSX2_TOSEC_2012_04_23/MSX_MSX2_TOSEC_2012_04_23.zip/MSX%20MSX2%20%5BTOSEC%5D%2FMSX%20MSX2%20-%20Applications%20-%20%5BDSK%5D%20%28TOSEC-v2012-04-15_CM%29%2FGraph%20Saurus%20v1.0%20%281989%29%28Bit2%29%28JP%29.zip) (100,243 bytes)
+- Graph Saurus 2.0: [disk 1](https://archive.org/download/MSX_MSX2_TOSEC_2012_04_23/MSX_MSX2_TOSEC_2012_04_23.zip/MSX%20MSX2%20%5BTOSEC%5D%2FMSX%20MSX2%20-%20Applications%20-%20%5BDSK%5D%20%28TOSEC-v2012-04-15_CM%29%2FGraph%20Saurus%20v2.0%20%281991%29%28Bit2%29%28JP%29%28Disk%201%20of%202%29.zip) (139,256 bytes) and [disk 2](https://archive.org/download/MSX_MSX2_TOSEC_2012_04_23/MSX_MSX2_TOSEC_2012_04_23.zip/MSX%20MSX2%20%5BTOSEC%5D%2FMSX%20MSX2%20-%20Applications%20-%20%5BDSK%5D%20%28TOSEC-v2012-04-15_CM%29%2FGraph%20Saurus%20v2.0%20%281991%29%28Bit2%29%28JP%29%28Disk%202%20of%202%29.zip) (164,507 bytes)
+
+None of them was opened for this page. No copy of version 2.1 was found.
 
 ## Related formats
 
@@ -135,7 +140,8 @@ The colours of screens 5 to 7 are in a second file with the same name and `.pl5`
 
 ## Sources
 
-- Date: no source
+- Dates and maker: Generation MSX on [version 1.0](https://forums.generation-msx.nl/software/bitsup2/graph-saurus-graphic-tool-ver10/1344), [version 2.0](https://forums.generation-msx.nl/software/bit2/graph-saurus-graphic-tool-ver20/1560) and [version 2.1](https://forums.generation-msx.nl/software/bitsup2/graph-saurus-utility-v21-interlace-mode-plus/6267)
+- [TOSEC set for the MSX2](https://archive.org/details/MSX_MSX2_TOSEC_2012_04_23): list of its files
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Graph_Saurus), CC0
 - [recoil: `recoil.fu` line 8034](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8034)
 - [Notes on the format](https://github.com/uniskie/MSX_MISC_TOOLS/blob/c4e2fa61e5df0e1c2895ce2f19e8b0e8cd19b6c9/GSRLE/readme.md)

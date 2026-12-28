@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["zim"]
 opened_by: "open tool"
 status: researched
-needs: ["samples", "date", "original software"]
+needs: ["samples", "date"]
 ---
 
 # NEC PC-98 Z's Staff Kid98 (ZIM)
@@ -56,6 +56,7 @@ No written description of the layout was found.
 
 ## Original software
 
+- KiD98 3.0 is in the [Neo Kobe set for the PC-98](https://archive.org/details/NeoKobe-NecPc-98012017-11-17) at the Internet Archive in three copies: [the first](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FKiD98%20Ver.%203.0%2FKiD98%20Ver.%203.0%20%5BFD%5D.zip) (1,179,316 bytes), [set 1](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FKiD98%20Ver.%203.0%2FKiD98%20Ver.%203.0%20%5BFD%5D%20%5BSet%201%5D.zip) (1,086,773 bytes) and [set 2](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FKiD98%20Ver.%203.0%2FKiD98%20Ver.%203.0%20%5BFD%5D%20%5BSet%202%5D.zip) (1,198,042 bytes). None was opened for this page
 - [PC-98 Software and Games Compilation](https://archive.org/details/pc-98_compilation), at the Internet Archive, names a file `Zs Staff Kid98.rar` in its list. It was not opened
 
 ## Related formats
@@ -110,6 +111,7 @@ The result is four planes one after the other, each a quarter of the bytes. The 
 ## Sources
 
 - Date: no source
+- [Neo Kobe set for the PC-98](https://archive.org/details/NeoKobe-NecPc-98012017-11-17): list of the files in `Utility.zip`
 - [recoil: `recoil.fu` line 9807](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9807)
 - [BIN2IMG](https://www.vector.co.jp/soft/dos/art/se007627.html): `.B1`, `.R1`, `.G1` and `.E1`
 - [Picture Fan's list of formats](https://iooiau.net/picturefan/help/formats.html): `.BLK` and `.FRM`

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Actor98 PIC picture
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+A program called Actor98 is in the [Neo Kobe set for the PC-98](https://archive.org/details/NeoKobe-NecPc-98012017-11-17) at the Internet Archive, twice: [one copy](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FActor98%2FActor98%20%5BFD%5D.zip) (562,060 bytes) and [another](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FActor98%2FActor98%20%5BFD%5D%20%5BSet%201%5D.zip) (976,860 bytes). By its name it is the one that wrote these files, but neither was opened for this page.
 
 ## Related formats
 
@@ -86,9 +86,11 @@ A copy is taken from the same place in the row.
 
 ## Open questions and notes
 
+- Who made the program Actor98 wasn't found
 - The year is that of the oldest game named in the source of GARbro.
 - A search of public code found only ports of this reader.
 
 ## Sources
 
+- [Neo Kobe set for the PC-98](https://archive.org/details/NeoKobe-NecPc-98012017-11-17): list of the files in `Utility.zip`
 - [GARbro, `ImagePIC.cs`](https://github.com/crskycode/GARbro/blob/e5de6d7ce057dae3ad81eacb11824d8df3144656/Legacy/Grocer/ImagePIC.cs)

@@ -1,28 +1,28 @@
 ---
 id: fm-towns-mov2
 name: "FM Towns MOV2 movie"
-also_known_as: ["MOV2", "Ugoku Zansu movie"]
+also_known_as: ["MOV2", "Ugoku Zansu movie", "Ugoku Zansu (動くざんす)"]
 kinds: ["animation", "video"]
 extensions: ["mov"]
 mime_types: []
 platforms: ["FM Towns"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Hiroshi Toda"]
+first_released: "<=1991"
+date_basis: "sourced limit: the date of the author's manual"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
-  dexvert: []
+  dexvert: ["fmTownsMovieVideo"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date"]
 ---
 
 # FM Towns MOV2 movie
 
-A film for the Fujitsu FM Towns, made with MOVREC and shown with MOVPLAY. Each picture is a list of changes to the one before. Music is played from other files.
+A film for the Fujitsu FM Towns, made with MOVREC and shown with MOVPLAY. Both are free programs by Hiroshi Toda (戸田 浩); the system was later called Ugoku Zansu (動くざんす). Each picture is a list of changes to the one before. Music is played from other files.
 
 ## How to recognise it
 
@@ -30,31 +30,44 @@ The letters `MOV2` at the start.
 
 ## Versions and variants
 
-- `VD00` and `VD02` are related files with another layout, not described here
+- [V02](../f/fm-towns-v02.md) (`VD02`) and [V00](../f/fm-towns-v00.md) (`VD00`) are later films of the same system with another layout
 
 ## What opens it
 
 | Program | What it does |
 |---|---|
 | [dexvert](https://github.com/Sembiance/dexvert) | converts the pictures, without sound |
+| MOVPLAY, MOVPLAY2 (Hiroshi Toda and others, FM Towns) | play the films with their sound |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
+- [`UGOKU.DOC`](https://archive.org/download/fm-towns-free-software-collection-11/FM%20Towns%20Free%20Software%20Collection%2011.iso/T_OS%2FTOOL%2FUGOKU%2FUGOKU.DOC), manual of Ugoku Zansu V2.1 L11c by Hiroshi Toda, in Japanese: its last part gives the format byte by byte
+- [`MOVE.DOC`](https://archive.org/download/fm-towns-free-software-collection-4-disc-1/FM%20Towns%20Free%20Software%20Collection%204%20-%20Disc%201.iso/TODA%2FMOVE.DOC), the manual of the first version, October 1991, in Japanese, also with the format
+- Source code by the author: [`MOVPLAY.C`](https://archive.org/download/fm-towns-free-software-collection-4-disc-1/FM%20Towns%20Free%20Software%20Collection%204%20-%20Disc%201.iso/TODA%2FSRC%2FMOVPLAY.C) and [`MOVREC.C`](https://archive.org/download/fm-towns-free-software-collection-4-disc-1/FM%20Towns%20Free%20Software%20Collection%204%20-%20Disc%201.iso/TODA%2FSRC%2FMOVREC.C)
 - dexvert, [`fmTownsMovieVideo.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2avi/fmTownsMovieVideo/fmTownsMovieVideo.txt): description, with a reader beside it whose file says it was written by an AI program
 
 ## Samples
 
-None recorded yet.
+- [dexvert samples: fmTownsMovieVideo](https://sembiance.com/fileFormatSamples/video/fmTownsMovieVideo/), 8 files
+- [`TEJINA.MOV`](https://archive.org/download/fm-towns-free-software-collection-6/FM%20Towns%20Free%20Software%20Collection%206.iso/GRAPHICS%2FUGOKU%2FYASUKA%2FTEJINA.MOV) (23,960 bytes) and [`ANIME.MOV`](https://archive.org/download/fm-towns-free-software-collection-6/FM%20Towns%20Free%20Software%20Collection%206.iso/GRAPHICS%2FUGOKU%2FMASAKI%2FANIME.MOV) (27,821 bytes), FM Towns Free Software Collection 6
+- [`CUBE_C.MOV`](https://archive.org/download/fm-towns-free-software-collection-4-disc-1/FM%20Towns%20Free%20Software%20Collection%204%20-%20Disc%201.iso/TODA%2FCUBE_C.MOV) (208,341 bytes), made by the author, FM Towns Free Software Collection 4
 
 ## Original software
 
-None recorded yet.
+All are free programs on the FM Towns Free Software Collections:
+
+- The first version, October 1991, with MOVPLAY, MOVREC and their source: folder `TODA` of [Collection 4, disc 1](https://archive.org/details/fm-towns-free-software-collection-4-disc-1)
+- Ugoku Zansu V2.1 L11c, 1995: folder `T_OS/TOOL/UGOKU` of [Collection 11](https://archive.org/details/fm-towns-free-software-collection-11)
+- MOVPLAY2: folder `T_OS/MOVPLAY2` of [Collection 6](https://archive.org/details/fm-towns-free-software-collection-6)
+
+None of them was opened for this page.
 
 ## Related formats
 
-- [MVB film (FM Towns)](../f/fm-towns-mvb.md): another film of this computer
+- [MVB film (FM Towns)](../f/fm-towns-mvb.md): unpacked film of Fujitsu's LiveMovie
+- [V02](../f/fm-towns-v02.md) and [V00](../f/fm-towns-v00.md): later films of the same author
 
 ## Technical specification
 
@@ -117,11 +130,13 @@ Everything that isn't written stays as it was. Copies always read the last pictu
 
 ## Open questions and notes
 
-- This rests on one description. No search for a second one was made.
+- The layout above comes from dexvert's description. The head of the file and the kinds of blocks are also in the author's manual.
+- The author wrote that the method was printed in the magazine Oh!FM, August 1991, page 38.
 - Early players repeat a loop once more than later ones, and read the fields at 8 and 10. The file doesn't say which player it was made for.
 - The player is said to wait less than given if it can't keep up.
 
 ## Sources
 
-- Date: no source
+- Date: [`MOVE.DOC`](https://archive.org/download/fm-towns-free-software-collection-4-disc-1/FM%20Towns%20Free%20Software%20Collection%204%20-%20Disc%201.iso/TODA%2FMOVE.DOC), whose file is of 19 October 1991
+- [`UGOKU.DOC`](https://archive.org/download/fm-towns-free-software-collection-11/FM%20Towns%20Free%20Software%20Collection%2011.iso/T_OS%2FTOOL%2FUGOKU%2FUGOKU.DOC), Ugoku Zansu V2.1 L11c
 - [`fmTownsMovieVideo.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2avi/fmTownsMovieVideo/fmTownsMovieVideo.txt)

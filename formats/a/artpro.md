@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification", "samples", "original software", "reverse engineering"]
+needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
 
 # ArtPro
@@ -60,7 +60,10 @@ None recorded yet.
 
 ## Original software
 
+- [Art Pro 7.5](https://www.macintoshrepository.org/30568-art-pro-7-5) for Mac OS 8.0 to 9.0, at the Macintosh Repository (6.4 MB), dated 2004 there
 - Esko ArtPrinter and ArtPro+ Reader; not stated; viewer, free; the format owner's own
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -84,6 +87,7 @@ AP files begin with the ascii "`ArtW`"
 
 - Date: <http://fileformats.archiveteam.org/wiki/ArtPro>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ArtPro), CC0
+- [Macintosh Repository: Art Pro 7.5](https://www.macintoshrepository.org/30568-art-pro-7-5)
 - [PRONOM: fmt/1874](https://pronom.nationalarchives.gov.uk/fmt/1874)
 - [Printing Impressions: Esko, Artwork Systems join forces](https://www.piworld.com/article/esko-artwork-systems-join-forces-71410/all/), August 2007
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `ArtPro page layout`, from 14 files

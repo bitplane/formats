@@ -22,7 +22,7 @@ needs: ["specification", "samples", "original software", "reverse engineering"]
 
 # Everex Everfax
 
-Fax pages of EverFax 24/96, a fax modem by Everex Systems for PCs. It came as a card or as a box, and its programs run under DOS. Pictures in PCX, IMG or TIFF had to be converted to the fax format before they could be sent.
+Fax pages of EverFax 24/96, a fax modem by Everex Systems for PCs. It came as a card or as a box, and its programs run under DOS: EFAX, and KEYFAX, which stays in memory. Pictures in PCX, IMG or TIFF had to be converted to the fax format before they could be sent.
 
 ## How to recognise it
 
@@ -49,6 +49,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), WordStar International, 1992: a table on pages 9-19 and 9-20 names the maker of each fax format, the ending of its files and the ending that WordStar wants
 - [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards": a review of the board and its programs
+- [Microsoft Knowledge Base, article Q74534](https://jeffpar.github.io/kbarchive/kb/074/Q74534): MS-DOS 5.0 needs version 4.22 of EFAX or a later one
+- [HylaFAX: Everex 24/96D](https://legacy.hylafax.org/site1/Modems/everex-2496d.html): notes on the modem by the maker of a fax program for Unix
 
 ## Samples
 
@@ -73,6 +75,7 @@ Not written yet.
 
 ## Sources
 
+- [Microsoft Knowledge Base, article Q74534](https://jeffpar.github.io/kbarchive/kb/074/Q74534)
 - Date: [Datapro report on fax boards](https://archive.org/details/bitsavers_dataproDatANCommunications1992Vol1570_8081282): announced in November 1989
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 143
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/EverexFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/EverexFax)

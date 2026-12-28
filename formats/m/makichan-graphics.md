@@ -52,6 +52,7 @@ Names other tools give it: `MAG v2 bitmap`, `Maki-chan v2 image`, `deark: makich
 | [XV with the Japanese patches](https://github.com/DavidGriffith/xv) | MAG and MAKI, if switched on when it is built |
 | IrfanView | MAG only |
 | Farbfeld Utilities | MAKI only |
+| [MKIP100](https://www.vector.co.jp/soft/dos/art/se023766.html) by Masafumi Kitamura (DOS, freeware, August 1995) | turns `.mki` into DJP or BMP |
 | GV, Xee, XnView | listed by the ArchiveTeam wiki |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -73,6 +74,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Original software
 
 - Multi Paint, first called Maguro Paint System, by the same author; [Mooncore](https://mooncore.eu/bunny/txt/makichan.htm) links to disk images. It was sold from 1992.
+- [Multipaint](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FMultipaint%2FMultipaint%20%5BFD%5D.zip) (329,210 bytes) for the PC-98, in the [Neo Kobe set for that computer](https://archive.org/details/NeoKobe-NecPc-98012017-11-17) at the Internet Archive; by its name the same program. It was not opened for this page
 
 ## Related formats
 

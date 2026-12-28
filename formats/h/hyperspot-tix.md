@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["developer", "samples", "original software", "reverse engineering"]
+needs: ["developer", "samples", "reverse engineering"]
 ---
 
 # HyperSPOT picture (TIX)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-No copy of HyperSPOT was found, by its name, at the Internet Archive or on the web.
+HyperSPOT came with TownsPAINT. Discs of four versions of that program are linked on the page [TownsPAINT picture](../t/townspaint-picture.md); the latest is [Towns Paint V1.1 L22](https://archive.org/download/noaen-redump-fujitsu-fm-towns/Towns%20Paint%20V1.1%20L22%20%28Japan%29.7z) (11.9 MB). They were not opened, so it isn't known which of them hold HyperSPOT.
 
 ## Related formats
 
@@ -69,5 +69,6 @@ A TIFF, by the page of TIFDIR. The same page says that TIFF files made with prog
 ## Sources
 
 - Date: [Oh! FM TOWNS, November 1992](https://archive.org/details/oh-fmtowns-1992-11)
+- [Set of FM Towns discs](https://archive.org/details/noaen-redump-fujitsu-fm-towns): list of its files
 - [TIFDIR 4.3 at Vector](https://www.vector.co.jp/soft/dl/towns/art/se019243.html)
 - [TIFDIR at Vector](https://www.vector.co.jp/soft/towns/art/se019243.html)

@@ -7,8 +7,8 @@ extensions: ["001", "cpf", "cfp"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["The Complete PC"]
-first_released: "~1989"
-date_basis: "estimate, with a sourced limit of <=1990"
+first_released: "<=1988"
+date_basis: "sourced limit: magazines of 1988"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["date", "samples", "original software"]
 
 # Complete PC / Complete Fax
 
-Pages from the fax card "The Complete FAX" and the scanners of the company The Complete PC. Each page is a file of its own.
+Pages from the fax card "The Complete FAX" and the scanners of the company The Complete PC. Each page is a file of its own. The card was sold in 1988 for $499. Boca Research bought the company in May 1993.
 
 ## How to recognise it
 
@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [cpctopbm, with a description of the format](https://www.tuhs.org/Usenet/alt.sources/1990-December/003205.html). The description came from the maker's technical support in 1990
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), WordStar International, 1992: a table on pages 9-19 and 9-20 names the maker of each fax format, the ending of its files and the ending that WordStar wants
+- [PC World, October 1988](https://archive.org/details/pc_world-1988_10), page 123: a review of the card
 
 ## Samples
 
@@ -58,7 +59,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Mirror of the FTP server of Boca Research, folder TheComplete](https://www.shot.org/mirrors/misc/mindcandydvd.com/pub/ftp.bocaresearch.com/TheComplete/), with a folder "Drivers&Software" (not checked: the site refuses automated readers)
 
 ## Related formats
 
@@ -76,7 +77,9 @@ Each line is a row of runs, white first, then black and white in turn. A byte fr
 
 ## Sources
 
-- Date: <https://www.tuhs.org/Usenet/alt.sources/1990-December/003205.html>
+- Date: [PC Magazine, 26 January 1988](https://archive.org/details/PC-Mag-1988-01-26), "Just the Fax": advertisement of the maker; [Profiles, February 1988](https://archive.org/details/PROFILES_Volume_5_Number_7_1988-02_Kaypro_Corp_US) lists the card too
+- [PC World, October 1988](https://archive.org/details/pc_world-1988_10): review and advertisement
+- [Wikipedia: Boca Research](https://en.wikipedia.org/wiki/Boca_Research): the sale of the company
 - <https://www.tuhs.org/Usenet/alt.sources/1990-December/003205.html>
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), pages 9-19 and 9-20
 - [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards": HiJaak and its fax formats

@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["Acorn Archimedes", "RISC OS", "BBC Micro"]
 developers: ["Millipede Electronic Graphics"]
-first_released: "<=1992"
-date_basis: "sourced limit: the graphics card was in use then"
+first_released: "<=1989"
+date_basis: "sourced limit: a review of October 1989 that names the format"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["samples", "original software"]
 
 # Millipede Prisma picture
 
-Pictures for the Prisma 3, a graphics system by Millipede Electronic Graphics for television work that was joined to a BBC Micro or an Archimedes. CadSoft's programs used the same files.
+Pictures for the Prisma 3, a graphics system by Millipede Electronic Graphics for television work that was joined to a BBC Micro or an Archimedes. It was first shown in August 1987; an older system, Prisma 2, worked with the BBC Micro. CadSoft's programs used the same files.
 
 ## How to recognise it
 
@@ -56,7 +56,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of a program for the Prisma, or of CadSoft's programs, was found at the Internet Archive or on the web.
+
+- [Disk User no. 2](https://archive.org/details/DiskUser), 1987, page headed "The picture power of Prisma 3": what the Prisma 3 can do. Issue 1 tells who used the Prisma 2
+- [Acorn's catalogue of high performance systems](https://archive.org/details/acorn-high-performance-computer-systems-app-155-issue-1-september-1988), September 1988: the Prisma-3 as a card for the Archimedes, with the maker's address
 
 ## Related formats
 
@@ -88,6 +91,8 @@ ChangeFSI's document sends readers to CadSoft or Millipede for more.
 
 ## Sources
 
+- Date: [RISC User, October 1989](https://archive.org/details/eu_RiscUser_1989-10_OCR): a review of ChangeFSI, which reads "the CadSoft/Millipede Prisma format (256 colours from 2^24)"
+- [Acorn User, December 1987](https://archive.org/details/AcornUser065-Dec87): when the Prisma 3 was shown, and that it runs on the Archimedes
 - [Chris's Acorns: Millipede Prisma3](https://chrisacorns.computinghistory.org.uk/32bit_UpgradesH2Z/Millipede_Prisma3.html): what the system was, and its use in 1992
 - [Unofficial Acorn file type list](https://mdfs.net/Docs/Comp/Acorn/Filetypes): the file type
 - [Translator](https://web.archive.org/web/2005/http://web.inter.nl.net/users/J.Kortink/home/software/translator/index.htm): its list of formats

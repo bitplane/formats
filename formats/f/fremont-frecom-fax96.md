@@ -22,7 +22,7 @@ needs: ["versions", "specification", "samples", "original software", "reverse en
 
 # Fremont / Frecom Fax96
 
-Fax pages of FAX96, a fax board with a DOS program by Fremont Communications (FreCom) of Fremont, California. It cost $195 in 1990. The program can turn other pictures into its fax format, but not the other way round.
+Fax pages of FAX96, a fax board with a DOS program by Fremont Communications (FreCom) of Fremont, California. It cost $195 in 1990, when the maker advertised it as new. The program can turn other pictures into its fax format, but not the other way round.
 
 ## How to recognise it
 
@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), WordStar International, 1992: a table on pages 9-19 and 9-20 names the maker of each fax format, the ending of its files and the ending that WordStar wants
 - [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards": a review, and a table of the formats it converts
+- [Modern Electronics, February 1991](https://archive.org/details/modern-electronics-february-1991): a review of the board, and of WYPIWYF LQ ("What You Print Is What You Fax"), a program by the same company that turned files made for Epson printers into fax pages
 - [Dvorak's guide to PC connectivity](https://archive.org/details/dvoraksguidetopc0000dvor), 1992: has a table of fax formats and their endings. The book can only be borrowed, and only the lines that archive.org's search shows were read
 
 ## Samples
@@ -70,7 +71,9 @@ PNGCrushCS has a reader with this name. No source was found for the header it ex
 
 ## Sources
 
-- Date: [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards"
+- Date: [Compute!, April 1990](https://archive.org/details/compute-complete-set-nrp) and [Home Office Computing, April 1990](https://archive.org/details/home-office-computing-april-1990): advertisements
+- [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards"
+- [Modern Electronics, February 1991](https://archive.org/details/modern-electronics-february-1991)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 162
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/FremontFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/FremontFax)
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), pages 9-19 and 9-20

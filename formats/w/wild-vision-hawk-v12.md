@@ -22,7 +22,7 @@ needs: ["samples", "original software"]
 
 # Wild Vision Hawk V12 picture
 
-Grey pictures of 512 × 512 pixels from the Hawk V12, a video digitiser by Wild Vision for Acorn computers.
+Grey pictures of 512 × 512 pixels from the Hawk V12, a video digitiser and frame store by Wild Vision for Acorn computers. The card can hold four such pictures. It is in Acorn's catalogue of September 1988.
 
 ## How to recognise it
 
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found at the Internet Archive or on the web. In 1991 the card was sold with ArcImage 4, a program for image processing by Foster Findlay Associates.
+
+- [RISC User, May 1991](https://archive.org/details/risc-user-vol-4-iss-06-1991-may): news about the card and ArcImage 4
+- [Acorn's catalogue of high performance systems](https://archive.org/details/acorn-high-performance-computer-systems-app-155-issue-1-september-1988), September 1988: the card, "four images 512 x 512 with 256 grey levels, or 16 images 256 x 256"
 
 ## Related formats
 
@@ -69,6 +72,8 @@ None recorded yet.
 ## Sources
 
 - [ChangeFSI's list of formats](https://archive.org/download/cdrom-riscos-au-cd8/AU_CD8.iso/Boot/NewBoot/Utilities/310/%21ChangeFSI/FSIformats), dated 1 June 1993 on the disc: the date limit
+- [Acorn's catalogue of high performance systems](https://archive.org/details/acorn-high-performance-computer-systems-app-155-issue-1-september-1988), first issue, September 1988
+- [RISC User, May 1991](https://archive.org/details/risc-user-vol-4-iss-06-1991-may)
 - [Unofficial Acorn file type list](https://mdfs.net/Docs/Comp/Acorn/Filetypes)
 - [ChangeFSI formats](https://4corn.co.uk/archive/acornftp/riscos3/36/36DiscImage/Utilities/!ChangeFSI/Documents/Formats)
 - [ChangeFSI's source code](https://github.com/barryc-ro/RiscOS_2003/blob/b40b11be6b03270497337380ed530de532333d58/RiscOS/Sources/Apps/ChangeFSI/source/ChangeFSI%2Cffb)

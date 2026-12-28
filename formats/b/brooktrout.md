@@ -7,8 +7,8 @@ extensions: ["301", "302", "300", "brk", "brt"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Brooktrout Technology"]
-first_released: "<=1990"
-date_basis: "sourced limit: a review of the fax board"
+first_released: "<=1987"
+date_basis: "sourced limit: a review says that Fax-Mail 96 came out in July 1987"
 registry_ids:
   just_solve: "Brooktrout"
   pronom: []
@@ -22,7 +22,7 @@ needs: ["versions", "original software"]
 
 # Brooktrout
 
-Fax pages of the fax cards of Brooktrout Technology, such as Fax-Mail 96 for PCs.
+Fax pages of the fax cards of Brooktrout Technology, such as Fax-Mail 96 for PCs. That card came out in July 1987 as the fastest of three. Its programs turned PC Paintbrush (PCX) files into fax files and back, and could catch what a program sent to an Epson printer and make a fax file of it.
 
 ## How to recognise it
 
@@ -50,6 +50,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [PNGCrushCS: BrooktroutFax](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/BrooktroutFax/BrooktroutFaxFile.cs), a reader
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), WordStar International, 1992: a table on pages 9-19 and 9-20 names the maker of each fax format, the ending of its files and the ending that WordStar wants
 - [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards": a review of the Fax-Mail 96
+- [PC Magazine, 26 January 1988](https://archive.org/details/PC-Mag-1988-01-26), "Just the Fax": a review of version 1.0
+- [Compute!, July 1991](https://atarimagazines.com/compute/issue131/27_Brooktrout_FaxMail_.php): a review of the Fax-Mail 96
 
 ## Samples
 
@@ -73,7 +75,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards"
+- Date and what its programs do: [PC Magazine, 26 January 1988](https://archive.org/details/PC-Mag-1988-01-26), "Just the Fax"
+- [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards"
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Brooktrout), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/BrooktroutFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/BrooktroutFax)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 75

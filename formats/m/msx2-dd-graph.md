@@ -1,14 +1,14 @@
 ---
 id: msx2-dd-graph
 name: "MSX2 DD-Graph"
-also_known_as: ["Dot Designer's Club"]
+also_known_as: ["Dot Designer's Club", "DD倶楽部", "DD Club", "Age5"]
 kinds: ["raster"]
 extensions: ["cmp", "pl5"]
 mime_types: []
 platforms: ["MSX2"]
-developers: []
-first_released: "~1988"
-date_basis: "unsourced estimate"
+developers: ["T&E Soft"]
+first_released: "1989"
+date_basis: "sourced; the year of the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "samples", "original software"]
+needs: ["versions", "samples"]
 ---
 
 # MSX2 DD-Graph
 
-Pictures from DD-Graph, a drawing program for MSX2 computers. RECOIL's list calls it "Dot Designer's Club". Nothing more was found about it.
+Pictures from DD-Graph, a drawing program for MSX2 computers. RECOIL's list calls it "Dot Designer's Club". That is the program's name, in Japanese DD倶楽部: T&E Soft sold it from November 1989 for the MSX2 and MSX2+.
 
 ## How to recognise it
 
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Dot Designer's Club](https://archive.org/download/MSX_MSX2_TOSEC_2012_04_23/MSX_MSX2_TOSEC_2012_04_23.zip/MSX%20MSX2%20%5BTOSEC%5D%2FMSX%20MSX2%20-%20Applications%20-%20%5BDSK%5D%20%28TOSEC-v2012-04-15_CM%29%2FDot%20Designer%27s%20Club%20%281989%29%28T%26E%20Soft%29%28JP%29.zip) (77,035 bytes) in the [TOSEC set for the MSX2](https://archive.org/details/MSX_MSX2_TOSEC_2012_04_23) at the Internet Archive. Two more copies are beside it: [one of 154,316 bytes](https://archive.org/download/MSX_MSX2_TOSEC_2012_04_23/MSX_MSX2_TOSEC_2012_04_23.zip/MSX%20MSX2%20%5BTOSEC%5D%2FMSX%20MSX2%20-%20Applications%20-%20%5BDSK%5D%20%28TOSEC-v2012-04-15_CM%29%2FDot%20Designer%27s%20Club%20%281989%29%28T%26E%20Soft%29%28JP%29%5Ba%5D.zip) and [one of 144,718 bytes](https://archive.org/download/MSX_MSX2_TOSEC_2012_04_23/MSX_MSX2_TOSEC_2012_04_23.zip/MSX%20MSX2%20%5BTOSEC%5D%2FMSX%20MSX2%20-%20Applications%20-%20%5BDSK%5D%20%28TOSEC-v2012-04-15_CM%29%2FDot%20Designer%27s%20Club%20%281989%29%28T%26E%20Soft%29%28JP%29%5Ba2%5D.zip)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -81,5 +83,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, maker and names: [Generation MSX: Dot Designer's Club](https://forums.generation-msx.nl/software/tesoft/dd/1346)
+- [TOSEC set for the MSX2](https://archive.org/details/MSX_MSX2_TOSEC_2012_04_23): list of its files
 - [recoil: `recoil.fu` line 8126](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L8126)

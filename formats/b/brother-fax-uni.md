@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "samples", "original software", "re
 
 # Brother fax UNI
 
-By its name, fax pages from a fax board or fax machine of Brother. Only a line in XnView's format list was found about `.uni` files. In 1990 HiJaak could convert the files of a Brother fax board for PCs; whether they are the same format is not known.
+By its name, fax pages from a fax board or fax machine of Brother. Only a line in XnView's format list and a page of the converter FileStar were found about `.uni` files. In 1990 HiJaak could convert the files of a Brother fax board for PCs; whether they are the same format is not known.
 
 ## How to recognise it
 
@@ -37,6 +37,7 @@ None recorded yet.
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
+| [FileStar](https://filestar.com/skills/uni/convert-uni-to-tiff) (Windows, macOS) | converts "Brother Fax" `.uni` files of Brother Industries to TIFF, says its site |
 | HiJaak (Inset Systems), 1990 | converts a fax format of Brother; perhaps this one |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -68,6 +69,7 @@ Not written yet.
 ## Sources
 
 - Date: no source
+- [FileStar: UNI to TIFF](https://filestar.com/skills/uni/convert-uni-to-tiff)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 76
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/BrotherFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/BrotherFax)
 - [PC Magazine, August 1990](https://archive.org/details/PC-Mag-1990-08-01), "Fax boards": HiJaak and its fax formats

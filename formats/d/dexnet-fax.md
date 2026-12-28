@@ -6,9 +6,9 @@ kinds: ["fax or scanned page"]
 extensions: ["001", "dxn"]
 mime_types: []
 platforms: ["DOS"]
-developers: ["Fujitsu"]
-first_released: "<=1990"
-date_basis: "sourced limit: a WordPerfect driver of November 1990 for it"
+developers: ["Fujitsu Imaging Systems of America"]
+first_released: "<=1989"
+date_basis: "sourced limit: a news item of February 1989 on the dexNet 200"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["versions", "specification", "samples", "original software", "reverse en
 
 # dexNET fax (Fujitsu)
 
-Fax pages of Fujitsu's dexNET, a fax modem with a DOS program. The dexNET 200 is a box for the serial port, and its program is called dexNET PC210.
+Fax pages of Fujitsu's dexNET, a fax modem with a DOS program. The dexNET 200 is a box for the serial port, and its program for MS-DOS 3.0 or later is called dexNET PC210.
 
 ## How to recognise it
 
@@ -70,7 +70,8 @@ Not written yet.
 
 ## Sources
 
-- Date: [WordPerfect Magazine, 1991](https://archive.org/details/wpmag), on the dexNET 200 Fax Modem
+- Date: [The Office, February 1989](https://archive.org/details/the-office_202108), which announces the dexNet 200 and the PC210 software of Fujitsu Imaging Systems of America
+- [WordPerfect Magazine, 1991](https://archive.org/details/wpmag), on the dexNET 200 Fax Modem and a WordPerfect driver of November 1990 for it
 - Name: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Graphics) (list entry only)
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), pages 9-19 and 9-20
 - [AutoVue 19.3.2 release notes](https://archive.org/details/manualzilla-id-5667932), April 2009: list of dropped formats; it writes "Fujitso"

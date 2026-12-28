@@ -6,7 +6,7 @@ kinds: ["raster"]
 extensions: ["img"]
 mime_types: []
 platforms: ["NEC PC-88"]
-developers: []
+developers: ["Popcom Soft"]
 first_released: "?1987"
 date_basis: "unsourced estimate"
 registry_ids:
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: ["daVinci"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # DaVinci
 
-DaVinci is a full-screen picture format for the NEC PC-88 computer: 640 by 200 pixels in 8 colours, packed. Nothing was found about the program it is named after.
+DaVinci is a full-screen picture format for the NEC PC-88 computer: 640 by 200 pixels in 8 colours, packed. A program called Da Vinci by Popcom Soft exists for this computer, and by its name it is the one that made them.
 
 ## How to recognise it
 
@@ -51,7 +51,10 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+- Da Vinci by Popcom Soft for the PC-88, in the [Neo Kobe set for the PC-8801](https://archive.org/details/Neo_Kobe_NEC_PC-8801_2016-02-25) at the Internet Archive, each as a 7z archive with floppy disks: [version 2.00](https://archive.org/download/Neo_Kobe_NEC_PC-8801_2016-02-25/Neo%20Kobe%20-%20NEC%20PC-8801%20%282016-02-25%29.zip/NEC%20PC-8801%2F%5BUtility%5D%20Da%20Vinci%20%28Popcom%20Soft%29%2F%5BUtility%5D%20Da%20Vinci%20%28v2.00%29%20%5BFD%5D.7z) (154,541 bytes) and [version 3.00](https://archive.org/download/Neo_Kobe_NEC_PC-8801_2016-02-25/Neo%20Kobe%20-%20NEC%20PC-8801%20%282016-02-25%29.zip/NEC%20PC-8801%2F%5BUtility%5D%20Da%20Vinci%20%28Popcom%20Soft%29%2F%5BUtility%5D%20Da%20Vinci%20%28v3.00%29%20%5BFD%5D.7z) (452,392 bytes)
+- [Da Vinci for the MSX2](https://archive.org/download/MSX_MSX2_TOSEC_2012_04_23/MSX_MSX2_TOSEC_2012_04_23.zip/MSX%20MSX2%20%5BTOSEC%5D%2FMSX%20MSX2%20-%20Applications%20-%20%5BDSK%5D%20%28TOSEC-v2012-04-15_CM%29%2FDa%20Vinci%20%281989%29%28Popcom%20Soft%29%28JP%29.zip) (135,319 bytes) by the same company, in the [TOSEC set for that computer](https://archive.org/details/MSX_MSX2_TOSEC_2012_04_23). It isn't known whether it writes the same files
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -68,11 +71,15 @@ The rest of the last 256 bytes is ignored. Pixels are twice as tall as they are 
 
 ## Open questions and notes
 
-Searched the web in English and Japanese for the program; nothing found.
+- That the format belongs to the program by Popcom Soft rests on the name and the computer alone
+- The MSX2 version is dated 1988 by [Generation MSX](https://forums.generation-msx.nl/software/popcom-soft/da-vinci/1832), and 1989 in the file name of the TOSEC set. No date was found for the PC-88
 
 ## Sources
 
 - Date: no source
+- [Neo Kobe set for the PC-8801](https://archive.org/details/Neo_Kobe_NEC_PC-8801_2016-02-25): list of its files; maker and versions
+- [TOSEC set for the MSX2](https://archive.org/details/MSX_MSX2_TOSEC_2012_04_23): list of its files
+- [Generation MSX: Da Vinci](https://forums.generation-msx.nl/software/popcom-soft/da-vinci/1832)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/DaVinci), CC0
 - [recoil: `recoil.fu` line 9341](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9341)
 - [RECOIL: `recoil.fu` line 1201](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L1201) (`DaVinciStream`) and [RECOIL: `recoil.fu` line 1180](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L1180) (`PgcStream`)

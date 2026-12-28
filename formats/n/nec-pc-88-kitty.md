@@ -7,8 +7,8 @@ extensions: ["kty", "kt4"]
 mime_types: []
 platforms: ["NEC PC-88"]
 developers: []
-first_released: "~1989"
-date_basis: "unsourced estimate"
+first_released: "<=1995"
+date_basis: "sourced limit: MKIP100 at Vector"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: ["kittyNECPC88"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "versions", "documentation", "original software"]
+needs: ["date", "versions", "original software"]
 ---
 
 # NEC PC-88 Kitty
 
-Packed pictures for NEC's PC-88 computers. `.kty` files are for the PC-88, with 640×200 pixels and 8 colours. `.kt4` files are for the PC-88 VA, with 640×400 pixels and 8 colours.
+Packed pictures for NEC's PC-88 computers. `.kty` files are for the PC-88, with 640×200 pixels and 8 colours. `.kt4` files are for the PC-88 VA, with 640×400 pixels and 8 colours. Such pictures were once passed around online in Japan; by August 1995 they were hardly used any more, says the page of a converter of that time.
 
 ## How to recognise it
 
@@ -37,12 +37,15 @@ None recorded yet.
 | Program | What it does |
 |---|---|
 | RECOIL | decodes the picture: tiles written over a blank screen, both computers |
+| [MKIP100](https://www.vector.co.jp/soft/dos/art/se023766.html) by Masafumi Kitamura (DOS, freeware, August 1995) | turns `.kty` and `.kt4` into DJP or BMP, with its part kty_plug |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
 ## Documentation
 
-None found. RECOIL's source is the only description.
+No description in words was found.
+
+- [RECOIL ticket 86](https://sourceforge.net/p/recoil/bugs/86/), 2023: the request to read the format. It says that the source code of an image viewer can be got at the page of [MKIP100](https://www.vector.co.jp/soft/dos/art/se023766.html), and names a web site with many `.kty` and `.kt4` pictures. The author of RECOIL tried the reader on one file of each kind
 
 ## Samples
 
@@ -55,6 +58,8 @@ None recorded yet.
 ## Related formats
 
 - [MAKIchan](../m/makichan-graphics.md): another way to pack pictures on the same computers
+- [VHP picture](../v/vhp-picture.md): another old format that MKIP100 reads
+- [DJP picture](../d/djp.md): what it writes
 
 ## Technical specification
 
@@ -68,10 +73,11 @@ A group begins with a byte: 0 or 1 for a tile of 3 bytes (1 in `.kt4`, where it 
 
 ## Open questions and notes
 
-None recorded yet.
+- The name "Kitty" stands in the source code of an older reader, says the author of RECOIL. The program that first wrote these files is not known
 
 ## Sources
 
-- Date: no source
+- Date: [MKIP100 at Vector](https://www.vector.co.jp/soft/dos/art/se023766.html), whose [file](https://www.vector.co.jp/soft/dl/dos/art/se023766.html) `mkip100.lzh` is of 4 August 1995
+- [RECOIL ticket 86](https://sourceforge.net/p/recoil/bugs/86/)
 - [recoil: `recoil.fu` line 9459](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L9459)
 - [RECOIL's list of formats](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/formats.xml)

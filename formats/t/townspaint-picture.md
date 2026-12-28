@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["original software", "reverse engineering"]
+needs: ["reverse engineering"]
 ---
 
 # TownsPAINT picture (P16, P25, P32)
@@ -52,7 +52,14 @@ No description was found.
 
 ## Original software
 
-No copy of TownsPAINT was found, by its name, at the Internet Archive or on the web.
+Four versions of the program disc are in a [set of FM Towns discs](https://archive.org/details/noaen-redump-fujitsu-fm-towns) at the Internet Archive, each as a 7z archive with an image of the CD:
+
+- [Towns Paint V1.1 L10](https://archive.org/download/noaen-redump-fujitsu-fm-towns/Towns%20Paint%20V1.1%20L10%20%28Japan%29.7z) (3.0 MB)
+- [Towns Paint V1.1 L20](https://archive.org/download/noaen-redump-fujitsu-fm-towns/Towns%20Paint%20V1.1%20L20%20%28Japan%29.7z) (8.1 MB)
+- [Towns Paint V1.1 L21](https://archive.org/download/noaen-redump-fujitsu-fm-towns/Towns%20Paint%20V1.1%20L21%20%28Japan%29.7z) (10.4 MB)
+- [Towns Paint V1.1 L22](https://archive.org/download/noaen-redump-fujitsu-fm-towns/Towns%20Paint%20V1.1%20L22%20%28Japan%29.7z) (11.9 MB)
+
+None of them was opened for this page. The book named above lists V1.1 L22, and says that the manuals were sold separately.
 
 ## Related formats
 
@@ -73,6 +80,7 @@ The file holds a picture and can also hold objects, which the loader ignores. No
 
 - Date and maker: [新 FM TOWNS スーパーブック](https://archive.org/details/FMTOWNSSUPERBOOK1992), of 18 December 1992, and its [Spanish translation](https://archive.org/details/fm-towns-super-book-1992-spanish-translation)
 - [TIFDIR 4.3 at Vector](https://www.vector.co.jp/soft/dl/towns/art/se019243.html)
+- [Set of FM Towns discs](https://archive.org/details/noaen-redump-fujitsu-fm-towns): list of its files
 - [Towns GEAR V2.1](https://archive.org/details/FUJITSUFMTOWNSTownsGEARTownsV2.11994), Fujitsu, 1994
 - [FM Towns Marty 1 Free Software Collection](https://archive.org/details/fm-towns-marty-1-free-software-collection): list of its files
 - [TIFDIR at Vector](https://www.vector.co.jp/soft/towns/art/se019243.html)

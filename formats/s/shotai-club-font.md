@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Shotai Club vector font (VF1, VF2)
@@ -50,7 +50,13 @@ None recorded yet.
 
 ## Original software
 
-None found. The names of the series and of its maker were looked for at the Internet Archive and on the web.
+Three packages for the Sharp X68000 are in the [TOSEC set for that computer](https://archive.org/details/Sharp_X68000_TOSEC_2012_04_23) at the Internet Archive. Their file names give ASCII and Zeit as the makers:
+
+- Shotai Club Ke: [disk 1](https://archive.org/download/Sharp_X68000_TOSEC_2012_04_23/Sharp_X68000_TOSEC_2012_04_23.zip/Sharp%20X68000%20%5BTOSEC%5D%2FSharp%20X68000%20-%20Applications%20%28TOSEC-v2006-04-22_CM%29%2FShotai%20Club%20Ke%20%2819xx%29%28ASCII%20-%20Zeit%29%28Disk%201%20of%202%29.zip) (1,231,508 bytes) and [disk 2](https://archive.org/download/Sharp_X68000_TOSEC_2012_04_23/Sharp_X68000_TOSEC_2012_04_23.zip/Sharp%20X68000%20%5BTOSEC%5D%2FSharp%20X68000%20-%20Applications%20%28TOSEC-v2006-04-22_CM%29%2FShotai%20Club%20Ke%20%2819xx%29%28ASCII%20-%20Zeit%29%28Disk%202%20of%202%29.zip) (70,945 bytes)
+- [Shotai Club Min 1](https://archive.org/download/Sharp_X68000_TOSEC_2012_04_23/Sharp_X68000_TOSEC_2012_04_23.zip/Sharp%20X68000%20%5BTOSEC%5D%2FSharp%20X68000%20-%20Applications%20%28TOSEC-v2006-04-22_CM%29%2FShotai%20Club%20Min%201%20%2819xx%29%28ASCII%20-%20Zeit%29.zip) (1,185,741 bytes)
+- Shotai Club Min 2: [disk 1](https://archive.org/download/Sharp_X68000_TOSEC_2012_04_23/Sharp_X68000_TOSEC_2012_04_23.zip/Sharp%20X68000%20%5BTOSEC%5D%2FSharp%20X68000%20-%20Applications%20%28TOSEC-v2006-04-22_CM%29%2FShotai%20Club%20Min%202%20%2819xx%29%28ASCII%20-%20Zeit%29%28Disk%201%20of%202%29.zip) (1,110,522 bytes) and [disk 2](https://archive.org/download/Sharp_X68000_TOSEC_2012_04_23/Sharp_X68000_TOSEC_2012_04_23.zip/Sharp%20X68000%20%5BTOSEC%5D%2FSharp%20X68000%20-%20Applications%20%28TOSEC-v2006-04-22_CM%29%2FShotai%20Club%20Min%202%20%2819xx%29%28ASCII%20-%20Zeit%29%28Disk%202%20of%202%29.zip) (163,050 bytes)
+
+None of them was opened for this page. No package for the PC-98 was found.
 
 ## Related formats
 
@@ -83,6 +89,7 @@ Numbers have the low byte first.
 ## Sources
 
 - Date: [Oh!X, October 1994, as text](https://archive.org/download/OhX1990-1995/Oh%21X_1994-10_djvu.txt): the small print of an advertisement by Sharp says that it uses a font of Shotai Club by Zeit
+- [TOSEC set for the Sharp X68000](https://archive.org/details/Sharp_X68000_TOSEC_2012_04_23): list of its files
 - [VFlib 3.6.12, `zeit.c`](https://kakugawa.math.ryukoku.ac.jp/VFlib/src-browse/VFlib3-3.6.12/HTML/S/src%20zeit.c.html)
 - [`zeit.h`](https://kakugawa.math.ryukoku.ac.jp/VFlib/src-browse/VFlib3-3.6.12/HTML/S/src%20zeit.h.html)
 - [Technical guide of dviout and dviprt 2.43.2](https://www.ms.u-tokyo.ac.jp/~oshima/dviout/doszip/texjman.pdf)

@@ -65,6 +65,7 @@ Full colour, by the page of FGHI. The order of the colours and the size of the p
 
 ## Open questions and notes
 
+- The PHOTOPAQ-98 was on sale by May 1993, says a price list in [micomBASIC](https://archive.org/details/micomBASIC-1993-05). Whether its software wrote these files then isn't known.
 - Whether the two boards write the same file. FGHI's page puts them together under one ending
 
 ## Sources

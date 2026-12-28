@@ -5,10 +5,10 @@ also_known_as: ["NetFax", "NetFax Manager"]
 kinds: ["fax or scanned page"]
 extensions: ["oaz", "xfx"]
 mime_types: []
-platforms: ["DOS"]
+platforms: ["DOS", "Windows"]
 developers: ["OAZ Communications"]
-first_released: "<=1992"
-date_basis: "sourced limit: WordStar's manual"
+first_released: "<=1990"
+date_basis: "sourced limit: a review of the product"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["versions", "specification", "samples", "original software", "reverse en
 
 # OAZ Fax (NetFax)
 
-Fax pages of NetFax Manager, a fax program by OAZ Communications.
+Fax pages of NetFax, a fax server for PC networks by the American company OAZ Communications: a board for one PC of the network, with programs for that PC and for the users. It ran on Novell NetWare and, in 1990, on NetBIOS networks. In 1990 NetFax Manager was the name of the programs, in 1992 that of the board; the user programs of 1992 were NetFax DOS and NetFax for Windows.
 
 ## How to recognise it
 
@@ -45,6 +45,8 @@ No open program that reads it was found.
 ## Documentation
 
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), WordStar International, 1992: a table on pages 9-19 and 9-20 names the maker of each fax format, the ending of its files and the ending that WordStar wants
+- [PC Magazine, 10 April 1990](https://archive.org/details/PC-Mag-1990-04-10), "LAN fax gateways": a review of NetFAX
+- [OAZ press releases of 11 February 1992](https://mirror.cyberbits.eu/textfiles.com/computers/PRESSRELEASE/oaz.txt): NetFax Director and NetFax for Windows
 
 ## Samples
 
@@ -68,7 +70,9 @@ Not known.
 
 ## Sources
 
-- Date: [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), 1992, pages 9-19 and 9-20
+- Date: [PC Magazine, 10 April 1990](https://archive.org/details/PC-Mag-1990-04-10)
+- [OAZ press releases of 11 February 1992](https://mirror.cyberbits.eu/textfiles.com/computers/PRESSRELEASE/oaz.txt)
+- [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), 1992, pages 9-19 and 9-20
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 302
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/OazFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/OazFax)
 - [AutoVue 19.3.2 release notes](https://archive.org/details/manualzilla-id-5667932), April 2009: list of dropped formats

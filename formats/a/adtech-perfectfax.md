@@ -22,7 +22,7 @@ needs: ["versions", "specification", "samples", "original software", "reverse en
 
 # AdTech perfectfax
 
-Fax pages of PerfectFax, a fax board with a program for PCs. It was made by Adtech Micro Systems of Fremont, California, and cost $195 in 1990.
+Fax pages of PerfectFax, a fax board with a program for PCs. It was made by Adtech Micro Systems of Fremont, California, and cost $195 in 1990. A review of that year says that it had no editor for text or graphics and no "fancy file conversion engines".
 
 ## How to recognise it
 
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), WordStar International, 1992: a table on pages 9-19 and 9-20 names the maker of each fax format, the ending of its files and the ending that WordStar wants
 - [MicroTimes, 1 October 1990](https://archive.org/details/microtimesfallis00unse_11): the maker's advertisement, with a table that compares fax boards
+- [PC/Computing, December 1990](https://archive.org/details/pc_computing-1990_12): a review
 
 ## Samples
 
@@ -70,6 +71,7 @@ Not written yet.
 ## Sources
 
 - Date: [MicroTimes, 1 October 1990](https://archive.org/details/microtimesfallis00unse_11), advertisement of Adtech Micro Systems
+- [PC/Computing, December 1990](https://archive.org/details/pc_computing-1990_12)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 29
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/AdTechFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AdTechFax)
 - [WordStar 7 for DOS manual](https://archive.org/details/wordstar-7-manual), pages 9-19 and 9-20

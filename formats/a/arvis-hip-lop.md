@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["Acorn Archimedes", "RISC OS"]
 developers: ["Video Electronics Ltd", "ArVis Multimedia"]
-first_released: "<=1990"
-date_basis: "sourced limit: the date of the maker's price list"
+first_released: "<=1989"
+date_basis: "sourced limit: a review of ChangeFSI in October 1989"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["samples"]
 
 # ArVis HIP and LOP sprites
 
-A picture with 15 bits per pixel that is split over two ordinary RISC OS [sprites](../a/acorn-sprite.md) by the software of ArVis Multimedia. ArVis was the name of a line of video boards for the Archimedes by Video Electronics Ltd, on sale in 1990; one of them had a screen of 640 × 256 pixels of its own and made sprites from video. One sprite lies in a folder `HIP`, the other under the same name in a folder `LOP`.
+A picture with 15 bits per pixel that is split over two ordinary RISC OS [sprites](../a/acorn-sprite.md) by the software of ArVis Multimedia. ArVis was the name of a line of video boards for the Archimedes by Video Electronics Ltd, on sale by 1990; one of them had a screen of 640 × 256 pixels of its own and made sprites from video. One sprite lies in a folder `HIP`, the other under the same name in a folder `LOP`.
 
 ## How to recognise it
 
@@ -79,6 +79,7 @@ In each cell the lowest bit of the byte is also the lowest of the colour. Bit 7 
 
 ## Sources
 
+- Date: [RISC User, October 1989](https://archive.org/details/eu_RiscUser_1989-10_OCR), whose review of ChangeFSI names "the Video Electronics ArVis format"
 - [ArVis price list](https://chrisacorns.computinghistory.org.uk/docs/VEL/VEL_ArVisPrices_Apr90.pdf), Video Electronics Ltd, April 1990: the boards, their screen size and their program
 - [ArVis product range](https://chrisacorns.computinghistory.org.uk/docs/VEL/VEL_ArVisProductRange.pdf)
 - [Chris's Acorns: ArVis video expansion](https://chrisacorns.computinghistory.org.uk/32bit_UpgradesH2Z/VEL_ARDG2VideoExp.html)

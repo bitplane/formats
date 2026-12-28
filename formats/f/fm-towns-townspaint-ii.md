@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["townsPaintII"]
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "documentation", "specification", "original software", "reverse engineering"]
+needs: ["date", "developer", "documentation", "specification", "reverse engineering"]
 ---
 
 # FM Towns TownsPaint II
@@ -51,7 +51,7 @@ None found yet.
 
 ## Original software
 
-No copy of the program was found. The file lists of FM Towns Free Software Collections 4, 6, 7, 8, 9, 10 and 11 on archive.org were read.
+- [Towns Paint II V1.1 L10](https://archive.org/download/noaen-redump-fujitsu-fm-towns/Towns%20Paint%20II%20V1.1%20L10%20%28Japan%29.7z) (17.4 MB), a 7z archive with an image of the CD, in a [set of FM Towns discs](https://archive.org/details/noaen-redump-fujitsu-fm-towns) at the Internet Archive. It was not opened for this page. Its version is the one that the older kind of file names in its first bytes
 
 ## Related formats
 
@@ -69,5 +69,6 @@ Not written yet.
 ## Sources
 
 - Date: [FM Towns Free Software Collection 9](https://archive.org/details/fm-towns-free-software-collection-9), whose samples are of 16 November 1994
+- [Set of FM Towns discs](https://archive.org/details/noaen-redump-fujitsu-fm-towns): list of its files
 - [dexvert: `src/format/unsupported.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/unsupported.js)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (TownsPaint II (v1))

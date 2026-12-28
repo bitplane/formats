@@ -1,7 +1,7 @@
 ---
 id: timestep-satellite
 name: "TimeStep satellite picture"
-also_known_as: ["TimeStep", "ImProcess picture"]
+also_known_as: ["TimeStep", "ImProcess picture", "ARCsat"]
 kinds: ["raster", "scientific or geospatial"]
 extensions: []
 mime_types: []
@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found at the Internet Archive or on the web. TimeStep's system for the Archimedes was called ARCsat and was sold for use in education, by a letter from TimeStep in the newsletter of the [Remote Imaging Group, December 1992](https://archive.org/details/remoteimaginggro00unse_24). The pages of the [maker's old site](https://web.archive.org/web/20000901062114/http://www.time-step.com:80/overview/overview.htm) that were looked at show programs for Windows only.
 
 ## Related formats
 
