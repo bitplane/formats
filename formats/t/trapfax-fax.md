@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Changed copy: TrapFAX 1.1 (15 March 1995) by Village Tronic, in the collection [Commodore Amiga Applications](https://archive.org/details/CommodoreAmigaApplicationsADF). The name of the file, `TrapFAX v1.1 (1995-03-15)(Village Tronic)[h Edge].zip`, marks it as a hacked copy. No unchanged copy was found
+
+It was not opened for this page.
 
 ## Related formats
 

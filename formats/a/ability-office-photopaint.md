@@ -61,7 +61,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- Ability Office 4.15 on archive.org
+- [Ability Office 4 Professional](https://archive.org/details/ability-office-4-professional) (2006), a disc image
+- [Ability Office Home 5.0](https://archive.org/details/ability-office-home-5.0) (2008)
+- Changed copy: [Ability Office 4.15](https://archive.org/details/abilityoffice4) (2004), made portable by somebody else
+
+None of them was opened for this page.
 
 ## Related formats
 

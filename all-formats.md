@@ -1,6 +1,6 @@
 # All formats
 
-5909 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5910 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -4580,6 +4580,7 @@
 |  | [Cocos2d CCZ packed texture](formats/c/cocos2d-ccz.md) | ccz | texture, document, catalogue or container | open tool |
 |  | [Code V (QMS printer language)](formats/q/qms-code-v.md) |  | document, catalogue or container | closed program only |
 |  | [Coktel Vision film (IMD)](formats/c/coktel-imd.md) | imd | video, animation | open tool |
+|  | [Collage Maker collage (CLG)](formats/c/collage-maker.md) | clg clgx | document, catalogue or container | original software |
 |  | [Color Computer 3 HRS picture](formats/c/coco-3-hrs.md) | hrs |  | open tool |
 |  | [Color Computer PIX picture](formats/c/coco-pix-digitised-picture.md) | pix | raster | open tool |
 |  | [ColorSchemer palette](formats/c/colorschemer-palette.md) | cs | raster | open tool |
@@ -5465,7 +5466,7 @@
 |  | [PSSG (EGO engine)](formats/e/ego-pssg.md) | pssg | texture, 3D model or scene | open tool |
 |  | [Psychonauts texture](formats/p/psychonauts-texture.md) | 1tx ppf | raster, texture, animation | open tool |
 |  | [Psygnosis YOP film](formats/p/psygnosis-yop.md) | yop | video | open tool |
-|  | [PTGui project](formats/p/ptgui-project.md) | pts ptgbatch | document, catalogue or container | closed program only |
+|  | [PTGui project](formats/p/ptgui-project.md) | pts ptgbatch | document, catalogue or container | original software |
 |  | [PTI bitmap](formats/p/pti-bitmap.md) | pti | raster | open tool |
 |  | [PuzzleART puzzle](formats/p/puzzleart-kpz.md) | kpz | raster | nothing found |
 |  | [PV Elite vessel (DOS)](formats/p/pv-elite-vessel.md) | pvi | 3D model or scene, scientific or geospatial | closed program only |
@@ -6994,6 +6995,7 @@
 - CLB: see [cdrLabel label](formats/c/cdrlabel-label.md)
 - CLE: see [Centauri Logo Editor](formats/c/centauri-logo-editor.md)
 - CLF: see [Janome CLF embroidery layout](formats/j/janome-clf-embroidery.md)
+- CLG: see [Collage Maker collage (CLG)](formats/c/collage-maker.md)
 - CLG: see [CollageMaker collage (CLG)](formats/c/collagemaker.md)
 - CLH: see [CorelMOSAIC library](formats/c/corelmosaic-library.md)
 - CLI: see [Common Layer Interface (CLI)](formats/c/common-layer-interface.md)

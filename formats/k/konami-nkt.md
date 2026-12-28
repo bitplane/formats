@@ -47,7 +47,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Changed copy: [NANA for the PlayStation 2](https://archive.org/details/nana-englishv-14) (2005), the game with an English translation by fans. No unchanged copy was found at the Internet Archive. It was not opened for this page
 
 ## Related formats
 

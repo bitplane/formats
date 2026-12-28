@@ -55,9 +55,10 @@ None recorded yet.
 
 ## Original software
 
+- [Ability Office 2000](https://archive.org/details/pc-treasures-new-pc-essentials-2000-2000-06-english-cd), on a disc by PC Treasures
 - [Ability Office 2002](https://archive.org/details/pc-treasures-pc-works-deluxe-featuring-ability-office-2002-2003-02-english-cd), on a disc by PC Treasures
 
-It was not opened for this page.
+They were not opened for this page.
 
 ## Related formats
 

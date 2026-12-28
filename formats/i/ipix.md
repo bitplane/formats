@@ -53,6 +53,10 @@ None recorded yet.
 ## Original software
 
 - [IPIX Interactive Studio 1.1](https://archive.org/details/interactive-studio-full-win-1-1) for Windows
+- Perhaps a changed copy: [iPIX Real Estate Wizard 3.5.0](https://archive.org/details/real-estate-wizard_3_5_0) (2004). Its description suggests that the program no longer asks for its key
+- Changed copy: [iPIX Wizard 2.0, Nikon edition](https://archive.org/details/ipxwiznk) (2000) for Windows. The item holds a crack beside the installer. No unchanged copy of this edition was found
+
+None of them was opened for this page.
 
 ## Related formats
 

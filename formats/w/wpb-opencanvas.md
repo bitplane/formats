@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-- [openCanvas for Windows, several versions](https://archive.org/details/opencanvaswinbuilds); whether they can save `.wpb` was not found
+- Changed copy: [openCanvas 7.0.25 for Windows](https://archive.org/details/opencanvaswinbuilds), made portable by somebody else. No unchanged copy of this version was found. Whether it can save `.wpb` was not found either
 - [Download openCanvas v1.1b72](http://wistinga.online.fr/opencanvas/) (not checked: the site refuses automated readers)
 
 ## Related formats

@@ -55,7 +55,7 @@ None recorded yet.
 ## Original software
 
 - [PFS:Graph for DOS](https://winworldpc.com/product/pfsgraph) at WinWorld
-- Apple II copies at the Internet Archive: [January 1983](https://archive.org/details/PFSGraph_1983_01_12_4amCrack), [January 1984](https://archive.org/details/PFSGraph_1984_01_31_4amCrack) and [March 1984](https://archive.org/details/PFSGraph_1984_03_14_4amCrack)
+- Changed copies for the Apple II, with the copy protection removed by 4am; no unchanged copy was found: [January 1983](https://archive.org/details/PFSGraph_1983_01_12_4amCrack), [January 1984](https://archive.org/details/PFSGraph_1984_01_31_4amCrack) and [March 1984](https://archive.org/details/PFSGraph_1984_03_14_4amCrack)
 - [PFS:Graph for the Tandy 2000](https://archive.org/details/pfs-graph-for-tandy-2000-1984) (1984) at the Internet Archive
 
 None of them was opened for this page.

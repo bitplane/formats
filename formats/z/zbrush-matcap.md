@@ -52,7 +52,12 @@ Just Solve links to Pixologic's library of MatCaps.
 
 ## Original software
 
-ZBrush, a paid program by Pixologic.
+ZBrush, a paid program by Pixologic, later Maxon:
+
+- [ZBrush 4](https://archive.org/details/zbrush-4) (2010), a disc image
+- [ZBrushCore 2021.6.7 and ZBrushCoreMini 2021.6.5](https://archive.org/details/maxon-zbrush-core-2021.6.7-installer), installers of the two smaller editions
+
+None of them was opened for this page.
 
 ## Related formats
 
