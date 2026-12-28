@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Rare Vintage Windows Eroge Collection](https://archive.org/details/eroge94-02), games for adults, for Windows, among them some by Ange, the maker of Nyuunyuu: COIN (1996), CARD (1997), Tenohira no Yuki (1999) and Eternity (2001)
+
+Whether these games use the engine was not checked. Nyuunyuu itself was not found on archive.org in December 2026. The address of the maker's site was not found.
 
 ## Related formats
 

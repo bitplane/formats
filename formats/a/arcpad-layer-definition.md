@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "platform", "samples", "original software"]
+needs: ["date", "platform", "samples"]
 ---
 
 # ArcPad layer definition (APL)
@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "ArcPad".
+- [Page of the maker](https://web.archive.org/web/20101223174520/http://www.esri.com:80/software/arcgis/arcpad/download.html), Esri, December 2010: an evaluation version of ArcPad 10, which runs for 20 minutes at a time. Whether the file itself was saved was not found out
+
+It was not opened for this page.
 
 ## Related formats
 

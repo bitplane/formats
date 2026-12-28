@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Abogado Powers KG
@@ -55,7 +55,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Pigeon Blood](https://archive.org/details/pigeon-2), Abogado Powers, 2002, two discs, for Windows
+- [Pigeon Blood, DVD edition](https://archive.org/details/pigeon_202407), 2002, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -98,6 +101,7 @@ The guesses are kept in a table: for each value of the byte before, the eight by
 
 ## Open questions and notes
 
+- The pictures of Pigeon Blood are in archives such as `PIGEON/BACK.DSK` and `BUST.DSK`, each with a list `.PFT`. That they are KG pictures was not checked.
 - A few files have a mask that can't be unpacked. Both readers then show the picture without it.
 
 ## Sources

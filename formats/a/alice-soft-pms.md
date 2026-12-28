@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Alice Soft PMS
@@ -63,7 +63,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Oudou Yuusha](https://archive.org/details/oudou-yuusha-jp-19980402-win), Alice Soft, 1998, for Windows
+- [Rance 4.1](https://archive.org/details/rance4.1), 1995, disks for the PC-98
+- Which kinds of picture these games hold was not checked
+
+None of them was opened for this page.
 
 ## Related formats
 

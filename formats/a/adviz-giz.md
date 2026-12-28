@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # ADVIZ GIZ picture
@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Coin](https://archive.org/details/coin-pc9801), Ange, 30 August 1996, disks for the PC-98: the game that GARbro names for `GIZ3`
+
+It was not opened for this page.
 
 ## Related formats
 

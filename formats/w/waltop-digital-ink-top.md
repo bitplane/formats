@@ -53,7 +53,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Waltop".
+None found. In December 2026 archive.org was searched for "Waltop". The download page of the maker's site, waltop.com, is in the web archive (2012) without its content.
 
 ## Related formats
 

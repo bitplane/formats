@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "developer", "platform", "samples", "original software", "documentation", "reverse engineering"]
+needs: ["date", "developer", "platform", "samples", "documentation", "reverse engineering"]
 ---
 
 # UML Sequence Diagram (USD)
@@ -48,7 +48,9 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "sequence diagram editor".
+- [Download page of Sequence Diagram Editor](https://web.archive.org/web/20161019115109/http://www.sequencediagrameditor.com/downloads.htm), Effexis: version 1.7, a free trial for 14 days, for Windows. The page is saved, its installers are not in the web archive. That this is the program behind TrID's entry is only likely (see the notes)
+
+It was not opened for this page.
 
 ## Related formats
 

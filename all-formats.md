@@ -686,6 +686,7 @@
 | <=1989 | [Zenographics Mirage picture](formats/z/zenographics-mirage.md) | ima zgm | vector | nothing found |
 | <=1990 | [3D Professional object (3DP)](formats/0-9/3d-professional.md) | 3dp | 3D model or scene | closed program only |
 | ~1990 | [3D Studio 2D shape](formats/0-9/3d-studio-2d-shape.md) | shp | vector | original software |
+| <=1990 | [3D Studio scene (3DS, PRJ, MLI)](formats/0-9/3d-studio-3ds.md) | 3ds prj mli | 3D model or scene | open tool |
 | <=1990 | [ABC FlowCharter chart](formats/a/abc-flowcharter-chart.md) | af3 abc af2 aft afp afw | vector | original software |
 | <=1990 | [AcroSpin data (ACD)](formats/a/acrospin-acd.md) | acd | 3D model or scene, vector | original software |
 | <=1990 | [Adobe TypeAlign document](formats/a/adobe-typealign-document.md) | tal | vector | original software |
@@ -1033,6 +1034,7 @@
 | ~1991 | [Zyxel](formats/z/zyxel.md) | fax | fax or scanned page | open tool |
 | <=1992 | [3D Environment Program (3DS, 3D2)](formats/0-9/3d-environment-program.md) | 3ds 3d2 | 3D model or scene | closed program only |
 | <=1992 | [Access Software game font](formats/a/access-software-font.md) |  | game graphics, sprite or bitmap font | open tool |
+| <=1992 | [Acorn Replay (ARMovie, RPL)](formats/a/acorn-replay.md) | rpl | video | open tool |
 | <=1992 | [Adobe Dimensions document](formats/a/adobe-dimensions-dim.md) | dim | 3D model or scene | original software |
 | <=1992 | [Aladdin 4D font](formats/a/aladdin-4d-font.md) | 4dff 4df | vector | original software |
 | <=1992 | [AND animation (The Koshan Conspiracy)](formats/k/koshan-conspiracy-and.md) | and | animation | open tool |
@@ -1135,6 +1137,7 @@
 | 1992 | [MINC MRI](formats/m/minc-mri.md) | mnc | scientific or geospatial | open tool |
 | ?1992 | [MLDF](formats/m/mldf.md) | mld cma | raster | open tool |
 | <=1992 | [Mohawk bitmap (tBMP, BMAP, WDIB)](formats/m/mohawk-bitmap.md) | mhk dat | raster, game graphics, sprite or bitmap font | open tool |
+| <=1992 | [Moving Lines (Acorn Replay)](formats/a/acorn-moving-lines.md) |  | video | open tool |
 | <=1992 | [MSWLogo procedures](formats/m/mswlogo-procedures.md) | lgo lg | vector | open tool |
 | <=1992 | [MVP Paint animation](formats/m/mvp-paint-animation.md) | af | animation | original software |
 | <=1992 | [Mythos Visage (VGS, VDA, VDX)](formats/m/mythos-visage.md) | vgs vda vdx lbv all pal | raster, animation, game graphics, sprite or bitmap font | open tool |
@@ -1339,6 +1342,7 @@
 | 1993 | [MetaEdit diagram](formats/m/metaedit-diagram.md) | era ocd ssa | vector | original software |
 | <=1993 | [Mighty Draw drawing](formats/m/mighty-draw.md) | mig mwl mdl | vector | original software |
 | ~1993 | [Monster Bash tileset](formats/m/monster-bash-tileset.md) | tbg tfg tbn pbg pfg pbn | game graphics, sprite or bitmap font | open tool |
+| <=1993 | [Moving Blocks (Acorn Replay)](formats/a/acorn-moving-blocks.md) |  | video | open tool |
 | <=1993 | [MPEG-1 video](formats/m/mpeg-1-video.md) | m1v | video | open tool |
 | <=1993 | [MVB film (FM Towns)](formats/f/fm-towns-mvb.md) | mvb | video | open tool |
 | <=1993 | [NeoPaint mask / stamp / pattern](formats/n/neopaint-mask-stamp-pattern.md) | npm stw st pat | raster | closed program only |
@@ -1443,6 +1447,7 @@
 | <=1994 | [Arts & Letters clip art library](formats/a/arts-letters-clip-art-library.md) | yal | vector | original software |
 | <=1994 | [Atari ST GEMView MGF](formats/a/atari-st-gemview-mgf.md) | mgf | raster | original software |
 | <=1994 | [Before Dawn animation](formats/b/before-dawn-animation.md) | bdi bds 16 img | animation | closed program only |
+| <=1994 | [BIN graphics and films (7th Level)](formats/0-9/7th-level-bin.md) | bin | game graphics, sprite or bitmap font, animation, document, catalogue or container | open tool |
 | <=1994 | [Blender file](formats/b/blender-blend.md) | blend blend1 | 3D model or scene, animation, document, catalogue or container | open tool |
 | ~1994 | [Brother / Embrid PES](formats/b/brother-embrid-pes.md) | pes | vector | library |
 | <=1994 | [Brute Force & Ignorance film (BFI)](formats/b/brute-force-ignorance-bfi.md) | bfi | video | open tool |
@@ -1851,7 +1856,6 @@
 | 1995 | [Zoop IMX](formats/z/zoop-imx.md) | imx | game graphics, sprite or bitmap font | closed program only |
 | <=1995 | [ZX Spectrum snapshot (ACH)](formats/z/zx-spectrum-ach.md) | ach archimedes | document, catalogue or container | open tool |
 | <=1996 | [3 Skulls of the Toltecs graphics](formats/0-9/3-skulls-of-the-toltecs-graphics.md) |  | raster, animation, game graphics, sprite or bitmap font | open tool |
-| <=1996 | [3D Studio scene (3DS, PRJ, MLI)](formats/0-9/3d-studio-3ds.md) | 3ds prj mli | 3D model or scene | open tool |
 | 1996 | [3DS Max thumbnail](formats/0-9/3ds-max-thumbnail.md) | max | raster | nothing found |
 | <=1996 | [Abuse SPEC file](formats/a/abuse-spe.md) | spe lvl | raster, game graphics, sprite or bitmap font, document, catalogue or container | open tool |
 | <=1996 | [Alias PIX](formats/a/alias-pix.md) | img pix als | raster | library |
@@ -1872,7 +1876,6 @@
 | <=1996 | [AVF film (Her Interactive)](formats/h/her-interactive-avf.md) | avf | animation | open tool |
 | <=1996 | [BeBox screen dump](formats/b/bebox-screen-dump.md) |  | raster | open tool |
 | 1996 | [Bethesda BSI texture](formats/b/bethesda-bsi-texture.md) | bsi | texture | open tool |
-| <=1996 | [BIN graphics and films (7th Level)](formats/0-9/7th-level-bin.md) | bin | game graphics, sprite or bitmap font, animation, document, catalogue or container | open tool |
 | 1996 | [BinVU](formats/b/binvu.md) |  | text or character art | nothing found |
 | <=1996 | [Blazing Dragons font (fntfiles.dat)](formats/b/blazing-dragons-font.md) | dat chr | game graphics, sprite or bitmap font | open tool |
 | ?1996 | [BMI (Zoner)](formats/b/bmi-zoner.md) | bmi | raster | open tool |
@@ -2907,6 +2910,7 @@
 | <=2002 | [3D Studio MAX ASCII export (ASE)](formats/0-9/3d-studio-max-ase.md) | ase ask | 3D model or scene | open tool |
 | <=2002 | [3ds Max Rich Pixel Format (RPF)](formats/0-9/3ds-max-rpf.md) | rpf | raster | original software |
 | <=2002 | [3rd PlanIt layout](formats/0-9/3rd-planit-layout.md) | 3pi | vector, 3D model or scene | original software |
+| <=2002 | [4X Movie (4XM)](formats/0-9/4x-movie.md) | 4xm 4xa | video | open tool |
 | <=2002 | [Access G4](formats/a/access-g4.md) | g4 acc | fax or scanned page | closed program only |
 | <=2002 | [ACDSee photo disc (DDF, V11P)](formats/a/acdsee-photo-disc.md) | ddf v11p | document, catalogue or container | original software |
 | <=2002 | [Aces200](formats/a/aces200.md) | ace | raster | closed program only |
@@ -4761,7 +4765,6 @@
 |  | [3DO stream](formats/0-9/3do-stream.md) | str film stream | video | open tool |
 |  | [3hs Theme (HSTX)](formats/0-9/3hs-theme.md) | hstx | raster, document, catalogue or container | open tool |
 |  | [4A Engine texture (Metro 512, 1024 and 2048)](formats/m/metro-4a-texture.md) | 512 1024 2048 512c 1024c 2048c | raster, texture | open tool |
-|  | [4X Movie (4XM)](formats/0-9/4x-movie.md) | 4xm 4xa | video | open tool |
 |  | [8088 Corruption film (TMV)](formats/0-9/8088-corruption-tmv.md) | tmv | video, text or character art | open tool |
 |  | [8bit mapped color (CLR)](formats/0-9/8bit-mapped-color.md) | clr | raster | closed program only |
 |  | [9Dragons model (X3D)](formats/n/nine-dragons-x3d.md) | x3d | 3D model or scene | open tool |
@@ -4778,7 +4781,6 @@
 |  | [Ace Film](formats/a/ace-film.md) |  | animation | library |
 |  | [ACG Movie](formats/a/acg-movie.md) | wdf m24 | animation | open tool |
 |  | [Acme PMG picture](formats/a/acme-pmg.md) | pmg | raster | open tool |
-|  | [Acorn Replay (ARMovie, RPL)](formats/a/acorn-replay.md) | rpl | video | open tool |
 |  | [Acorn RISC OS font](formats/r/risc-os-font.md) |  | vector, game graphics, sprite or bitmap font | open tool |
 |  | [Actarius image (MEM)](formats/a/actarius-image.md) | mem | raster | closed program only |
 |  | [ACTGS PB6](formats/a/actgs-pb6.md) | bmp | raster | open tool |
@@ -5801,8 +5803,6 @@
 |  | [MotionCam RAW video (MCRAW)](formats/m/motioncam-mcraw.md) | mcraw | video, camera raw | open tool |
 |  | [Motorola theme (MTF)](formats/m/motorola-mobile-theme.md) | mtf | raster, document, catalogue or container | open tool |
 |  | [MOV and IMG (Knowledge Adventure, LzH2)](formats/k/knowledge-adventure-lzh2.md) | mov img im0 mv0 mvi | animation, raster | open tool |
-|  | [Moving Blocks (Acorn Replay)](formats/a/acorn-moving-blocks.md) |  | video | open tool |
-|  | [Moving Lines (Acorn Replay)](formats/a/acorn-moving-lines.md) |  | video | open tool |
 |  | [MPD cell map (Dokapon! Sword of Fury)](formats/d/dokapon-mpd.md) | mpd | game graphics, sprite or bitmap font | open tool |
 |  | [MPEG program stream](formats/m/mpeg-program-stream.md) | mpg mpeg vob pss pmf pam pamf sfd | video | open tool |
 |  | [MPEG-4 Visual](formats/m/mpeg-4-visual.md) | m4v | video | open tool |

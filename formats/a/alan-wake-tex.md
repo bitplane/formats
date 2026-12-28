@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Alan Wake TEX texture
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Alan Wake, GOG edition](https://archive.org/details/alan_wake_gog), Remedy, 2012, for Windows
+- [Alan Wake, European discs](https://archive.org/details/Alan_Wake_Europe), for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

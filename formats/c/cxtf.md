@@ -53,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "CX editor".
+None found. In December 2026 archive.org was searched for "CX editor". The maker's site, heightmap.org, has the grammar, documentation and a [script that draws the maps](https://heightmap.org/docs/cxtf-renderer.js), but no download of the editor was seen.
 
 ## Related formats
 

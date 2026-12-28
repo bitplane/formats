@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # 3D Manufacturing Format (3MF)
@@ -49,11 +49,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-The consortium has [sample files](https://github.com/3MFConsortium/3mf-samples).
+The consortium has [sample files](https://github.com/3MFConsortium/3mf-samples/tree/665e20dc4d7777fd4c9702bca86a2d4028440337), with a folder of examples and one of files to test a reader.
 
 ## Original software
 
-None recorded yet.
+- 3MF is an open format, and many programs write it
+- [Microsoft 3D Builder, 16.1 to 18.0](https://archive.org/details/microsoft-3d-builder-for-win10), by one of the founders of the consortium, for Windows 8.1 and 10
+- [Microsoft 3D Builder 20.0.4.0](https://archive.org/details/microsoft.-3-dbuilder-20.0.4.0-neutral-8wekyb-3d-8bbwe.-appx-bundle), 2023, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

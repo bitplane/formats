@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # Additive Manufacturing File Format (AMF)
@@ -54,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- AMF is an open format of a standards body, and several programs write it
+- [PrusaSlicer 2.6.0](https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.6.0), 2023, for Windows, macOS and Linux
+- [Autodesk Meshmixer 3.5](https://archive.org/details/autodesk-meshmixer-v-3p-5-win-64), for Windows; its description names AMF
+
+None of them was opened for this page.
 
 ## Related formats
 

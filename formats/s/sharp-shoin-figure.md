@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Shoin", also in Japanese.
+None found. In December 2026 archive.org was searched for "Shoin", also in Japanese. Sharp's [pages for Shoin owners](https://web.archive.org/web/20031205014437/http://www.sharp.co.jp/shoin/) of 2003 were looked at in the web archive too. Their [free illustrations](https://web.archive.org/web/20031217080856/http://www.sharp.co.jp/shoin/library/illust2.html) are saved as JPEG files, which the Shoin then turned into its own kind. The Shoin was a machine with its programs built in.
 
 ## Related formats
 

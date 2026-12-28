@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Alice Soft DCF
@@ -57,7 +57,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [DALK Gaiden](https://archive.org/details/dalk-gaiden_202606), Alice Soft, 2002, for Windows, with the program `System40.exe`
+- [Rance VI](https://archive.org/details/Rance_VI_Zeth_Houkai_Japan), the Japanese discs, for Windows
+- Which kinds of picture these games hold was not checked
+
+None of them was opened for this page.
 
 ## Related formats
 

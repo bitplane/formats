@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Levende Søkort".
+None found. In December 2026 archive.org was searched for "Levende Søkort". The maker's site kms.dk was looked at in the web archive (2005 and 2008), and so was the present page of its successor, eng.gst.dk; neither offers the program.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "specification", "versions"]
+needs: ["date", "samples", "specification", "versions"]
 ---
 
 # i2 Analyst's Notebook chart (ANB)
@@ -55,7 +55,11 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Analyst's Notebook" and "Chart Reader".
+- [Demo of Analyst's Notebook, 32-bit](https://web.archive.org/web/20021005112130/http://www.i2.co.uk:80/downloads/andemo/32bit/andemo.exe), saved in 2002, for Windows
+- [Demo of Analyst's Notebook, 16-bit](https://web.archive.org/web/20010715000555/http://www.i2.co.uk:80/downloads/andemo/16bit/andemo.exe), saved in 2001, for older versions of Windows
+- [Demo of version 5, 16-bit](https://web.archive.org/web/20010714233009/http://www.i2.co.uk:80/downloads/andemo/16bit/v5demo.exe), saved in 2001
+
+All are from the site of the maker, i2. The files are saved in the web archive; none was opened for this page.
 
 ## Related formats
 

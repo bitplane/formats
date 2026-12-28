@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # 3D Studio MAX ASCII export (ASE)
@@ -54,7 +54,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [3D Studio MAX, demo disc with Character Studio](https://archive.org/details/3-d-studio-max-with-character-studio-demo-cd-chs), Kinetix, 1996, a Chinese edition, for Windows
+- [Inside 3D Studio MAX, volume 1](https://archive.org/details/inside-3-d-studio-max-volume-1-cd), 1996, the disc of a book, with the demo of the program
+- [3D Studio MAX 2](https://archive.org/details/3dsmax20_201907), files of 1997, for Windows
+- [3ds max 5.1](https://archive.org/details/3dsmax51), files of 2002, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -95,6 +100,8 @@ All numbers count from 0.
 ## Open questions and notes
 
 Assimp also takes files with a version lower than 200, which it ties to the ending `.asc`. These may have weights for bones in a block `*MESH_SOFTSKINVERTS`. Its source also notes that one version of the exporter left out a closing bracket.
+
+The file lists of the discs under "Original software" were searched for the ending `.ase` without a find.
 
 The example is dated 27 August 2002. The format is older than that, but no source for its first year was found.
 

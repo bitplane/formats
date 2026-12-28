@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Alice Soft GL3 and GM3
@@ -54,7 +54,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Little Vampire](https://archive.org/details/little-vampire-fixed), Alice Soft, a disk for the PC-98. The system3-sdl2 project lists it among the games with System 1. Changed copy: by its description a row of numbers was taken off the screen, and the title picture and music were repaired; no unchanged copy was found
+- [D.P.S SG](https://archive.org/details/d_p_s_sg_1990_alice_soft_disk_x68k), 1990, disks for the Sharp X68000; the kind of its pictures was not checked
+
+None of them was opened for this page.
 
 ## Related formats
 

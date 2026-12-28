@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Apex Sketch floor plan (AX2, AX3, AX4)
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Apex Sketch" and "Apex Medina".
+- [Apex Medina 4](https://web.archive.org/web/20081116014438/http://www.apexwin.com/auv5/download/ApexMedinav4Australia.exe), an Australian version, saved in 2008, for Windows
+- [Apexwin.exe](https://web.archive.org/web/20030319100603/http://www.apexwin.com:80/downloads/Apexwin.exe), saved in 2003 from the download folder of the maker
+
+The files are saved in the web archive; none was opened for this page.
 
 ## Related formats
 

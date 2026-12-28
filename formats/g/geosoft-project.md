@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "platform", "samples", "original software", "specification"]
+needs: ["date", "platform", "samples", "specification"]
 ---
 
 # Geosoft project (GPF)
@@ -49,7 +49,10 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Geosoft" and "Oasis montaj".
+- [Setup page of the maker](https://www.seequent.com/products-solutions/oasis-montaj/setup-and-support/), Seequent, which took over Geosoft: the present Oasis montaj
+- [Page of the free viewer](https://web.archive.org/web/20070228132217/http://www.geosoft.com/pinfo/oasismontaj/free/montajviewer.asp), Oasis montaj Viewer 6.4, 2007. The download asked for a registration; whether the file itself was saved was not found out
+
+None of them was opened for this page.
 
 ## Related formats
 

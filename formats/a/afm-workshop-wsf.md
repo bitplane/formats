@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "AFMWorkshop". The maker's site, afmworkshop.com, did not answer; its support page of 2014 in the web archive offers no program.
 
 ## Related formats
 

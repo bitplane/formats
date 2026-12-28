@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Access Software game graphics
@@ -46,11 +46,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Martian Memorandum, demo](https://archive.org/details/MartianMemorandumDemo): `marmemo.zip` has files with the endings `.LZ`, `.VID` and `.RS`
+- [Noctropolis, demo](https://archive.org/details/Noctropolis_demo_big): the folder `DEMO1/DEMO` has `SCENE01.AP`, `ICONS.AP`, `PLAYER.AP` and more, and the film `TITL.VID`
 
 ## Original software
 
-None recorded yet.
+- [Martian Memorandum, demo](https://archive.org/details/MartianMemorandumDemo), Access Software, 1991, for DOS
+- [Amazon: Guardians of Eden, demo](https://archive.org/details/AmazonGuardiansOfEdenDemo), 1992, for DOS
+- [Amazon: Guardians of Eden](https://archive.org/details/003122-AmazonGuardiansOfEden), 1992, seven disks, for DOS
+- [Noctropolis, demo](https://archive.org/details/Noctropolis_demo_big), 1994, for DOS
+- [Noctropolis](https://archive.org/details/noctropolis-us-1994-dos-1.0), 1994, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

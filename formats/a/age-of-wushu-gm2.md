@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Age of Wushu model (GM2)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Client of Age of Wushu](https://archive.org/details/data3_202309), for Windows; whether it is complete was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

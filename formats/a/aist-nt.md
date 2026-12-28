@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None found. In December 2026 archive.org was searched for "AIST-NT". The maker's site, aist-nt.com, did not answer; its [download page of 2013](https://web.archive.org/web/20130113025233/http://www.aist-nt.com/download/) in the web archive has papers only.
 
 ## Related formats
 

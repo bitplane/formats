@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Sure Cuts A Lot project (SCUT4, SCUT5)
@@ -63,7 +63,9 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Sure Cuts A Lot".
+- [Download page of the maker](http://www.craftedge.com/download/downloads.php), Craft Edge: version 6 for evaluation, for Windows and macOS, and versions 1 to 5 for those who bought them
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # YouiDraw drawing (YDR, YLC)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "YouiDraw".
+- [Site of the program](https://www.youidraw.com/), a web service. It now leads to the successor Drawtify
+
+It was not opened for this page.
 
 ## Related formats
 

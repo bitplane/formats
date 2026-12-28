@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["RISC OS"]
 developers: ["Acorn Computers"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: colour tables of 12 October 1992 in the folder of the method on [RISC Disc 2](https://archive.org/details/cdrom-riscos-risc-disc-2)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Moving Lines (Acorn Replay)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Cineclips](https://archive.org/details/cdrom-riscos-cineclips), Oregan, 1995, for RISC OS: the player is in `EXTRAS/ARMOVIE/_ARMOVIE/MOVINGLINE`
+- [RISC Disc 2](https://archive.org/details/cdrom-riscos-risc-disc-2), for RISC OS: `_ARMOVIE/MOVINGLINE`
+- [Acorn User CD 7](https://archive.org/details/cdrom-riscos-au-cd7), 2000, for RISC OS: `_MOVIES/_ARMOVIE/MOVINGLINE`
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "developer", "samples", "specification"]
 ---
 
 # Peak3D model (P3D, ASC, P2D)
@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Peak3D".
+- [Page of the maker](http://www.peak3d.de/english/peak3d/indexp.html), Peak3D 01.10, December 2001, for Windows: an evaluation version for 21 days, with sample scenes
+
+It was not opened for this page.
 
 ## Related formats
 

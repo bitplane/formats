@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # ACECAD DigiMemo page
@@ -58,7 +58,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [DigiMemo Manager 2.40 for the DigiMemo L2](https://web.archive.org/web/20160914161530/http://acecad.com.tw/download/dmm_v2.40L.zip), 9 July 2008, for Windows 2000, XP and Vista
+- [DigiMemo Manager 2.40 for the DigiMemo A402](https://web.archive.org/web/20160914133306/http://acecad.com.tw/download/dmm_v2.40A.zip), of the same day
+- [Download page of the maker](https://web.archive.org/web/20081221001455/http://www.acecad.com.tw/digimemo-dl.html), December 2008, with manuals; it also lists a version for the A501 and A502, which is not in the web archive
+
+None of them was opened for this page.
 
 ## Related formats
 

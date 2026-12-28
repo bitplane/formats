@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Twixl article and publication
@@ -49,7 +49,11 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Twixl".
+- [Twixl Publisher 3.2.2](https://web.archive.org/web/20130820013523/http://twixlmedia.com/en/publisher/download/twixl_publisher_3.2.2_bld8960.dmg), Twixl Media, saved in 2013, for macOS
+- [Twixl Publisher 2.5.6](https://web.archive.org/web/20130820012657/http://twixlmedia.com/en/publisher/download/twixl_publisher_2.5.6_bld6059.dmg), saved in 2013, for macOS
+- [Download page](https://web.archive.org/web/20131209001455/http://twixlmedia.com/en/publisher/download), December 2013, with a free Explore edition
+
+None of them was opened for this page.
 
 ## Related formats
 

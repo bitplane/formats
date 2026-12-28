@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # SpeedTree tree (SPT)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "SpeedTree".
+- [Site of the maker](https://www.speedtree.com/), the present SpeedTree Modeler, for Windows and macOS. Whether it still writes `.spt` was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

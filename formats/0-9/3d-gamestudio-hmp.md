@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # 3D GameStudio terrain (HMP)
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://3dgamestudio.com/download.php), Gamestudio A8, free version, update 8.47.1, for Windows
+- [Gamestudio A8 on disc](https://archive.org/details/3d-gs-a8), a disc image with more tutorials, for Windows
+- [A6 3D GameStudio 6.40.5](https://archive.org/details/3d-gamestudio-6.40.5), 2003, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -99,6 +103,7 @@ Assimp computes the height as (value / 65535 − 0.5) × the size of a cell in x
 
 - The formula for the height is a guess of Assimp's authors. A remark in the code asks whether the fields for the scale should be used instead.
 - Assimp knows the letters `HMP4` but doesn't read that variant.
+- The file lists of the discs of [A5](https://archive.org/details/gamestudio) and [A8](https://archive.org/details/3d-gs-a8) have no file with the ending `.hmp`.
 - We did not find an official description or a second reader.
 
 ## Sources

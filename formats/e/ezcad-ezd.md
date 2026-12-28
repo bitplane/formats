@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "versions"]
+needs: ["date", "samples", "versions"]
 ---
 
 # EzCad laser marking job (EZD)
@@ -53,7 +53,9 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "EzCad".
+- [Download page of the maker](https://www.ezcad.com/download/), Beijing JCZ: several versions of EzCad 2, and drivers, for Windows
+
+It was not opened for this page.
 
 ## Related formats
 

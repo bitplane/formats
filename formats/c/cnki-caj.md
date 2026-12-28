@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software", "date", "versions"]
+needs: ["samples", "date", "versions"]
 ---
 
 # CNKI papers (CAJ, KDH, NH)
@@ -59,7 +59,12 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "CAJViewer".
+- [CAJViewer 5.5](https://web.archive.org/web/20040705045745/http://cajviewer.cnki.net:80/cajview_page/CAJViewer5.5.exe), saved in 2004, for Windows
+- [CAJViewer 5.5 with text recognition](https://web.archive.org/web/20040630155132/http://cajviewer.cnki.net:80/cajview_page/CAJViewer_Simple_OCR5.5.exe), saved in 2004, for Windows
+- [CAJViewer 7.2](https://web.archive.org/web/20140808013921/http://cajviewer.cnki.net/download/CAJViewer%207.2_big5.self.zip), a version in traditional Chinese characters, saved in 2014
+- [CAJViewer for Android](https://web.archive.org/web/20130702023950/http://cajviewer.cnki.net:80/download/cajviewer.apk), saved in 2013
+
+All are free readers from the site of the maker. The files are saved in the web archive; none was opened for this page.
 
 ## Related formats
 

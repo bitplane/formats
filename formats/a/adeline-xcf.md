@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # XCF film (Adeline)
@@ -48,11 +48,14 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Time Commando, demo](https://archive.org/details/TIMECO): `TIMECO.zip` has films with the ending `.ACF`, such as `TIMECO/SEQUENCE/ACTIVISI.ACF` and `TIMECO/STAGE00/RUN0/DEMO.ACF`
 
 ## Original software
 
-None recorded yet.
+- [Time Commando, demo](https://archive.org/details/TIMECO), Adeline, 1996, for DOS
+- [Time Commando, in Spanish and Portuguese](https://archive.org/details/TIMECOMM-ES-PT-EN), the whole game
+
+None of them was opened for this page.
 
 ## Related formats
 

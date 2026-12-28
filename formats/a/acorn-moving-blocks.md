@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["RISC OS"]
 developers: ["Acorn Computers"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1993"
+date_basis: "sourced limit: the player `DECOMP7/DECOMPRESS` on [RISC Disc 2](https://archive.org/details/cdrom-riscos-risc-disc-2), 15 July 1993"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Moving Blocks (Acorn Replay)
@@ -54,7 +54,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [RISC Disc 2](https://archive.org/details/cdrom-riscos-risc-disc-2), for RISC OS: the player of method 7 is in `_ARMOVIE/DECOMP7`
+- [Acorn User CD 7](https://archive.org/details/cdrom-riscos-au-cd7), 2000, for RISC OS: method 19 with its packing program `BATCHCOMP` of 1996, in `_MOVIES/_ARMOVIE/DECOMP19`
+- [Cineclips](https://archive.org/details/cdrom-riscos-cineclips), Oregan, 1995, for RISC OS: films with the players
+
+None of them was opened for this page.
 
 ## Related formats
 

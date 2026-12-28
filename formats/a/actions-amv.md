@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software", "documentation"]
+needs: ["date", "documentation"]
 ---
 
 # AMV
@@ -51,7 +51,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [AMV Conversion Tool](https://archive.org/details/amv-conversion-tool), by Actions Semiconductor, files of 2010, for Windows; it also installs the maker's codec
+- [Media Player Utilities 4.35](https://archive.org/details/andersson), the disc of an Andersson music player, for Windows
+- [AMV Converter of Tanbee](https://archive.org/details/amvconverter_202403), 2009, for Windows
+- [AMV Converter](https://archive.org/details/20250909_20250909_2051), for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

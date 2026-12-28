@@ -52,7 +52,7 @@ None recorded.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Inkling" with Wacom and "Inkling Sketch Manager".
+None found. In December 2026 archive.org was searched for "Inkling" with Wacom and "Inkling Sketch Manager". The [product page of 2012](https://web.archive.org/web/20120513092943/http://www.wacom.com/en/Products/Inkling) says that the program, Inkling Sketch Manager, came on the receiver of the pen. The [page for drivers](https://web.archive.org/web/20120513092943/http://www.wacom.com/en/CustomerCare/Drivers.aspx) of that year lists Inkling, but no saved file was found. The maker's support site has nothing on it today.
 
 ## Related formats
 

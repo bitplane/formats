@@ -57,7 +57,7 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Zenographics".
+None found. In December 2026 archive.org was searched for "Zenographics". The maker's site zeno.com was looked at in the web archive of 1999. It has a [list of technical notes for Mirage](https://web.archive.org/web/19990202233423/http://www.zeno.com/tech/mirindex.htm), but not the program. zenographics.com is an empty page today.
 
 ## Related formats
 

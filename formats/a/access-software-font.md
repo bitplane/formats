@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Access Software game font
@@ -54,7 +54,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Martian Memorandum, demo](https://archive.org/details/MartianMemorandumDemo), Access Software, 1991, for DOS
+- [Amazon: Guardians of Eden, demo](https://archive.org/details/AmazonGuardiansOfEdenDemo), 1992, for DOS
+- [Amazon: Guardians of Eden](https://archive.org/details/003122-AmazonGuardiansOfEden), 1992, seven disks, for DOS
+- [Amazon: Guardians of Eden on CD](https://archive.org/details/amazon_guardians_of_eden_us_1993_DOS), 1993, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # 4x4 Off-Road Racing graphics (PCK)
@@ -59,11 +59,13 @@ Nothing from Epyx was found, and one search found no second reader or descriptio
 
 ## Samples
 
-None recorded yet.
+- The [game](https://archive.org/details/msdos_4x4_Off_Road_Racing_1988) itself: `4x4_Off_Road_Racing_1988.zip` has all its `.PCK` files, of May to July 1988, such as `TITLE.PCK`, `STREET.PCK`, `MAPS.PCK` and `TRUCKS.PCK`
 
 ## Original software
 
-None recorded yet.
+- [4x4 Off Road Racing](https://archive.org/details/msdos_4x4_Off_Road_Racing_1988), Epyx, 1988, for DOS
+
+It was not opened for this page.
 
 ## Related formats
 

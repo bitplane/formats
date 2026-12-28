@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # 3D GameStudio MDL
@@ -52,11 +52,18 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [3D GameStudio A5](https://archive.org/details/gamestudio): `.mdl` files of February 2000 in `games/ADEPTUS` of `GAMESTUDIO.ISO`, such as `Sword.mdl`, `book.mdl` and `scorpio1.mdl`, and more in `games/MISSION` (not opened, so the variant is not known)
 
 ## Original software
 
-None recorded yet.
+- [3D GameStudio A3 3.963](https://archive.org/details/a3_tools), 1998, for Windows
+- [3D GameStudio A4](https://archive.org/details/3dgscd), 2000, a disc published by Sybex, for Windows
+- [3D GameStudio A5](https://archive.org/details/gamestudio), 2002, for Windows
+- [A6 3D GameStudio 6.40.5](https://archive.org/details/3d-gamestudio-6.40.5), 2003, for Windows
+- [Gamestudio A8 on disc](https://archive.org/details/3d-gs-a8), a disc image with more tutorials
+- [Download page of the maker](https://3dgamestudio.com/download.php), Gamestudio A8, free version, update 8.47.1
+
+None of them was opened for this page.
 
 ## Related formats
 

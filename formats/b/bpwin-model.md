@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "BPwin", "ERwin" and "AllFusion".
+None found. In December 2026 archive.org was searched for "BPwin", "ERwin" and "AllFusion". The site logicworks.com had passed to others by 2000. The [page for BPwin](https://web.archive.org/web/20001209153500/http://www.platinum.com/products/appdev/bpwin_ps.htm) of the next owner, PLATINUM, offers only updates.
 
 ## Related formats
 

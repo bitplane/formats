@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Rare Vintage Windows Eroge Collection](https://archive.org/details/eroge94-02), games for adults, for Windows, among them three by Sorciere, the maker of Karei: Strange World (1996), TAXI Genmutan (1998) and Gray Judge (1999)
+
+Whether these games use the engine was not checked. Karei itself was not found on archive.org in December 2026. The address of the maker's site was not found.
 
 ## Related formats
 

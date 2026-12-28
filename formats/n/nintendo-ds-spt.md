@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date", "original software", "samples", "second reader"]
+needs: ["developer", "date", "samples", "second reader"]
 ---
 
 # Nintendo DS texture SPT ( TPS)
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Nitro SDK](https://archive.org/details/nitro-sdk), 2006: the development kit that Nintendo gave to makers of games for the DS. Nintendo did not publish it. `NitroSDK.zip` holds version 3.0 of January 2006 and the NITRO programming manual of August 2006
+- [Nintendo DS SDK](https://archive.org/details/NintendoDSSDK), later kits of the same kind, among them TwlSDK 5.5 of July 2010 and TwlSystem 2.2.0 of August 2009; not published by Nintendo either
+- The file list of TwlSystem 2.2.0 has no file with the ending `.spt`. Which tool of the kits writes this texture is not known
+
+None of them was opened for this page.
 
 ## Related formats
 

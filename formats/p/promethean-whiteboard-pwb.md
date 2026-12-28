@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Promethean" with ActivStudio, ActivPrimary and ActivInspire; only these older programs turned up.
+None found. In December 2026 archive.org was searched for "Promethean" with ActivStudio, ActivPrimary and ActivInspire; only these older programs turned up. The maker's learning site was looked at too; it describes the app but offers no download. The support site needs a browser with scripts and was not read.
 
 ## Related formats
 

@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Magellan" with MapSend, Topo and RMP.
+None found. In December 2026 archive.org was searched for "Magellan" with MapSend, Topo and RMP. The maker's [support page of 2008](https://web.archive.org/web/20081230162434/http://www.magellangps.com/support/) tells owners to install VantagePoint. Its download was not found there or in the web archive.
 
 ## Related formats
 

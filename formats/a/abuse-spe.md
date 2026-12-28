@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Abuse SPEC file
@@ -49,11 +49,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Abuse for DOS and Windows](https://archive.org/details/abuse-dos-en-iso-version): `Abuse-0.9.1-win32.zip` has `.spe` files under `addon`, such as `addon/bong/bong.spe` and `addon/pong/levels/pongx01.spe`
 
 ## Original software
 
-None recorded yet.
+- [Abuse 2.0f](https://archive.org/details/AbuseV20f), Crack dot Com, 1996, a disc for DOS
+- [Abuse 2.00](https://archive.org/details/abuse-v2.00), for DOS
+- [Source of Abuse](https://archive.org/details/abuse_pd), released by Crack dot Com
+- [Abuse for DOS and Windows](https://archive.org/details/abuse-dos-en-iso-version), with the later Windows version 0.9.1
+
+None of them was opened for this page.
 
 ## Related formats
 

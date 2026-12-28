@@ -7,8 +7,8 @@ extensions: ["3ds", "prj", "mli"]
 mime_types: ["application/x-3ds", "image/x-3ds"]
 platforms: ["DOS", "Windows"]
 developers: ["Autodesk"]
-first_released: "<=1996"
-date_basis: "sourced limit: 3D Studio MAX replaced the program in April 1996"
+first_released: "<=1990"
+date_basis: "sourced limit: files on the disks of [3D Studio Release 1](https://archive.org/details/3dstudio-1-0), September 1990"
 registry_ids:
   just_solve: "3DS"
   pronom: ["fmt/978"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: []
 ---
 
 # 3D Studio scene (3DS, PRJ, MLI)
@@ -63,11 +63,17 @@ Both format descriptions were worked out by users, not written by Autodesk.
 
 ## Samples
 
-None recorded yet.
+- [3D Studio Release 1](https://archive.org/details/3dstudio-1-0): scenes of September 1990 in `DISK6/MESHES` of `3ds1_0.zip`, such as `ADBLOCK.3DS` and `CHOPPER.3DS`, and the material libraries `3DS.MLI` and `TUTORIAL.MLI` in `DISK3/MATLIBS`
+- [3D Studio Release 3](https://archive.org/details/3ds3studio): the projects `TUT6.PRJ` and `TUT16.PRJ` in `3ds3/PROJECTS` of `3ds3.zip`, scenes in `3ds3/MESHES` and libraries in `3ds3/MATLIBS`
+- [3D Studio Release 4](https://archive.org/details/autodesk-3-d-studio-4.1c-3.5): scenes in the folder `MESHES` of `3DSTUDIO.ZIP`
 
 ## Original software
 
-None recorded yet.
+- [3D Studio Release 1](https://archive.org/details/3dstudio-1-0), Autodesk, 1990, for DOS
+- [3D Studio Release 3](https://archive.org/details/3ds3studio), for DOS
+- [3D Studio Release 4](https://archive.org/details/autodesk-3-d-studio-4.1c-3.5), for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

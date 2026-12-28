@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+None linked. In December 2026 archive.org had games of this maker; they were left out here, and whether they hold files of this kind was not checked. The address of the maker's site was not found.
 
 ## Related formats
 

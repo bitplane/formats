@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Alice Soft picture disk (ACG.DAT)
@@ -51,7 +51,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Rance IV](https://archive.org/details/rance4-pc98), Alice Soft, 1993, disks for the PC-98
+- [AmbivalenZ](https://archive.org/details/ambivalenz), 1994, disks for the PC-98
+- [Rance 4.1](https://archive.org/details/rance4.1), 1995, disks for the PC-98
+
+None of them was opened for this page.
 
 ## Related formats
 

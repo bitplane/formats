@@ -7,8 +7,8 @@ extensions: ["4xm", "4xa"]
 mime_types: []
 platforms: ["Windows", "Dreamcast"]
 developers: ["4X Technologies"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2002"
+date_basis: "sourced limit: the year of Iron Storm, whose films the [Reverse Engineering Wiki](https://rewiki.miraheze.org/wiki/4XM_Video) names"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # 4X Movie (4XM)
@@ -56,7 +56,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Iron Storm, demo for Europe](https://archive.org/details/ironstormdemo2europe), 4X Studio, 2002, for Windows
+- [Iron Storm, demo for the USA](https://archive.org/details/ironstormdemo2usa), 2002, for Windows; two versions
+- [Iron Storm, Portuguese edition](https://archive.org/details/ironstorm-portugal-pc), 2002, for Windows
+- [Alone in the Dark: The New Nightmare, demo](https://archive.org/details/AloneInTheDark4Demo), for Windows; the Reverse Engineering Wiki names the Dreamcast version of the game
+
+None of them was opened for this page.
 
 ## Related formats
 

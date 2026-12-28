@@ -48,7 +48,7 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "CassiniVision".
+None found. In December 2026 archive.org was searched for "CassiniVision". The author's page at astrosurf.com did not answer and is not in the web archive. A [download site](https://telecharger-gratuit.com/cassinivision/) describes version 8, shareware, but no longer has the file.
 
 ## Related formats
 

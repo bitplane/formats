@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "KNK Studio" and "Klic-N-Kut".
+None found. In December 2026 archive.org was searched for "KNK Studio" and "Klic-N-Kut". The sites accugraphic.com (2009) and knkusa.com (2011) were looked at in the web archive, and iloveknk.com; no download was seen.
 
 ## Related formats
 

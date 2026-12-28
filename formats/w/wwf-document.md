@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # WWF document that cannot be printed (WWF)
@@ -49,7 +49,10 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Save as WWF".
+- [Save as WWF 1.0](https://web.archive.org/web/20130531090110/http://www.saveaswwf.com/fileadmin/user_upload/wwfPlugin/SAVE_AS_WWF_1.0.pkg.zip), the program from the site of the campaign, for macOS
+- [Save as WWF, the file `SAVE_AS_WWF_103.zip`](https://web.archive.org/web/20130531104540/http://www.saveaswwf.com/fileadmin/user_upload/wwfPlugin/SAVE_AS_WWF_103.zip), from the same folder
+
+Both were saved in 2013. The files are saved in the web archive; none was opened for this page.
 
 ## Related formats
 

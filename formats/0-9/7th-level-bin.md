@@ -5,10 +5,10 @@ also_known_as: ["7L", "7LB", "7lev_bin", "7lev_movie", "mov_toc", "mov_data"]
 kinds: ["game graphics, sprite or bitmap font", "animation", "document, catalogue or container"]
 extensions: ["bin"]
 mime_types: []
-platforms: []
+platforms: ["Windows"]
 developers: ["7th Level"]
-first_released: "<=1996"
-date_basis: "sourced limit: the year of one of the games"
+first_released: "<=1994"
+date_basis: "sourced limit: the `.BIN` files of June 1994 in the [demo of Monty Python's Complete Waste of Time](https://archive.org/details/MPYTHON_zip)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["platform", "samples", "original software"]
+needs: []
 ---
 
 # BIN graphics and films (7th Level)
@@ -50,11 +50,19 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Complete Waste of Time, demo](https://archive.org/details/MPYTHON_zip): `DEMOOPEN.BIN` and `HERALD.BIN` of June 1994
+- [The Quest for the Holy Grail](https://archive.org/details/monty-python-quest-for-holy-grail): the folder `GRAIL`, such as `ANTHRAX.BIN` and `BLCKNITE.BIN`. The disc also has demos of other games in `GRAIL/SAMPLER`
+- [Ace Ventura, sampler](https://archive.org/details/swizzle_demu_ACE): nine files of August 1996 in `ACE.zip`, such as `ACE/FACT_MN.BIN`
+- [Arcade America, sampler](https://archive.org/details/Arcade_America_Sampler_7th_Level_1995): the folders `ARCADE` and `BEAST`
 
 ## Original software
 
-None recorded yet.
+- [Monty Python's Complete Waste of Time, demo](https://archive.org/details/MPYTHON_zip), 1994, for Windows
+- [Arcade America, sampler](https://archive.org/details/Arcade_America_Sampler_7th_Level_1995), 1995, for Windows
+- [Monty Python & the Quest for the Holy Grail](https://archive.org/details/monty-python-quest-for-holy-grail), 1996, for Windows
+- [Ace Ventura, sampler](https://archive.org/details/swizzle_demu_ACE), 1996, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

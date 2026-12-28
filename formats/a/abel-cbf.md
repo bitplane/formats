@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Abel CBF
@@ -55,7 +55,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Fukakutei Sekai no Tantei Shinshi, Hardcore edition](https://archive.org/details/fukakutei-sekai-no-tantei-shinshi-hardcore), Abel, 2001, for Windows. Changed copy: by its description it is patched by AyuanX to run without installing; no unchanged copy was found. Whether it holds CBF pictures was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

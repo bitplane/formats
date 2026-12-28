@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "VisioModeler" and "InfoModeler".
+None found. In December 2026 archive.org was searched for "VisioModeler" and "InfoModeler". The site infomodeler.com leads to visio.com in the web archive of 1998, and no page for VisioModeler was found there.
 
 ## Related formats
 

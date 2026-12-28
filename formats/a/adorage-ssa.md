@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Adorage animation (FEE)
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Adorage 2.01](https://archive.org/details/Adorage_v2.01_1993-08-21_ProDAD_AGA), proDAD, 21 August 1993, for the Amiga
+- The maker still has [a program with this name](https://www.prodad.com/), but it is another one, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

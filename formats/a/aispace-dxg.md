@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # ai sp@ce model (DXG)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [ai sp@ce, beta client](https://archive.org/details/ai-space-16-09-08-beta), 2008, for Windows
+- [ai sp@ce, last version](https://archive.org/details/ai-space), for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

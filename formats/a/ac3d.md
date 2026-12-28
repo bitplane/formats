@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["samples", "original software"]
+needs: ["samples"]
 ---
 
 # AC3D
@@ -56,7 +56,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Download page of the maker](https://www.inivis.com/downloads.html), Inivis: AC3D for Windows, macOS and Linux
+- [AC3D, versions of 2005 to 2025](https://archive.org/details/inivis-ac3d), a collection of installers
+- [AC3D tools and format text](https://archive.org/details/ac3d-misc), 1998
+
+None of them was opened for this page.
 
 ## Related formats
 

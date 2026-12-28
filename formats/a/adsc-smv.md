@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # ADSC and d*TREK image (SMV)
@@ -61,7 +61,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Adxv](https://www.scripps.edu/tainer/arvai/adxv.html), version 1.9.15, a free viewer for Linux and macOS, which writes one of the kinds above
+
+It was not opened for this page.
 
 ## Related formats
 

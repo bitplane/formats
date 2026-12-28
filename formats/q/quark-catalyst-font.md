@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Quark Catalyst font
@@ -46,11 +46,13 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Catalyst 3.0 on archive.org](https://archive.org/details/3d0g_103a_Catalyst_3.0), `SYSTEM.FONTS` (4032 bytes, 17 December 1985) in the main folder of the disk image
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Quark Catalyst".
+- [Catalyst 3.0 on archive.org](https://archive.org/details/3d0g_103a_Catalyst_3.0), one ProDOS disk of December 1985, for the Apple II
+
+It was not opened for this page.
 
 ## Related formats
 

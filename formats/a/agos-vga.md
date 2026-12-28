@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # AGOS graphics (VGA)
@@ -62,7 +62,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Elvira](https://archive.org/details/000207-Elvira), 1990, disks for DOS
+- [Simon the Sorcerer, demo](https://archive.org/details/SimonTheSorcererDemo), Adventure Soft, 1993, for DOS
+- [Simon the Sorcerer, demo for the Amiga](https://archive.org/details/Simon_the_Sorcerer_Amiga_demo), 1993
+- [Simon the Sorcerer II, demo](https://archive.org/details/SimonTheSorcererIiTheLionTheWizardAndTheWardrobeDemo), 1995, for DOS
+
+None of them was opened for this page.
 
 ## Related formats
 

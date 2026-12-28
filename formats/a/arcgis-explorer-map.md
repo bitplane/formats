@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "original software", "specification", "date"]
+needs: ["samples", "specification", "date"]
 ---
 
 # ArcGIS Explorer map (NMF, NMC)
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "ArcGIS Explorer".
+- [ArcGIS Explorer, build 1500](https://web.archive.org/web/20111229002009/http://gisupdates.esri.com/ArcGISExplorer/Build1500/ArcGISExplorerDownload.exe), Esri, for Windows, saved in 2011
+- [Its download page](https://web.archive.org/web/20101229220714/http://www.esri.com:80/software/arcgis/explorer/download.html), December 2010, with versions in other languages
+
+None of them was opened for this page.
 
 ## Related formats
 

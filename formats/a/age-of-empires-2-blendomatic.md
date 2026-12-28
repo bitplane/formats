@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Age of Empires II blendomatic.dat
@@ -51,7 +51,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Age of Empires II: The Age of Kings, trial](https://archive.org/details/aoe2-trial-1999), Microsoft, September 1999, for Windows
+- [Age of Empires II: The Conquerors, trial](https://archive.org/details/AgeOfEmpiresIiTheConquerorsDemo), 2000, for Windows
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Logitech io document (PEN)
@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Logitech io" and "digital pen".
+- [Copy of Logitech's FTP server](https://archive.org/details/logitech-ftp-20250822), saved in 2025, one ZIP file of 49 GB. The folder `pub/techsupport/io_pen` holds the software for the first pen, 2.1 (`iopen210enu.exe`), and for the io2, 4.1 (`io2pen410enu.exe`), both also in other languages, the io2 Business Kit 4.0.3 (`io2businesskit4.0.3.exe`) and a development kit for the io2 (`io2_SW_SDK_804.zip`). For Windows
+
+It was not opened for this page.
 
 ## Related formats
 

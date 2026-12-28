@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Adobe prebuilt font (BEPF and LEPF)
@@ -53,7 +53,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [NEXTSTEP 3.0](https://archive.org/details/NEXTSTEP30), NeXT, 1992
+- [NEXTSTEP 3.3](https://archive.org/details/NeXTSTEP33CISC), 1994, with the developer tools
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -101,6 +104,8 @@ Places are counted from the start of the file. Names end with a zero byte, and t
 **Pictures.** Rows from the top, each filled up to whole bytes.
 
 ## Open questions and notes
+
+- The discs under "Original software" are those of the system. Their file lists could not be read, so it is not known on which of them `prebuild` is.
 
 None recorded yet.
 

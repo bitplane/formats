@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Noteshelf notebook for Android (NSA)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Noteshelf"; only versions for iOS turned up.
+- [Noteshelf 3 at Google Play](https://play.google.com/store/apps/details?id=com.fluidtouch.noteshelf3), Fluid Touch, for Android. Whether it still writes `.nsa` was not checked
+
+It was not opened for this page.
 
 ## Related formats
 

@@ -7,8 +7,8 @@ extensions: ["rpl"]
 mime_types: []
 platforms: ["RISC OS", "DOS", "Windows"]
 developers: ["Acorn Computers"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1992"
+date_basis: "sourced limit: the films of June 1992 on the [demonstration disc](https://archive.org/details/cdrom-riscos-replay)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date"]
 ---
 
 # Acorn Replay (ARMovie, RPL)
@@ -62,11 +62,17 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Acorn Replay demonstration disc](https://archive.org/details/cdrom-riscos-replay): films of June 1992 in the folder `MOVIES`, such as `ACCIDENT`, `DOCKS` and `FERRY`
+- [Cineclips](https://archive.org/details/cdrom-riscos-cineclips): films under `VIDEO`, such as those in `VIDEO/BIRDS`
 
 ## Original software
 
-None recorded yet.
+- [Acorn Replay demonstration disc](https://archive.org/details/cdrom-riscos-replay), Acorn, 1992, for RISC OS
+- [Cineclips](https://archive.org/details/cdrom-riscos-cineclips), Oregan, 1995, for RISC OS: films, and players for the methods 2 to 9 and 800 to 803
+- [RISC Disc 2](https://archive.org/details/cdrom-riscos-risc-disc-2), for RISC OS: the folder `_ARMOVIE` with players and with documents on the file and on the programs
+- [Acorn User CD 7](https://archive.org/details/cdrom-riscos-au-cd7), 2000, for RISC OS: later versions of these
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -136,6 +142,7 @@ Values outside are limited, and the fraction is cut off.
 
 ## Open questions and notes
 
+- The makers' own documents were not read for this page. They are on [RISC Disc 2](https://archive.org/details/cdrom-riscos-risc-disc-2) in `_ARMOVIE/DOCUMENTS` (`AE7DOC`, `CODECIF`, `PROGIF` and others) and, in later versions, on [Acorn User CD 7](https://archive.org/details/cdrom-riscos-au-cd7) in `_MOVIES/_ARMOVIE/DOCUMENTS`.
 - FFmpeg takes only the first sound track.
 - FFmpeg reads the lines 6 to 8 without a look at the letters `YUV`, because the two methods it knows don't need them.
 - NihAV reads the methods 3 and 5 as 8-bit YUV and spreads U and V in a slightly different way: 0 to 15 become 128 to 255, and 16 to 31 become 0 to 127.

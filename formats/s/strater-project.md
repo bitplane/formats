@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Strater project (SDG)
@@ -50,7 +50,10 @@ None at an open address. The user's guide says that the program puts sample `.sd
 
 ## Original software
 
-None found. In December 2026 archive.org was searched for "Strater" with Golden Software.
+- [Download page of the maker](https://www.goldensoftware.com/support/download-install/), Golden Software: Strater 5, now a retired program, for Windows; it asks for a product key
+- [Demo of Strater](https://web.archive.org/web/20260227052452/https://downloads.goldensoftware.com/demo/straterdemo.exe), saved in February 2026
+
+None of them was opened for this page.
 
 ## Related formats
 
