@@ -1,6 +1,6 @@
 # All formats
 
-5642 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+5641 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -2911,7 +2911,7 @@
 | <=2004 | [City of Heroes TEXTURE](formats/c/city-of-heroes-texture.md) | texture | texture | open tool |
 | <=2004 | [CodedColor picture cache](formats/c/codedcolor-cache.md) | dat pano | document, catalogue or container | closed program only |
 | 2004 | [COLLADA](formats/c/collada.md) | dae zae | 3D model or scene, animation | open tool |
-| <=2004 | [CollageMaker collage (CLG)](formats/c/collagemaker.md) | clg | document, catalogue or container | closed program only |
+| <=2004 | [CollageMaker collage (CLG)](formats/c/collagemaker.md) | clg | document, catalogue or container | original software |
 | <=2004 | [Convair PolGASP radar data](formats/c/convair-polgasp.md) | img hdr | scientific or geospatial | library |
 | <=2004 | [Createc DAT](formats/c/createc-dat.md) | dat | scientific or geospatial | open tool |
 | <=2004 | [CryEngine geometry (CGF, CHR, CGA, CAF)](formats/c/cryengine-geometry.md) | cgf chr cga caf | 3D model or scene | open tool |
@@ -4324,7 +4324,6 @@
 |  | [CoCo Newsroom clip art](formats/c/coco-newsroom-art.md) | art | raster | open tool |
 |  | [Code V (QMS printer language)](formats/q/qms-code-v.md) |  | document, catalogue or container | closed program only |
 |  | [Coktel Vision film (IMD)](formats/c/coktel-imd.md) | imd | video, animation | open tool |
-|  | [Collage Maker collage](formats/c/collage-maker-clg.md) | clg | document, catalogue or container | closed program only |
 |  | [Color Computer 3 HRS picture](formats/c/coco-3-hrs.md) | hrs |  | open tool |
 |  | [Color Computer PIX picture](formats/c/coco-pix-digitised-picture.md) | pix | raster | open tool |
 |  | [ColorBurst II picture](formats/c/colorburst-ii-bst.md) | bst | raster | nothing found |
@@ -6685,7 +6684,6 @@
 - CLB: see [cdrLabel label](formats/c/cdrlabel-label.md)
 - CLE: see [Centauri Logo Editor](formats/c/centauri-logo-editor.md)
 - CLF: see [Janome CLF embroidery layout](formats/j/janome-clf-embroidery.md)
-- CLG: see [Collage Maker collage](formats/c/collage-maker-clg.md)
 - CLG: see [CollageMaker collage (CLG)](formats/c/collagemaker.md)
 - CLH: see [CorelMOSAIC library](formats/c/corelmosaic-library.md)
 - CLI: see [Common Layer Interface (CLI)](formats/c/common-layer-interface.md)
@@ -6912,6 +6910,7 @@
 - Coktel Vision IMD: see [Coktel Vision film (IMD)](formats/c/coktel-imd.md)
 - Collaborative Design Activity: see [COLLADA](formats/c/collada.md)
 - Collage Maker document: see [CollageMaker collage (CLG)](formats/c/collagemaker.md)
+- Collage Maker project: see [CollageMaker collage (CLG)](formats/c/collagemaker.md)
 - Collision.lci: see [Lixel CyberColor (LCC, LCC2)](formats/l/lcc-xgrids-gaussian-splats.md)
 - Colobot MOD: see [Colobot model (MOD, TXT)](formats/c/colobot-model.md)
 - Color Set: see [Painter color set](formats/p/painter-color-set.md)

@@ -1,7 +1,7 @@
 ---
 id: collagemaker
 name: "CollageMaker collage (CLG)"
-also_known_as: ["CLG", "Collage Maker document"]
+also_known_as: ["CLG", "Collage Maker project", "Collage Maker document"]
 kinds: ["document, catalogue or container"]
 extensions: ["clg"]
 mime_types: []
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples", "reverse engineering"]
 ---
@@ -36,7 +36,7 @@ The text ` Ver ` stands near the start of the file. TrID, a program that guesses
 
 ## Versions and variants
 
-None recorded.
+Version 3 of the program opens files of version 2, by the maker's [support page](https://galleriasoftware.com/support/). What differs inside isn't described.
 
 ## What opens it
 
@@ -50,6 +50,7 @@ The program was not run for this page.
 
 No description of the bytes was found.
 
+- [Galleria Software: support](https://galleriasoftware.com/support/): what the file holds and where it is kept
 - [CollageMaker](https://web.archive.org/web/20041215014059/http://galleriasoftware.com:80/collagemaker/collinfo.htm), the maker's page of December 2004
 - [TrID: Collage Maker document](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/clg.trid.xml), the signature
 
@@ -67,7 +68,9 @@ None known.
 
 ## Technical specification
 
-Only the marks above are known. TrID also found the words `MASKS`, `TEXTURES` and `.JPG` in the files. So the collage names its pictures by their place on the disk, at least in part.
+The file holds the settings of the collage and the paths of the photos, stamps and textures, but not the pictures. The maker warns that it can't be loaded on another computer alone: the folder `data` has to be copied too. Both are in the folder `Collage Maker Projects` of the user's documents.
+
+Of the bytes only the marks above are known. TrID also found the words `MASKS`, `TEXTURES` and `.JPG` in the files. So the collage names its pictures by their place on the disk, at least in part.
 
 ## Open questions and notes
 
@@ -77,4 +80,5 @@ Only the marks above are known. TrID also found the words `MASKS`, `TEXTURES` an
 
 - The date: [CollageMaker](https://archive.org/details/tucows_317395_CollageMaker)
 - [CollageMaker](https://web.archive.org/web/20041215014059/http://galleriasoftware.com:80/collagemaker/collinfo.htm)
+- [Galleria Software: support](https://galleriasoftware.com/support/)
 - [TrID: Collage Maker document](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/clg.trid.xml)
