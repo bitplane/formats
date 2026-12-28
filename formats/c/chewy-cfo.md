@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["tap"]
 mime_types: []
 platforms: ["DOS", "Windows"]
-developers: []
+developers: ["New Generation Software"]
 first_released: "<=1995"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software"]
+needs: []
 ---
 
 # CFO film (Chewy: Esc from F5)
@@ -48,11 +48,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The [CD of 1997](https://archive.org/details/chewy-esc-from-f5) has the file `CUT/CUT.TAP` with the films, by its list. The [demo](https://archive.org/details/ChewyEscfromF5_1020) has `CH_INTRO.FLC`. None of them was opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [Chewy: Esc from F5](https://archive.org/details/chewy-esc-from-f5) (CD, 1997)
+- [Chewy: Esc von F5](https://archive.org/details/chewy-esc-von-f-5-1995-cdde) (CD, German, 1995)
+- [Demo](https://archive.org/details/ChewyEscfromF5_1020) (1995)
+
+None of them was opened for this page.
 
 ## Related formats
 

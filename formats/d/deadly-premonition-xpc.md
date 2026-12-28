@@ -6,9 +6,9 @@ kinds: ["raster", "texture", "document, catalogue or container"]
 extensions: ["xpc"]
 mime_types: []
 platforms: ["Windows", "Xbox 360"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Access Games"]
+first_released: "<=2010"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Deadly Premonition XPC textures
@@ -55,7 +55,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Deadly Premonition](https://archive.org/details/deadly-premonition-usa) (Xbox 360, American edition). It was not opened for this page.
 
 ## Related formats
 
@@ -97,7 +97,7 @@ The list ends where the data starts. The script for QuickBMS counts the entries 
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Deadly_Premonition>
 - [XeNTaX wiki backup, page "Deadly Premonition XPC"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/XentaxWiki-20230130220202.xml)
 - [Script for QuickBMS by Bartlomiej Duda](https://github.com/bartlomiejduda/Tools/blob/7f7ce0095177186f61635c70153d746dac9f23d5/NEW%20Tools/Deadly%20Premonition/Deadly_Premonition_XPC_script.bms)
 - [all_for_one2, `mes_xpc2_DEADLY-PREMO.py`](https://github.com/TicoDoido/all_for_one2/blob/06c1f18c44d25c916cca5cd8fe63d5e790477352/plugins/mes_xpc2_DEADLY-PREMO.py)

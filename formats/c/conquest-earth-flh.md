@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: ["flh"]
 mime_types: []
 platforms: ["DOS", "Windows"]
-developers: []
+developers: ["Data Design Interactive"]
 first_released: "<=1997"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software"]
+needs: ["samples"]
 ---
 
 # FLH film (Conquest Earth)
@@ -50,7 +50,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Conquest Earth](https://archive.org/details/Nova_Conquest-Earth_USA) (American edition, two CDs)
+- [Conquest Earth: First Encounter](https://archive.org/details/msdos_Conquest_Earth_-_First_Encounter_1997) (DOS, 1997)
+- [Demo](https://archive.org/details/redump-id-119629), on a disc together with Terracide
+- [Prototype](https://archive.org/details/ConquestEarth19970818) of 18 August 1997
+
+None of them was opened for this page.
 
 ## Related formats
 

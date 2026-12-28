@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of the game was found. The items of the Internet Archive were searched by title and maker. It has the [manual](https://archive.org/details/manualzilla-id-5773127). The page of the game at ModDB refuses automated readers.
 
 ## Related formats
 

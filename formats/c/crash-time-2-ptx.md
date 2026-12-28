@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["ptx"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Synetic"]
+first_released: "<=2008"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # Crash Time 2 PTX texture
@@ -46,11 +46,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The folder of the [installed game](https://archive.org/details/cobra-11-burning-wheels) has many `.ptx` files, by its list, such as `Autos/Alligator/Textures/Car.ptx`. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+Crash Time II is the English name of Alarm für Cobra 11: Burning Wheels.
+
+- [Cobra 11: Burning Wheels](https://archive.org/details/cobra-11-burning-wheels) (Windows, the installed game; it needs the CD to play)
+- [Crash Time 2](https://archive.org/details/info_20230205crash-time-2-pal-god-eng) (Xbox 360, European version)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -85,5 +90,5 @@ No field that names the pixel format is known. The reader works it out from the 
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Synetic>
 - [Game Extractor, `Viewer_PTX_CrashTime2.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_PTX_CrashTime2.java)

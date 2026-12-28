@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker.
+No copy was found. The items of the Internet Archive were searched by title and maker. No page of the maker about it is known.
 
 ## Related formats
 

@@ -6,7 +6,7 @@ kinds: ["video"]
 extensions: ["pac"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Aneiva Interactive"]
 first_released: "<=1998"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Paco film (Cydonia)
@@ -51,7 +51,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The game was sold again in 1999 as Lightbringer. The [collection of DreamCatcher discs](https://archive.org/details/digitoxin_20250926_235049) has it as five CDs and as a DVD. There is also a [manual](https://archive.org/details/LIGHTBRINGER_ADVENTURE_ON_MARS). None of the discs was opened for this page.
 
 ## Related formats
 

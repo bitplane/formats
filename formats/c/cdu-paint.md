@@ -59,7 +59,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+No copy was found. The Internet Archive has several discs of the magazine Commodore Disk User of 1989, such as [volume 2, number 3](https://archive.org/details/Commodore_Disk_User_Vol.2_3_1989_-_Side_A), but no item is named after the program. Which disc has it is not known.
 
 ## Related formats
 

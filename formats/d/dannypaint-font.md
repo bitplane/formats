@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of ObjGfx or DannyPaint was found. The items of the Internet Archive were searched, and one web search was made.
 
 ## Related formats
 

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The game was not found. Which game named Crusade is meant is not said; one web search and the items of the Internet Archive gave no answer.
 
 ## Related formats
 

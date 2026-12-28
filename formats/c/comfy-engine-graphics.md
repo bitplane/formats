@@ -6,9 +6,9 @@ kinds: ["animation", "game graphics, sprite or bitmap font"]
 extensions: ["dat"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Comfy Interactive Movies"]
+first_released: "<=1995"
+date_basis: "sourced limit: the date of the CD of ComfyLand"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Comfy pictures and animation (PICFILE.DAT, ANMFILE.DAT)
@@ -58,11 +58,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The [CD of ComfyLand](https://archive.org/details/comfyland) has `PICFILE.DAT` and `COLORS.DAT` in folders for Dutch, English, French and German, by its list. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [ComfyLand](https://archive.org/details/comfyland) (CD, Dutch edition, 1995). It was not opened for this page.
 
 ## Related formats
 
@@ -161,7 +161,7 @@ A picture as big as the screen is packed almost the same, but nothing is see-thr
 
 ## Sources
 
-- Date: no source
+- Date: [ComfyLand](https://archive.org/details/comfyland)
 - [`anim_file.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/comfy/anim_file.cpp), [`actor.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/comfy/actor.cpp), [`game.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/comfy/game.cpp), [`palette.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/comfy/palette.cpp)
 - Names of the programs: [`detection_tables.h`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/comfy/detection_tables.h)
 - [`comfy.h`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/engines/comfy/comfy.h)

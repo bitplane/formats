@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["animation"]
 extensions: ["um"]
 mime_types: []
-platforms: []
+platforms: ["DOS"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=1996"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "samples", "original software"]
+needs: ["date", "developer"]
 ---
 
 # UM video (Dark Moon)
@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The ZIP file of [Dark Moon](https://archive.org/details/msdos_Dark_Moon_1996) has `INTRO.UM`, `OUTRO.UM` and `GAMEOVER.UM` in the folder `MOV`, by its list. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [Dark Moon](https://archive.org/details/msdos_Dark_Moon_1996) (DOS, 1996). It was not opened for this page.
 
 ## Related formats
 
@@ -77,5 +77,5 @@ The frames go on to the end of the file.
 
 ## Sources
 
-- Date: no source
+- Date: [Dark Moon](https://archive.org/details/msdos_Dark_Moon_1996)
 - [NihAV Game Tool 0.6.0, source archive](https://nihav.org/na_game_tool-0.6.0.tar.bz2)

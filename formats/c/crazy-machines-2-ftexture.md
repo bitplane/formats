@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["ftexture"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
+developers: ["Fakt Software"]
 first_released: "<=2007"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "specification"]
 ---
 
 # Crazy Machines 2 FTEXTURE
@@ -46,11 +46,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [cm2.zip](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/3099_cm2.zip), from a [thread at XeNTaX](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Crazy%20Machines%202%20.fst%20file_4546.md): an `.fst` archive of the game. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [Crazy Machines 2](https://archive.org/details/crazy-machines-2) (Windows, Spanish edition). It was not opened for this page.
 
 ## Related formats
 

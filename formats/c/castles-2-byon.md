@@ -6,7 +6,7 @@ kinds: ["animation"]
 extensions: []
 mime_types: []
 platforms: ["DOS"]
-developers: []
+developers: ["Quicksilver Software"]
 first_released: "<=1994"
 date_basis: "sourced limit: the year of the CD version of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "extension", "samples", "original software"]
+needs: ["date", "extension", "samples"]
 ---
 
 # BYON film (Castles II)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Castles II: Siege and Conquest](https://archive.org/details/Castles-II-Siege-and-Conquest) (CD, a version of 1997)
+- [Demo](https://archive.org/details/CastlesIiSiegeConquest) (DOS, 1992). By its list it holds no file that is surely such a film.
+
+None of them was opened for this page.
 
 ## Related formats
 

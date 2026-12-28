@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The maker is not known, so there was no program to look for.
 
 ## Related formats
 

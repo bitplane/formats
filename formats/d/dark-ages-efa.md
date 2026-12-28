@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font", "animation"]
 extensions: ["efa"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Nexon"]
+first_released: "<=1999"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Dark Ages EFA effect
@@ -52,7 +52,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Client 7.41](https://www.darkages.com/download/client.html) at the site of the game (Windows)
+- [Clients 7.39, 7.40 and 7.41](https://archive.org/details/DarkAgesKruSetups)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -112,7 +115,7 @@ Each frame is one zlib stream. It holds the colours, 2 bytes per pixel as RGB565
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Dark_Ages_(1999_video_game)>
 - [darkages-741-re, `efa.md`](https://github.com/ewrogers/darkages-741-re/blob/ebb35fe397e0f0153c836690fa4e3a3a85107c5f/docs/file-formats/efa.md)
 - [dalib, `EfaFile.cs`](https://github.com/eriscorp/dalib/blob/e4dee8b67d7b4e54c3bea83b8a582d2b828cdaf9/DALib/Drawing/EfaFile.cs)
 - [dalib, `Graphics.cs`](https://github.com/eriscorp/dalib/blob/e4dee8b67d7b4e54c3bea83b8a582d2b828cdaf9/DALib/Drawing/Graphics.cs)

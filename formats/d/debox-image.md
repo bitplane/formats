@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation", "developer"]
+needs: ["date", "samples", "documentation", "developer"]
 ---
 
 # debox.library image
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- Defender of the Crown II for the Amiga CD32, in the [Redump collection](https://archive.org/details/RedumpAmigaCD32), and its [manual](https://archive.org/details/Defender_Of_The_Crown_II_1993_Commodore) (1993)
+
+The disc was not opened for this page. The CD "Hören und Sehen" was not found; the Internet Archive and the web were searched. The program that made the pictures is not known.
 
 ## Related formats
 

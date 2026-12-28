@@ -54,7 +54,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+It is not known which program wrote these files, so there was no program to look for.
 
 ## Related formats
 

@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of a game or of the engine was found. The items of the Internet Archive were searched by the maker's name. The site of [Purple Software](https://purplesoftware.jp/) first asks for the visitor's age and was not searched.
 
 ## Related formats
 

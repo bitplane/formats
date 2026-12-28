@@ -6,7 +6,7 @@ kinds: ["video", "animation"]
 extensions: ["mov"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Broderbund"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # CDToons video
@@ -52,7 +52,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The codec is the file `QB32.QTC`, which came with Broderbund's game Logical Journey of the Zoombinis, version 1.11KR ([ScummVM](https://github.com/scummvm/scummvm/commit/b99f3648690110b4655e907589741701a35ead12)). Other versions of the game:
+
+- [Logical Journey of the Zoombinis](https://archive.org/details/logical-journey-of-the-zoombinis) (1996)
+- [Version 1.0BR](https://archive.org/details/RareZoombinis) (1996)
+
+None of them was opened for this page. Whether they have the same codec is not known.
 
 ## Related formats
 
@@ -133,3 +138,4 @@ A picture in `Diff` has a rectangle (8 bytes), its size with this header of 20 b
 - Date: no source
 - The code `QkBk`: [`isom_tags.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/isom_tags.c)
 - [`cdtoons.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavcodec/cdtoons.c), [`cdtoons.cpp`](https://github.com/scummvm/scummvm/blob/b2a3af88fa394bd56495f4a84a6785d2d296fa37/image/codecs/cdtoons.cpp)
+- Maker: [FFmpeg, the change that added the reader](https://github.com/FFmpeg/FFmpeg/commit/732d77dc500e01fb8ca2e11bf0f9836e65a0f3b7), January 2020, and [ScummVM, the change of September 2026](https://github.com/scummvm/scummvm/commit/b99f3648690110b4655e907589741701a35ead12)

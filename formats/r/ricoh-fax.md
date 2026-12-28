@@ -54,7 +54,7 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker.
+No copy was found. The items of the Internet Archive were searched by title and maker. The front page of [Ricoh](https://www.ricoh.com) names no such product.
 
 ## Related formats
 

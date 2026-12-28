@@ -6,9 +6,9 @@ kinds: ["raster", "game graphics, sprite or bitmap font"]
 extensions: ["image"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Alawar Entertainment"]
+first_released: "<=2014"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Claws and Feathers image
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Claws & Feathers](https://store.steampowered.com/app/354310) at Steam (Windows, 2014)
+- [Claws and Feathers 2](https://archive.org/details/ab_clawsandfeathers2)
+- [Claws & Feathers 3](https://store.steampowered.com/app/715240) at Steam (2020)
+
+None of them was opened for this page. Which of the three games the reader was written for is not said.
 
 ## Related formats
 
@@ -87,5 +91,5 @@ Numbers have the low byte first.
 
 ## Sources
 
-- Date: no source
+- Date: <https://store.steampowered.com/app/354310>
 - [Game Extractor, `Viewer_DAN_ASVF_IMAGE.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_DAN_ASVF_IMAGE.java)

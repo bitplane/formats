@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["lmd", "lmd2", "cdt"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: ""
+developers: ["Light's"]
+first_released: "<=2008"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Fatal Fake family model (LMD, LMD2, CDT)
@@ -56,7 +56,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Trial 3](http://www.lights-maguro.com/product/crucis/trial.html) of Crucis Fatal+Fake at the maker's site, in Japanese (Windows, 13 October 2008)
+- [Crucis Fatal+Fake](https://archive.org/details/crucisfatalfake) (2008) and [another copy](https://archive.org/details/crucis-fatal-fake-japan)
+- [Fatal/Fake 1.13](https://archive.org/details/fatal.-fake.ver-1.13), the earlier game
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -100,10 +104,12 @@ The corner points are those of LMD: 48 bytes with the normal at 28 and the textu
 ## Open questions and notes
 
 - A web search and a search of the repositories on GitHub in December 2026 found no other description or reader.
-- About the games themselves nothing was found either. How the three endings are divided among them rests on the names in the plug-ins.
+- How the three endings are divided among them rests on the names in the plug-ins.
 
 ## Sources
 
 - [`fmt_crucisFatalFake_lmd.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_crucisFatalFake_lmd.py)
 - [`fmt_FatalActionZero_lmd2.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_FatalActionZero_lmd2.py)
 - [`fmt_FatalFake_cdt.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_FatalFake_cdt.py)
+- Date: [Crucis Fatal+Fake](https://archive.org/details/crucisfatalfake)
+- [Site of Light's](http://www.lights-maguro.com/index.html)

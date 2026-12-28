@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of the engine or of a game was found. The items of the Internet Archive were searched by the name of the engine.
 
 ## Related formats
 

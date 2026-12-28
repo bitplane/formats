@@ -1683,6 +1683,7 @@
 | <=1995 | [ClarisDraw clip art library](formats/c/clarisdraw-library.md) | clb | vector, document, catalogue or container | original software |
 | <=1995 | [Color Font Maker pattern (CFM)](formats/c/color-font-maker-pattern.md) | cfm | font, raster | original software |
 | <=1995 | [ColorViewSquash](formats/c/colorviewsquash.md) | rgb | raster | open tool |
+| <=1995 | [Comfy pictures and animation (PICFILE.DAT, ANMFILE.DAT)](formats/c/comfy-engine-graphics.md) | dat | animation, game graphics, sprite or bitmap font | open tool |
 | <=1995 | [Command & Conquer tileset](formats/c/command-and-conquer-tileset.md) | tem win des sno int | raster, game graphics, sprite or bitmap font | open tool |
 | 1995 | [CONK sprites](formats/c/conk-sprites.md) | sprites | game graphics, sprite or bitmap font | original software |
 | <=1995 | [Dark Forces 3D object (3DO)](formats/d/dark-forces-3do.md) | 3do | 3D model or scene | open tool |
@@ -2118,6 +2119,7 @@
 | <=1996 | [Tsunami Media animation (IVAS)](formats/t/tsunami-ivas.md) |  | animation | open tool |
 | <=1996 | [Ucom UG picture](formats/u/ucom-ug.md) | ug | raster | open tool |
 | <=1996 | [UK2 engine image](formats/u/uk2-engine-image.md) | pdt anm | raster | open tool |
+| <=1996 | [UM video (Dark Moon)](formats/d/dark-moon-um.md) | um | animation | open tool |
 | <=1996 | [VDOWave (VDOM, VDOW)](formats/v/vdowave.md) | avi vdo | video | original software |
 | <=1996 | [VGAPaint 386 animation](formats/v/vgapaint-386-animation.md) | van | animation | open tool |
 | 1996 | [VGAPaint 386 COM Program](formats/v/vgapaint-386-com-program.md) | com | raster | original software |
@@ -2543,6 +2545,12 @@
 | <=1999 | [CP8 256 gray scale](formats/c/cp8-256-gray-scale.md) | cp8 | raster | closed program only |
 | <=1999 | [Crystal Dynamics PlayStation texture file (.crm, .vrm)](formats/c/crystal-dynamics-psx-textures.md) | crm vrm | raster, texture | open tool |
 | ~1999 | [CUPS Raster](formats/c/cups-raster.md) |  | raster | open tool |
+| <=1999 | [Dark Ages EFA effect](formats/d/dark-ages-efa.md) | efa | raster, game graphics, sprite or bitmap font, animation | open tool |
+| <=1999 | [Dark Ages FNT font](formats/d/dark-ages-fnt.md) | fnt | raster, game graphics, sprite or bitmap font | open tool |
+| <=1999 | [Dark Ages ground tiles](formats/d/dark-ages-tile-bank.md) | bmp | raster, game graphics, sprite or bitmap font | open tool |
+| <=1999 | [Dark Ages HEA light mask](formats/d/dark-ages-hea.md) | hea | raster, game graphics, sprite or bitmap font | open tool |
+| <=1999 | [Dark Ages HPF image](formats/d/dark-ages-hpf.md) | hpf | raster, game graphics, sprite or bitmap font | open tool |
+| <=1999 | [Dark Ages SPF image](formats/d/dark-ages-spf.md) | spf | raster, game graphics, sprite or bitmap font | open tool |
 | <=1999 | [Delphi diagram portfolio](formats/d/delphi-diagram-portfolio.md) | ddp dti | vector | original software |
 | <=1999 | [Descent 3 polygon model (OOF)](formats/d/descent-3-oof.md) | oof | 3D model or scene, animation | open tool |
 | <=1999 | [Descent 3 room](formats/d/descent-3-room.md) | orf | 3D model or scene | open tool |
@@ -3593,6 +3601,7 @@
 | <=2005 | [Packard InstantImager image](formats/p/packard-instantimager.md) | img | scientific or geospatial | open tool |
 | 2005 | [PGF/TikZ](formats/p/pgf-tikz.md) | pgf tikz | vector | open tool |
 | 2005 | [PhotoFiltre image (PFI)](formats/p/photofiltre-image.md) | pfi | raster | closed program only |
+| <=2005 | [PICT picture of CAM archives (CYLBPC)](formats/c/cylbpc-pict.md) | pict | raster, texture | open tool |
 | <=2005 | [Pixen image and animation](formats/p/pixen.md) | pxi pxa pxpattern | raster, animation | open tool |
 | >=2005 | [Playground SDK font (MVEC)](formats/p/playground-mvec-font.md) | mvec | vector | original software |
 | >=2005 | [PlayStation GIM (PSP / PS3)](formats/p/playstation-gim.md) | gim | texture | open tool |
@@ -3860,6 +3869,7 @@
 | 2008 | [CityGML](formats/c/citygml.md) | gml | 3D model or scene, scientific or geospatial | open tool |
 | <=2008 | [CMVS engine picture PB3](formats/c/cvns-pb3.md) | pb3 jbp | raster | open tool |
 | <=2008 | [Crash Bandicoot: Mutant Island font](formats/c/crash-mutant-island-font.md) |  | game graphics, sprite or bitmap font | open tool |
+| <=2008 | [Crash Time 2 PTX texture](formats/c/crash-time-2-ptx.md) | ptx | raster, texture | open tool |
 | >=2008 | [Creately diagram (CDML)](formats/c/creately-diagram-cdml.md) | cdml | vector | original software |
 | <=2008 | [Cross Stitch Professional pattern (XSP, XSM)](formats/c/cross-stitch-professional.md) | xsp xsm | vector | closed program only |
 | <=2008 | [Cvns engine mask (MSK0)](formats/c/cvns-msk0.md) | msk | raster | open tool |
@@ -3870,6 +3880,7 @@
 | <=2008 | [elf AI6WIN RMT](formats/e/elf-rmt.md) | rmt | raster | open tool |
 | <=2008 | [Embedded OpenType (EOT)](formats/e/embedded-opentype.md) | eot fntdata | vector, document, catalogue or container | open tool |
 | <=2008 | [EMotion FX model, older form (LMA)](formats/e/emotion-fx-lma.md) | lma | 3D model or scene | open tool |
+| <=2008 | [Fatal Fake family model (LMD, LMD2, CDT)](formats/c/crucis-fatal-fake-lmd.md) | lmd lmd2 cdt | 3D model or scene | open tool |
 | 2008 | [FCB knot cypher (CYP)](formats/f/fcb-knot-cypher.md) | cyp | vector, text or character art | original software |
 | 2008 | [Flipnote Studio PPM](formats/f/flipnote-studio-ppm.md) | ppm | animation | open tool |
 | <=2008 | [Football Manager resource archive (FMF)](formats/f/football-manager-fmf.md) | fmf qfm | document, catalogue or container | open tool |
@@ -3973,6 +3984,7 @@
 | 2009 | [C64 NUFLI](formats/c/c64-nufli-editor.md) | nuf nup | raster | open tool |
 | <=2009 | [CEX (ThumbsPlus)](formats/c/cex-thumbsplus.md) | cex | raster | closed program only |
 | <=2009 | [Compile Heart TEX (PlayStation 2)](formats/c/compile-heart-ps2-tex.md) | tex tm2 abg bst pac | game graphics, sprite or bitmap font | open tool |
+| <=2009 | [Continent of the Ninth models (R3M, R3CM)](formats/c/continent-of-the-ninth-r3m-r3cm.md) | r3m r3cm | 3D model or scene | open tool |
 | <=2009 | [Cryptic WTEX texture](formats/c/cryptic-wtex.md) | wtex | texture | open tool |
 | <=2009 | [Cybook thumbnail (T2B)](formats/c/cybook-t2b.md) | t2b | raster | unproven decoder only |
 | <=2009 | [DAC DGC picture](formats/d/dac-dgc.md) | dgc | raster | open tool |
@@ -4077,6 +4089,7 @@
 | <=2010 | [Commander: Conquest of the Americas model (S3D)](formats/c/commander-conquest-americas-s3d.md) | s3d | 3D model or scene | closed program only |
 | <=2010 | [Compact Shared Document (CSD)](formats/c/compact-shared-document.md) | csd | document, catalogue or container | original software |
 | <=2010 | [CompeGPS raster map (RMAP)](formats/c/compegps-rmap.md) | rmap rtmap cdem | scientific or geospatial, document, catalogue or container | open tool |
+| <=2010 | [Deadly Premonition XPC textures](formats/d/deadly-premonition-xpc.md) | xpc | raster, texture, document, catalogue or container | open tool |
 | <=2010 | [Diner Dash texture (Wii)](formats/d/diner-dash-wii-texture.md) | texture_wii | texture | nothing found |
 | <=2010 | [DME GDEF](formats/d/dme-gdef.md) | gdf | scientific or geospatial | open tool |
 | <=2010 | [DME MIF](formats/d/dme-mif.md) | mif | scientific or geospatial | open tool |
@@ -4180,6 +4193,7 @@
 | ~2011 | [CRN (crunch)](formats/c/crn-crunch.md) | crn res | texture | open tool |
 | <=2011 | [Croixleur model (GEO)](formats/c/croixleur-geo.md) | geo | 3D model or scene | open tool |
 | <=2011 | [CTXB texture (Grezzo)](formats/g/grezzo-ctxb.md) | ctxb | texture | open tool |
+| <=2011 | [Dark Blood model (PRT)](formats/d/dark-blood-prt.md) | prt | 3D model or scene | open tool |
 | <=2011 | [DeepMesh model (DPM)](formats/d/deepmesh-dpm.md) | dpm | 3D model or scene | open tool |
 | <=2011 | [Digital Reality model (BMOD, DRS)](formats/d/digital-reality-model.md) | bmod drs | 3D model or scene | closed program only |
 | >=2011 | [DMPBM (Nintendo 3DS)](formats/d/dmpbm-nintendo-3ds.md) | dmpbm | raster, game graphics, sprite or bitmap font | open tool |
@@ -4443,6 +4457,7 @@
 | 2014 | [BPG](formats/b/bpg.md) | bpg | raster | library |
 | ~2014 | [C64 PETSCII Editor screen](formats/c/c64-petscii-editor.md) | pet scr col | text or character art | open tool |
 | <=2014 | [Cage 3D model (IGL)](formats/c/cage-3d-igl.md) | igl | 3D model or scene | closed program only |
+| <=2014 | [Claws and Feathers image](formats/c/claws-and-feathers-image.md) | image | raster, game graphics, sprite or bitmap font | open tool |
 | ~2014 | [CRI (Cintel raw)](formats/c/cri-cintel-raw.md) | cri | camera raw | open tool |
 | <=2014 | [Detailer model (VTX, VDU)](formats/f/fractal-detailer.md) | vtx vdu | 3D model or scene | closed program only |
 | <=2014 | [DHR (Double Hi-Res Raster)](formats/d/dhr-double-hi-res-raster.md) | dhr dhm | raster, game graphics, sprite or bitmap font | open tool |
@@ -4572,6 +4587,7 @@
 | 2016 | [Clip Studio Paint (CLIP)](formats/c/clip-studio-paint.md) | clip | raster | open tool |
 | ~2016 | [Cloud Optimized GeoTIFF](formats/c/cloud-optimized-geotiff.md) | tif | scientific or geospatial | library |
 | ~2016 | [Commodore VIC-20 Best Paint](formats/c/commodore-vic-20-best-paint.md) | bp | raster | open tool |
+| <=2016 | [CVT texture (Chase: Cold Case Investigations)](formats/c/chase-cold-case-cvt.md) | cvt | texture | open tool |
 | <=2016 | [Dead Rising 4 BCT texture](formats/d/dead-rising-4-bct.md) | bct | texture | open tool |
 | <=2016 | [Dektak OPDx](formats/d/dektak-opdx.md) | opdx xml | scientific or geospatial | open tool |
 | <=2016 | [DIALux project (DLX, EVO)](formats/d/dialux-4-project.md) | dlx evo | 3D model or scene | original software |
@@ -5212,7 +5228,6 @@
 |  | [Circus GRP (PlayStation 2)](formats/c/circus-ps2-grp.md) | grp dat | game graphics, sprite or bitmap font | open tool |
 |  | [City of Dreams model (GCF)](formats/c/city-of-dreams-gcf.md) | gcf | 3D model or scene | open tool |
 |  | [Claris CAD drawing](formats/c/claris-cad-drawing.md) |  | vector | closed program only |
-|  | [Claws and Feathers image](formats/c/claws-and-feathers-image.md) | image | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Clio EXP bitmap](formats/c/clio-exp.md) | exp | raster | open tool |
 |  | [ClockPlayer skin (CSC)](formats/c/clockplayer-skin.md) | csc | document, catalogue or container | closed program only |
 |  | [Cloud Nine and Argo Online models (XGEOM, XSKIN)](formats/x/xbin-xgeom-xskin.md) | xgeom xskin | 3D model or scene | open tool |
@@ -5227,7 +5242,6 @@
 |  | [Color Computer PIX picture](formats/c/coco-pix-digitised-picture.md) | pix | raster | open tool |
 |  | [ColorSchemer palette](formats/c/colorschemer-palette.md) | cs | raster | open tool |
 |  | [CoLOS image](formats/c/colos-image.md) | image | raster | original software |
-|  | [Comfy pictures and animation (PICFILE.DAT, ANMFILE.DAT)](formats/c/comfy-engine-graphics.md) | dat | animation, game graphics, sprite or bitmap font | open tool |
 |  | [Comic book archive (CBZ, CBR, CB7, CBT, CBA)](formats/c/comic-book-archive.md) | cbz cbr cb7 cbt cba | raster, document, catalogue or container | open tool |
 |  | [Commander X16 sprite video (SPV)](formats/c/commander-x16-spv.md) | spv | video | nothing found |
 |  | [Common Layer Interface (CLI)](formats/c/common-layer-interface.md) | cli | 3D model or scene | closed program only |
@@ -5237,7 +5251,6 @@
 |  | [Computer Associates font](formats/c/computer-associates-font.md) | fnt stf | font | nothing found |
 |  | [Condes event file](formats/c/condes-event.md) | wcd | vector, document, catalogue or container | original software |
 |  | [Consoleet glyph (CLT)](formats/c/consoleet-glyph.md) | txt | game graphics, sprite or bitmap font, text or character art | open tool |
-|  | [Continent of the Ninth models (R3M, R3CM)](formats/c/continent-of-the-ninth-r3m-r3cm.md) | r3m r3cm | 3D model or scene | open tool |
 |  | [ConvImgCpc screen (SCR, CMP)](formats/c/convimgcpc-screen.md) | scr cmp | raster | open tool |
 |  | [Cooking Coach picture (PMB, TTLP)](formats/c/cooking-coach-pmb.md) |  | raster | documentation only |
 |  | [Corel palette](formats/c/corel-palette.md) | cpl | vector, raster | open tool |
@@ -5246,7 +5259,6 @@
 |  | [CoverFactory project](formats/c/coverfactory-project.md) | cfp | raster | original software |
 |  | [CPix photo formats (EJPG, DualPhoto, PL, EPL, EMPO)](formats/c/cpix-photolist-encrypted-jpeg.md) | ejpg empo epl pl | raster, document, catalogue or container | original software |
 |  | [Crash Bandicoot: The Wrath of Cortex texture](formats/w/wrath-of-cortex-txm0.md) | hgo gsc nus | raster, texture | open tool |
-|  | [Crash Time 2 PTX texture](formats/c/crash-time-2-ptx.md) | ptx | raster, texture | open tool |
 |  | [Crazy Machines archive (FST)](formats/c/crazy-machines-fst.md) | fst | document, catalogue or container, 3D model or scene, texture, game graphics, sprite or bitmap font | open tool |
 |  | [Creality CXDLP sliced model](formats/c/creality-cxdlp.md) | cxdlp | raster | open tool |
 |  | [Creation Workshop and NovaMaker sliced model (CWS)](formats/c/creation-workshop-cws.md) | cws | raster | library |
@@ -5272,7 +5284,6 @@
 |  | [Cutout vector picture graphic (PCC)](formats/c/cutout-vector-picture.md) | pcc | vector | closed program only |
 |  | [CVNS engine picture PB2](formats/c/cvns-pb2.md) | pb2 | raster | open tool |
 |  | [CVNS engine picture PSB](formats/c/cvns-psb.md) | psb | raster | open tool |
-|  | [CVT texture (Chase: Cold Case Investigations)](formats/c/chase-cold-case-cvt.md) | cvt | texture | open tool |
 |  | [CW800S (GTS)](formats/c/cw800s.md) | gts | animation | closed program only |
 |  | [CX-Designer shape (VEC)](formats/c/cx-designer-shape.md) | vec | vector | original software |
 |  | [CXF (Italian land register map)](formats/c/cxf-italian-cadastral.md) | cxf ctf | vector, scientific or geospatial | open tool |
@@ -5292,14 +5303,7 @@
 |  | [Dangerous Activity (VFS)](formats/d/dangerous-activity.md) | vfs | document, catalogue or container | closed program only |
 |  | [Danish UFO map data](formats/d/danish-ufo.md) |  | vector, scientific or geospatial | closed program only |
 |  | [DannyPaint font (DPF)](formats/d/dannypaint-font.md) | dpf | game graphics, sprite or bitmap font | open tool |
-|  | [Dark Ages EFA effect](formats/d/dark-ages-efa.md) | efa | raster, game graphics, sprite or bitmap font, animation | open tool |
-|  | [Dark Ages FNT font](formats/d/dark-ages-fnt.md) | fnt | raster, game graphics, sprite or bitmap font | open tool |
-|  | [Dark Ages ground tiles](formats/d/dark-ages-tile-bank.md) | bmp | raster, game graphics, sprite or bitmap font | open tool |
-|  | [Dark Ages HEA light mask](formats/d/dark-ages-hea.md) | hea | raster, game graphics, sprite or bitmap font | open tool |
-|  | [Dark Ages HPF image](formats/d/dark-ages-hpf.md) | hpf | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Dark Ages MPF creature](formats/d/dark-ages-mpf.md) | mpf | raster, game graphics, sprite or bitmap font, animation | open tool |
-|  | [Dark Ages SPF image](formats/d/dark-ages-spf.md) | spf | raster, game graphics, sprite or bitmap font | open tool |
-|  | [Dark Blood model (PRT)](formats/d/dark-blood-prt.md) | prt | 3D model or scene | open tool |
 |  | [Dark Castle colour pictures (DC2)](formats/d/dark-castle-dc2.md) |  | game graphics, sprite or bitmap font, raster | open tool |
 |  | [DarkNiteSystem YP picture](formats/d/darknite-yp.md) |  | raster | open tool |
 |  | [Dashen font (PFT)](formats/d/dashen-font.md) | pft | game graphics, sprite or bitmap font | open tool |
@@ -5311,7 +5315,6 @@
 |  | [dbForge database diagram (DBD)](formats/d/dbforge-diagram.md) | dbd | vector | original software |
 |  | [DC2 texture (Paris Chase)](formats/p/paris-chase-dc2.md) | dct | raster, texture | open tool |
 |  | [DDSx (Dagor Engine)](formats/d/dagor-ddsx.md) | ddsx | texture | open tool |
-|  | [Deadly Premonition XPC textures](formats/d/deadly-premonition-xpc.md) | xpc | raster, texture, document, catalogue or container | open tool |
 |  | [Deep Paint 3D project (DP3)](formats/d/deep-paint-3d-project.md) | dp3 | 3D model or scene, texture | original software |
 |  | [DeepVision sonar recording](formats/d/deepvision-sonar.md) | dvs | scientific or geospatial, raster | original software |
 |  | [DeleD map (DMF)](formats/d/deled-map.md) | dmf dxs dpf | 3D model or scene | library |
@@ -5471,7 +5474,6 @@
 |  | [Fan Screen Demo (FAN)](formats/f/fan-screen-demo.md) | fan | raster | closed program only |
 |  | [Farm Mania BIT picture](formats/f/farm-mania-bit.md) | bit | raster, game graphics, sprite or bitmap font | open tool |
 |  | [FARSITE landscape file (LCP)](formats/f/farsite-lcp.md) | lcp | scientific or geospatial | library |
-|  | [Fatal Fake family model (LMD, LMD2, CDT)](formats/c/crucis-fatal-fake-lmd.md) | lmd lmd2 cdt | 3D model or scene | open tool |
 |  | [fCoder film (FLM)](formats/f/fcoder-film.md) | flm | document, catalogue or container | closed program only |
 |  | [FEZ font (FEZFONT)](formats/f/fezfont.md) | json png | game graphics, sprite or bitmap font | open tool |
 |  | [FFA System PT1 picture](formats/f/ffa-system-pt1.md) | pt1 | raster | open tool |
@@ -6105,7 +6107,6 @@
 |  | [Picasa database and thumbnails](formats/p/picasa-database.md) | pmp db | raster, document, catalogue or container | open tool |
 |  | [Picker PQ CT image](formats/p/picker-pq-ct.md) |  | scientific or geospatial | library |
 |  | [PICO-8 cartridge (text)](formats/p/pico-8-cartridge-text.md) | p8 | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
-|  | [PICT picture of CAM archives (CYLBPC)](formats/c/cylbpc-pict.md) | pict | raster, texture | open tool |
 |  | [PineSoft BPD picture](formats/p/pinesoft-bpd.md) | bpd | raster | open tool |
 |  | [Pinnacle deformation vector field](formats/p/pinnacle-dvf.md) | dvf | scientific or geospatial | open tool |
 |  | [PinPoint point cloud (SRF, SMF)](formats/p/pinpoint-srf-smf.md) | srf smf | 3D model or scene, scientific or geospatial | library |
@@ -6476,7 +6477,6 @@
 |  | [Ultima II graphics](formats/u/ultima-2-graphics.md) | ega idx | raster, game graphics, sprite or bitmap font | open tool |
 |  | [Ultima Online: Outlands animation (.uoo)](formats/u/uo-outlands-animation.md) | uoo | raster, animation, game graphics, sprite or bitmap font | open tool |
 |  | [Ultimate Stunts model (GLB, GL)](formats/u/ultimate-stunts-model.md) | glb gl glt dat track | 3D model or scene, texture | open tool |
-|  | [UM video (Dark Moon)](formats/d/dark-moon-um.md) | um | animation | open tool |
 |  | [UML Sequence Diagram (USD)](formats/u/uml-sequence-diagram-usd.md) | usd | vector | nothing found |
 |  | [UMLet diagram](formats/u/umlet-uxf.md) | uxf | vector | open tool |
 |  | [UniFormation GKone sliced model (JXS)](formats/u/uniformation-jxs.md) | jxs | raster | open tool |

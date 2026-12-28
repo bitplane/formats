@@ -60,7 +60,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+The version of the engine that wrote HG-2 was not found. The Internet Archive has the later [CatSystem2 3.01 and 4.01](https://archive.org/details/catsystem2) (Windows, 2016), whose lists name `.hg3` pictures but no `.hg2`. It was not opened for this page. The maker's site refuses automated readers.
 
 ## Related formats
 

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Uta no Prince-sama Live Emotion model (PREFAB)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-No copy of the game was found. The items of the Internet Archive were searched by title and maker.
+- [Live Emotion](https://www.utapri.com/app/live_emotion/) at the maker's site, in Japanese, with links to Google Play and the App Store
+
+It was not opened for this page.
 
 ## Related formats
 

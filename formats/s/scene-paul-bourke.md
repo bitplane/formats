@@ -46,7 +46,7 @@ None recorded yet.
 
 ## Original software
 
-No copy was found. The items of the Internet Archive were searched by title and maker.
+No copy was found. The items of the Internet Archive were searched by title and maker. Paul Bourke's [page on the format](https://paulbourke.net/dataformats/scene/) offers no program.
 
 ## Related formats
 

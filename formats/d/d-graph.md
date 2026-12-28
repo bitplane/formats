@@ -50,7 +50,7 @@ None found yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title.
 
 ## Related formats
 

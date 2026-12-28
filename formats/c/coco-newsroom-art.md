@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # CoCo Newsroom clip art
@@ -50,7 +50,14 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+In the [list of applications](https://colorcomputerarchive.com/repo/Disks/Applications/) of the Color Computer Archive, all for the Color Computer 3:
+
+- Coco Newsroom (Spectrum Projects)
+- Newspaper (Spectrum Projects)
+- Newspaper 09 (CoCoPRO!)
+- The Newspaper Plus Final Edition (Wolf Software)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -73,7 +80,7 @@ The tool can also show the picture in the false colours of an American televisio
 
 ## Open questions and notes
 
-- The tool gives the names of the two programs and nothing more about them. One web search and one code search found no second description of the format, nor anything about the makers.
+- The tool gives the names of the two programs and nothing more about them. One web search and one code search found no second description of the format.
 - `maxtoppm` was first written in Ruby by Mathieu Bouchard (2018); Jamie Cho translated it to Python. Some later commits in the repository are marked as written with an AI assistant.
 
 ## Sources

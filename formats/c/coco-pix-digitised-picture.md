@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software", "documentation"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Color Computer PIX picture
@@ -51,7 +51,12 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+In the [list of applications](https://colorcomputerarchive.com/repo/Disks/Applications/) of the Color Computer Archive:
+
+- Digisector DS-69 (The Micro Works)
+- DS69View (Steve Ricketts), for the Color Computer 3
+
+None of them was opened for this page.
 
 ## Related formats
 

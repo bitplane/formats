@@ -6,9 +6,9 @@ kinds: ["texture"]
 extensions: ["cvt"]
 mime_types: []
 platforms: ["Nintendo 3DS"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Arc System Works"]
+first_released: "<=2016"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of the game was found. The items of the Internet Archive were searched by title and maker. In Japan it was sold only as a download for the Nintendo 3DS.
 
 ## Related formats
 
@@ -79,5 +79,5 @@ The one format known is ETC1 with alpha: blocks of 4 × 4 pixels in 16 bytes, 8 
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Chase:_Cold_Case_Investigations_-_Distant_Memories>
 - [Kuriimu2, `Cvt.cs`](https://github.com/FanTranslatorsInternational/Kuriimu2/blob/6babcdc3562975f445f258f0b7f1d9bd8e5e2a83/plugins/ArcSystemWorks/plugin_arc_system_works/Images/Cvt.cs)

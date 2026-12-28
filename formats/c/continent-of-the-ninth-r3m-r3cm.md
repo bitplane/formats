@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["r3m", "r3cm"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: ""
+developers: ["NHN Games"]
+first_released: "<=2009"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "date"]
+needs: ["original software", "date"]
 ---
 
 # Continent of the Ninth models (R3M, R3CM)
@@ -48,11 +48,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Box.rar](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/2291_Box.rar), from a [thread at XeNTaX](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Continent%20of%20the%209%20%28C9%29_3378.md): a simple model of a box. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+No copy of the game was found. The items of the Internet Archive were searched by title and maker. The former address of the game, c9.webzen.com, now shows a general page of Webzen.
 
 ## Related formats
 
@@ -98,3 +98,4 @@ For both kinds the add-on turns the sign of the second texture coordinate. It mi
 - [`fmt_C9_r3cm.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_C9_r3cm.py)
 - [`import_r3m.py`](https://github.com/Trolll67/c9-model-format/blob/9cf31475e3dd8e51a800a880d5ba36f6e066e0c3/io_scene_c9/import_r3m.py)
 - [`import_r3cm.py`](https://github.com/Trolll67/c9-model-format/blob/9cf31475e3dd8e51a800a880d5ba36f6e066e0c3/io_scene_c9/import_r3cm.py)
+- Date: <https://mmos.com/review/continent-of-the-ninth-seal>

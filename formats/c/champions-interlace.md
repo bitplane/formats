@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["championsInterlace"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "original software"]
+needs: ["date"]
 ---
 
 # Champions' Interlace
@@ -54,10 +54,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [dexvert samples: championsInterlace](https://sembiance.com/fileFormatSamples/image/championsInterlace/)
+- [Pictures at Atari Online](<https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Grafika%20CIN>), in Polish: `Fujibaby.cin` and 27 disks called "CIN Pictures"
 
 ## Original software
 
-None recorded yet.
+- [Champions' Interlace 1.2](<https://atarionline.pl/v01/index.php?ct=utils&sub=2.%20Grafika&tg=Champions%27%20Interlace>) at Atari Online, in Polish: two disks and a program file. None of them was opened for this page.
 
 ## Related formats
 

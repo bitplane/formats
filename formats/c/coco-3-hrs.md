@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No program was found that is known to write these files. The lists of [applications](https://colorcomputerarchive.com/repo/Disks/Applications/) and [utilities](https://colorcomputerarchive.com/repo/Disks/Utilities/) of the Color Computer Archive were searched.
 
 ## Related formats
 

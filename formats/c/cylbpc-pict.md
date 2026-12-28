@@ -6,9 +6,9 @@ kinds: ["raster", "texture"]
 extensions: ["pict"]
 mime_types: []
 platforms: ["Windows", "Xbox"]
-developers: []
-first_released: ""
-date_basis: "no source"
+developers: ["Cyberlore Studios"]
+first_released: "<=2005"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification", "documentation", "original software"]
+needs: ["date", "specification", "documentation"]
 ---
 
 # PICT picture of CAM archives (CYLBPC)
@@ -47,11 +47,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [JZ13.rar](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/file/322_JZ13.rar), from a [thread at XeNTaX](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Help%20with%20a%20.pict%20File%20for%20playboy%20game_1369.md): a `.pict` file of the Xbox version. It was not opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [Hráč 90](https://archive.org/details/hrac90dvd) (Windows): the disc of a Slovak magazine of January 2008, with the full game. It was not opened for this page.
 
 ## Related formats
 
@@ -83,6 +83,6 @@ Game Extractor fills the picture from its last pixel to its first, so the bottom
 
 ## Sources
 
-- Date: no source
+- Date: <https://en.wikipedia.org/wiki/Playboy:_The_Mansion>
 - [XeNTaX forum backup, "Help with a .pict File for playboy game"](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/Help%20with%20a%20.pict%20File%20for%20playboy%20game_1369.md)
 - [Game Extractor, `Viewer_CAM_CYLBPC_3_4_PICT.java`](https://github.com/wattostudios/GameExtractor/blob/1d3201e2fff3ba3a7fd0f72b12cb9d0738a89e6a/src/org/watto/ge/plugin/viewer/Viewer_CAM_CYLBPC_3_4_PICT.java)

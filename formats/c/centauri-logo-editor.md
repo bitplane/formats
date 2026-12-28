@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["centauriLogoEditor"]
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Centauri Logo Editor
@@ -55,7 +55,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Logo Editor 1.2](https://archive.org/details/d64_Logo-Editor_v1.2_19xx_Centauri) (Commodore 64, a disk without a date). It was not opened for this page.
 
 ## Related formats
 

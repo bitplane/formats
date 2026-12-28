@@ -6,7 +6,7 @@ kinds: ["game graphics, sprite or bitmap font"]
 extensions: ["pft"]
 mime_types: []
 platforms: []
-developers: []
+developers: ["Dashen Engineering"]
 first_released: ""
 date_basis: "no source"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "platform", "samples", "original software", "specification"]
+needs: ["date", "platform", "samples", "original software", "specification"]
 ---
 
 # Dashen font (PFT)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy was found. The items of the Internet Archive were searched by title and maker. Tadias Magazine calls it the first usable word processor for the Ethiopic script.
 
 ## Related formats
 
@@ -90,3 +90,4 @@ After the last character there may be 256 bytes that give the codes in another o
 
 - Date: no source
 - [`dashen.py`](https://github.com/robhagemans/monobit/blob/806eb16420ab541cd10ea76045e25b43cce14eef/monobit/storage/fontformats/apps/dashen.py)
+- Maker: [Tadias Magazine, interview with Fesseha Atlaw](https://site-7328824.woop.host/?p=95538), the founder of Dashen Engineering

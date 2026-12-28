@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "documentation"]
 ---
 
 # CatSystem2 HG-3
@@ -54,11 +54,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+The two versions of the engine in [CatSystem2 3.01 and 4.01](https://archive.org/details/catsystem2) hold many `.hg3` pictures in the folder `system/image`, by their lists, for example `ba01L_000a.hg3`. None of them was opened for this page.
 
 ## Original software
 
-None recorded yet.
+- [CatSystem2 3.01 and 4.01](https://archive.org/details/catsystem2) (Windows, 2016): the engine itself, in two ZIP files. None of them was opened for this page.
 
 ## Related formats
 

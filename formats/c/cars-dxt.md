@@ -6,7 +6,7 @@ kinds: ["texture"]
 extensions: ["dxt"]
 mime_types: []
 platforms: ["Windows", "Xbox"]
-developers: []
+developers: ["Rainbow Studios"]
 first_released: "<=2006"
 date_basis: "sourced limit: the year of the game"
 registry_ids:
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "developer", "samples", "original software", "specification"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Cars DXT texture
@@ -50,7 +50,11 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Cars Demo](https://archive.org/details/swizzle_demu_Cars) (Windows, 2006)
+- [Cars](https://archive.org/details/THQ_Disney_Pixar_Cars_Game_Win2000_MacG4_2006_Eng) (Windows and Mac, two CDs, 2006)
+- [Cars](https://archive.org/details/cars-original-xbox) (Xbox, 2006)
+
+None of them was opened for this page.
 
 ## Related formats
 

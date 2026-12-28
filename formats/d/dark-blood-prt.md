@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["prt"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: ""
-date_basis: ""
+developers: ["JCR Soft"]
+first_released: "<=2011"
+date_basis: "sourced limit: the year of the game"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["developer", "samples", "original software", "date"]
+needs: ["samples", "original software", "date"]
 ---
 
 # Dark Blood model (PRT)
@@ -50,7 +50,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+No copy of the game was found. The items of the Internet Archive were searched by title and maker. The site of the Korean version, darkblood.co.kr, no longer exists.
 
 ## Related formats
 
@@ -81,3 +81,4 @@ The colour texture has a partner with `_dye` in its name.
 ## Sources
 
 - [`fmt_DarkBlood_prt.py`](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_DarkBlood_prt.py)
+- Date: [GameMeca](https://www.gamemeca.com/view.php?gid=93736), in Korean
