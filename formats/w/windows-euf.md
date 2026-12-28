@@ -3,7 +3,7 @@ id: windows-euf
 name: "Windows private character bitmaps (EUF)"
 also_known_as: ["EUDC bitmap font"]
 kinds: ["game graphics, sprite or bitmap font"]
-extensions: ["euf"]
+extensions: ["euf", "tte"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]

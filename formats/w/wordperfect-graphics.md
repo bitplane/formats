@@ -5,7 +5,7 @@ also_known_as: ["WPG"]
 kinds: ["vector"]
 extensions: ["wpg"]
 mime_types: ["image/x-wpg"]
-platforms: []
+platforms: ["DOS", "Windows"]
 developers: ["WordPerfect Corporation", "Corel"]
 first_released: "<=1989"
 date_basis: "sourced limit: version 1.0 was in WordPerfect 5.1 of 1989"
@@ -68,6 +68,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ### More links
 
 - [WordPerfect Graphics Metafile File Format Summary](https://www.fileformat.info/format/wpg/egff.htm), from the [Encyclopedia of Graphics File Formats](https://fileformats.archiveteam.org/wiki/Encyclopedia_of_Graphics_File_Formats)
+- [WordPerfect 5.1 Developer's Toolkit Manual](https://archive.org/details/wp-51-developers-toolkit) (1991, with pages of 1993), by the maker: the section DrawPerfect describes version 1 record by record
+- [WordPerfect SDK Perfect Fit 1994](https://archive.org/details/wordperfectsdkperfectfit1994), the maker's disc for developers: `51PCSDK/WPGIF.INC` holds the structures and `DUMPWPG.EXE` lists the records of a file. Neither was opened for this page.
 
 ## Samples
 
@@ -82,7 +84,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [WordPerfect 5.1 for DOS](https://archive.org/details/WordPerfect5.1.1989-11-06) (November 1989)
+- [DrawPerfect 1.1 for DOS](https://winworldpc.com/product/drawperfect) (1990)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -131,3 +136,4 @@ A run can go on into the next row. In version 2 the bitmaps are packed in anothe
 - [Encyclopedia of Graphics File Formats: WPG](https://www.fileformat.info/format/wpg/egff.htm)
 - [Corel: Presentations Graphics File Format (archived)](https://web.archive.org/web/20010405103731/http://www.corel.com/partners_developers/ds/CO32SDK/docs/ff/B_1GRAPH.HTM)
 - [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996
+- [WordPerfect 5.1 Developer's Toolkit Manual](https://archive.org/details/wp-51-developers-toolkit)

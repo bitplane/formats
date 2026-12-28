@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # CandyBar and Pixadex icon (PXICON)
@@ -49,7 +49,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [CandyBar 3.3.4](https://blog.panic.com/candybar-mountain-lion-and-beyond/), for Mac OS X 10.5 or later: Panic made it free in August 2012, without support
+
+It was not opened for this page.
 
 ## Related formats
 

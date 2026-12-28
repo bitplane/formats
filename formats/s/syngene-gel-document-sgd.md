@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # SynGene Gel document (SGD)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [GeneTools and GeneSys](https://www.synoptics.co.uk/syngene/support/software/): the maker's page with the latest updates of both programs. GeneSys is today's program for taking the pictures. No copy of GeneSnap was found.
+
+They were not opened for this page.
 
 ## Related formats
 

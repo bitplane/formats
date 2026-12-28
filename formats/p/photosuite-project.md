@@ -3,7 +3,7 @@ id: photosuite-project
 name: "PhotoSuite Project"
 also_known_as: []
 kinds: ["document, catalogue or container"]
-extensions: ["pzp", "pspd", "pssd", "dmsp", "pza"]
+extensions: ["pzp", "pspd", "pssd", "dmsp", "pza", "ctf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["MGI Software, Roxio, Corel"]

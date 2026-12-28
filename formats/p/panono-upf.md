@@ -7,8 +7,8 @@ extensions: ["upf"]
 mime_types: []
 platforms: ["Panono camera"]
 developers: ["Panono"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2016"
+date_basis: "sourced limit: the converter for Linux at the Internet Archive is dated March 2016"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "specification", "original software"]
+needs: ["date", "samples", "specification"]
 ---
 
 # Panono panorama (UPF)
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Panono UPF Converter 1.1.0 for Windows](https://archive.org/details/panono-upf-converter-1.1.0-windows)
+- [Panono UPF Converter 1.1.0 for Linux](https://archive.org/details/panono-upf-converter-1.1.0-linux) (2016)
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -73,7 +76,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Panono UPF Converter 1.1.0 for Linux](https://archive.org/details/panono-upf-converter-1.1.0-linux)
 - [panono-controller: README](https://github.com/mosbuma/panono-controller/blob/b2367c9d70e3efb46f80ce3bd2d7a40b9ff50f8b/README.md)
 - [camera interface](https://github.com/mosbuma/panono-controller/blob/b2367c9d70e3efb46f80ce3bd2d7a40b9ff50f8b/docs/PANONO-API.md)
 - [panono-controller: colours of the converter](https://github.com/mosbuma/panono-controller/blob/b2367c9d70e3efb46f80ce3bd2d7a40b9ff50f8b/docs/reference/CONVERTER.md)

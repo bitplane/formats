@@ -1,6 +1,6 @@
 # All formats
 
-6035 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+6040 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -1004,6 +1004,7 @@
 | 1991 | [Westwood CPS](formats/w/westwood-cps.md) | cps cmp | raster, game graphics, sprite or bitmap font | open tool |
 | <=1991 | [Westwood VCN](formats/w/westwood-vcn.md) | vcn vcc vcf ecn ecb | raster, game graphics, sprite or bitmap font, texture | open tool |
 | 1991 | [WinDraw (John D. Keene)](formats/w/windraw.md) | wdr wdl | vector | original software |
+| <=1991 | [WordPerfect display resource file (DRS)](formats/w/wordperfect-display-resource-drs.md) | drs | font | original software |
 | <=1991 | [Zeiss BIVAS](formats/z/zeiss-bivas.md) | dta | scientific or geospatial | open tool |
 | <=1991 | [Zeiss confocal microscope image (old)](formats/z/zeiss-cslm.md) |  | raster, scientific or geospatial | open tool |
 | ~1991 | [Zyxel](formats/z/zyxel.md) | fax | fax or scanned page | open tool |
@@ -1089,6 +1090,7 @@
 | 1992 | [Laughing Dog Screen Maker](formats/l/laughing-dog-screen-maker.md) | dog | text or character art | original software |
 | 1992 | [Laughing Dog Screen Maker COM file](formats/l/laughing-dog-screen-maker-com-file.md) | com | text or character art | open tool |
 | <=1992 | [Legato and IBM Works chart](formats/l/legato-chart.md) | lch | vector | original software |
+| ~1992 | [Links 386 Pro golf course (CRH)](formats/l/links-golf-course-crh.md) | crh | game graphics, sprite or bitmap font, document, catalogue or container | original software |
 | <=1992 | [LiveMovie film (FM Towns)](formats/f/fm-towns-livemovie-mve.md) | mve | video | open tool |
 | 1992 | [Lossless JPEG (original)](formats/l/lossless-jpeg.md) | jpg ljpg ljpeg | raster | open tool |
 | <=1992 | [Lure of the Temptress graphics](formats/l/lure-of-the-temptress-graphics.md) | vga ega | raster, animation, game graphics, sprite or bitmap font | open tool |
@@ -2266,7 +2268,7 @@
 | <=1998 | [Pearl Soft PL4 picture](formats/p/pearl-soft-pl4.md) | pl4 | raster | open tool |
 | ?1998 | [Pegasus PIC2](formats/p/pegasus-pic2.md) | pic | raster | closed program only |
 | <=1998 | [PhotoFrame FRM](formats/p/photoframe-frm.md) | frm | raster | unproven decoder only |
-| ~1998 | [PhotoSuite Project](formats/p/photosuite-project.md) | pzp pspd pssd dmsp pza | document, catalogue or container | original software |
+| ~1998 | [PhotoSuite Project](formats/p/photosuite-project.md) | pzp pspd pssd dmsp pza ctf | document, catalogue or container | original software |
 | <=1998 | [Populous: The Beginning sprite bank (PSFB)](formats/p/populous-beginning-psfb.md) | dat | raster, game graphics, sprite or bitmap font | open tool |
 | ~1998 | [Poser Bump Map](formats/p/poser-bump-map.md) | bum | raster | open tool |
 | 1998 | [Precision Graphics Markup Language](formats/p/precision-graphics-markup-language.md) | pgml | vector | nothing found |
@@ -2324,6 +2326,7 @@
 | <=1999 | [ACDSee album (AIS)](formats/a/acdsee-album-ais.md) | ais | document, catalogue or container | original software |
 | ?1999 | [ACDSee Image](formats/a/acdsee-image.md) | apd acdc | raster | original software |
 | 1999 | [Adobe InDesign document (INDD)](formats/i/indesign-indd.md) | indd indt ind indb indl | document, catalogue or container, vector | open tool |
+| <=1999 | [Adobe Type Manager font set (AFS)](formats/a/adobe-type-manager-font-set-afs.md) | afs | font, document, catalogue or container | original software |
 | 1999 | [Aeronautical Information Exchange Model](formats/a/aixm.md) | xml | vector, scientific or geospatial | open tool |
 | <=1999 | [Age of Empires II blendomatic.dat](formats/a/age-of-empires-2-blendomatic.md) | dat | game graphics, sprite or bitmap font | open tool |
 | <=1999 | [AIM grey scale](formats/a/aim-grey-scale.md) | ima im | scientific or geospatial | unproven decoder only |
@@ -2798,6 +2801,7 @@
 | <=2002 | [CMX](formats/c/cmx.md) | cmx | vector | open tool |
 | <=2002 | [Core IDC](formats/c/core-idc.md) | idc | raster | unproven decoder only |
 | <=2002 | [Data Stitch STX embroidery](formats/d/data-stitch-stx-embroidery.md) | stx | vector | open tool |
+| <=2002 | [DEXIS X-ray image (DEX)](formats/d/dexis-dex.md) | dex | raster | original software |
 | <=2002 | [Dirt to Daytona textures](formats/d/dirt-to-daytona-textures.md) | img tex | raster, texture | open tool |
 | <=2002 | [Discorp CMP](formats/d/discorp-cmp.md) | cmp | raster | closed program only |
 | <=2002 | [Drome Racers model (MD2)](formats/d/drome-racers-md2.md) | md2 | 3D model or scene | open tool |
@@ -4100,6 +4104,7 @@
 | <=2016 | [Nintendo 3DS binary CTR H3D (BCH)](formats/n/nintendo-3ds-bch.md) | bch | 3D model or scene, texture, animation | open tool |
 | <=2016 | [Orbiter elevation tile](formats/o/orbiter-elevation-tile.md) | elv | scientific or geospatial | open tool |
 | <=2016 | [Orbiter planet texture](formats/o/orbiter-planet-texture.md) | tex tree bin | texture, document, catalogue or container | open tool |
+| <=2016 | [Panono panorama (UPF)](formats/p/panono-upf.md) | upf | raster, document, catalogue or container | open tool |
 | 2016 | [Perfect Pix](formats/p/perfect-pix.md) | pph odd eve rwo rwe pct | raster | open tool |
 | <=2016 | [Pulse PXF embroidery](formats/p/pulse-pxf-embroidery.md) | pxf pof ped kwk psf | vector | original software |
 | <=2016 | [SDF package with textures (Snowdrop engine)](formats/s/snowdrop-sdf.md) | sdftoc sdfdata | document, catalogue or container, texture | open tool |
@@ -4157,6 +4162,7 @@
 | <=2018 | [Invivo case file (INV)](formats/a/anatomage-invivo-inv.md) | inv | raster, scientific or geospatial | open tool |
 | 2018 | [Krita palette](formats/k/krita-palette.md) | kpl | raster, document, catalogue or container | open tool |
 | <=2018 | [LucaSystem CZ picture](formats/p/prototype-cz.md) | cz cz0 cz1 cz3 cz4 | raster, game graphics, sprite or bitmap font | open tool |
+| <=2018 | [Microsoft Font Maker project (JFPROJ)](formats/m/microsoft-font-maker-jfproj.md) | jfproj | font | original software |
 | >=2018 | [Microsoft Whiteboard file](formats/m/microsoft-whiteboard.md) | whiteboard | vector | original software |
 | <=2018 | [NanoSystem profilometry](formats/n/nanosystem-spm.md) | spm | scientific or geospatial | open tool |
 | <=2018 | [NASA Phoenix AFM data](formats/n/nasa-phoenix-afm.md) | dat lbl tab | scientific or geospatial | open tool |
@@ -5471,7 +5477,6 @@
 |  | [Palm GrayFont](formats/p/palm-grayfont.md) | pdb prc | game graphics, sprite or bitmap font | open tool |
 |  | [Palm OS font](formats/p/palm-os-font.md) | pdb prc | game graphics, sprite or bitmap font | open tool |
 |  | [Pandora.box XL24 picture](formats/p/pandora-xl24.md) | bmp | raster | open tool |
-|  | [Panono panorama (UPF)](formats/p/panono-upf.md) | upf | raster, document, catalogue or container | open tool |
 |  | [Paprika NP picture](formats/p/paprika-np.md) | pic | raster, animation | open tool |
 |  | [Pattern Maker cross stitch pattern (XSD)](formats/p/pattern-maker-xsd.md) | xsd | vector | open tool |
 |  | [Pattern Maker thread palette](formats/p/pattern-maker-palette.md) | master user | document, catalogue or container | open tool |
@@ -5972,7 +5977,7 @@
 |  | [Windows font (FNT, FON)](formats/w/windows-fnt.md) | fnt fon | game graphics, sprite or bitmap font, vector | open tool |
 |  | [Windows Media Video (ASF)](formats/a/advanced-systems-format.md) | asf wmv dvr-ms xesc | video | open tool |
 |  | [Windows NT boot screen font (bootfont.bin)](formats/w/windows-nt-bootfont.md) | bin | font | original software |
-|  | [Windows private character bitmaps (EUF)](formats/w/windows-euf.md) | euf | game graphics, sprite or bitmap font | original software |
+|  | [Windows private character bitmaps (EUF)](formats/w/windows-euf.md) | euf tte | game graphics, sprite or bitmap font | original software |
 |  | [Windows Recorded TV Show (WTV)](formats/w/windows-recorded-tv.md) | wtv | video | open tool |
 |  | [Windows visual style](formats/w/windows-visual-style.md) | msstyles | document, catalogue or container | library |
 |  | [Wings NGS and MLS embroidery](formats/w/wings-ngs-mls-embroidery.md) | ngs mls | vector | original software |
@@ -6431,6 +6436,7 @@
 - ATI1: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - ATI2: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - ATK raster: see [CMU Andrew Toolkit image](formats/c/cmu-andrew-toolkit-image.md)
+- ATM Deluxe set file: see [Adobe Type Manager font set (AFS)](formats/a/adobe-type-manager-font-set-afs.md)
 - ATOK gaiji: see [ATOK user characters](formats/a/atok-user-characters.md)
 - ATOVS and AVHRR Pre-processing Package files: see [AAPP level 1b, 1c and 1d](formats/a/aapp-level-1b.md)
 - ATP: see [ArcSoft ShowBiz pictures](formats/a/arcsoft-showbiz.md)
@@ -7513,6 +7519,8 @@
 - DESKTOP.DAW: see [Desktop Adventures tiles](formats/d/desktop-adventures-tiles.md)
 - DESR VFF: see [Sun TAAC image](formats/s/sun-taac-image.md)
 - DET bitmap: see [μ-GameOperationSystem picture](formats/u/ugos-fe.md)
+- DEXray: see [DEXIS X-ray image (DEX)](formats/d/dexis-dex.md)
+- DEXview image: see [DEXIS X-ray image (DEX)](formats/d/dexis-dex.md)
 - DFAX: see [Digifax G3 page](formats/d/digifax-g3.md)
 - DFB: see [Dagor Engine font](formats/d/dagor-engine-font.md)
 - DFF: see [GRASP difference file (DFF)](formats/g/grasp-dff.md)
@@ -7754,6 +7762,7 @@
 - Dragon's Lair PC scenes: see [Dragon's Lair and Space Ace scenes (ReadySoft)](formats/d/dragons-lair-space-ace-scenes.md)
 - Draw Applause: see [Applause chart](formats/a/applause-chart.md)
 - DrawCraft drawing: see [VectorCraft drawing](formats/v/vectorcraft-drawing.md)
+- DrawPerfect font file: see [WordPerfect display resource file (DRS)](formats/w/wordperfect-display-resource-drs.md)
 - Drawing Web Format: see [DWF](formats/d/dwf.md)
 - Drawpile session recording: see [Drawpile recording (DPREC, DPTXT)](formats/d/drawpile-recording.md)
 - Dračí Historie: see [Dragon History sprites and fonts](formats/d/dragon-history-sprites.md)
@@ -9115,6 +9124,7 @@
 - JSC: see [jetAudio Skin](formats/j/jetaudio-skin.md)
 - JSD: see [HP JetSuite document](formats/h/hp-jetsuite-jsd.md)
 - JSK: see [jetAudio Skin](formats/j/jetaudio-skin.md)
+- JSON Font Project: see [Microsoft Font Maker project (JFPROJ)](formats/m/microsoft-font-maker-jfproj.md)
 - JSON mesh: see [JMesh](formats/j/jmesh.md)
 - JSON toolpath: see [MakerBot instruction file](formats/m/makerbot-instruction-file.md)
 - JSON-FG: see [OGC Features and Geometries JSON](formats/j/json-fg.md)
@@ -9451,6 +9461,7 @@
 - Line Conditioned Data Stream: see [Xerox LCDS and Metacode](formats/x/xerox-lcds-metacode.md)
 - Line Design: see [LINEdesign 2 page (QL)](formats/l/linedesign-2.md)
 - LineDesign: see [LINEdesign 2 page (QL)](formats/l/linedesign-2.md)
+- Links course: see [Links 386 Pro golf course (CRH)](formats/l/links-golf-course-crh.md)
 - Linux Media Labs MPEG4: see [LMLM4](formats/l/lmlm4.md)
 - Linux console font: see [PC Screen Font (PSF)](formats/p/pc-screen-font.md)
 - Lisa font: see [Apple Lisa font library](formats/l/lisa-font-library.md)
@@ -9886,6 +9897,7 @@
 - Microsoft Document Imaging Format: see [MDI](formats/m/mdi.md)
 - Microsoft Expression Media: see [Media Pro](formats/m/media-pro.md)
 - Microsoft Fax: see [AWD (At Work Document)](formats/a/awd-at-work-document.md)
+- Microsoft Golf course: see [Links 386 Pro golf course (CRH)](formats/l/links-golf-course-crh.md)
 - Microsoft Office Camcorder: see [Microsoft Camcorder Video (CGDI)](formats/m/microsoft-office-camcorder.md)
 - Microsoft Office SmartArt Graphics Layout: see [SmartArt graphic layout (GLOX)](formats/s/smartart-layout.md)
 - Microsoft Organization Chart 2.0: see [Org Plus and Microsoft Organization Chart](formats/o/orgplus-chart.md)
@@ -12475,6 +12487,7 @@
 - WOT: see [WebEx recording](formats/w/webex-recording.md)
 - WOTF: see [WebEx recording](formats/w/webex-recording.md)
 - WOW: see [SparkMaker print file](formats/s/sparkmaker-wow.md)
+- WP.DRS: see [WordPerfect display resource file (DRS)](formats/w/wordperfect-display-resource-drs.md)
 - WP2: see [WebP 2](formats/w/webp-2.md)
 - WPG: see [WordPerfect Graphics](formats/w/wordperfect-graphics.md)
 - WPX: see [Wild Bug WBM picture](formats/w/wild-bug-wbm.md)
@@ -12836,6 +12849,7 @@
 - dot b: see [NGS binary grid (.b)](formats/n/noaa-b-grid.md)
 - dotXSI: see [Softimage dotXSI (XSI)](formats/s/softimage-dotxsi.md)
 - draw font: see [hexdraw font text](formats/h/hexdraw-font.md)
+- driver resource file: see [WordPerfect display resource file (DRS)](formats/w/wordperfect-display-resource-drs.md)
 - dsf: see [PotPlayer Skin](formats/p/potplayer-skin.md)
 - dungeon pieces: see [Diablo dungeon tiles (MIN and TIL)](formats/d/diablo-min-til.md)
 - dx90.vtx: see [Source engine model (MDL, VVD, VTX)](formats/v/valve-source-model-mdl.md)

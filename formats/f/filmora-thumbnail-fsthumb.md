@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "open tool"
 status: researched
-needs: ["date", "samples", "documentation", "original software"]
+needs: ["date", "samples", "documentation"]
 ---
 
 # Filmora thumbnail (fsthumb)
@@ -50,7 +50,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Filmora](https://filmora.wondershare.com/): the maker's page, with the download
+
+It was not opened for this page.
 
 ## Related formats
 
