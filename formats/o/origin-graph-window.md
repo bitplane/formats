@@ -6,9 +6,9 @@ kinds: ["vector", "scientific or geospatial", "document, catalogue or container"
 extensions: ["ogg", "oggu", "otp", "otpu"]
 mime_types: []
 platforms: ["Windows"]
-developers: ["OriginLab"]
-first_released: ""
-date_basis: "no source"
+developers: ["MicroCal", "OriginLab"]
+first_released: "<=1993"
+date_basis: "sourced limit: the .otp templates in a demo of Origin, 17 March 1993"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -44,11 +44,14 @@ Origin 2018 brought a second set of endings with a `u` at the end, such as `.ogg
 
 ## Samples
 
-None recorded yet.
+- `.otp`, templates of early versions. In a demo of 1993: [`PIE.OTP`](https://archive.org/download/ORIGIN2_ZIP/ORIGIN2.ZIP/ORIGIN/PIE.OTP) (577 bytes), [`BOX.OTP`](https://archive.org/download/ORIGIN2_ZIP/ORIGIN2.ZIP/ORIGIN/BOX.OTP) (746 bytes), [`SCATTER.OTP`](https://archive.org/download/ORIGIN2_ZIP/ORIGIN2.ZIP/ORIGIN/SCATTER.OTP) (877 bytes), [`BAR.OTP`](https://archive.org/download/ORIGIN2_ZIP/ORIGIN2.ZIP/ORIGIN/BAR.OTP) (1,039 bytes)
+- In the demo of version 1.1: [`FUNCTION.OTP`](https://archive.org/download/origin_201907/ORIGIN.zip/FUNCTION.OTP) (1,215 bytes), [`LINE.OTP`](https://archive.org/download/origin_201907/ORIGIN.zip/LINE.OTP) (1,876 bytes)
+- No `.ogg` graph was found; the demos save whole projects, as `.ORG`
 
 ## Original software
 
-None recorded yet.
+- [Demo of Origin by MicroCal](https://archive.org/details/ORIGIN2_ZIP), files of March 1993, for Windows
+- [Working model of Origin 1.1](https://archive.org/details/origin_201907), 1991 by the item, for Windows
 
 ## Related formats
 
@@ -64,5 +67,5 @@ No description was found. The first bytes are not known.
 
 ## Sources
 
-- Date: no source
+- Date: the templates in the [demo of Origin](https://archive.org/details/ORIGIN2_ZIP), 17 March 1993
 - [OriginLab: Origin File Types](https://www.originlab.com/doc/User-Guide/Origin-File-Types)

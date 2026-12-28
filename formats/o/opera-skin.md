@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Opera Skin
@@ -49,13 +49,11 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [`new_skin.zip`](https://github.com/operasoftware/devopera-static-backup/blob/869f534aded1bade5d626af152c6aac36b4e8553/http/devfiles.myopera.com/articles/342/new_skin.zip) (418,921 bytes), the example of Opera's article [Getting started with Opera skinning](https://github.com/operasoftware/devopera-static-backup/blob/869f534aded1bade5d626af152c6aac36b4e8553/http/dev.opera.com/articles/view/getting-started-with-opera-skinning/index.html)
 
 ## Original software
 
 - Opera 9: [installer](https://archive.org/details/opera-setup-9), [beta version](https://archive.org/details/opera-9-beta-eng-setup) and [a copy for the Macintosh](https://archive.org/details/Opera-9)
-
-None of them was opened for this page.
 
 ## Related formats
 

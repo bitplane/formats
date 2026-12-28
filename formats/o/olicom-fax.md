@@ -53,8 +53,7 @@ None recorded yet.
 ## Original software
 
 - [Olicom and Olifax-Voix](https://archive.org/details/olitec_fr_v2) (1999), which may be the program
-
-It was not opened for this page.
+- [Olifax Software](https://archive.org/details/olifax-software) (2000), a disc for the modems by Olitec, with Olicom in its folder `Olicom`. Its list names no `.ofx` file
 
 ## Related formats
 

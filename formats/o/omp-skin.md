@@ -7,8 +7,8 @@ extensions: ["cos"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: ""
-date_basis: "no source"
+first_released: "<=2013"
+date_basis: "sourced limit: the dates of the skins in the trial version of Charamin Studio, 18 March 2013"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "documentation", "samples", "developer"]
+needs: ["documentation", "developer"]
 ---
 
 # Charamin OMP skin
@@ -44,11 +44,13 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+- In the trial version of Charamin Studio: [`tab_black.cos`](https://archive.org/download/Charamin-Studio-Trial/charamin.zip/charamin/omp/skins/tab_black.cos) (12,333 bytes), [`charamin_default.cos`](https://archive.org/download/Charamin-Studio-Trial/charamin.zip/charamin/omp/skins/charamin_default.cos) (12,448 bytes), [`tab_crystal.cos`](https://archive.org/download/Charamin-Studio-Trial/charamin.zip/charamin/omp/skins/tab_crystal.cos) (12,840 bytes), [`omp_black.cos`](https://archive.org/download/Charamin-Studio-Trial/charamin.zip/charamin/omp/skins/omp_black.cos) (172,458 bytes)
 
 ## Original software
 
 - [Charamin](http://www.charamin.com/): the site of the player; version 1.4.1.1 is from 13 December 2021
+- [Trial version of Charamin Studio](https://archive.org/details/Charamin-Studio-Trial) by AH-Software, with the player in its folder `omp`, for Windows
+- [Charamin OMP 1.1.4.0](https://archive.org/details/setup_omp_1140), August 2013
 
 ## Related formats
 
@@ -64,5 +66,5 @@ No description was found. Only the first bytes are known.
 
 ## Sources
 
-- Date: no source
+- Date: the skins in the [trial version of Charamin Studio](https://archive.org/details/Charamin-Studio-Trial), 18 March 2013
 - [TrID: OMP Skin](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/c/cos-omp.trid.xml)

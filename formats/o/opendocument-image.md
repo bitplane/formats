@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # OpenDocument Image
@@ -42,7 +42,7 @@ No open reader was found.
 
 ## Samples
 
-None found yet.
+- [`OdfImageDocument.odi`](https://github.com/apache/odftoolkit/blob/99975f3be40fc1c428167a3db7a9a63038acfa9f/odfdom/src/main/resources/OdfImageDocument.odi) (5,600 bytes), the empty document from which the ODF Toolkit makes new ones
 
 ## Original software
 

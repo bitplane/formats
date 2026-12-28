@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "specification", "samples", "software that opens it"]
+needs: ["date", "specification", "software that opens it"]
 ---
 
 # NeWS bitmap font (FB)
@@ -26,7 +26,7 @@ Dot fonts of NeWS, a window system by Sun, and of the X11/NeWS server that came 
 
 ## How to recognise it
 
-No mark was found.
+`13 7A 2B 45` at the start, by a [signature in the collection of G. Lepore](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/f/fb/PRONOM_DETAILS.txt).
 
 ## Versions and variants
 
@@ -49,7 +49,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- In the research collection of G. Lepore: [`ibm06.fb`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/f/fb/ibm06.fb) (10,500 bytes), [`ibm04.fb`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/f/fb/ibm04.fb) (11,464 bytes), [`ibm10.fb`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/f/fb/ibm10.fb) (13,572 bytes), [`ibm14.fb`](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/f/fb/ibm14.fb) (17,664 bytes)
 
 ## Original software
 

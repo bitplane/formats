@@ -7,8 +7,8 @@ extensions: ["ntpd"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["NewTek"]
-first_released: ">=1987"
-date_basis: "sourced limit: the year of the first version of the program"
+first_released: "1987"
+date_basis: "sourced: the date of the file dp.ntpd on the disk of Digi-Paint 1.0, 13 July 1987"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["newTekDigiPaintData"]
 opened_by: "original software"
 status: researched
-needs: ["date", "versions", "samples", "documentation", "specification", "reverse engineering"]
+needs: ["versions", "documentation", "specification", "reverse engineering"]
 ---
 
 # NewTek DigiPaint data
@@ -49,14 +49,12 @@ No description was found.
 
 ## Samples
 
-None found yet.
+- In the disc image of [NewTek Digit Paint Releases](https://archive.org/details/digitpaint), Digi-Paint 1.0: [`dp.ntpd`](https://archive.org/download/digitpaint/DigitPaint.iso/DigiPaint1.0%28NTSC%29/dp.ntpd) (35,086 bytes), dated 13 July 1987. It is found by the ending
 
 ## Original software
 
 - [NewTek Digit Paint Releases](https://archive.org/details/digitpaint) at the Internet Archive: Digi-Paint 1.0, and 3.0 for NTSC and for PAL
 - [Commodore Amiga Applications](https://archive.org/details/CommodoreAmigaApplicationsADF) at the Internet Archive has disks of Digi-Paint (1987) and 3.0 (1989), and DeluxeHelp for Digi-Paint (1988)
-
-None of them was opened for this page.
 
 ## Related formats
 
@@ -73,6 +71,7 @@ None recorded yet.
 
 ## Sources
 
-- Date, from the review in COMPUTE!, November 1987: <https://www.atarimagazines.com/compute/issue90/Reviews_Digi-Paint_For_Amiga.php>
+- Date: the file `dp.ntpd` in [NewTek Digit Paint Releases](https://archive.org/details/digitpaint)
+- [Review in COMPUTE!, November 1987](https://www.atarimagazines.com/compute/issue90/Reviews_Digi-Paint_For_Amiga.php)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (NewTek DigiPaint data)
 - [dexvert's list of formats it cannot open](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/UNSUPPORTED.md)

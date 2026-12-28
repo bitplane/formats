@@ -409,7 +409,7 @@
 | 1987 | [MyArt picture (Geneve 9640)](formats/m/myart-geneve.md) |  | raster | original software |
 | 1987 | [National Imagery Transmission Format](formats/n/national-imagery-transmission-format.md) | ntf nitf nsf | scientific or geospatial | open tool |
 | ~1987 | [NEC PC-98 Z's Staff Kid98 (ZIM)](formats/n/nec-pc-98-z-s-staff-kid98.md) | zim | raster | open tool |
-| >=1987 | [NewTek DigiPaint data](formats/n/newtek-digipaint-data.md) | ntpd | document, catalogue or container | original software |
+| 1987 | [NewTek DigiPaint data](formats/n/newtek-digipaint-data.md) | ntpd | document, catalogue or container | original software |
 | <=1987 | [OPTIKS PCR font](formats/o/optiks-pcr-font.md) | pcr | game graphics, sprite or bitmap font | open tool |
 | <=1987 | [PagePerfect and Beyond Words Composer font](formats/b/beyond-words-font.md) | fon | game graphics, sprite or bitmap font | original software |
 | <=1987 | [PagePerfect document](formats/p/pageperfect-document.md) | doc sty tbl | document, catalogue or container | original software |
@@ -1390,6 +1390,7 @@
 | <=1993 | [NeoPaint mask / stamp / pattern](formats/n/neopaint-mask-stamp-pattern.md) | npm stw st pat | raster | closed program only |
 | <=1993 | [Nomad graphics](formats/n/nomad-graphics.md) | del pln lbm | raster, game graphics, sprite or bitmap font, animation, texture | open tool |
 | 1993 | [NUAGES contours](formats/n/nuages-contours.md) | cnt | 3D model or scene, vector | original software |
+| <=1993 | [Origin graph window (OGG, OGGU)](formats/o/origin-graph-window.md) | ogg oggu otp otpu | vector, scientific or geospatial, document, catalogue or container | original software |
 | <=1993 | [Overlay font (OLF)](formats/o/overlay-olf-font.md) | olf | font | original software |
 | <=1993 | [Painter color set](formats/p/painter-color-set.md) | pcs txt | raster | documentation only |
 | 1993 | [Pathways into Darkness .256 pictures](formats/p/pathways-into-darkness-256.md) | rsrc | game graphics, sprite or bitmap font, texture | open tool |
@@ -2497,6 +2498,7 @@
 | <=1998 | [Okidata Microline 600CL printer raster](formats/o/okidata-microline-600cl.md) |  | raster | nothing found |
 | ~1998 | [Olympus FluoView Image](formats/o/olympus-fluoview-image.md) | oib oif | scientific or geospatial | open tool |
 | <=1998 | [OpenMTP Meteosat image](formats/o/openmtp-meteosat.md) |  | scientific or geospatial | open tool |
+| ?1998 | [Oracle Designer database diagram (ODD)](formats/o/oracle-database-diagram.md) | odd | vector | original software |
 | <=1998 | [Packed Animation File (PAF)](formats/p/packed-animation-file.md) | paf | animation | open tool |
 | <=1998 | [Paco film (Cydonia)](formats/c/cydonia-paco.md) | pac | video | open tool |
 | <=1998 | [Painter 3D model (P3D)](formats/p/painter-3d-p3d.md) | p3d | 3D model or scene | closed program only |
@@ -4543,6 +4545,7 @@
 | <=2013 | [Broken Sword 5 SDW shadow](formats/b/broken-sword-5-sdw.md) | sdw | raster, game graphics, sprite or bitmap font | open tool |
 | <=2013 | [Broken Sword 5 STRM animation](formats/b/broken-sword-5-strm.md) | strm | raster, game graphics, sprite or bitmap font, animation | open tool |
 | <=2013 | [BTGA texture (Lego games)](formats/t/travellers-tales-btga.md) | btga lga | texture | open tool |
+| <=2013 | [Charamin OMP skin](formats/o/omp-skin.md) | cos | document, catalogue or container | original software |
 | ?2013 | [DM4](formats/d/dm4.md) | dm4 | scientific or geospatial | open tool |
 | <=2013 | [DOSXYZnrc 3ddose dose file](formats/d/dosxyznrc-3ddose.md) | 3ddose bindos | scientific or geospatial | open tool |
 | <=2013 | [F3XT texture (Metal Max 4)](formats/m/metal-max-f3xt.md) | tex | texture | open tool |
@@ -5346,7 +5349,6 @@
 |  | [CGFX graphics container (Nintendo 3DS)](formats/n/nintendo-3ds-cgfx.md) | bcres cgfx bcmdl bctex | texture, 3D model or scene | open tool |
 |  | [Chaoxing PDG page](formats/c/chaoxing-pdg.md) | pdg | raster, fax or scanned page | unproven decoder only |
 |  | [Character Studio marker file (CSM)](formats/c/character-studio-marker.md) | csm | animation | open tool |
-|  | [Charamin OMP skin](formats/o/omp-skin.md) | cos | document, catalogue or container | original software |
 |  | [Chart & Fly flight plan (FPF)](formats/c/chart-and-fly-flight-plan.md) | fpf | scientific or geospatial | original software |
 |  | [Chasm: The Rift sprites and floor tiles](formats/c/chasm-the-rift.md) | obj | game graphics, sprite or bitmap font, texture | open tool |
 |  | [ChemDraw drawing (CDX and CDXML)](formats/c/chemdraw-cdx-cdxml.md) | cdx cdxml ctr chm cds | vector | open tool |
@@ -6092,8 +6094,6 @@
 |  | [OPlus splash image](formats/o/oplus-splash-image.md) | img | raster, document, catalogue or container | open tool |
 |  | [Optovue OCT raw file](formats/o/optovue-oct.md) | oct | scientific or geospatial | library |
 |  | [OPTPiX iMageStudio files for the Nintendo DS (5BG, 5TX, 5PL, 5PC)](formats/o/optpix-5bg-5tx.md) | 5bg 5tx 5pl 5pc | game graphics, sprite or bitmap font, texture | open tool |
-|  | [Oracle Designer database diagram (ODD)](formats/o/oracle-database-diagram.md) | odd | vector | original software |
-|  | [Origin graph window (OGG, OGGU)](formats/o/origin-graph-window.md) | ogg oggu otp otpu | vector, scientific or geospatial, document, catalogue or container | original software |
 |  | [OS-9 image (Color Computer 3)](formats/o/os-9-coco-image.md) |  | raster | open tool |
 |  | [OS/2 bitmap font](formats/o/os2-gpi-font.md) | fnt fon dll | game graphics, sprite or bitmap font | open tool |
 |  | [OSB texture (Inti Creates)](formats/i/inti-creates-osb.md) | osb osbctr | texture | open tool |

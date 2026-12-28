@@ -7,8 +7,8 @@ extensions: ["odd"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Oracle"]
-first_released: ""
-date_basis: "no source"
+first_released: "?1998"
+date_basis: "sourced limit: the .odd files on the disc of Oracle Developer/2000 2.1, 27 March 1998, if they are of this kind"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -44,7 +44,7 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- Among the demonstrations on the disc of Oracle Developer/2000 2.1, by the name: [`D2KHELP.ODD`](https://archive.org/download/oracle-addison-wesley/Oracle%20Developer%202000%202.1.iso/FORWIN95/COMPS/DEVDEM20/D2KHELP.ODD) (18,432 bytes), [`GRAPHICS.ODD`](https://archive.org/download/oracle-addison-wesley/Oracle%20Developer%202000%202.1.iso/FORWIN95/COMPS/DEVDEM20/GRAPHICS.ODD) (37,376 bytes), [`FORMS.ODD`](https://archive.org/download/oracle-addison-wesley/Oracle%20Developer%202000%202.1.iso/FORWIN95/COMPS/DEVDEM20/FORMS.ODD) (51,712 bytes), [`REPORTS.ODD`](https://archive.org/download/oracle-addison-wesley/Oracle%20Developer%202000%202.1.iso/FORWIN95/COMPS/DEVDEM20/REPORTS.ODD) (73,728 bytes), of March 1998
 
 ## Original software
 
@@ -64,4 +64,4 @@ TrID names only Oracle, not the program. Designer is our guess from the names in
 
 ## Sources
 
-- Date: no source
+- Date: the `.odd` files in the [set with Developer/2000 2.1](https://archive.org/details/oracle-addison-wesley), March 1998

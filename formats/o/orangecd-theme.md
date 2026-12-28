@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # OrangeCD theme
@@ -49,7 +49,7 @@ No description was found.
 
 ## Samples
 
-None recorded yet.
+- In the collection of the author of dexvert: [`Simple List.dax`](https://sembiance.com/fileFormatSamples/text/orangeCDTheme/Simple%252520List.dax) (1,406 bytes), [`Simple Table.dax`](https://sembiance.com/fileFormatSamples/text/orangeCDTheme/Simple%252520Table.dax) (1,650 bytes), [`List with Details.dax`](https://sembiance.com/fileFormatSamples/text/orangeCDTheme/List%252520with%252520Details.dax) (2,227 bytes), [`Basic Web Site.dax`](https://sembiance.com/fileFormatSamples/text/orangeCDTheme/Basic%252520Web%252520Site.dax) (7,057 bytes)
 
 ## Original software
 
@@ -66,7 +66,7 @@ All 12 files have the words `artistsort`, `charset`, `header`, `color`, `field` 
 
 ## Open questions and notes
 
-- Find a theme and write down its parts
+- The samples are texts that can be read; their parts are not written down here yet
 
 ## Sources
 

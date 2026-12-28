@@ -43,7 +43,7 @@ None found yet.
 ## Samples
 
 - TrID's definition was made from 75 files
-- The [p.OS pre-release CD](https://archive.org/details/pos-amiga) has 93 `.info` files, for example `pOS/Demos/MESA/MESA_FPU/Sample_font.info`. They were not opened, so it is open which of them are of this kind
+- The [p.OS pre-release CD](https://archive.org/details/pos-amiga) has 93 `.info` files, for example `pOS/Demos/MESA/MESA_FPU/Sample_font.info`. Small ones: [`Fire.info`](https://archive.org/download/pos-amiga/POS_Install.iso/pOS/Demos/Fire.info) (86 bytes), [`Clock.info`](https://archive.org/download/pos-amiga/POS_Install.iso/pOS/Tools/Clock.info) (124 bytes), [`pShell.info`](https://archive.org/download/pos-amiga/POS_Install.iso/pOS/Tools/pShell.info) (138 bytes), [`Demos.info`](https://archive.org/download/pos-amiga/POS_Install.iso/pOS/Demos.info) (142 bytes). Which of them are of this kind is open
 
 ## Original software
 

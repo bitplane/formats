@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "second reader"]
+needs: ["date", "second reader"]
 ---
 
 # ObjectAid UML Explorer diagram
@@ -31,7 +31,7 @@ XML with the root element `class-diagram`, which has a `version` and attributes 
 ## Versions and variants
 
 - `.ucls` is a class diagram.
-- `.useq` is a sequence diagram, which needed a licence. Its layout was not seen.
+- `.useq` is a sequence diagram, which needed a licence. Its root element is `sequence-diagram`; only an empty one was seen.
 
 ## What opens it
 
@@ -49,6 +49,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Samples
 
 - [Teamshare](https://github.com/OpenSoftwareSolutions/Teamshare/blob/108d5673ec9419a1bd5e9f2d376dc2390d3f4128/DomainModel/src/filesystem/filesystem-class-diagram.ucls), one class diagram.
+- ddd-leaven-v2: [`OrderingService.ucls`](https://github.com/BottegaIT/ddd-leaven-v2/blob/a1a0cf597e430cf58afe627cd5a724fa33665d2e/diagrams/OrderingService.ucls) (3,384 bytes), [`payments.ucls`](https://github.com/BottegaIT/ddd-leaven-v2/blob/a1a0cf597e430cf58afe627cd5a724fa33665d2e/diagrams/payments.ucls) (6,186)
+- SlotMachine: [`sequence.useq`](https://github.com/RD02220/SlotMachine/blob/d37a0b35a9e6b09d8197c63ee1c41cbd9de61540/src/sequence.useq) (70 bytes), a sequence diagram with nothing in it but the root element, `sequence-diagram`
 
 ## Original software
 
