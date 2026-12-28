@@ -7,8 +7,8 @@ extensions: ["g3n"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "?1994"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: perhaps 1994"
 registry_ids:
   just_solve: "Imaging Fax"
   pronom: []
@@ -69,7 +69,7 @@ PNGCrushCS has a reader with this name. No source was found for the header it ex
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Imaging_Fax), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 209
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/ImagingFax`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ImagingFax)

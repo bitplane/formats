@@ -7,8 +7,8 @@ extensions: ["sgi", "bw", "rgb", "rgba"]
 mime_types: []
 platforms: ["IRIX"]
 developers: ["Paul Haeberli"]
-first_released: "~1986"
-date_basis: "unsourced estimate"
+first_released: "<=1995"
+date_basis: "sourced limit: the date of version 0.95 of the description; our estimate without a source: about 1986"
 registry_ids:
   just_solve: "SGI (image file format)"
   pronom: ["x-fmt/140"]
@@ -143,11 +143,11 @@ The following image types are supported:
 ## Open questions and notes
 
 - Pillow writes only uncompressed files
-- The year 1986 is an estimate. No year before 1995 was found on Paul Bourke's pages, on Wikipedia or in the Encyclopedia of Graphics File Formats.
+- No year before 1995 was found on Paul Bourke's pages, on Wikipedia or in the Encyclopedia of Graphics File Formats.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: version 0.95 of the description, see "Versions and variants"
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SGI_(image_file_format)), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers

@@ -7,8 +7,8 @@ extensions: ["tile"]
 mime_types: []
 platforms: ["IRIX", "Windows"]
 developers: ["Full Color Computing", "Alias Research"]
-first_released: "?1993"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of November 2002 names it; our estimate without a source: perhaps 1993"
 registry_ids:
   just_solve: "Eclipse TILE"
   pronom: []
@@ -70,7 +70,7 @@ The program dates from the late 1980s, was sold to Alias in 1990, to Xyvision in
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20021107161257/http://perso.wanadoo.fr:80/pierre.g/xnview/de_formats.html), archived 7 November 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Eclipse_TILE), CC0
 - [wuimg: `src/lib/eclipse.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/eclipse.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 133

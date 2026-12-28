@@ -7,8 +7,8 @@ extensions: ["pcp"]
 mime_types: []
 platforms: ["Atari ST"]
 developers: []
-first_released: "?1990"
-date_basis: "unsourced estimate"
+first_released: "<=2010"
+date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: perhaps 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -66,6 +66,6 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 50
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/AtariGrafik`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AtariGrafik)

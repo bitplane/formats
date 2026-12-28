@@ -7,8 +7,8 @@ extensions: ["vid"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "~1985"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1985"
 registry_ids:
   just_solve: "Vidcom 64"
   pronom: []
@@ -82,12 +82,12 @@ The file goes to `$5800` to `$7F3F` in memory and has 10,050 bytes, 40 blocks on
 
 ## Open questions and notes
 
-- The date could not be checked. It comes from csdb.dk, which refuses automated readers.
+- csdb.dk has a [page about the program](https://csdb.dk/release/?id=148956), which may give an earlier date. The site refuses automated readers, so it was not opened.
 - The C64 format list names OMEGA as the maker, GoDot's page an English company Alpha. GoDot adds that the program also makes high-resolution pictures; their layout isn't described.
 
 ## Sources
 
-- Date: <https://csdb.dk/release/?id=148956>
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Vidcom_64), CC0
 - [dexvert: `src/format/image/vidcom64.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/vidcom64.js)
 - [recoil: `recoil.fu` line 10876](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10876)

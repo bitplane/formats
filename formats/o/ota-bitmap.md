@@ -7,8 +7,8 @@ extensions: ["otb"]
 mime_types: []
 platforms: ["mobile phones"]
 developers: ["Nokia"]
-first_released: "~1997"
-date_basis: "unsourced estimate"
+first_released: "<=2000"
+date_basis: "sourced limit: Nokia's specification of 18 December 2000 describes it; our estimate without a source: about 1997"
 registry_ids:
   just_solve: "OTA bitmap"
   pronom: []
@@ -78,7 +78,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Smart Messaging Specification 3.0.0](https://web.archive.org/web/20151028024229/https://www.csoft.co.uk/documents/sms3_0_0.pdf)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/OTA_bitmap), CC0
 - [dexvert: `src/format/image/otaBitmap.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/otaBitmap.js)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 300

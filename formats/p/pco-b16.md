@@ -7,8 +7,8 @@ extensions: ["b16"]
 mime_types: ["image/vnd.pco.b16"]
 platforms: []
 developers: ["PCO"]
-first_released: "~1995"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1995"
 registry_ids:
   just_solve: "PCO B16"
   pronom: []
@@ -78,7 +78,7 @@ After the four characters `PCO-` come 32-bit integers: file size, header length,
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PCO_B16), CC0
 - <https://pypi.org/project/pco-tools/>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 317

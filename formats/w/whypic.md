@@ -7,8 +7,8 @@ extensions: ["ypc"]
 mime_types: []
 platforms: ["Windows", "DOS", "OS/2"]
 developers: ["Osamu Yamaji"]
-first_released: "~1998"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of November 2002 names it; our estimate without a source: about 1998"
 registry_ids:
   just_solve: "WhyPic"
   pronom: []
@@ -79,7 +79,8 @@ Not written yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/WhyPic>
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20021107161257/http://perso.wanadoo.fr:80/pierre.g/xnview/de_formats.html), archived 7 November 2002
+- <http://fileformats.archiveteam.org/wiki/WhyPic>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WhyPic), CC0
 - <https://github.com/Hawkynt/PNGCrushCS/tree/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/WhyPic>
 - [dexvert: `src/format/image/whyPic.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/whyPic.js)

@@ -7,8 +7,8 @@ extensions: ["pix"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1990"
 registry_ids:
   just_solve: "VORT file"
   pronom: []
@@ -75,7 +75,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/VORT_file>
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
+- <http://fileformats.archiveteam.org/wiki/VORT_file>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VORT_file), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 464
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 810

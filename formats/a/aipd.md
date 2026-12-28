@@ -7,8 +7,8 @@ extensions: ["apd", "aipd"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["National Instruments"]
-first_released: "?1995"
-date_basis: "unsourced estimate"
+first_released: "<=2010"
+date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: perhaps 1995"
 registry_ids:
   just_solve: "AIPD"
   pronom: []
@@ -82,7 +82,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AIPD), CC0
 - [wuimg: `src/auto.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/auto.c)
 - [National Instruments: Reading and writing image files](https://www.ni.com/en/support/documentation/supplemental/06/reading-and-writing-image-files.html)

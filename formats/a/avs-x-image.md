@@ -7,8 +7,8 @@ extensions: ["x", "avs", "mbfavs"]
 mime_types: []
 platforms: []
 developers: ["Stardent"]
-first_released: "~1988"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1988"
 registry_ids:
   just_solve: "AVS X image"
   pronom: []
@@ -81,7 +81,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/AVS_X_image), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [dexvert: `src/format/image/avsx.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/avsx.js)

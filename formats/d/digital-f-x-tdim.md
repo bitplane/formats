@@ -7,8 +7,8 @@ extensions: ["tdim"]
 mime_types: []
 platforms: []
 developers: ["Digital F/X"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=2000"
+date_basis: "sourced limit: XnView's format list of January 2000 names it; our estimate without a source: about 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -78,7 +78,7 @@ A web search found no document on the format, and the pages about the company th
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20000118231501/http://perso.wanadoo.fr:80/pierre.g/html/formatsgb.html), archived 18 January 2000
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/DigitalFx`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/DigitalFx)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 117
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/DigitalFx/DigitalFxFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/DigitalFx/DigitalFxFile.cs)

@@ -7,8 +7,8 @@ extensions: ["hru"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "?1990"
-date_basis: "unsourced estimate"
+first_released: "<=2000"
+date_basis: "sourced limit: XnView's format list of January 2000 names it; our estimate without a source: perhaps 1990"
 registry_ids:
   just_solve: "HRU"
   pronom: []
@@ -71,7 +71,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20000118231501/http://perso.wanadoo.fr:80/pierre.g/html/formatsgb.html), archived 18 January 2000
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HRU), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Hru`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Hru)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 185

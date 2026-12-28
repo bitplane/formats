@@ -7,8 +7,8 @@ extensions: ["vfx"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Venta"]
-first_released: "~1993"
-date_basis: "unsourced estimate"
+first_released: "<=2010"
+date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: about 1993"
 registry_ids:
   just_solve: "VentaFax"
   pronom: []
@@ -72,7 +72,7 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VentaFax), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 457
 - [TrID definitions](https://mark0.net/soft-trid-e.html)

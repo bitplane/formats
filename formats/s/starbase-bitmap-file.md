@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: ["HP-UX"]
 developers: ["Hewlett-Packard"]
-first_released: "~1986"
-date_basis: "unsourced estimate"
+first_released: "<=1989"
+date_basis: "sourced limit: the Starbase manual of September 1989 describes it; our estimate without a source: about 1986"
 registry_ids:
   just_solve: "Starbase bitmap file"
   pronom: []
@@ -69,7 +69,7 @@ The header has 256 bytes. It gives the size, the number of planes, how pixels ar
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: <https://archive.org/details/bitsavers_hp9000hpuxtarbaseReference300800Sep89_9669663/page/n283>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Starbase_bitmap_file), CC0
 - <https://armclub.org.uk/free/>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 426

@@ -7,8 +7,8 @@ extensions: ["nol"]
 mime_types: []
 platforms: ["mobile phones"]
 developers: []
-first_released: "~1998"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1998"
 registry_ids:
   just_solve: "Nokia Operator Logo"
   pronom: []
@@ -77,12 +77,12 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Nokia_Operator_Logo), CC0
 - [dexvert: `src/format/image/nokiaOperatorLogo.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/nokiaOperatorLogo.js)
 - [deark: `modules/nokia.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/nokia.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 301
 - [Netpbm: `pbmtonokia.c`](https://sourceforge.net/p/netpbm/code/HEAD/tree/trunk/converter/pbm/pbmtonokia.c)
-- [Gammu: `gsmlogo.c`](https://github.com/gammu/gammu/blob/master/libgammu/service/gsmlogo.c)
+- [Gammu: `gsmlogo.c`](https://github.com/gammu/gammu/blob/8e64d705111b379ca55b9d09fdfa615c7ef5a5bc/libgammu/service/gsmlogo.c)
 - [wuimg: `FORMATS.txt`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/FORMATS.txt)
 - <http://www.mikekohn.net/file_formats/ringtonetools.php>

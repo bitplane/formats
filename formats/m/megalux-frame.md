@@ -7,8 +7,8 @@ extensions: ["frm"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "?1995"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: perhaps 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -84,7 +84,7 @@ From FFmpeg's source. Little-endian.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - [ffmpeg: `libavformat/frmdec.c`](https://github.com/FFmpeg/FFmpeg/blob/2f9b44c128c0c386325982e55d1fabb22c408c40/libavformat/frmdec.c)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/MegaluxFrame`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/MegaluxFrame)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 272

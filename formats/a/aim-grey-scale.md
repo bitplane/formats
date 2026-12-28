@@ -7,8 +7,8 @@ extensions: ["ima", "im"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1992"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -69,6 +69,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/AimGreyScale`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/AimGreyScale)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 20

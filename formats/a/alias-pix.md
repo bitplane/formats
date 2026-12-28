@@ -7,8 +7,8 @@ extensions: ["img", "pix", "als"]
 mime_types: []
 platforms: ["IRIX", "Windows"]
 developers: ["Alias Research"]
-first_released: "~1985"
-date_basis: "unsourced estimate"
+first_released: "<=1996"
+date_basis: "sourced limit: the date of a description; our estimate without a source: about 1985"
 registry_ids:
   just_solve: "Alias PIX"
   pronom: ["fmt/1092"]
@@ -107,11 +107,11 @@ Pixels follow from the top row down as runs that never cross the end of a row. A
 
 ## Open questions and notes
 
-- The date of about 1985 has no source. Alias was founded in 1983 and released its first program in 1985; whether that wrote PIX files was not found.
+- The first date was not found. Alias was founded in 1983 and released its first program in 1985; whether that wrote PIX files was not found.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Alias PIX notes](https://www.martinreddy.net/gfx/2d/PIX.txt), 1996
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Alias_PIX), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 15
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers

@@ -7,8 +7,8 @@ extensions: ["mag"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Westbrook Technologies"]
-first_released: "~1998"
-date_basis: "unsourced estimate"
+first_released: "<=2010"
+date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: about 1998"
 registry_ids:
   just_solve: "MAG (File Magic)"
   pronom: []
@@ -73,7 +73,7 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/MAG_(File_Magic)), CC0
 - <https://newsgroup.xnview.com/viewtopic.php?p=80882>
 - <https://web.archive.org/web/20010205142300/http://filemagic.com/files/products.html>

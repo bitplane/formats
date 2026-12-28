@@ -7,8 +7,8 @@ extensions: ["pic"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Christian Buil"]
-first_released: "?1993"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: perhaps 1993"
 registry_ids:
   just_solve: "WinMiPS"
   pronom: []
@@ -82,11 +82,11 @@ The header is 290 bytes long. The pixels have 16 bits each, one colour plane aft
 ## Open questions and notes
 
 - An overview page from 2004 says that values in WinMiPS and Iris go up to 32,767 only.
-- The date is an estimate. No source for it was found.
+- The first date was not found.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WinMiPS), CC0
 - <https://gitlab.com/free-astro/siril/-/raw/master/src/io/image_formats_internal.c>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 473

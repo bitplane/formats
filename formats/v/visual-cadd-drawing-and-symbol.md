@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["visualCADDDrawing"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "original software"]
 ---

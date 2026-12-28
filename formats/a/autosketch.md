@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q48803704", "Q140368155"]
   loc: []
   dexvert: ["autoSketchDrawing", "autoDeskSketchThumbnail"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date"]
 ---

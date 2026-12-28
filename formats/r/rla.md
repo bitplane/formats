@@ -7,8 +7,8 @@ extensions: ["rla", "rlb"]
 mime_types: []
 platforms: []
 developers: ["Wavefront Technologies"]
-first_released: "~1988"
-date_basis: "unsourced estimate"
+first_released: "<=1990"
+date_basis: "sourced limit: the Encyclopedia of Graphics File Formats says that RLB came in 1990, after RLA"
 registry_ids:
   just_solve: "RLA"
   pronom: ["x-fmt/188"]
@@ -80,7 +80,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: <https://www.fileformat.info/format/wavefrontrla/egff.htm>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/RLA), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [oiio](https://github.com/AcademySoftwareFoundation/OpenImageIO)

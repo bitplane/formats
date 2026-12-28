@@ -7,8 +7,8 @@ extensions: ["img", "imq", "lbl", "pds"]
 mime_types: []
 platforms: []
 developers: ["National Aeronautics and Space Administration"]
-first_released: "~1987"
-date_basis: "unsourced estimate"
+first_released: "<=1988"
+date_basis: "sourced limit: the oldest document that the Encyclopedia of Graphics File Formats names"
 registry_ids:
   just_solve: "PDS"
   pronom: []
@@ -107,7 +107,7 @@ The label is text made of `NAME = VALUE` lines, ending with `END`. It gives the 
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/pds/egff.htm)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PDS), CC0
 - [gdal: `doc/source/drivers/raster/pds.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/pds.rst)
 - [dexvert: `src/format/image/pds3.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/pds3.js)

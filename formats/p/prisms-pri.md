@@ -7,8 +7,8 @@ extensions: ["pri"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1987"
-date_basis: "unsourced estimate"
+first_released: "<=2000"
+date_basis: "sourced limit: XnView's format list of January 2000 names it; our estimate without a source: about 1987"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -71,7 +71,7 @@ The only layout found is from PNGCrushCS, which worked it out from XnView's conv
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20000118231501/http://perso.wanadoo.fr:80/pierre.g/html/formatsgb.html), archived 18 January 2000
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Prisms`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Prisms)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 372
 - <https://en.wikipedia.org/wiki/SideFX> (the PRISMS program)

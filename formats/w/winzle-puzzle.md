@@ -7,8 +7,8 @@ extensions: ["wzl"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: "~1994"
-date_basis: "unsourced estimate"
+first_released: "<=2010"
+date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: about 1994"
 registry_ids:
   just_solve: "Winzle Puzzle"
   pronom: []
@@ -69,7 +69,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Winzle_Puzzle>
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
+- <http://fileformats.archiveteam.org/wiki/Winzle_Puzzle>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Winzle_Puzzle), CC0
 - [deark: `modules/bmp.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/bmp.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 482

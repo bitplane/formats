@@ -7,8 +7,8 @@ extensions: ["pst"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Ulead Systems"]
-first_released: "~1995"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -69,6 +69,6 @@ Not known.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 449
 - [List of the files in the copy of PhotoImpact 11](https://archive.org/download/ulead-photoimpact-11/Ulead%20Photoimpact%2011.rar/)

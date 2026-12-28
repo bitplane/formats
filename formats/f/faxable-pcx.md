@@ -7,8 +7,8 @@ extensions: ["fcx"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=2010"
+date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: about 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -67,5 +67,5 @@ This may not be a format of its own. No other source for it was found.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 151

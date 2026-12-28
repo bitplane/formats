@@ -7,8 +7,8 @@ extensions: ["trp"]
 mime_types: []
 platforms: ["Atari Falcon"]
 developers: []
-first_released: "~1993"
-date_basis: "unsourced estimate"
+first_released: "<=2010"
+date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: about 1993"
 registry_ids:
   just_solve: "EggPaint"
   pronom: []
@@ -79,7 +79,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/EggPaint), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 236
 - [dexvert: `src/format/image/eggPaint.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/eggPaint.js)

@@ -7,8 +7,8 @@ extensions: []
 mime_types: []
 platforms: []
 developers: ["Starlight Xpress"]
-first_released: "~1998"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of November 2002 names it; our estimate without a source: about 1998"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -66,7 +66,7 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20021107161257/http://perso.wanadoo.fr:80/pierre.g/xnview/de_formats.html), archived 7 November 2002
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 428
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/)
 - <https://www.sxccd.com/>

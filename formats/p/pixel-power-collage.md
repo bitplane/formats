@@ -7,8 +7,8 @@ extensions: ["ib7", "i17", "i18", "if9"]
 mime_types: []
 platforms: []
 developers: ["Pixel Power"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=2010"
+date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: about 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -70,6 +70,6 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PixelPowerCollage`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PixelPowerCollage)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 346

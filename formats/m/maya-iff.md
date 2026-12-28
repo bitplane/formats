@@ -7,8 +7,8 @@ extensions: ["iff", "tdi"]
 mime_types: []
 platforms: []
 developers: ["Alias", "Autodesk"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1990"
 registry_ids:
   just_solve: "Maya IFF"
   pronom: ["fmt/1169"]
@@ -96,7 +96,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Maya_IFF), CC0
 - [oiio: `src/iff.imageio/iffinput.cpp`](https://github.com/AcademySoftwareFoundation/OpenImageIO/blob/3aa2025971b79c644a14ff031d049bf1a44dbd5b/src/iff.imageio/iffinput.cpp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 144

@@ -7,8 +7,8 @@ extensions: ["sir"]
 mime_types: []
 platforms: []
 developers: ["Management Graphics"]
-first_released: "~1986"
-date_basis: "unsourced estimate"
+first_released: "<=1991"
+date_basis: "sourced limit: the date of netpbm's manual page; our estimate without a source: about 1986"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -74,7 +74,7 @@ Low byte first, 16-bit numbers. The type is at 4, the width at 8 and the height 
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: <https://netpbm.sourceforge.net/doc/sirtopnm.html>
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 415
 - <https://netpbm.sourceforge.net/doc/sirtopnm.html>

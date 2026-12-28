@@ -7,8 +7,8 @@ extensions: ["lff"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1984"
-date_basis: "unsourced estimate"
+first_released: "<=1997"
+date_basis: "sourced limit: the date of the package on the Funet server; our estimate without a source: about 1984"
 registry_ids:
   just_solve: "Lucasfilm picture"
   pronom: []
@@ -72,7 +72,7 @@ Not written yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [LFF utilities](https://ftp.funet.fi/index/graphics/packages/lff/), February 1997
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Lucasfilm_picture), CC0
 - <http://ftp.funet.fi/index/graphics/packages/lff/lff.tar.gz>
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 250

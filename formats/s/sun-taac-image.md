@@ -7,8 +7,8 @@ extensions: ["iff", "suniff", "taac", "vff"]
 mime_types: []
 platforms: []
 developers: ["Sun Microsystems"]
-first_released: "~1987"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1987"
 registry_ids:
   just_solve: "Sun TAAC image"
   pronom: []
@@ -100,7 +100,7 @@ From Bio-Formats: `ncaa`, then lines of the form `name=value;`. `rank` gives the
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Sun_TAAC_image), CC0
 - [SDSC Image Tools 2.0, release notes](https://mirrors.nic.funet.fi/pub/graphics/packages/imtools/sun4/release2.0.doc)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 433

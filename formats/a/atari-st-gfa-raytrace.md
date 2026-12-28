@@ -7,8 +7,8 @@ extensions: ["sul", "scl", "suh", "sch", "sal", "sah"]
 mime_types: []
 platforms: ["Atari ST"]
 developers: []
-first_released: "~1988"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1988"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -95,7 +95,7 @@ Animations have a longer header: at offset 5 the number of pictures less 1 and a
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
 - [wuimg: `src/lib/atari.c`](https://codeberg.org/kaleido/wuimg/src/commit/aec302b3643344f4642f998a530eca14f59bec83/src/lib/atari.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 171
 - [dexvert: `src/format/image/gfaRaytraceBitmap.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/gfaRaytraceBitmap.js)

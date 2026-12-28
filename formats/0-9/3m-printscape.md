@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q73675958"]
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["specification", "software that opens it"]
 ---

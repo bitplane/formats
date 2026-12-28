@@ -7,8 +7,8 @@ extensions: ["vitec", "vit"]
 mime_types: []
 platforms: []
 developers: ["VITec"]
-first_released: "~1992"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1992"
 registry_ids:
   just_solve: "VITec"
   pronom: []
@@ -99,7 +99,8 @@ Most fields are 4-byte big-endian integers. Fields not listed below are unknown,
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/VITec>
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
+- <http://fileformats.archiveteam.org/wiki/VITec>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/VITec), CC0
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Vitec`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Vitec)

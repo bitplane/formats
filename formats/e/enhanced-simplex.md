@@ -7,8 +7,8 @@ extensions: ["esm"]
 mime_types: []
 platforms: ["Atari Falcon"]
 developers: ["TmS"]
-first_released: "?1993"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: perhaps 1993"
 registry_ids:
   just_solve: "Enhanced Simplex"
   pronom: []
@@ -72,7 +72,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Enhanced_Simplex), CC0
 - [recoil: `recoil.fu` line 14955](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14955)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 140

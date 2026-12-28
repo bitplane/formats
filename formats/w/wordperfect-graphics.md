@@ -7,8 +7,8 @@ extensions: ["wpg"]
 mime_types: ["image/x-wpg"]
 platforms: []
 developers: ["WordPerfect Corporation", "Corel"]
-first_released: "~1987"
-date_basis: "unsourced estimate"
+first_released: "<=1989"
+date_basis: "sourced limit: version 1.0 was in WordPerfect 5.1 of 1989"
 registry_ids:
   just_solve: "WordPerfect Graphics"
   pronom: ["x-fmt/395", "fmt/1042"]
@@ -118,11 +118,11 @@ A run can go on into the next row. In version 2 the bitmaps are packed in anothe
 ## Open questions and notes
 
 - The description for WordPerfect 6.0, on columbia.edu, could not be reached by automated means (not checked).
-- When WordPerfect 5.0 came out was not checked, so the date is an estimate.
+- When WordPerfect 5.0 came out was not checked, so 1989 is only a limit.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Encyclopedia of Graphics File Formats](https://www.fileformat.info/format/wpg/egff.htm)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WordPerfect_Graphics), CC0
 - [dexvert: `src/format/image/wpg.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/wpg.js)
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 826

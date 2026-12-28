@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["fastCAD", "easyCADDrawing", "fastCADForWindowsDrawing"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "reverse engineering"]
 ---

@@ -7,8 +7,8 @@ extensions: ["epa", "bmp"]
 mime_types: []
 platforms: ["PC firmware"]
 developers: ["Award Software"]
-first_released: "~1995"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1995"
 registry_ids:
   just_solve: "Award BIOS logo"
   pronom: []
@@ -92,7 +92,7 @@ Version 2, from RECOIL's and deark's source: `AWBM`, width and height (2 bytes e
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Award_BIOS_logo), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 85
 - [recoil: `recoil.fu` line 20743](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L20743)

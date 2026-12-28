@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["photoDraw"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["versions", "specification", "reverse engineering"]
 ---

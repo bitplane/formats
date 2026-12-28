@@ -7,8 +7,8 @@ extensions: ["imt"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -67,7 +67,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/ImnetImage`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ImnetImage)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 198
 - [Annual report of Communications & Cable Inc., 1988](https://archive.org/details/micro_IA41159608_0743), which bought IMNET in December 1988

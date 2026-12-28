@@ -7,8 +7,8 @@ extensions: ["sbig"]
 mime_types: []
 platforms: []
 developers: ["Santa Barbara Instrument Group"]
-first_released: "~1989"
-date_basis: "unsourced estimate"
+first_released: "<=2000"
+date_basis: "sourced limit: XnView's format list of January 2000 names it; our estimate without a source: about 1989"
 registry_ids:
   just_solve: "SBIG CCDOPS image"
   pronom: []
@@ -80,7 +80,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20000118231501/http://perso.wanadoo.fr:80/pierre.g/html/formatsgb.html), archived 18 January 2000
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/SBIG_CCDOPS_image), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 395

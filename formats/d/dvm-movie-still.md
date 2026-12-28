@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["dvm"]
 opened_by: "open tool"
 status: researched
-needs: []
+needs: ["date"]
 ---
 
 # DVM movie still

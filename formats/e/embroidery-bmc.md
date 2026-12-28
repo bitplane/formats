@@ -7,8 +7,8 @@ extensions: ["bmc"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1995"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of November 2002 names it; our estimate without a source: about 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -69,6 +69,6 @@ This may not be a format of its own. No source for the name was found other than
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20021107161257/http://perso.wanadoo.fr:80/pierre.g/xnview/de_formats.html), archived 7 November 2002
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Bmp`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Bmp)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 137

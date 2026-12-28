@@ -7,8 +7,8 @@ extensions: ["tny", "tn1", "tn2", "tn3", "tn4"]
 mime_types: []
 platforms: ["Atari ST", "Atari STE"]
 developers: ["David Mumper"]
-first_released: "~1986"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1986"
 registry_ids:
   just_solve: "Tiny Stuff"
   pronom: []
@@ -113,7 +113,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Tiny_Stuff), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 798
 - [dexvert: `src/format/image/tinyStuff.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/tinyStuff.js)

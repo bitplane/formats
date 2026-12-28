@@ -7,8 +7,8 @@ extensions: ["wig", "a64"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "~1986"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1986"
 registry_ids:
   just_solve: "Wigmore Artist 64"
   pronom: []
@@ -85,7 +85,8 @@ The file goes to `$4000` to `$67FF` in memory and takes 41 blocks on disk; its n
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/Wigmore_Artist_64>
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
+- <http://fileformats.archiveteam.org/wiki/Wigmore_Artist_64>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Wigmore_Artist_64), CC0
 - [dexvert: `src/format/image/artist64.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/artist64.js)
 - [recoil: `recoil.fu` line 10778](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10778)

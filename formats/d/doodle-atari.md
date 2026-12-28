@@ -7,8 +7,8 @@ extensions: ["doo"]
 mime_types: []
 platforms: ["Atari ST", "Atari STE"]
 developers: []
-first_released: "~1985"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1985"
 registry_ids:
   just_solve: "Doodle (Atari)"
   pronom: []
@@ -95,7 +95,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Doodle_(Atari)), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 219
 - [dexvert: `src/format/image/doodleAtari.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/doodleAtari.js)

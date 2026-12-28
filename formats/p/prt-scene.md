@@ -1,7 +1,7 @@
 ---
 id: prt-scene
 name: "PRT ray tracer scene"
-also_known_as: ["PRT input file", "prt parallel raytracer scene"]
+also_known_as: ["PRT input file", "prt parallel raytracer scene", "Parallel Ray Trace"]
 kinds: ["3D model or scene"]
 extensions: ["dat"]
 mime_types: []
@@ -10,7 +10,7 @@ developers: ["Kory Hamzeh"]
 first_released: "1990"
 date_basis: "sourced: the author's description of version 1.0 has the copyright year 1990"
 registry_ids:
-  just_solve: ""
+  just_solve: "PRT scene description"
   pronom: []
   wikidata: []
   loc: []
@@ -48,6 +48,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [The author's introduction to release 1.01](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/PRT/PRT.TXT)
 - [The description on Paul Bourke's site](https://paulbourke.net/dataformats/prt/), which lacks everything after the polygons
 - [PRT.TXT](https://archive.org/download/egff2/EGFF2.iso/GFF%2FVENDSPEC%2FPRT%2FPRT.TXT): the author's description of version 1.0, on the companion CD of the Encyclopedia of Graphics File Formats, 1996
+- [Encyclopedia of Graphics File Formats: PRT](https://www.fileformat.info/format/prt/egff.htm)
+- [ArchiveTeam wiki: PRT scene description](http://fileformats.archiveteam.org/wiki/PRT_scene_description)
 
 ## Samples
 
@@ -77,7 +79,7 @@ One statement per line. A line that starts with `#` is a comment. The program ta
 | `cone` | nothing; the next line has the centre and radius of the base, the one after it the centre and radius of the top. It also serves as a cylinder. |
 | `sphere` | centre, radius |
 | `hsphere` | centre, radius, thickness of the wall: a hollow sphere |
-| `polygon` | number of corners, then one corner per line, against the clock when seen from the front |
+| `polygon` | number of corners, then one corner per line, against the clock when seen from the front. The corners lie in one plane, and the first two edges form a convex corner. |
 | `ring` | centre, two more points of the plane, outer radius, inner radius |
 | `quadric` | centre; next line the smallest and largest corner of a box; then two lines with five numbers each, a to j |
 | `instance` … `end_instance` | a name; the shapes between the two form a group that is not drawn itself. At most 64 groups, not inside each other. |
@@ -111,3 +113,5 @@ The description doesn't say what a to j mean. The program calculates a x² + 2b 
 - [The author's introduction to release 1.01](http://cd.textfiles.com/graphics16000/GENERAL/RAYTRACE/PRT/PRT.TXT)
 - [The description on Paul Bourke's site](https://paulbourke.net/dataformats/prt/)
 - [Companion CD of the Encyclopedia of Graphics File Formats](https://archive.org/details/egff2), 1996
+- [Encyclopedia of Graphics File Formats: PRT](https://www.fileformat.info/format/prt/egff.htm)
+- [ArchiveTeam wiki: PRT scene description](http://fileformats.archiveteam.org/wiki/PRT_scene_description)

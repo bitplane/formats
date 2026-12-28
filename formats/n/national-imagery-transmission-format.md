@@ -7,8 +7,8 @@ extensions: ["ntf", "nitf", "nsf"]
 mime_types: ["application/vnd.nitf"]
 platforms: []
 developers: ["United States Department of Defense"]
-first_released: "~1989"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1989"
 registry_ids:
   just_solve: "National Imagery Transmission Format"
   pronom: ["fmt/364", "fmt/365", "fmt/366"]
@@ -80,7 +80,7 @@ Extra data goes in named fields called tagged record extensions. GDAL reads came
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/National_Imagery_Transmission_Format), CC0
 - [gdal: `doc/source/drivers/raster/nitf.rst`](https://github.com/OSGeo/gdal/blob/2b32022584f4f12457f58e9615edcdf39133e38a/doc/source/drivers/raster/nitf.rst)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 291

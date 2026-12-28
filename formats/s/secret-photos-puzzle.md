@@ -7,8 +7,8 @@ extensions: ["xp0"]
 mime_types: []
 platforms: ["Windows"]
 developers: []
-first_released: "~2000"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of November 2002 names it"
 registry_ids:
   just_solve: "Secret Photos puzzle"
   pronom: []
@@ -83,7 +83,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20021107161257/http://perso.wanadoo.fr:80/pierre.g/xnview/de_formats.html), archived 7 November 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Secret_Photos_puzzle), CC0
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/SecretPhotos`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/SecretPhotos)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 403

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: ["Q59608150"]
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---

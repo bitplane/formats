@@ -7,8 +7,8 @@ extensions: ["map", "fpg"]
 mime_types: []
 platforms: []
 developers: ["Fenix Team", "SplinterGU"]
-first_released: "~2003"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -47,7 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- [PixTudio: `file_map.c`](https://github.com/panreyes/pixtudio/blob/master/modules/mod_map/file_map.c), source code
+- [PixTudio: `file_map.c`](https://github.com/panreyes/pixtudio/blob/90ab09c83c81ba78cca47f58dde9c68a6388e814/modules/mod_map/file_map.c), source code
 - [DIV: MAP format](https://github.com/vii1/DIV/wiki/Formato-MAP) (in Spanish): the original layout
 - The BennuGD wiki no longer exists
 
@@ -74,8 +74,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 153
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/DivGameMap`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/DivGameMap)
-- [PixTudio: `file_map.c`](https://github.com/panreyes/pixtudio/blob/master/modules/mod_map/file_map.c)
+- [PixTudio: `file_map.c`](https://github.com/panreyes/pixtudio/blob/90ab09c83c81ba78cca47f58dde9c68a6388e814/modules/mod_map/file_map.c)
 - [vii1/DIV wiki: MAP format](https://github.com/vii1/DIV/wiki/Formato-MAP)

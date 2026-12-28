@@ -7,8 +7,8 @@ extensions: ["rlc", "ig4", "igs"]
 mime_types: []
 platforms: ["Windows", "HP-UX"]
 developers: ["Image Systems Technology"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -83,7 +83,7 @@ PNGCrushCS has a reader with this name. No source was found for the header it ex
 
 ## Sources
 
-- Date: no source. [Wikipedia: CAD Overlay](https://en.wikipedia.org/wiki/CAD_Overlay) has the first version of the program in 1988
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 207
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Rlc2`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Rlc2)
 - [AutoCAD Raster Design 2012 user's guide](https://download.autodesk.com/us/support/files/autocad_raster_design_2012_user_s_guide.pdf)

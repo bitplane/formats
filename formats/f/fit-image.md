@@ -7,8 +7,8 @@ extensions: ["fit"]
 mime_types: []
 platforms: ["IRIX"]
 developers: ["Silicon Graphics"]
-first_released: "?1992"
-date_basis: "unsourced estimate"
+first_released: "<=2000"
+date_basis: "sourced limit: XnView's format list of January 2000 names it; our estimate without a source: perhaps 1992"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -75,10 +75,10 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20000118231501/http://perso.wanadoo.fr:80/pierre.g/html/formatsgb.html), archived 18 January 2000
 - <https://raw.githubusercontent.com/OSGeo/gdal/v3.8.0/frmts/fit/fitdataset.cpp>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/It01`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/It01)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 146
 - <https://nixdoc.net/man-pages/IRIX/man3/iflFIT.3.html>
 - [GDAL 3.8: `fit.h`](https://github.com/OSGeo/gdal/blob/v3.8.0/frmts/fit/fit.h)
-- [GDAL: `NEWS.md`](https://github.com/OSGeo/gdal/blob/master/NEWS.md)
+- [GDAL: `NEWS.md`](https://github.com/OSGeo/gdal/blob/bf34355adae35472d26f01063f821af73e3c9d79/NEWS.md)

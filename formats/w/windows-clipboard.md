@@ -7,8 +7,8 @@ extensions: ["clp"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Microsoft"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1990"
 registry_ids:
   just_solve: "Windows clipboard"
   pronom: []
@@ -86,7 +86,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: <https://en.wikipedia.org/wiki/Windows_2.0>
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
+- <https://en.wikipedia.org/wiki/Windows_2.0>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Windows_clipboard), CC0
 - [deark: `modules/clp.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/clp.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 477

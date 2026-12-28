@@ -7,8 +7,8 @@ extensions: ["gih", "gig"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: []
-first_released: "~1988"
-date_basis: "unsourced estimate"
+first_released: "<=2010"
+date_basis: "sourced limit: XnView's format list of February 2010 names it; our estimate without a source: about 1988"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -73,7 +73,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20100203105104/http://www.xnview.com/en/formats.html), archived 3 February 2010
 - [recoil: `formats.xml` line 630](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/formats.xml#L630)
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/GigaPaint`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/GigaPaint)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 172

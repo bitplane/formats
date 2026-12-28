@@ -7,8 +7,8 @@ extensions: ["synu", "syn"]
 mime_types: []
 platforms: []
 developers: ["San Diego Supercomputer Center"]
-first_released: "~1991"
-date_basis: "unsourced estimate"
+first_released: "<=2000"
+date_basis: "sourced limit: XnView's format list of January 2000 names it; our estimate without a source: about 1991"
 registry_ids:
   just_solve: "Synu"
   pronom: []
@@ -78,7 +78,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20000118231501/http://perso.wanadoo.fr:80/pierre.g/html/formatsgb.html), archived 18 January 2000
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Synu), CC0
 - [SDSC Image Tools 2.0, release notes](https://mirrors.nic.funet.fi/pub/graphics/packages/imtools/sun4/release2.0.doc)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 435

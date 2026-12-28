@@ -7,8 +7,8 @@ extensions: ["hr"]
 mime_types: []
 platforms: ["TRS-80"]
 developers: []
-first_released: "?1984"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: perhaps 1984"
 registry_ids:
   just_solve: "HR (TRS-80)"
   pronom: []
@@ -80,7 +80,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/HR_(TRS-80)), CC0
 - [deark's format list](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/formats.txt), line 324
 - [dexvert: `src/format/image/trs80HR.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/trs80HR.js)

@@ -7,8 +7,8 @@ extensions: ["sir"]
 mime_types: []
 platforms: []
 developers: ["Brigham Young University"]
-first_released: "~1993"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1993"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -67,7 +67,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 68
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/ByuSir`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ByuSir)
 - [Documentation of the BYU-MERS "SIR" image format](https://web.archive.org/web/20150906061244/http://www.scp.byu.edu/software/sir_readme.html), archived copy

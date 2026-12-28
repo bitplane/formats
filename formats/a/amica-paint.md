@@ -7,8 +7,8 @@ extensions: ["ami"]
 mime_types: []
 platforms: ["Commodore 64"]
 developers: ["Oliver Stiller"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1990"
 registry_ids:
   just_solve: "Amica Paint"
   pronom: []
@@ -85,7 +85,7 @@ On disk the name of a picture starts with `[B]`. Names with `[A]` belong to bloc
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Amica_Paint), CC0
 - [dexvert: `src/format/image/ami.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/ami.js)
 - [recoil: `recoil.fu` line 10888](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L10888)

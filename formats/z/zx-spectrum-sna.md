@@ -7,8 +7,8 @@ extensions: ["sna"]
 mime_types: []
 platforms: ["ZX Spectrum"]
 developers: []
-first_released: "~1987"
-date_basis: "unsourced estimate"
+first_released: "<=2000"
+date_basis: "sourced limit: XnView's format list of January 2000 names it; our estimate without a source: about 1987"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -78,7 +78,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20000118231501/http://perso.wanadoo.fr:80/pierre.g/html/formatsgb.html), archived 18 January 2000
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 499
 - <https://worldofspectrum.org/faq/reference/formats.htm>
 - [The Sinclair FAQ: emulator file formats](https://rk.nvg.ntnu.no/sinclair/faq/fileform.html)

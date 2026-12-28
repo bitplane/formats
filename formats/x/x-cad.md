@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["xCADDrawing"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["reverse engineering"]
 ---

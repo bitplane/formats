@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["glide3DFXTexture"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: []
 ---
@@ -52,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-- TexUS, for DOS, Windows NT, OS/2 and Unix. Its library's [source code](https://github.com/sezero/glide/tree/master/swlibs/texus2) is published, with a notice that calls it proprietary
+- TexUS, for DOS, Windows NT, OS/2 and Unix. Its library's [source code](https://github.com/sezero/glide/tree/2f226f0f9225ce8ee83e6a4a7042981e719d19ee/swlibs/texus2) is published, with a notice that calls it proprietary
 
 ## Related formats
 
@@ -68,9 +68,9 @@ Since the layout is published, a reader should be easy to write. Only the compre
 
 ## Sources
 
-- Date: <https://raw.githubusercontent.com/sezero/glide/master/swlibs/texus2/lib/read.c>
+- Date: <https://raw.githubusercontent.com/sezero/glide/2f226f0f9225ce8ee83e6a4a7042981e719d19ee/swlibs/texus2/lib/read.c>
 - [dexvert: `src/format/image/glide3DFXTexture.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/glide3DFXTexture.js)
-- <https://raw.githubusercontent.com/sezero/glide/master/swlibs/texus2/lib/read.c>
+- <https://raw.githubusercontent.com/sezero/glide/2f226f0f9225ce8ee83e6a4a7042981e719d19ee/swlibs/texus2/lib/read.c>
 - [dexvert: `src/program/image/texus.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/program/image/texus.js)
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (3DFX texture format (v1.x))
 - [TexUS manual](https://users.cg.tuwien.ac.at/wimmer/view3dx/TEXUS.html)

@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software", "software that opens it"]
+needs: ["date", "samples", "original software"]
 ---
 
 # GRASP difference file (DFF)
@@ -36,7 +36,11 @@ There is no signature. The file begins with the number of frames, the bits per p
 
 ## What opens it
 
-No program that opens these files today was found.
+| Program | What it does |
+|---|---|
+| GRASP | the original program; plays the films |
+
+This comes from the maker's description. No files have been opened to test it.
 
 ## Documentation
 

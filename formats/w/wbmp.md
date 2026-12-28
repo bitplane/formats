@@ -7,8 +7,8 @@ extensions: ["wbmp", "wap", "wbm"]
 mime_types: ["image/vnd.wap.wbmp"]
 platforms: []
 developers: ["WAP Forum"]
-first_released: "~1998"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: the WAP specification of 24 May 1999 describes it"
 registry_ids:
   just_solve: "WBMP"
   pronom: ["fmt/497"]
@@ -91,7 +91,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [WAP WAE Specification, Version 1.1](http://www.wapforum.org/what/technical/SPEC-WAESpec-19990524.pdf)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WBMP), CC0
 - [netpbm program list](https://netpbm.sourceforge.net/doc/directory.html)
 - [ffmpeg: supported formats](https://ffmpeg.org/general.html), decoders and demuxers

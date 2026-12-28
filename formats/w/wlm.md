@@ -7,8 +7,8 @@ extensions: ["wlm"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Paralelo Computação"]
-first_released: "~1998"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1998"
 registry_ids:
   just_solve: "WLM"
   pronom: []
@@ -74,11 +74,12 @@ Not written yet.
 ## Open questions and notes
 
 - The CompW page of 2003 said that the package had C++ source code for reading and writing WLM files. The package is under Original software. Whether the source code is in it was not checked.
-- The date comes from a copyright line in XnView's plug-in, "copyright 1998".
+- A copyright line in XnView's plug-in is said to have the year 1998, so the format is probably at least that old.
 
 ## Sources
 
-- Date: <http://fileformats.archiveteam.org/wiki/WLM>
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
+- <http://fileformats.archiveteam.org/wiki/WLM>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WLM), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 94
 - [dexvert: `src/format/image/compW.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/compW.js)

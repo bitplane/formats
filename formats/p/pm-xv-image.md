@@ -7,8 +7,8 @@ extensions: ["pm"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1989"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1989"
 registry_ids:
   just_solve: "PM (XV image)"
   pronom: []
@@ -42,7 +42,7 @@ To be clear, this is not XV's native image format. But we need a name for it, an
 | `PM_I` | 0x8004 |
 | `PM_F` | 0xC004 |
 
-From [XV's source](https://github.com/jasper-software/xv/blob/main/src/xvpm.c). No version numbers are used.
+From [XV's source](https://github.com/jasper-software/xv/blob/99d8e79c67057e34dea65fafecca86855a125545/src/xvpm.c). No version numbers are used.
 
 ## What opens it
 
@@ -62,7 +62,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-- [XV: `xvpm.c`](https://github.com/jasper-software/xv/blob/main/src/xvpm.c), with the header layout
+- [XV: `xvpm.c`](https://github.com/jasper-software/xv/blob/99d8e79c67057e34dea65fafecca86855a125545/src/xvpm.c), with the header layout
 
 ## Samples
 
@@ -86,8 +86,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PM_(XV_image)), CC0
 - [deark: `modules/misc2.c`](https://github.com/jsummers/deark/blob/316a2c52a3c54ec7fc81a211f2ffd376329026c0/modules/misc2.c)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 318
-- <https://github.com/jasper-software/xv/blob/main/src/xvpm.c>
+- <https://github.com/jasper-software/xv/blob/99d8e79c67057e34dea65fafecca86855a125545/src/xvpm.c>

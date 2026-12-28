@@ -7,8 +7,8 @@ extensions: ["gm", "gm2", "gm4"]
 mime_types: []
 platforms: []
 developers: ["Autologic"]
-first_released: "~1985"
-date_basis: "unsourced estimate"
+first_released: "<=2002"
+date_basis: "sourced limit: XnView's format list of June 2002 names it; our estimate without a source: about 1985"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -71,7 +71,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20020604001613/http://perso.wanadoo.fr:80/pierre.g/xnview/enformats.html), archived 4 June 2002
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Autologic`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Autologic)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 60
 - [PNGCrushCS: Autologic](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Autologic/AutologicFile.cs)

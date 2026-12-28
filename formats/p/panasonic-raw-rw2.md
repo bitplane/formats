@@ -7,8 +7,8 @@ extensions: ["raw", "rw2", "rwl"]
 mime_types: []
 platforms: []
 developers: ["Panasonic, Leica"]
-first_released: "~2004"
-date_basis: "unsourced estimate"
+first_released: "<=2008"
+date_basis: "sourced limit: Panasonic's codec of 30 October 2008 reads it; our estimate without a source: about 2004"
 registry_ids:
   just_solve: "Panasonic RAW/RW2"
   pronom: ["fmt/662"]
@@ -104,7 +104,7 @@ The Leica version of it contains a [MakerNote](https://fileformats.archiveteam.o
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [Panasonic support](https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/raw/index.html)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Panasonic_RAW/RW2), CC0
 - [libraw](https://github.com/LibRaw/LibRaw)
 - [dexvert: `src/format/image/panasonicRaw.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/panasonicRaw.js)

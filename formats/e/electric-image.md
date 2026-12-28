@@ -7,8 +7,8 @@ extensions: ["ei", "eidi"]
 mime_types: []
 platforms: ["Classic Mac OS", "Windows"]
 developers: ["Electric Image"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=2000"
+date_basis: "sourced limit: XnView's format list of January 2000 names it; our estimate without a source: about 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -106,7 +106,7 @@ With 1 or 8 bits follow the number of the first colour (1 byte), that of the las
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/20000118231501/http://perso.wanadoo.fr:80/pierre.g/html/formatsgb.html), archived 18 January 2000
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/ElectricImage`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/ElectricImage)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 136
 - [NihAV EOFDEC 0.1.5, source archive](https://nihav.org/na_eofdec-0.1.5.tar.bz2), file `src/input/decoders/electric.rs`

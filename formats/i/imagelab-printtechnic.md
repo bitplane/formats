@@ -7,8 +7,8 @@ extensions: ["b_w", "b&w"]
 mime_types: []
 platforms: []
 developers: []
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=1999"
+date_basis: "sourced limit: XnView's format list of October 1999 names it; our estimate without a source: about 1990"
 registry_ids:
   just_solve: "ImageLab/PrintTechnic"
   pronom: []
@@ -73,7 +73,7 @@ RECOIL lists it as an Atari Falcon format. The ArchiveTeam wiki links it to labo
 
 ## Sources
 
-- Date: no source
+- Date, as a limit: [XnView's format list](https://web.archive.org/web/19991001211954/http://perso.wanadoo.fr:80/pierre.g/html/formats.html), archived 1 October 1999
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/ImageLab/PrintTechnic), CC0
 - [recoil: `recoil.fu` line 14555](https://github.com/pfusik/recoil/blob/c2c8f671f227c7798a74bb0052262e66ed903f76/recoil.fu#L14555)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 208
