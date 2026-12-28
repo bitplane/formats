@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "nothing found"
 status: researched
 needs: ["date", "documentation", "samples", "specification", "original software"]
 ---
