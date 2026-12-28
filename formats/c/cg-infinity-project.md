@@ -52,7 +52,9 @@ None could be opened. The guide names `LOGO1.UCG`, `LOGO2.UCG` and `LOGO3.UCG` i
 - [MediaStudio Pro 5.0](https://archive.org/details/mediastudiopro5) (1997) at the Internet Archive
 - [MediaStudio 2.0](https://winworldpc.com/product/ulead-mediastudio) at WinWorld. The page doesn't name CG Infinity among its parts, so this version may be too old
 
-They were not opened for this page.
+- [MediaStudio Pro 2.0, trial version](https://archive.org/details/MS2TRY_1_ZIP) (1995), with three parts of the set. Whether CG Infinity is one of them is not said
+
+None of them was opened for this page.
 
 ## Related formats
 

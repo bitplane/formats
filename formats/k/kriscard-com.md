@@ -7,15 +7,15 @@ extensions: ["com"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["Duckbill Group"]
-first_released: "~1990"
-date_basis: "unsourced estimate"
+first_released: "<=1993"
+date_basis: "sourced limit: KrisCards Jr 1.2"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["krisCard"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "reverse engineering", "documentation"]
 ---
@@ -51,7 +51,9 @@ None found.
 
 ## Original software
 
-KrisCards itself was not found; archive.org has nothing under that name. Each card shows itself when run in DOS.
+- KrisCards Jr 1.2 for DOS (1993): `KRIS_JR1.ZIP` and `KRIS_JR2.ZIP` in the folder `GRAPHICS` of [So Much Shareware 4](https://archive.org/details/So_Much_Shareware_4_Power_User_Software_1994). It makes Christmas cards that show themselves.
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -63,10 +65,10 @@ Not known. The picture data is inside the program file.
 
 ## Open questions and notes
 
-- Looked in TrID, dexvert and the archive.org search.
+- KrisCards 2.0 was not found.
 
 ## Sources
 
-- Date: no source
+- Date: [So Much Shareware 4](https://archive.org/details/So_Much_Shareware_4_Power_User_Software_1994), whose copy of KrisCards Jr 1.2 is of 1993
 - [dexvert: `src/format/image/krisCard.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/krisCard.js)
 - [TrID definitions](https://mark0.net/soft-trid-deflist.html)

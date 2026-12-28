@@ -51,6 +51,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [Wikipedia: Personal Printer Data Stream](https://en.wikipedia.org/wiki/Personal_Printer_Data_Stream): history and levels
 - [Undocumented Printing: ProPrinter](http://web.archive.org/web/2015/http://www.undocprint.org/formats/page_description_languages/proprinter) (archived page; the site is gone): a list of commands, also those that only the models with 24 needles have
 - Ghostscript, [`gdevbj10.c`](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevbj10.c): writes the high resolution graphics; `gdevepsn.c` beside it writes the simple ones
+- [IBM Proprinter Family Technical Reference Manual](https://archive.org/details/proprinter-family-technical-reference-manual-opr) (4th edition, 1989): all commands of these printers, the graphics on pages 4-68 to 4-76
+- [IBM Proprinter 24P](https://archive.org/details/ibm_proprinter_24p_g221-3018-01) (1990) and [IBM Quietwriter III](https://archive.org/details/ibm_quietwriter_iii_printer_g360-2644-00) (1987): leaflets
 
 ## Samples
 
@@ -89,11 +91,13 @@ All have 72 dots per inch down. To put strips right below each other, the paper 
 | 14 | 180 | 360 |
 | 16 | 360 | 360 |
 
+IBM's manual of 1989 has more modes, for Proprinters with 24 needles. Modes 0 to 3 do the same as `K`, `L`, `Y` and `Z`. Modes 8 and 9 use all 24 needles with 60 and 120 dots per inch across.
+
 On these models the unit for moving the paper is 1/180 inch instead of 1/216.
 
 ## Open questions and notes
 
-None recorded yet.
+- With a switch, the Proprinters with 24 needles take the `ESC *` graphics of the Epson LQ-800 instead.
 
 ## Sources
 
@@ -101,3 +105,4 @@ None recorded yet.
 - Ghostscript, [`gdevbj10.c`](https://github.com/ArtifexSoftware/ghostpdl/blob/08c174469786167ef285beaf72906a4a3b38abf8/devices/gdevbj10.c)
 - [IBM: List of IBM PPDS and Epson ESC/P control codes](https://www.ibm.com/support/pages/node/635833)
 - [Wikipedia: Personal Printer Data Stream](https://en.wikipedia.org/wiki/Personal_Printer_Data_Stream)
+- [IBM Proprinter Family Technical Reference Manual](https://archive.org/details/proprinter-family-technical-reference-manual-opr)

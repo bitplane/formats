@@ -51,6 +51,7 @@ No open reader for the full picture was found.
 ## Documentation
 
 - [bootsplash.org](https://web.archive.org/web/2005/http://www.bootsplash.org/), archived copy; the layout is not on its first page
+- [Copy of the wiki of bootsplash.org](https://archive.org/details/wiki-bootsplashorg) (2012), packed. It was not opened for this page.
 
 ## Samples
 

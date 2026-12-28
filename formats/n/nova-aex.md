@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering", "documentation"]
 ---
@@ -46,10 +46,14 @@ The files are on these program CDs:
 
 - [Art Explosion Greeting Card Factory](https://archive.org/details/ArtExplosionGCFV3/)
 - [Art Explosion Scrapbook Factory Deluxe](https://archive.org/details/Installer_20190224)
+The image `Content.iso` of the first one has 86 `.aex` files, from 0.14 to 91 MB, in the folder of the program's graphics.
 
 ## Original software
 
 The CDs above have programs that read `.aex` files. Whether they can write them is not known.
+- [Greeting Card Factory Express Workshop 5](https://archive.org/details/greeting-card-factory-express-workshop-v5) (2006), from the same maker
+
+None of them was opened for this page.
 
 ## Related formats
 

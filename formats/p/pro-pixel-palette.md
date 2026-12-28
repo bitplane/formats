@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["proPixel2DPalette", "proPixel2DPaletteBank"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["versions", "samples", "documentation", "specification", "reverse engineering"]
 ---
@@ -36,6 +36,7 @@ TrID saw 2 files of each.
 ## Versions and variants
 
 No versions were found.
+By the maker's description, the palette editor has 10 palettes in a bank, and a bank can be made for 256 colours.
 
 ## What opens it
 
@@ -52,6 +53,9 @@ None found yet.
 ## Original software
 
 - [Pro Pixel 2D](https://archive.org/details/pro-pixel-2-d) on archive.org
+- [Zennox Digital Imaging Pack 2](https://archive.org/details/zennox-digital-imaging-pack-2) (2006), a disc of several programs; its description names Pro Pixel
+
+None of them was opened for this page.
 
 ## Related formats
 

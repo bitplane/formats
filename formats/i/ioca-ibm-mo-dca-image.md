@@ -47,6 +47,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [IOCA Reference, 9th edition](https://www.afpconsortium.org/uploads/1/1/8/4/118458708/ioca-reference-09.pdf) (2024): the full specification, free from the AFP Consortium
 - [Wikipedia: MO:DCA](https://en.wikipedia.org/wiki/MODCA)
+- [MO:DCA Reference, 11th edition](https://www.afpconsortium.org/uploads/1/1/8/4/118458708/modca-reference-10.pdf) (2023): the fields around the picture in a MO:DCA file. It is free from the AFP Consortium
 
 ## Samples
 

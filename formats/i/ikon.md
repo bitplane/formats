@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "open tool"
 status: researched
 needs: ["samples"]
 ---
@@ -36,7 +36,11 @@ None were found.
 
 ## What opens it
 
-No open reader for the full picture was found.
+| Program | What it does |
+|---|---|
+| [`faces` of plan9port](https://github.com/9fans/plan9port), open source | shows them as the picture of a sender of mail |
+
+This comes from its source. No files have been opened to test it.
 
 ### Software listed by the ArchiveTeam wiki
 
@@ -48,6 +52,7 @@ Not all of these have been checked against the table above.
 ## Documentation
 
 - Notes: ASCII hexadecimal words, one or two bits per pixel, set out on the wiki page
+- [`facedb.c` of plan9port](https://github.com/9fans/plan9port/blob/fa325e9b42b0bdfb48857d1958d9fb7ceac55151/src/cmd/faces/facedb.c): the function `readface` reads the format
 
 ## Samples
 
@@ -75,3 +80,4 @@ Text: numbers of 16 or 32 bits in hexadecimal, with commas between them. Each bi
 - Date: <http://fileformats.archiveteam.org/wiki/Ikon>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Ikon), CC0
 - <https://www.cs.indiana.edu/ftp/faces/mailing_list/1999-html/0001.html>
+- [`facedb.c` of plan9port](https://github.com/9fans/plan9port/blob/fa325e9b42b0bdfb48857d1958d9fb7ceac55151/src/cmd/faces/facedb.c)

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["pcrImage"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["versions", "specification", "reverse engineering"]
 ---
@@ -56,7 +56,7 @@ Not all of these have been checked against the table above.
 
 ## Documentation
 
-None found yet.
+- [DOS Trend 10-11/1990](https://archive.org/details/dos-trend-1990-10-11): a short German guide to OPTIKS. The trial version saves as PCR, and the full version also in the formats of other programs
 
 ## Samples
 

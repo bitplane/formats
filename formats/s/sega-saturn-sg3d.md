@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "software that opens it", "second reader"]
+needs: ["date", "software that opens it", "second reader"]
 ---
 
 # SG3D (Sega Saturn model)
@@ -43,7 +43,7 @@ No program for current systems was found.
 
 ## Samples
 
-None recorded yet.
+- [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev), a copy of a disc for makers of games. In its `Saturn.zip`: `SAMPLE/SG3_SAM/` has eleven `.SG3` files, such as `HOVER.SG3`, `SONIC3.SG3` and `TORUS.SG3`. `HOVER.SG3` starts as described.
 
 ## Original software
 
@@ -98,9 +98,10 @@ Without an `SSAt` block a face has the values 0, 0, 0, C210 and 01100010 hexadec
 ## Open questions and notes
 
 - The meaning of the switches is taken from their short names in the description, which says that the details stand elsewhere.
-- No file and no second reader was seen.
+- No second reader was seen.
 
 ## Sources
 
 - [SG3D file format](https://www.infochunk.com/saturn/segahtml_en/grph/frm/win_sg3d.htm)
 - [SSSDK format list](https://www.infochunk.com/saturn/segahtml_en/grph/frm/win_sssd.htm)
+- [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): the list of files and one sample

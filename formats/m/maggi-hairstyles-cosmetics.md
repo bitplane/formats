@@ -6,9 +6,9 @@ kinds: ["raster"]
 extensions: ["fff"]
 mime_types: []
 platforms: []
-developers: []
-first_released: "~1998"
-date_basis: "unsourced estimate"
+developers: ["SOLution LABoratory"]
+first_released: "<=2000"
+date_basis: "sourced limit: version 5.3 of the program"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -22,7 +22,7 @@ needs: ["date", "versions", "specification", "samples", "documentation"]
 
 # Maggi Hairstyles & Cosmetics
 
-Client records from a program called MAGGI Hairstyles & Cosmetics, each with a portrait photo stored as a JPEG. Nothing was found about the program itself.
+Client records from a program called MAGGI Hairstyles & Cosmetics, each with a portrait photo stored as a JPEG. The program puts make-up and hairstyles on a photo of a face. SOLution LABoratory sold it as shareware.
 
 ## How to recognise it
 
@@ -51,7 +51,9 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Maggi 5.3](https://archive.org/details/maggi53_zip) (2000), shareware
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -67,6 +69,6 @@ The only source is PNGCrushCS, which does not say where its facts come from. A t
 
 ## Sources
 
-- Date: no source
+- Date: [Maggi 5.3](https://archive.org/details/maggi53_zip), copyright 1999-2000
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Fff`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Fff)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 264

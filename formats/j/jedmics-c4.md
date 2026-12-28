@@ -42,7 +42,8 @@ A file has format code 4 when it holds up to 252 tiles and 6 when it holds more.
 | Program | What it does |
 |---|---|
 | XnView | named in its format list, depth unknown |
-| Konvertor, Image Alchemy | named by the ArchiveTeam wiki; not checked |
+| Image Alchemy 1.10 (closed) | reads and writes; shows the small preview as page 2 |
+| Konvertor | named by the ArchiveTeam wiki; not checked |
 | PNGCrushCS | has a writer, but its notes say "a file another program wrote is not expected to open" |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -51,6 +52,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [JEDMICS C4 Compressed Image File Format Technical Specification](https://www.jedmics.net/public/C4-Img-Spec.pdf), version 1.0, 2002: complete, and cleared for public release
 - [MIL-PRF-28002C](http://www.navsea.navy.mil/nswc/carderock/tecinfsys/cal-std/doc/28002c.pdf), Appendix B: the older description
+- [Image Alchemy 1.10 Addendum](https://archive.org/details/manualzilla-id-5942068) (1997), page 38: what the program does with these files
+- [The Economic Benefits of Advanced Product Data](https://archive.org/details/DTIC_ADA377031) (1999), a report for the US Department of Defense. Most data in JEDMICS is in this format, it says
 
 ## Samples
 
@@ -100,3 +103,4 @@ Each index entry is 4 bytes: tile number, a flag set when the tile is stored unc
 - <https://www.jedmics.net/public/C4-Img-Spec.pdf>
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/EdmicsC4`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/EdmicsC4)
 - Date: Appendix B of MIL-PRF-28002C is dated 30 September 1997 in the JEDMICS specification
+- [Image Alchemy 1.10 Addendum](https://archive.org/details/manualzilla-id-5942068)

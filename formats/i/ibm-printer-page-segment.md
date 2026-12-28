@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "specification", "samples", "original software"]
+needs: ["date", "samples", "original software"]
 ---
 
 # IBM Printer Page Segment (PSEG)
@@ -30,7 +30,7 @@ Extension `.pse` or `.pseg`. TrID's 6 files begin with `5A 00 16 00 00 01`.
 
 ## Versions and variants
 
-None were found.
+The MO:DCA Reference knows two forms: the page segment of today, and the older "AFP page segment", which it only keeps so that old files go on working.
 
 ## What opens it
 
@@ -44,6 +44,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [Wikipedia: Advanced Function Presentation](https://en.wikipedia.org/wiki/Advanced_Function_Presentation)
+- [MO:DCA Reference, 11th edition](https://www.afpconsortium.org/uploads/1/1/8/4/118458708/modca-reference-10.pdf) (2023): the full specification, free from the AFP Consortium. [Its list of publications](https://www.afpconsortium.org/publications.html) has a newer edition too
 
 ## Samples
 
@@ -59,7 +60,40 @@ None found yet.
 
 ## Technical specification
 
-Not written yet.
+From the MO:DCA Reference. Numbers are big-endian, and codes are in hex. A file is a list of fields. Each has a length of 2 bytes (which counts itself), a code of 3 bytes, a byte of flags and 2 bytes that are kept free; then come its data. Some systems put the byte `5A` before each field.
+
+| Code | Field |
+|---|---|
+| `D3A85F` | the page segment begins; its name has 8 characters |
+| `D3A95F` | the page segment ends |
+
+Between the two stand pictures and drawings. Today's form can hold [IOCA](../i/ioca-ibm-mo-dca-image.md) pictures, [GOCA](../g/goca-ibm-mo-dca-graphics-object.md) drawings and bar codes. The older form can hold IOCA pictures, drawings, text and the older "IM" pictures. A page segment doesn't say where it goes: that stands in the page that uses it, in a field `D3AF5F`.
+
+An IM picture has these fields:
+
+| Code | Field |
+|---|---|
+| `D3A87B` | begin |
+| `D3A77B` | place on the page, turning, and whether each dot is doubled |
+| `D3A67B` | size and resolution, see below |
+| `D3AC7B` | only for pictures made of cells: place and size of a cell, before its data |
+| `D3EE7B` | the dots; can be repeated |
+| `D3A97B` | end |
+
+The data of `D3A67B`:
+
+| Offset | Size | Meaning |
+|---|---|---|
+| 0 | 12 | always `0000 0960 0960 0000 0000 0000` |
+| 12 | 2 | unit, 0 = 10 inches |
+| 14 | 2 + 2 | dots in 10 inches, across and down |
+| 18 | 2 + 2 | width and height, for a picture without cells |
+| 22 | 6 | always `0000 0000 2D00` |
+| 28 | 2 + 2 | usual width and height of a cell, 0 without cells |
+| 32 | 2 | always 1 |
+| 34 | 2 | colour, `FFFF` = the usual one |
+
+The dots aren't packed. Each is 1 bit, 1 = printed, with the highest bit at the left. Rows run from the top down.
 
 ## Open questions and notes
 
@@ -71,3 +105,4 @@ None recorded yet.
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/PrinterPageSegment`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/PrinterPageSegment)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 196
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (IBM Printer Page Segment)
+- [MO:DCA Reference, 11th edition](https://www.afpconsortium.org/uploads/1/1/8/4/118458708/modca-reference-10.pdf), from the AFP Consortium

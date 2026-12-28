@@ -7,15 +7,15 @@ extensions: ["cl", "cg", "map", "anm", "pat"]
 mime_types: []
 platforms: ["Classic Mac OS", "Sega Saturn"]
 developers: ["Sega"]
-first_released: "<=1997"
-date_basis: "sourced limit: Sega's Graphic Tools Guide, 1997"
+first_released: "<=1996"
+date_basis: "sourced limit: Sega's Sprite Editor manual, 1996"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples", "software that opens it", "second reader"]
 ---
@@ -40,6 +40,7 @@ No program for current systems was found. The text files can be read in any text
 ## Documentation
 
 - [Sprite Editor binary format](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_sprt.htm) and [text format, version 1.32](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_132f.htm), Sega's descriptions of 1997, translated from Japanese by machine
+- `SprEdit.pdf` in `Saturn.zip` of [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): Sega's manual for the Sprite Editor, in English, made in February 1996. It shows how the program is used, not the layout of the files.
 
 ## Samples
 
@@ -48,6 +49,7 @@ None recorded yet.
 ## Original software
 
 Sega's [Sprite Editor](https://www.infochunk.com/saturn/segahtml_en/grph/mac/sprite/hon/p04_10.htm) for the Macintosh.
+- The same disc has a Macintosh archive `GRAPHICS.sit` of 5.2 MB, which most likely holds Sega's graphic tools. It was not opened for this page.
 
 ## Related formats
 
@@ -125,3 +127,4 @@ The corners are counted from the origin of the pattern.
 
 - [Sprite Editor binary format](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_sprt.htm)
 - [text format, version 1.32](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_132f.htm)
+- [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): the list of files and the manual

@@ -56,7 +56,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- [Cloé](http://cloe.xnview.com/), the site of its maker, in French
 
 ## Related formats
 

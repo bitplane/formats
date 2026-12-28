@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "library"
 status: researched
 needs: ["samples"]
 ---
@@ -34,7 +34,11 @@ The first text is from June 1998, and the one of April 2002 joined it with its a
 
 ## What opens it
 
-No open reader was found.
+| Program | What it does |
+|---|---|
+| [spandsp](https://github.com/freeswitch/spandsp), open source library by Steve Underwood | takes part in such calls; its test program `t38_decode` reads a recording of the network (pcap) and writes the fax as TIFF |
+
+This comes from its source. No files have been opened to test it.
 
 ## Documentation
 
@@ -83,3 +87,4 @@ None recorded yet.
 - Date: <https://www.rfc-editor.org/rfc/rfc3362.txt> (the original Recommendation is of 06/98)
 - <https://en.wikipedia.org/wiki/T.38>
 - <https://www.itu.int/rec/T-REC-T.38-201511-I/en>
+- spandsp, [`t38_decode.c`](https://github.com/freeswitch/spandsp/blob/51c5f417b1a9b9375a1b9c53ad7b78180de37611/tests/t38_decode.c) and [`t38_core.c`](https://github.com/freeswitch/spandsp/blob/51c5f417b1a9b9375a1b9c53ad7b78180de37611/src/t38_core.c)

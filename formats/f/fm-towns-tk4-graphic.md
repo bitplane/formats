@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["fmTownsTK4"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---

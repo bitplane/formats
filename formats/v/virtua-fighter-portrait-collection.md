@@ -52,7 +52,7 @@ None recorded yet.
 
 - [Booklets of the Virtua Fighter CG Portrait Series](https://archive.org/details/virtua-fighter-cg-portrait-series-booklets), the ten discs that were sold, at the Internet Archive
 
-No copy of the Collection itself was found by its name at the Internet Archive.
+- [Film of the Collection running](https://archive.org/details/VFCG-001_Virtua_Fighter_CG_Portrait_Collection_JPN) at the Internet Archive. A copy of the disc itself was not found there.
 
 ## Related formats
 

@@ -7,17 +7,17 @@ extensions: ["s2d"]
 mime_types: []
 platforms: ["Classic Mac OS", "Sega Saturn"]
 developers: ["Sega"]
-first_released: "<=1997"
-date_basis: "sourced limit: Sega's Graphic Tools Guide, 1997"
+first_released: "<=1996"
+date_basis: "sourced limit: Sega's Map Editor manual, 1996"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "software that opens it", "second reader"]
+needs: ["date", "software that opens it", "second reader"]
 ---
 
 # SEGA2D (Sega Saturn scroll data)
@@ -40,14 +40,18 @@ No program for current systems was found.
 
 - [SEGA2D](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_s2d.htm), Sega's description of 1997, translated from Japanese by machine
 - [Pattern name table](https://www.infochunk.com/saturn/segahtml_en/hard/vdp2/hon/p04_61.htm) and [pattern name control register](https://www.infochunk.com/saturn/segahtml_en/hard/vdp2/hon/p04_62.htm), pages of Sega's VDP2 manual with the hardware's form of the same data
+- `MapEdit.pdf` in `Saturn.zip` of [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): Sega's manual for Map Editor 1.81E and Screen Editor 1.07E, in English, made in February 1996. It shows how the program is used, not the layout of the files.
+- `2DViewer.pdf` in `Saturn.zip` of [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): Sega's manual for the 2D Viewer, in English, made in February 1996. It shows how the program is used, not the layout of the files.
 
 ## Samples
 
-None recorded yet.
+- [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev), a copy of a disc for makers of games. In its `Saturn.zip`: `SAMPLE/MAP_SAM/` has `CORONA.S2D`, `SATSTEEL.S2D` and `SUNSPOT.S2D`.
 
 ## Original software
 
 Sega's graphic tools for the Saturn.
+- Map Editor and Screen Editor for the Macintosh save it, and Sega's 2D Viewer shows it on a development machine.
+- The same disc has a Macintosh archive `GRAPHICS.sit` of 5.2 MB, which most likely holds Sega's graphic tools. It was not opened for this page.
 
 ## Related formats
 
@@ -56,7 +60,7 @@ Sega's graphic tools for the Saturn.
 
 ## Technical specification
 
-The description does not name the byte order. Its drawings put the high byte first.
+The description does not name the byte order. Its drawings put the high byte first, and the header of a sample agrees.
 
 ### Header, 256 bytes
 
@@ -143,10 +147,11 @@ A picture with 32,768 colours has no palette.
 
 - The description says about bit 15 of the entry form: 0 = 2 bytes, 1 = 4 bytes. In the hardware register with the same bits it is the other way round: 0 = 4 bytes, 1 = 2 bytes. Which is right for the file is not known. The size of the part tells: a page of 8 x 8 cells has 4,096 entries, one of 2 x 2 cells has 1,024.
 - For the entry of 4 bytes, the drawing labels bit 31 "HF" and bit 30 "VF". In the entry of 2 bytes the order is VF, HF. One of them may be a slip.
-- No file and no second reader was seen.
+- No second reader was seen.
 
 ## Sources
 
 - [SEGA2D](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_s2d.htm)
 - [Pattern name table](https://www.infochunk.com/saturn/segahtml_en/hard/vdp2/hon/p04_61.htm)
 - [pattern name control register](https://www.infochunk.com/saturn/segahtml_en/hard/vdp2/hon/p04_62.htm)
+- [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): the list of files, one sample and the manuals

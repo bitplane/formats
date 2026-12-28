@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
@@ -53,7 +53,7 @@ None recorded yet.
 ## Original software
 
 - PWDraw; Windows 16-bit; demo; the format owner's own
-- No copy was found on archive.org
+- [PWDraw](http://cd.textfiles.com/clubsoftware/PWDRAW/) for Windows, 1995: the limited version, with three colours. Its text calls it a simple paint program aimed at children. The program itself was not opened for this page.
 - The wiki calls it feature-limited; whether it saves is not stated
 
 ## Related formats
@@ -73,3 +73,4 @@ Not known, apart from the bytes at the start.
 - Date: <http://fileformats.archiveteam.org/wiki/PWDraw>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/PWDraw), CC0
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (PWDraw drawing, from 3 files)
+- [Folder of PWDraw at textfiles.com](http://cd.textfiles.com/clubsoftware/PWDRAW/): `README.TXT` and `FILE_ID.DIZ`

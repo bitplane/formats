@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
@@ -50,7 +50,10 @@ None recorded yet.
 
 ## Original software
 
-- Sega's transfer programs for Windows and Macintosh, sold separately in 1996. No copy was looked for.
+- Sega's transfer programs for Windows and Macintosh, sold separately in 1996.
+- [Sega HDC-3000 and HDC-3002 disk images](https://archive.org/details/sega-hdc-3000): both packages for the Digio SJ-1, in Japanese, 1996. The camera's own serial cable is needed.
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -72,3 +75,4 @@ Not certain. PC Watch wrote in 1996 that the camera's data format is JPEG. The D
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/SegaSj1`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/SegaSj1)
 - <https://pc.watch.impress.co.jp/docs/article/960911/digio.htm> (in Japanese)
 - <https://www.digitalkameramuseum.de/en/cameras/item/sega-digio-sj-1>
+- [Sega HDC-3000 and HDC-3002 disk images](https://archive.org/details/sega-hdc-3000): the description

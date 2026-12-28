@@ -6,9 +6,9 @@ kinds: ["fax or scanned page"]
 extensions: ["pbt"]
 mime_types: []
 platforms: ["Classic Mac OS"]
-developers: []
-first_released: "~1990"
-date_basis: "unsourced estimate"
+developers: ["Micro Dynamics"]
+first_released: "<=1989"
+date_basis: "sourced limit: an advertisement for MARS"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "unproven decoder only"
 status: researched
-needs: ["date", "versions", "samples", "original software", "documentation"]
+needs: ["date", "versions", "samples", "original software"]
 ---
 
 # Micro Dynamics MARS
 
-A scanned black-and-white page from MARS, a Macintosh program for keeping documents on optical discs. PNGCrushCS is the only source found that says what the program was.
+A scanned black-and-white page from MARS, a Macintosh program for keeping documents on optical discs. Micro Dynamics made it. MARS stands for "Multi-user Archival and Retrieval System".
 
 ## How to recognise it
 
@@ -44,6 +44,10 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 None found.
+- [MacWEEK, 31 January 1989](https://archive.org/details/mac-week-v-3-n-5): an advertisement for the system
+- [MacWEEK, 8 August 1989](https://archive.org/details/mac-week-v-3-n-29): on MARS Shuttle, an addition with which other programs can fetch pages from it
+
+Neither says anything about the layout.
 
 ## Samples
 
@@ -77,6 +81,8 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [MacWEEK, 31 January 1989](https://archive.org/details/mac-week-v-3-n-5), an advertisement of the maker
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/MicroDynamicsMars`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/MicroDynamicsMars)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 273
+- [MacWEEK, 8 August 1989](https://archive.org/details/mac-week-v-3-n-29)
+- [Traumabase](https://archive.org/details/DTIC_ADA252242) (1991), a report on a project that used MARS: the full name

@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "software that opens it", "second reader"]
+needs: ["date", "software that opens it", "second reader"]
 ---
 
 # SGTX (Sega Saturn textures)
@@ -44,7 +44,7 @@ No program for current systems was found.
 
 ## Samples
 
-None recorded yet.
+- [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev), a copy of a disc for makers of games. In its `Saturn.zip`: `SAMPLE/SG3_SAM/` has four `.SGT` files: `HOVER.SGT`, `MONITOR.SGT`, `SONIC3.SGT` and `TERRAIN.SGT`. They belong to the `.SG3` models of the same names.
 
 ## Original software
 
@@ -70,10 +70,12 @@ A pixel has 2 bytes. The textures need not stand in the order of their numbers, 
 
 - The description writes the pixel as "1bR5G5B5", so with a set top bit and red highest. The other Saturn formats of Sega put blue highest. Check the colours of a real file.
 - The remark about the numbers is hard to follow in the translation. It may only mean that numbers can be missing.
-- No file and no second reader was seen.
+- No second reader was seen.
+- The two samples looked at have the version 11000 hexadecimal, not 10000.
 
 ## Sources
 
 - [SGTX file format](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_sgtx.htm)
 - [SG3D file format](https://www.infochunk.com/saturn/segahtml_en/grph/frm/win_sg3d.htm)
 - [SSSDK format list](https://www.infochunk.com/saturn/segahtml_en/grph/frm/win_sssd.htm)
+- [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): the list of files and two samples

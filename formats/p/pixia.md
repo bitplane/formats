@@ -72,7 +72,10 @@ Not all of these have been checked against the table above.
 
 ## Original software
 
-None recorded yet.
+- [Kompuutteri Kaikille 2/2002](https://archive.org/details/kompuutteri-kaikille-2-2002) (Finnish), a magazine disc with Pixia 2.4
+- [K-CD 2002-11](https://archive.org/details/KCD200211) and [K-CD 2003-07](https://archive.org/details/kcd2003-07) (Danish), magazine discs with Pixia 2.5
+
+None of them was opened for this page.
 
 ## Related formats
 

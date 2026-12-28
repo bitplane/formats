@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
@@ -38,7 +38,7 @@ No open reader for the full picture was found. wuimg and other programs read onl
 
 ## Documentation
 
-None found yet.
+- [Public Domain 3](https://archive.org/details/public-domain-3) (February 1992): the magazine on the program of its cover disk. It says nothing about the layout
 
 ## Samples
 
@@ -49,6 +49,7 @@ None recorded yet.
 - EZ-Art 1.70, Atari ST: on [Floppyshop 2](https://archive.org/details/floppyshop-2), in `art&graf.ix/art-0050`; writes the format
 - [EZ-Art v1.50](https://discmaster.textfiles.com/browse/15375/nf_archive_10.iso/MAGS/STELLAR/STELLA02.MSA/FREE_PD/EZART) on DiscMaster, from the ArchiveTeam wiki; not checked
 - [ez art files](https://discmaster.textfiles.com/browse/21219/Floppyshop%20-%202/Floppyshop%20-%202.iso/art%26graf.ix/art-0050/ez_art.1_7) on DiscMaster, from the ArchiveTeam wiki; not checked
+- EZ-Art was also on the [cover disk of Public Domain 3](https://archive.org/details/public-domain-cover-disk-3) (February 1992). The disk was not opened for this page
 
 ## Related formats
 

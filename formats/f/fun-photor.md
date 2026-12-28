@@ -6,16 +6,16 @@ kinds: ["raster"]
 extensions: ["fpr"]
 mime_types: []
 platforms: ["Windows"]
-developers: []
-first_released: "~1998"
-date_basis: "unsourced estimate"
+developers: ["Zeallsoft"]
+first_released: "<=2004"
+date_basis: "sourced limit: a copy of 2004"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["funPhotor"]
-opened_by: "unproven decoder only"
+opened_by: "original software"
 status: researched
 needs: ["date"]
 ---
@@ -55,6 +55,9 @@ None found yet.
 ## Original software
 
 - [FunPhotor](https://www.funphotor.com/), Windows, shareware
+- [Funphotor](https://archive.org/details/tucows_376689_Funphotor), a copy from the Tucows collection, 2004
+
+It was not opened for this page.
 
 ## Related formats
 
@@ -70,8 +73,9 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [Funphotor](https://archive.org/details/tucows_376689_Funphotor), the copy of 2004
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/FunPhotor`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/FunPhotor)
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 166
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (funPhotor project/template)
 - [FunPhotor website](https://www.funphotor.com/)
+

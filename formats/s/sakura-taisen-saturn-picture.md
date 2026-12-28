@@ -53,6 +53,7 @@ None recorded yet.
 - [Sakura Taisen for Windows](https://archive.org/details/sakurataisen1pc) at the Internet Archive. It is not known if its pictures are stored in the same way
 
 No copy of the first Saturn game was found by its name at the Internet Archive.
+- [Manual of the first Saturn game](https://archive.org/details/Sakura_Taisen_1996_Sega_JP) (1996), in Japanese, at the Internet Archive
 
 ## Related formats
 

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["proPixelImageBitmap"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["versions", "specification", "samples", "reverse engineering", "documentation"]
 ---
@@ -48,6 +48,9 @@ None found.
 
 - Pro Pixel 2D (2000); Windows 32-bit; full program
 - Pro Pixel 2D disc and a 1.70 upgrade on archive.org
+- [Zennox Digital Imaging Pack 2](https://archive.org/details/zennox-digital-imaging-pack-2) (2006), a disc of several programs; its description names Pro Pixel
+
+None of them was opened for this page.
 
 ## Related formats
 

@@ -7,15 +7,15 @@ extensions: ["raw"]
 mime_types: []
 platforms: ["Amiga"]
 developers: ["JCL Business Systems"]
-first_released: "<=1993"
-date_basis: "sourced limit: the converter cpraw"
+first_released: "<=1991"
+date_basis: "sourced limit: an advertisement for Cabaret"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["samples", "specification", "reverse engineering"]
 ---
@@ -45,6 +45,7 @@ No description of the bytes was found.
 
 - [cpraw](https://aminet.net/package/gfx/conv/cpraw) at Aminet: a converter; the text `cpraw.doc` in the package tells what a raw picture is and how to convert it
 - [ColourPic](https://amiga.resource.cx/exp/colourpic), [ColourPic Plus](https://amiga.resource.cx/exp/colourpicplus) and [SuperPic](https://amiga.resource.cx/exp/superpic) at the Amiga Hardware Database: what the devices can do and what came with them, with scans of old advertisements
+- [Amiga Computing 40](https://archive.org/details/AmigaComputingIssue040Sep91) (September 1991): an advertisement of JCL, in which owners of a SuperPic or ColourPic can buy Cabaret for £5
 
 ## Samples
 
@@ -75,9 +76,9 @@ How the bits are shared between red, green and blue isn't told, and neither is w
 
 ## Open questions and notes
 
-- A raw file is needed, or a copy of Cabaret. Who wrote Cabaret isn't known either; the text of cpraw only says "someone"
+- A raw file is needed, or a copy of Cabaret. The text of cpraw says that "someone" wrote Cabaret, while JCL calls it "our" program in its advertisement of 1991
 
 ## Sources
 
-- Date: [cpraw](https://aminet.net/package/gfx/conv/cpraw), in which the program is dated 13 February 1993 and the text 1 June 1994
+- Date: [Amiga Computing 40](https://archive.org/details/AmigaComputingIssue040Sep91) (September 1991), with an advertisement for Cabaret. cpraw is later: 1993, its text 1994
 - Developer, years and names of the devices: [ColourPic](https://amiga.resource.cx/exp/colourpic), [ColourPic Plus](https://amiga.resource.cx/exp/colourpicplus) and [SuperPic](https://amiga.resource.cx/exp/superpic) at the Amiga Hardware Database

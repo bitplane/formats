@@ -7,17 +7,17 @@ extensions: []
 mime_types: []
 platforms: ["Classic Mac OS", "Sega Saturn"]
 developers: ["Sega"]
-first_released: "<=1997"
-date_basis: "sourced limit: Sega's Graphic Tools Guide, 1997"
+first_released: "<=1996"
+date_basis: "sourced limit: Sega's Converter manual and DGT2 sample files of 1996"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "software that opens it", "second reader"]
+needs: ["date", "software that opens it", "second reader"]
 ---
 
 # Sega Saturn DGT and DGT2
@@ -50,14 +50,17 @@ No program for current systems was found.
 ## Documentation
 
 - [DGT data format](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_dgt.htm) and [DGT2 data format](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_dgt2.htm), Sega's descriptions of 1997, translated from Japanese by machine
+- `Convert.pdf` in `Saturn.zip` of [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): Sega's manual for SEGA Converter 4.83E, in English, made in February 1996. It shows how the program is used, not the layout of the files.
+- `Painter.pdf` in `Saturn.zip` of [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): Sega's manual for Sega Painter 1.11, in English, made in February 1996. It shows how the program is used, not the layout of the files.
 
 ## Samples
 
-None recorded yet.
+- [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev), a copy of a disc for makers of games. In its `Saturn.zip`: `SAMPLE2/DG2TEX/` has six DGT2 files, one for each mode but `RL`: `PP.DG2`, `XPP.DG2` (`pp`), `FP.DG2`, `XFP.DG2` (`fp`), `DC.DG2` and `FC.DG2`. All are 128 x 112 pixels. No DGT file was found.
 
 ## Original software
 
 Sega's Macintosh tools: [SEGA Converter](https://www.infochunk.com/saturn/segahtml_en/grph/mac/conv/hon/p01_10.htm) reads and writes DGT, [Sega Painter](https://www.infochunk.com/saturn/segahtml_en/grph/mac/paint/hon/p01_10.htm) reads DGT2, and the [Sprite Editor](https://www.infochunk.com/saturn/segahtml_en/grph/mac/sprite/hon/p04_10.htm) saves single sprites as DGT2.
+- The same disc has a Macintosh archive `GRAPHICS.sit` of 5.2 MB, which most likely holds Sega's graphic tools. It was not opened for this page.
 
 ## Related formats
 
@@ -66,7 +69,7 @@ Sega's Macintosh tools: [SEGA Converter](https://www.infochunk.com/saturn/segaht
 
 ## Technical specification
 
-The descriptions do not name the byte order. Their drawings put the high byte first.
+The descriptions do not name the byte order. Their drawings put the high byte first, and the six DGT2 samples above agree: read that way, width, height and mode give the exact length of each file.
 
 ### Colours
 
@@ -112,9 +115,10 @@ Entries come in groups of 16, even if only one colour of the group is used. An e
 
 - What a run length of 0 means in `RL` mode is not said, nor whether a run may go on into the next row.
 - The DGT description mentions a directory name padded with spaces, but does not say where it stands.
-- All of this comes from one source. No file and no second reader was seen.
+- All of this comes from one source. No second reader was seen.
 
 ## Sources
 
 - [DGT data format](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_dgt.htm)
 - [DGT2 data format](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_dgt2.htm)
+- [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): the list of files, the sample files and the manuals

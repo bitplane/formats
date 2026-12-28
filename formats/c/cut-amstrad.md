@@ -7,8 +7,8 @@ extensions: ["cut"]
 mime_types: []
 platforms: ["Amstrad CPC", "Amstrad PCW"]
 developers: []
-first_released: "?1988"
-date_basis: "unsourced estimate"
+first_released: "<=1988"
+date_basis: "sourced limit: Stop Press in a magazine"
 registry_ids:
   just_solve: "CUT (Amstrad)"
   pronom: []
@@ -45,6 +45,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [The CUT image format](http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html#cut)
+- [8000 Plus 19, April 1988](https://archive.org/details/8000-plus-magazine-19): a short test of Stop Press, by AMS
+- [8000 Plus 20, May 1988](https://archive.org/details/8000-plus-magazine-20): has a tip for turning a full screen of Stop Press, a `.SPC` file, into the picture that shows at the start
 
 ## Samples
 
@@ -68,7 +70,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- Date: [8000 Plus 19, April 1988](https://archive.org/details/8000-plus-magazine-19), which calls Stop Press for the PCW new
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/CUT_(Amstrad)), CC0
 - <https://github.com/Hawkynt/PNGCrushCS/tree/95988469ad164b7bfe605b84417f8775986d2513/Hawkynt.FileFormats.Images/Formats/MicroDesignCut>
 - <http://www.chiark.greenend.org.uk/~jacobn/cpm/mdaspec.html>

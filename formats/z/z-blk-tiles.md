@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -47,6 +47,9 @@ None recorded yet.
 ## Original software
 
 Z, for DOS and later for Windows, the Macintosh, the PlayStation and the Saturn.
+- [Z, for DOS](https://archive.org/details/z-eu-1996-dos) (1996)
+
+It was not opened for this page.
 
 ## Related formats
 

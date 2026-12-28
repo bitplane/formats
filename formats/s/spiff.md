@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: ["fdd000019"]
   dexvert: []
-opened_by: "nothing found"
+opened_by: "library"
 status: researched
 needs: ["samples"]
 ---
@@ -45,10 +45,10 @@ The standard is ISO/IEC 10918-3 of 1997, also published as ITU-T T.84 of 1996. A
 
 ## What opens it
 
-No open reader for the full picture was found.
 
 | Program | What it does |
 |---|---|
+| [CharLS](https://github.com/team-charls/charls), open source library | reads and writes the header, for pictures packed as JPEG-LS only |
 | JPEG decoders | partial: "some SPIFF files are valid JPEG files"; other codings unread |
 
 This comes from an independent secondary source. No files have been opened to test it.
@@ -92,6 +92,26 @@ SPIFF files contain a JPEG APP8 segment, with an identifier of "SPIFF".
 | 5 | [JPEG](../j/jpeg.md) (restricted to a few widely-supported varieties) |
 | 6 | [JPEG-LS](../j/jpeg-ls.md) |
 
+### Header
+
+From the source of CharLS. The header stands in a segment `FF E8`, after the name `SPIFF` and a zero byte. Numbers are big-endian.
+
+| Size | Meaning |
+|---|---|
+| 1 + 1 | version, before and after the point |
+| 1 | profile: 0 = none, 1 = continuous tone, base, 2 = continuous tone, progressive, 3 = black and white fax, 4 = continuous tone fax |
+| 1 | number of colour parts |
+| 4 | height |
+| 4 | width |
+| 1 | colour space |
+| 1 | bits for each part of a pixel |
+| 1 | compression, see above |
+| 1 | unit of the resolution |
+| 4 | vertical resolution |
+| 4 | horizontal resolution |
+
+Colour spaces: 0 and 15 = black and white (0 is black in one, white in the other), 1, 3 and 4 = kinds of YCbCr, 8 = grey, 9 = PhotoYCC, 10 = RGB, 11 = CMY, 12 = CMYK, 13 = YCCK, 14 = CIELab. More entries can follow the header, up to one that marks the end of the list.
+
 ## Open questions and notes
 
 - a published standard (ITU-T T.84)
@@ -106,3 +126,4 @@ SPIFF files contain a JPEG APP8 segment, with an identifier of "SPIFF".
 - [PNGCrushCS: `Hawkynt.FileFormats.Images/Formats/Spiff/SpiffFile.cs`](https://github.com/Hawkynt/PNGCrushCS/blob/f4768e0d78626e0ce3efe8e90de5fb01215d336e/Hawkynt.FileFormats.Images/Formats/Spiff/SpiffFile.cs)
 - <https://www.loc.gov/preservation/digital/formats/fdd/fdd000019.shtml>
 - <https://www.fileformat.info/format/spiff/egff.htm>
+- CharLS, [`jpeg_stream_reader.cpp`](https://github.com/team-charls/charls/blob/b8b68a61059226d306f064b8e42186b03ede8319/src/jpeg_stream_reader.cpp) and [`public_types.h`](https://github.com/team-charls/charls/blob/b8b68a61059226d306f064b8e42186b03ede8319/include/charls/public_types.h)

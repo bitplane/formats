@@ -47,6 +47,7 @@ None recorded yet.
 ## Original software
 
 - [CoMa for the Macintosh, 4.1.0](https://www.applefritter.com/node/14836), as `CoMa_Mac.sit`; whether it writes this format is not known
+- [CoMa X Voice/Pro](https://archive.org/details/tucows_325062_CoMa_X_Voice_Pro) for the Macintosh (January 2004), a later version. It also takes FaxSTF, PICT and PDF files. Whether it still writes this format is not known. It was not opened for this page.
 
 ## Related formats
 

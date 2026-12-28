@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["oneOhOneClipsImage"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "reverse engineering"]
 ---
@@ -42,7 +42,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-None found yet.
+- [Computer Idea 164](https://archive.org/details/computer-idea-164) (May 2006), in Italian: a guide to 101 Clips Pro. It says nothing about the layout
 
 ## Samples
 

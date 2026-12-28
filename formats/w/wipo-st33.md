@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "software that opens it", "second reader", "MIME type"]
+needs: ["date", "samples", "second reader", "MIME type"]
 ---
 
 # WIPO ST.33 facsimile file
@@ -41,9 +41,14 @@ The US patent office calls its own files "Yellow Book".
 
 No program for current systems was found.
 
+| Program | What it does |
+|---|---|
+| Image Alchemy 1.10 (closed, 1997) | reads and writes "US Patent Image" files with one or more pages, packed as Group 3 or Group 4. This is probably the same format |
+
 ## Documentation
 
 - [WIPO Standard ST.33](https://www.wipo.int/export/sites/www/standards/en/pdf/03-33-01.pdf), revision of February 1999, with a worked example of eight pages
+- [Image Alchemy 1.10 Addendum](https://archive.org/details/manualzilla-id-5942068) (1997), page 50: on "US Patent Image"
 
 ## Samples
 
@@ -130,9 +135,11 @@ A frame is a whole page (frame number 0000) or a rectangle on it. The numbering 
 - That files with the ending `.pat` are in this format is a guess: a list of formats has "US Patent Image" with this ending and nothing more, and the US patent office only names a "Yellow Book (Image Data File) format". Its files may differ.
 - What the rotation codes mean is only shown by drawings in the standard.
 - Example 1 has the digit 1 as data type where the text asks for the letter I.
+- Image Alchemy also gives "US Patent Image" the ending `.pat`, and says that the US patent office made the format and stores its data in it.
 
 ## Sources
 
 - Name "Yellow Book": [USPTO patent file layout](https://www.uspto.gov/sites/default/files/documents/patentlayoutv4.txt)
 - Ending: [Logipole format list](https://www.logipole.com/formats-g-en.htm)
 - [WIPO Standard ST.33](https://www.wipo.int/export/sites/www/standards/en/pdf/03-33-01.pdf)
+- [Image Alchemy 1.10 Addendum](https://archive.org/details/manualzilla-id-5942068)

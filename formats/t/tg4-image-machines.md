@@ -7,8 +7,8 @@ extensions: ["tg4"]
 mime_types: []
 platforms: []
 developers: ["Image Machines Corporation"]
-first_released: "?1990"
-date_basis: "unsourced estimate"
+first_released: "<=1993"
+date_basis: "sourced limit: ImageCenter 2.2"
 registry_ids:
   just_solve: "TG4 (Image Machines)"
   pronom: []
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 ## Documentation
 
 - [TG4 File Format](http://web.archive.org/web/20221211212122/http://hwiegman.home.xs4all.nl/fileformats/tg4/tg4.doc): from the IMageCenter User's Guide (Word file, archived)
+- [Computerworld, 6 September 1993](https://archive.org/details/sim_computerworld_1993-09-06_27_36): a short note on ImageCenter 2.2 for Windows, which shows, scans, edits and prints pictures
 
 ## Samples
 
@@ -70,7 +71,7 @@ Low byte first. The picture is cut into tiles of 512x512 pixels. Each tile is pa
 
 ## Sources
 
-- Date: no source
+- Date: [Computerworld, 6 September 1993](https://archive.org/details/sim_computerworld_1993-09-06_27_36), on version 2.2 of ImageCenter
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/TG4_(Image_Machines)), CC0
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 436
 - <https://web.archive.org/web/20210610121243/http://hwiegman.home.xs4all.nl/fileformats/tg4/tg4.doc> (archived copy)

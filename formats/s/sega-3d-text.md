@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "samples", "software that opens it", "second reader"]
+needs: ["date", "software that opens it", "second reader"]
 ---
 
 # SEGA 3D (Sega Saturn model as text)
@@ -39,14 +39,17 @@ No program for current systems was found. Any text editor shows the text.
 ## Documentation
 
 - [SEGA 3D file specifications](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_s3d.htm), Sega's description of 1995, translated from Japanese by machine
+- `3DEdit.pdf` in `Saturn.zip` of [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): Sega's manual for SEGA 3D Editor 1.72US, in English, made in February 1996. It shows how the program is used, not the layout of the files.
 
 ## Samples
 
-None recorded yet.
+- [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev), a copy of a disc for makers of games. In its `Saturn.zip`: `SAMPLE2/SEGA3D_1/3D/DOLPHIN.3D`, `SAMPLE2/SEGA3D_2/3D/CUBE.3D`, `SAMPLE2/SEGA3D_3/3D/OPA.3D` and `SBL6/SEGABIN/S3DTO3DT/TESTDATA/TEST.3D`. `CUBE.3D` is a plain text and starts as described.
 
 ## Original software
 
 Sega's 3D tools for the Saturn.
+- The same disc has DOS programs that turn the text into data for a game: `TOOL/S3D2SGL.EXE` and `SBL6/SEGABIN/BIN/S3DTO3DT.EXE`, by their names.
+- The same disc has a Macintosh archive `GRAPHICS.sit` of 5.2 MB, which most likely holds Sega's graphic tools. It was not opened for this page.
 
 ## Related formats
 
@@ -83,8 +86,9 @@ A `material` or `attribute` group has these lines:
 
 ## Open questions and notes
 
-- No file and no second reader was seen.
+- No second reader was seen.
 
 ## Sources
 
 - [SEGA 3D file specifications](https://www.infochunk.com/saturn/segahtml_en/grph/frm/mac_s3d.htm)
+- [Sega Saturn Dev Documentation and Utilities](https://archive.org/details/satrun_dev): the list of files, one sample and the manual
