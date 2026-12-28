@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "open tool"
 status: researched
 needs: ["date", "samples", "specification"]
 ---
@@ -37,7 +37,7 @@ No mark is known.
 
 | Program | What it does |
 |---|---|
-| [OpenZone](https://sourceforge.net/projects/eqemulator/files/OpenZone/) (free, with source code) | the program itself |
+| [OpenZone](https://sourceforge.net/projects/eqemulator/files/OpenZone/) (free) | the program itself. The project it belongs to is under the GPL 2, and a user says that the source code is in the package |
 | [3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html) (closed) | lists both |
 
 ## Documentation
@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-- [OpenZone 8.0 to 8.5](https://sourceforge.net/projects/eqemulator/files/OpenZone/), 2007 and 2008; the newest is `OpenZone_8.5.zip`. A user says that the source code and the documentation are in the package. None of them was opened for this page.
+- [OpenZone 8.0 to 8.5](https://sourceforge.net/projects/eqemulator/files/OpenZone/), 2007 and 2008; the newest is `OpenZone_8.5.zip`. A [user](https://forum.shardsofdalaya.com/threads/adventures-in-zone-editing.30045/) says that the source code and the documentation are in the package. None of them was opened for this page.
 
 ## Related formats
 
