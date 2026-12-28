@@ -37,6 +37,8 @@ A file of XPS starts with the 32-bit number 323232 (`A0 EE 04 00`). The word `XN
 | `.xps`, version 1 and 2 | header in front; tangents only up to version 2.12 |
 | `.xps`, version 3 | no tangents; each vertex says how many bones it has |
 
+3D Object Converter also writes a "Generic Item" for XNA Posing Studio: a Wavefront OBJ file with its `.mtl`, and an `.arl` file next to them. By its list this form can hold bones and weights.
+
 ## What opens it
 
 | Program | What it does |
@@ -44,6 +46,7 @@ A file of XPS starts with the 32-bit number 323232 (`A0 EE 04 00`). The word `XN
 | XNALara and XPS | the original programs, for Windows |
 | XNALaraMesh | add-on for Blender, reads and writes all three forms |
 | GLLara | posing program for macOS, reads all three forms |
+| 3D Object Converter (Windows, closed) | reads `.xps`, by its [list of formats](http://3dconverter.synology.me/3doc/formats-f.html); since version 7.0 of February 2019 |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
 
@@ -147,3 +150,5 @@ The name of a mesh starts with a number, the render group, followed by an unders
 - [writer](https://github.com/johnzero7/XNALaraMesh/blob/8d01dadec08ccda9558c3faf292fc214dfcd8102/write_bin_xps.py)
 - [reader for the text form](https://github.com/johnzero7/XNALaraMesh/blob/8d01dadec08ccda9558c3faf292fc214dfcd8102/read_ascii_xps.py)
 - [rules for the versions](https://github.com/johnzero7/XNALaraMesh/blob/8d01dadec08ccda9558c3faf292fc214dfcd8102/bin_ops.py)
+- [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
+- [its history](http://3dconverter.synology.me/3doc/history-h.html)

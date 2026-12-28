@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "original software"
+opened_by: "closed program only"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -38,6 +38,7 @@ None recorded.
 |---|---|
 | I3DM (IRIX, closed) | the modelling program; reads and writes the files |
 | IRIS Performer (IRIX, closed) | came with a loader for it, in source code |
+| 3D Object Converter (Windows, closed) | reads shapes, materials and texture coordinates, by its [list of formats](http://3dconverter.synology.me/3doc/formats-f.html); since version 4.60 of March 2011 |
 
 ## Documentation
 
@@ -81,3 +82,5 @@ With the word `textured` after the number of corners, each corner also has two n
 ## Sources
 
 - [IRIS Performer Programmer's Guide](https://archive.org/details/manualzilla-id-5665691)
+- [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
+- [its history](http://3dconverter.synology.me/3doc/history-h.html)

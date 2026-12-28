@@ -3,7 +3,7 @@ id: gds-things
 name: "GDS \"Things\" object"
 also_known_as: ["Things format", "McDonnell-Douglas GDS"]
 kinds: ["3D model or scene"]
-extensions: ["gds"]
+extensions: ["gds", "000", "inp"]
 mime_types: []
 platforms: ["SGI IRIX"]
 developers: ["McDonnell Douglas"]
@@ -37,6 +37,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | IRIS Performer (IRIX, closed) | came with a loader for it, in source code |
+| 3D Object Converter (Windows, closed) | reads and writes "GDS things object / scene" with the endings `.000` and `.inp`, by its [list of formats](http://3dconverter.synology.me/3doc/formats-f.html) |
 
 ## Documentation
 
@@ -71,7 +72,9 @@ The part that IRIS Performer reads:
 
 - The guide says only that "at least one CAD system" uses the format.
 - The source code of the loader is on the disc of IRIS Performer 2.2. It was not opened; it would settle the open points.
+- That the files `.000` and `.inp` of 3D Object Converter are the same format rests on the name alone.
 
 ## Sources
 
 - [IRIS Performer Programmer's Guide](https://archive.org/details/manualzilla-id-5665691)
+- [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)

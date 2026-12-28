@@ -37,6 +37,7 @@ None recorded.
 | Program | What it does |
 |---|---|
 | IRIS Performer (IRIX, closed) | came with a loader for it, in source code |
+| 3D Object Converter (Windows, closed) | reads and writes it, by its [list of formats](http://3dconverter.synology.me/3doc/formats-f.html); since version 4.60 of March 2011 |
 
 ## Documentation
 
@@ -78,3 +79,5 @@ This is the first triangle of the example `mobrect.tri` in the guide.
 ## Sources
 
 - [IRIS Performer Programmer's Guide](https://archive.org/details/manualzilla-id-5665691)
+- [Formats of 3D Object Converter](http://3dconverter.synology.me/3doc/formats-f.html)
+- [its history](http://3dconverter.synology.me/3doc/history-h.html)

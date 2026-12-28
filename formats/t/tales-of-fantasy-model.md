@@ -103,6 +103,7 @@ The number of movements comes first. Each movement has the number of bones and t
 
 ## Open questions and notes
 
+- The list of 3D Object Converter names these files after another game, "QQXY". Its author gives version 6.0 (November 2014) as the first that opens them, in the topic [QQXY (*.qtx)](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io/blob/2c6074a1bcb085e77f527fcf620620a4ee1e76da/markdown/QQXY%20%28.qtx%29_12053.md).
 - The plug-in turns x round and exchanges y and z before it shows a model.
 - The textures `.qtx` have no header. They hold compressed pixels, but not the width and height.
 - The order of the four numbers of a quaternion isn't given in the forum topic.
