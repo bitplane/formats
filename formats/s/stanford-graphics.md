@@ -3,7 +3,7 @@ id: stanford-graphics
 name: "Stanford Graphics"
 also_known_as: []
 kinds: ["vector"]
-extensions: ["sg1", "sgx", "shw", "dat", "sty"]
+extensions: ["sg1", "sgx", "shw", "dat", "sty", "grf"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["3-D Visions", "Visual Numerics"]
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["specification", "samples", "reverse engineering"]
+needs: ["specification", "samples", "software that opens it"]
 ---
 
 # Stanford Graphics
@@ -38,15 +38,24 @@ From TrID:
 | `.sg1`, version 2 | `3DVCSGPC-PRESENT-V2` |
 | `.sgx`, version 3 | `3DVCSGPC-PRESENT-V3` |
 | `.shw`, version 2 | `3DVCSGPC-SLDSHOW-V2` |
-| `.sty`, version 2 | `3DVCSGPC-SMASTER-V2` |
+| `.shw`, version 3 | `3DVCSGPC-SLDSHOW-V3` |
+| `.sty`, versions 2 and 3 | `3DVCSGPC-SMASTER-V2`, `3DVCSGPC-SMASTER-V3` |
+| `.grf`, gallery of chart types, versions 1 to 3 | `3DVCSGPC-GALLERY-V1`, and so on |
 
 ## Versions and variants
 
 Versions 1 to 3 of the program each mark their files; see above.
 
+| Version | Year | |
+|---|---|---|
+| 1.0 | ~1991 | |
+| 2.0 | 1992 | had just begun to ship when PC Magazine tested it in November; came with PrimeTime, a player for slide shows that could be given away |
+| 2.1c | 1993 | German |
+| 3.0 | 1994 | sold by Visual Numerics; the presentation is now `.sgx` |
+
 ## What opens it
 
-No open reader for the full picture was found.
+Stanford Graphics itself opens the files. Its free player PrimeTime shows slide shows. No other reader was found.
 
 ### Software listed by the ArchiveTeam wiki
 
@@ -58,6 +67,10 @@ Not all of these have been checked against the table above.
   - [v3.0b (vetusware.com)](https://vetusware.com/download/Stanford%20Graphics%203.0b/?id=11917)
 
 ## Documentation
+
+- [PC Magazine, 10 November 1992](https://archive.org/details/PC-Mag-1992-11-10), page 283: test of version 2.0. It calls the program a descendant of Graftool, by the same makers.
+- [ACGNJ News, January 1993](https://archive.org/details/acgnj-news-1993-01), page 8: a long test of version 2.0
+- The program came with a User's Guide, a User Reference Manual and a booklet Getting Started of 97 pages. No copy was found
 
 ### More links
 
@@ -72,7 +85,8 @@ None recorded yet.
 ## Original software
 
 - Stanford Graphics 3.0 and 2.1c; Windows 16-bit; full program
-- WinWorld has 3.0 and a German 2.1c; see the software list above
+- WinWorld has [3.0](https://winworldpc.com/product/stanford-graphics/30) and a [German 2.1c](https://winworldpc.com/product/stanford-graphics/2x)
+- None of them was opened for this page
 
 ## Related formats
 
@@ -99,4 +113,8 @@ Stanford Graphics file formats include:
 
 - Date: <http://fileformats.archiveteam.org/wiki/Stanford_Graphics>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Stanford_Graphics), CC0
-- [TrID's definition list](https://mark0.net/soft-trid-deflist.html)
+- [Definitions of TrID](https://mark0.net/soft-trid-e.html)
+- [PC Magazine, 10 November 1992](https://archive.org/details/PC-Mag-1992-11-10)
+- [ACGNJ News, January 1993](https://archive.org/details/acgnj-news-1993-01)
+- <https://winworldpc.com/product/stanford-graphics/30>
+- <https://winworldpc.com/product/stanford-graphics/2x>

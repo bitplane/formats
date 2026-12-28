@@ -7,8 +7,8 @@ extensions: ["ddf"]
 mime_types: []
 platforms: []
 developers: ["United States Geological Survey"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1993"
+date_basis: "sourced limit: version 1 of the vector profile is dated 20 December 1993"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -30,6 +30,8 @@ Open the file whose name ends in `CATD.DDF`; it lists the others. Each file foll
 
 ## Versions and variants
 
+Work on the standard began in 1982. A proposal that came before it was printed in The American Cartographer in January 1988. The standard has three parts, and profiles that say which of its choices a transfer uses:
+
 - Topological Vector Profile: for example the Survey's line graphs (DLG).
 - Raster Profile: for example the Survey's elevation models (DEM).
 
@@ -44,6 +46,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
+- The [text of the standard](https://s2k-ftp.cs.berkeley.edu/sequoia/schema/STANDARDS/SDTS/), as plain text in an archive of the University of California, Berkeley:
+  - part 1, logical structure: chapters [1](https://s2k-ftp.cs.berkeley.edu/sequoia/schema/STANDARDS/SDTS/part1s1.doc), [2](https://s2k-ftp.cs.berkeley.edu/sequoia/schema/STANDARDS/SDTS/part1s2.doc), [3](https://s2k-ftp.cs.berkeley.edu/sequoia/schema/STANDARDS/SDTS/part1s3.doc) and [4](https://s2k-ftp.cs.berkeley.edu/sequoia/schema/STANDARDS/SDTS/part1s4.doc), and the [annexes](https://s2k-ftp.cs.berkeley.edu/sequoia/schema/STANDARDS/SDTS/part1anx.doc). Chapter 5, which describes the modules and their fields, is missing there
+  - part 2, [kinds of features and their attributes](https://s2k-ftp.cs.berkeley.edu/sequoia/schema/STANDARDS/SDTS/part2.doc)
+  - part 3, [writing it as ISO 8211 files](https://s2k-ftp.cs.berkeley.edu/sequoia/schema/STANDARDS/SDTS/part3.doc)
+  - part 4, [Topological Vector Profile](https://s2k-ftp.cs.berkeley.edu/sequoia/schema/STANDARDS/SDTS/part4.doc), version 1 of 20 December 1993
+  - part 5, [Raster Profile](https://s2k-ftp.cs.berkeley.edu/sequoia/schema/STANDARDS/SDTS/rpfeb94.doc), a draft of 1 February 1994
 - [GDAL reader for the transfer files](https://github.com/OSGeo/gdal/blob/bb5ea618e23e498e79e8b8e6bd7215ad94bb2103/frmts/sdts) and [its ISO 8211 reader](https://github.com/OSGeo/gdal/blob/bb5ea618e23e498e79e8b8e6bd7215ad94bb2103/frmts/iso8211), version 3.9.0
 - [FME: notes on the SDTS reader](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/sdts/sdts.htm)
 - [Wikipedia: Spatial Data Transfer Standard](https://en.wikipedia.org/wiki/Spatial_Data_Transfer_Standard)
@@ -62,7 +70,7 @@ None recorded yet.
 
 ## Technical specification
 
-This is what the GDAL reader uses. It isn't the whole standard.
+This is what the GDAL reader uses. It isn't the whole standard, which is linked above. The two weren't compared.
 
 **The container (ISO 8211).** A file is one descriptive record and then data records. Each record begins with a 24-byte leader in ASCII:
 
@@ -107,7 +115,7 @@ None recorded yet.
 
 ## Sources
 
-- Date: no source
+- [Text of the standard](https://s2k-ftp.cs.berkeley.edu/sequoia/schema/STANDARDS/SDTS/): part 1 (history in the foreword), parts 2 to 4, and the draft of the raster profile
 - [GDAL reader for the transfer files](https://github.com/OSGeo/gdal/blob/bb5ea618e23e498e79e8b8e6bd7215ad94bb2103/frmts/sdts)
 - [its ISO 8211 reader](https://github.com/OSGeo/gdal/blob/bb5ea618e23e498e79e8b8e6bd7215ad94bb2103/frmts/iso8211)
 - [FME: notes on the SDTS reader](https://docs.safe.com/fme/2019.1/html/FME_Desktop_Documentation/FME_ReadersWriters/sdts/sdts.htm)

@@ -6,9 +6,9 @@ kinds: ["vector"]
 extensions: []
 mime_types: []
 platforms: ["Classic Mac OS"]
-developers: ["Keith Hamel"]
-first_released: "<=1988"
-date_basis: "sourced limit: the program came out late in 1988"
+developers: ["Keith Hamel", "Passport Designs"]
+first_released: "1988"
+date_basis: "sourced: MacWEEK of 8 November 1988 says that it shipped the month before"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,12 +17,12 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["samples", "software that opens it", "second reader"]
+needs: ["samples", "software that opens it", "second reader", "original software"]
 ---
 
 # NoteWriter score
 
-Sheet music made with NoteWriter, a Macintosh program by the composer Keith Hamel. It treats the page of music as a drawing, and has been called the MacDraw of music. NoteAbilityPro took its place around 1996.
+Sheet music made with NoteWriter, a Macintosh program by the composer Keith Hamel, sold by Passport Designs. It treats the page of music as a drawing, and has been called the MacDraw of music. NoteAbilityPro took its place around 1996.
 
 ## How to recognise it
 
@@ -30,23 +30,31 @@ The file begins with a header of 366 bytes. Tyler Thorsted suggests this signatu
 
 ## Versions and variants
 
+| Version of the program | When | What is known |
+|---|---|---|
+| NoteWriter | October 1988 | $295 |
+| NoteWriter II | by 1989 | |
+| 2.5 | reviewed in September 1990 | $495. Knows nothing of MIDI |
+
 A first form of the file was replaced soon after the program came out. Nothing more is known about that form.
 
 ## What opens it
 
-No program for current systems was found.
+No program for current systems was found. NoteWriter II itself can save a score, or part of one, as MacPaint or EPS.
 
 ## Documentation
 
+- [Music and the Macintosh](https://archive.org/details/mac_Music_and_the_Macintosh_1989) (1989), pages 56 to 59: how a score is made
+- [Review of NoteWriter II 2.5](https://archive.org/details/MacUser9009September1990/page/n104/mode/1up) in MacUser, September 1990
 - [NoteWriter](https://preservation.tylerthorsted.com/2026/10/23/notewriter/) by Tyler Thorsted (2026), with parts of the documentation that Keith Hamel gave him
 
 ## Samples
 
-None recorded yet.
+None were found.
 
 ## Original software
 
-NoteWriter and NoteWriter II for the Macintosh.
+NoteWriter and NoteWriter II for the Macintosh. No copy was found at archive.org.
 
 ## Related formats
 
@@ -73,4 +81,7 @@ The notes and the other drawing follow the header. Their layout isn't given.
 
 ## Sources
 
+- [Music and the Macintosh](https://archive.org/details/mac_Music_and_the_Macintosh_1989), 1989
+- [MacWEEK, 8 November 1988](https://archive.org/details/mac-week-v-2-n-45/page/20/mode/1up): the date and first price
+- [MacUser, September 1990](https://archive.org/details/MacUser9009September1990/page/n104/mode/1up): version 2.5
 - [NoteWriter](https://preservation.tylerthorsted.com/2026/10/23/notewriter/)

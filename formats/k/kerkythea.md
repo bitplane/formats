@@ -6,9 +6,9 @@ kinds: ["3D model or scene"]
 extensions: ["xml"]
 mime_types: []
 platforms: ["Windows", "Linux", "Macintosh"]
-developers: ["Kerkythea team"]
-first_released: "<=2007"
-date_basis: "sourced limit: the maker's website of January 2007"
+developers: ["Ioannis Pantazopoulos"]
+first_released: "2005"
+date_basis: "sourced: [Wikipedia](https://en.wikipedia.org/wiki/Kerkythea)"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "second reader"]
+needs: ["second reader"]
 ---
 
 # Kerkythea scene
@@ -30,7 +30,15 @@ XML without the usual first line. A scene starts with `<Root Label="Default Kern
 
 ## Versions and variants
 
-None recorded.
+None recorded for the file. Versions of the program, by Wikipedia:
+
+| Version | Date |
+|---|---|
+| first one, for Windows | April 2005 |
+| one that also runs on Linux | October 2005 |
+| Kerkythea 2008 Echo (2.0) | January 2008 |
+| Boost | 2013 |
+| Kerkythea 2018 Boost | June 2018 |
 
 ## What opens it
 
@@ -38,11 +46,16 @@ None recorded.
 |---|---|
 | Kerkythea (Windows, Linux and Mac, closed, free) | the program itself. It also takes in 3DS, OBJ and Silo models |
 | Konvertor (Windows, closed) | names the format in its 3D list, for writing only |
+| [Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit/blob/ed5f1c197523c5da802dffe9b4767219908416a8/Source/HelixToolkit.Wpf/Exporters/KerkytheaExporter.cs) (open source, .NET) | writes scenes |
+| [Wings 3D](https://github.com/dgud/wings/blob/80bfe29801de7baeced09c4c52d616d9c7c05c40/plugins_src/import_export/wpc_kerky.erl) (open source) | writes scenes, with its plugin for Kerkythea |
+
+Thea Render is the paid program that followed Kerkythea. The author of a plugin for Wings 3D says that it [can use Kerkythea's files](https://www.wings3d.com/forum/printthread.php?tid=2613) too. The maker also gave out exporters for Blender, 3ds Max, Maya, GMax and SketchUp. No open reader was found.
 
 ## Documentation
 
 No description by the maker was found.
 
+- The [exporter of Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit/blob/ed5f1c197523c5da802dffe9b4767219908416a8/Source/HelixToolkit.Wpf/Exporters/KerkytheaExporter.cs) and the [plugin of Wings 3D](https://github.com/dgud/wings/blob/80bfe29801de7baeced09c4c52d616d9c7c05c40/plugins_src/import_export/wpc_kerky.erl) have the names of most objects and parameters in plain words
 - [Konvertor's 3D list](https://www.logipole.com/formats-3d-en.htm), which names the format
 
 ## Samples
@@ -94,5 +107,9 @@ A model has an object `Triangular Mesh`. Its numbers are lists inside parameters
 ## Sources
 
 - [Kerkythea 2.0.19](https://archive.org/details/kerkythea-v2.0.19-windows): the scenes and settings in the package of the Boost Edition
-- Date: the [website of the maker](https://web.archive.org/web/20070126091028/http://www.kerkythea.net:80/) in January 2007, which names "Kerkythea 2007"
+- Date: [Kerkythea](https://en.wikipedia.org/wiki/Kerkythea) on Wikipedia
+- [Exporter of Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit/blob/ed5f1c197523c5da802dffe9b4767219908416a8/Source/HelixToolkit.Wpf/Exporters/KerkytheaExporter.cs)
+- [Plugin of Wings 3D](https://github.com/dgud/wings/blob/80bfe29801de7baeced09c4c52d616d9c7c05c40/plugins_src/import_export/wpc_kerky.erl), its first lines
+- [Wings2Thea](https://www.wings3d.com/forum/printthread.php?tid=2613), thread in the forum of Wings 3D, 2018
+- The [website of the maker](https://web.archive.org/web/20070126091028/http://www.kerkythea.net:80/) in January 2007, which names "Kerkythea 2007"
 - [Konvertor's 3D list](https://www.logipole.com/formats-3d-en.htm)

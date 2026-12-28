@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["cvg"]
 opened_by: "open tool"
 status: researched
-needs: ["original software"]
+needs: []
 ---
 
 # Calamus Vector Graphic
@@ -58,12 +58,16 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Original software
 
-None recorded yet.
+- [Calamus 1.09n](https://archive.org/details/dmc-calamus-v1.09n), 1990, for the Atari ST, at the Internet Archive
+- [Calamus SL 2015 R4](https://www.calamus.net/download/sl2015.php?lan=en), from the maker, for Windows and for Atari and Macintosh. It needs a code that is sold
+- [Calamus SL 2006 and 2003](https://www.calamus.net/download/sl_archives.php?lan=en), from the maker
+
+None of them was opened for this page.
 
 ## Related formats
 
 - [Calamus Raster Graphic](../c/calamus-raster-graphic.md): pictures of the same program
-- [Calamus document](../c/calamus-vector-document.md)
+- [Calamus vector document](../c/calamus-vector-document.md), a newer format that also holds text and pictures
 
 ## Technical specification
 
@@ -76,5 +80,7 @@ From Scribus's source. Numbers are big-endian. After the 10 letters at the start
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/Calamus_Vector_Graphic>
+- [Calamus SL 2015](https://www.calamus.net/download/sl2015.php?lan=en)
+- [Archive of older versions](https://www.calamus.net/download/sl_archives.php?lan=en)
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/Calamus_Vector_Graphic), CC0
 - [Scribus: `importcvg.cpp`](https://raw.githubusercontent.com/scribusproject/scribus/master/scribus/plugins/import/cvg/importcvg.cpp)

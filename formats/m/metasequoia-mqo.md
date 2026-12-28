@@ -5,7 +5,7 @@ also_known_as: ["Metasequoia model"]
 kinds: ["3D model or scene"]
 extensions: ["mqo", "mqoz", "mqx", "mqm"]
 mime_types: []
-platforms: ["Windows", "Classic Mac OS"]
+platforms: ["Windows", "macOS"]
 developers: ["Osamu Mizuno", "tetraface"]
 first_released: "1999"
 date_basis: "sourced: the year of the program's first release; the format was described from version 1.0 on"
@@ -15,9 +15,9 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "open tool"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # Metasequoia document (MQO)
@@ -49,6 +49,8 @@ Endings that belong to it:
 | Program | What it does |
 |---|---|
 | [Metasequoia](https://www.metaseq.net/en/) | reads and writes |
+| [blender-mqo](https://github.com/nutti/blender-mqo) | add-on for Blender under the MIT licence: reads and writes objects, texture places, materials, the mirror and weights. [Source of the reader](https://github.com/nutti/blender-mqo/blob/08a09b42e7bc179c17fef08035074054836ef1d5/src/blender_mqo/utils/mqo_file.py) |
+| [pymeshio](https://pythonhosted.org/pymeshio/pymeshio.mqo-pysrc.html) | Python module with a reader for MQO |
 | Noesis with the [plugin by finale00](https://github.com/mrpostiga/noesis-plugins-official/blob/249d6ed953de3caf40376c8113e2bcd2b7a43a2d/finale00/fmt_Metasequoia_mqo.py) | reads the mesh and the materials |
 
 This comes from the tool's own source, documentation or format list. No files have been opened to test it.
@@ -59,11 +61,23 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+Seven models that came with the shareware version of about 2001, all in version 1.0 of the format. `CAT.MQO` keeps its points in `BVertex` chunks:
+
+- [ARM.MQO](https://archive.org/download/Metaseq/Metaseq/ARM.MQO)
+- [BODY.MQO](https://archive.org/download/Metaseq/Metaseq/BODY.MQO)
+- [CAT.MQO](https://archive.org/download/Metaseq/Metaseq/CAT.MQO)
+- [FLY.MQO](https://archive.org/download/Metaseq/Metaseq/FLY.MQO)
+- [NAS.MQO](https://archive.org/download/Metaseq/Metaseq/NAS.MQO)
+- [PRINCESS.MQO](https://archive.org/download/Metaseq/Metaseq/PRINCESS.MQO)
+- [SAKANA.MQO](https://archive.org/download/Metaseq/Metaseq/SAKANA.MQO)
 
 ## Original software
 
-None recorded yet.
+- [Metasequoia 4](https://www.metaseq.net/en/download.html) from the maker: free to use, some features need a paid licence
+- [Metasequoia, about 2000 to 2001](https://archive.org/details/Metaseq): shareware for Windows 95 to 2000, unpacked, with its Japanese and English help. Without a serial number it still saves its own format
+- [Older versions](https://archive.org/details/metaseq-3d-modeling-tool), one zip file: the free edition 2.3 beta, 2.4 alpha and 3.0 alpha, the shareware 2.1.4 and 3.1.1, and the kits for writing plug-ins for 2.9, 3.0 and 3.1.1
+
+None of the old versions was opened for this page.
 
 ## Related formats
 
@@ -104,5 +118,9 @@ The first number is that of its points, from 2 on. `V` has the point numbers fro
 
 ## Sources
 
+- [Compare editions](https://www.metaseq.net/en/editions.html)
+- [Source of blender-mqo](https://github.com/nutti/blender-mqo/blob/08a09b42e7bc179c17fef08035074054836ef1d5/src/blender_mqo/utils/mqo_file.py)
+- [Source of pymeshio](https://pythonhosted.org/pymeshio/pymeshio.mqo-pysrc.html)
+- [Files of the shareware version](https://archive.org/details/Metaseq), with [its notes on the unpaid version](https://archive.org/download/Metaseq/Metaseq/Data/English/TRIAL.TXT)
 - Date: <https://en.wikipedia.org/wiki/Metasequoia_(software)>
 - [Metasequoia file format specification](https://www.metaseq.net/en/format.html)

@@ -6,18 +6,18 @@ kinds: ["3D model or scene"]
 extensions: []
 mime_types: []
 platforms: ["Classic Mac OS"]
-developers: ["Paracomp", "Macromedia"]
-first_released: ""
-date_basis: ""
+developers: ["Young Harvill", "VPL Research", "Paracomp", "Macromedia"]
+first_released: "1988"
+date_basis: "sourced: advertisement that introduces the program, MacWEEK of 25 October 1988"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
-needs: ["date"]
+needs: ["software that opens it"]
 ---
 
 # Swivel 3D model
@@ -30,6 +30,11 @@ The type is `SMDL` and the creator `SWVL`. The data fork is empty. The resource 
 
 ## Versions and variants
 
+| Program | When | What is known |
+|---|---|---|
+| Swivel 3D | October 1988 | $395. Saves pictures as PICT or paint files |
+| Swivel 3D Professional | August 1990 | $695. More light sources, textures for reflections, also writes DXF and RenderMan files |
+
 All samples have 132 as version number in their parts. Models with a resource `MATS` probably come from Swivel 3D Professional, those with `MATR` from an older version.
 
 ## What opens it
@@ -38,7 +43,7 @@ Swivel 3D. No open reader was found.
 
 ## Documentation
 
-None found.
+- [Brochure of Swivel 3D](https://archive.org/download/Macintosh_Garden_Manuals_2021_S-T/swivel_3d.pdf) by Paracomp: what the program does, and what it saves. It says nothing about the model files
 
 ## Samples
 
@@ -137,4 +142,7 @@ Turns are for column vectors, with z = x × y. The place of a part comes from th
 
 ## Sources
 
+- [MacWEEK, 25 October 1988](https://archive.org/details/mac-week-v-2-n-43): advertisement by Paracomp, and a mention on page 25
+- [MacWEEK, 21 August 1990](https://archive.org/details/mac-week-v-4-n-29): Swivel 3D Professional
+- [Brochure of Swivel 3D](https://archive.org/download/Macintosh_Garden_Manuals_2021_S-T/swivel_3d.pdf): the makers
 - Layout: worked out for this page from the samples on DiscMaster, December 2026
