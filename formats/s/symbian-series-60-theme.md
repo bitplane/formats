@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples"]
+needs: ["date"]
 ---
 
 # Symbian Series 60 theme (SKN)
@@ -50,7 +50,10 @@ Nothing found.
 
 ## Samples
 
-The source of the system has themes as text and as compiled files, in `skins/AknSkinContent/srcdata` of the same repository. None were opened.
+Two themes in the source of the system, each compiled and as text:
+
+- [haze.skn](https://github.com/SymbianSource/oss.FCL.sf.mw.uiresources/blob/b78660bec78835802edd6575b96897d4aba58376/skins/AknSkinContent/srcdata/haze/haze.skn) (103,627 bytes) and [haze.txt](https://github.com/SymbianSource/oss.FCL.sf.mw.uiresources/blob/b78660bec78835802edd6575b96897d4aba58376/skins/AknSkinContent/srcdata/haze/haze.txt)
+- [jing.skn](https://github.com/SymbianSource/oss.FCL.sf.mw.uiresources/blob/b78660bec78835802edd6575b96897d4aba58376/skins/AknSkinContent/srcdata/jing/jing.skn) (98,051 bytes) and [jing.txt](https://github.com/SymbianSource/oss.FCL.sf.mw.uiresources/blob/b78660bec78835802edd6575b96897d4aba58376/skins/AknSkinContent/srcdata/jing/jing.txt)
 
 ## Original software
 
@@ -58,8 +61,6 @@ The source of the system has themes as text and as compiled files, in `skins/Akn
 - [Carbide.ui](https://github.com/SymbianSource/oss.FCL.sftools.dev.ui/tree/969ab3746bd3d8356ef26d62e850479c041712b2), Nokia's theme editor for the PC, which runs that compiler.
 - [Carbide.ui Theme Edition 3.4](https://archive.org/details/carbide.ui-theme-34) (2008), the installer for Windows
 - Nokia's development kits for [S60 3rd Edition](https://archive.org/details/S603rdSDKV1.0) (2006) and [Symbian^3](https://archive.org/details/symbian-3-9.5-sdk-v-1.0-en)
-
-None of them was opened for this page.
 
 ## Related formats
 

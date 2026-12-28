@@ -48,11 +48,15 @@ None found from the maker.
 
 ## Samples
 
-[Sinclair QL Homepage: fonts](https://ia801404.us.archive.org/0/items/SinclairQLHomepage/fonts/index.html) has two collections
+On the [Sinclair QL Homepage](https://ia801404.us.archive.org/0/items/SinclairQLHomepage/fonts/index.html):
+
+- [text87a.zip](https://archive.org/download/SinclairQLHomepage/fonts/text87a.zip): 5 fonts, such as `smallmath.F87` (5,584 bytes) and `greek10.F87` (5,584 bytes)
+- [text87b.zip](https://archive.org/download/SinclairQLHomepage/fonts/text87b.zip): 25 files, such as `COURIER_80.F87` (2,912 bytes) and `TIMES_P.F87` (2,940 bytes)
+- [text87.zip](https://archive.org/download/SinclairQLHomepage/demos/text87.zip): the demo of the program, with `Default11.F87` (4,286 bytes), `Roman14.F87` (5,092 bytes) and others
 
 ## Original software
 
-None recorded yet.
+- [text87.zip](https://archive.org/download/SinclairQLHomepage/demos/text87.zip), a demo of text87 on the Sinclair QL Homepage
 
 ## Related formats
 

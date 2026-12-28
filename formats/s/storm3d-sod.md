@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "documentation only"
 status: researched
-needs: ["samples", "date"]
+needs: ["date"]
 ---
 
 # Storm3D object
@@ -45,12 +45,12 @@ The description is for version 1.8.
 
 ## Samples
 
-None recorded yet.
+- glepore70/pronom-research: [tscout.sod](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/s/sod/tscout.sod) (2,255 bytes), [tdest.sod](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/s/sod/tdest.sod) (3,071 bytes), [tyard.sod](https://github.com/glepore70/pronom-research/blob/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/s/sod/tyard.sod) (6,303 bytes) and 14 more in [the folder](https://github.com/glepore70/pronom-research/tree/2217b83abef3a2eb9b0b39f0b8b4b5ec798d3fc0/sample_files/s/sod)
 
 ## Original software
 
-- [Star Trek: Armada, demo](https://archive.org/details/StarTrekArmadaDemo), Windows, 2000. It was not opened for this page.
-- [Star Trek: Armada II, demo](https://archive.org/details/StarTrekArmadaIIDEMO), Windows, 2001. It was not opened for this page.
+- [Star Trek: Armada, demo](https://archive.org/details/StarTrekArmadaDemo), Windows, 2000
+- [Star Trek: Armada II, demo](https://archive.org/details/StarTrekArmadaIIDEMO), Windows, 2001
 
 ## Related formats
 

@@ -1,6 +1,6 @@
 # All formats
 
-6636 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+6640 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -711,6 +711,7 @@
 | <=1990 | [AGOS graphics (VGA)](formats/a/agos-vga.md) | vga out pkd | raster, game graphics, sprite or bitmap font | open tool |
 | ~1990 | [AIRSAR polarimetric](formats/a/airsar-polarimetric.md) | dat | scientific or geospatial | open tool |
 | 1990 | [Alpha Microsystems BMP](formats/a/alpha-microsystems-bmp.md) | bmp | raster | open tool |
+| <=1990 | [AlterImage font](formats/a/alterimage-font.md) | aif | font | original software |
 | 1990 | [AMOS Icon Bank](formats/a/amos-icon-bank.md) | abk | game graphics, sprite or bitmap font | library |
 | 1990 | [AMOS Picture Bank](formats/a/amos-picture-bank.md) | abk bin | game graphics, sprite or bitmap font | library |
 | >=1990 | [AMOS Sprite Bank](formats/a/amos-sprite-bank.md) | abk | raster, game graphics, sprite or bitmap font | library |
@@ -902,7 +903,6 @@
 | <=1991 | [ADEX IMG](formats/a/adex-img.md) | img rle | raster | closed program only |
 | ~1991 | [AFLI-Editor](formats/a/afli-editor.md) | afl afli | raster | open tool |
 | <=1991 | [Alias Upfront model (UPF)](formats/a/alias-upfront.md) | upf | 3D model or scene | closed program only |
-| <=1991 | [AlterImage font](formats/a/alterimage-font.md) | aif | font | original software |
 | ~1991 | [Amstrad plus SCR + KIT](formats/a/amstrad-plus-scr-kit.md) | scr kit | raster | open tool |
 | <=1991 | [Animaster sprite bank (ASB)](formats/a/animaster-sprite-bank.md) | asb | game graphics, sprite or bitmap font, animation | original software |
 | 1991 | [Animator Pro PIC](formats/a/animator-pro-pic.md) | pic msk | raster | open tool |
@@ -1935,6 +1935,9 @@
 | ~1995 | [XRes](formats/x/xres.md) | lrg mmi | raster | original software |
 | 1995 | [Zoop IMX](formats/z/zoop-imx.md) | imx | game graphics, sprite or bitmap font | closed program only |
 | <=1995 | [ZX Spectrum snapshot (ACH)](formats/z/zx-spectrum-ach.md) | ach archimedes | document, catalogue or container | open tool |
+| <=1995 | [ZX Spectrum snapshot (SP)](formats/z/zx-spectrum-sp.md) | sp | document, catalogue or container | open tool |
+| <=1995 | [ZX Spectrum snapshot of KGB (ZX)](formats/z/zx-spectrum-kgb.md) | zx | document, catalogue or container | open tool |
+| <=1995 | [ZX Spectrum snapshot of SpecEm (PRG)](formats/z/zx-spectrum-prg.md) | prg | document, catalogue or container | open tool |
 | <=1996 | [3 Skulls of the Toltecs graphics](formats/0-9/3-skulls-of-the-toltecs-graphics.md) |  | raster, animation, game graphics, sprite or bitmap font | open tool |
 | 1996 | [3DS Max thumbnail](formats/0-9/3ds-max-thumbnail.md) | max | raster | nothing found |
 | <=1996 | [Abuse SPEC file](formats/a/abuse-spe.md) | spe lvl | raster, game graphics, sprite or bitmap font, document, catalogue or container | open tool |
@@ -4604,6 +4607,7 @@
 | <=2013 | [TEX and ATEX textures (Final Fantasy XIV)](formats/f/ffxiv-tex.md) | tex atex | texture | library |
 | <=2013 | [TEX texture (Sting Entertainment)](formats/s/sting-tex.md) | tex | texture | open tool |
 | <=2013 | [Texture of Luigi's Mansion: Dark Moon](formats/l/luigis-mansion-2-powe.md) | dict data | texture | open tool |
+| <=2013 | [TexturePacker project](formats/t/texturepacker-tps.md) | tps | texture, document, catalogue or container | original software |
 | <=2013 | [TOTX texture (Dragon Ball Heroes)](formats/d/dragon-ball-heroes-totx.md) | ttx | texture | open tool |
 | <=2013 | [Trainz mesh in XML](formats/t/trainz-mesh-xml.md) | xml | 3D model or scene | closed program only |
 | <=2013 | [TXG, XGTL and CBG textures (PlayStation Portable)](formats/p/psp-txg.md) | txg | texture | open tool |
@@ -6444,7 +6448,6 @@
 |  | [TempoWeave draft (TWA)](formats/t/tempoweave-draft.md) | twa | vector | open tool |
 |  | [TeX PXL font](formats/t/tex-pxl-font.md) | pxl | game graphics, sprite or bitmap font | open tool |
 |  | [TexMesh3D textured mesh](formats/t/texmesh3d-tri.md) | tri | 3D model or scene | closed program only |
-|  | [TexturePacker project](formats/t/texturepacker-tps.md) | tps | texture, document, catalogue or container | original software |
 |  | [The Geometer's Sketchpad](formats/g/geometers-sketchpad.md) | gsp | vector | open tool |
 |  | [The Office Publisher files](formats/o/office-publisher.md) | doc art fwt lib | document, catalogue or container, font, raster | nothing found |
 |  | [TheZone Spri sprite](formats/t/the-zone-spri.md) | rsrc | game graphics, sprite or bitmap font | open tool |
@@ -6469,7 +6472,7 @@
 |  | [TMX texture (Atlus)](formats/a/atlus-tmx.md) | tmx | texture | open tool |
 |  | [To Heart TPP (PlayStation 2)](formats/t/to-heart-tpp.md) | tpp | game graphics, sprite or bitmap font | open tool |
 |  | [To Love-Ru texture (tex)](formats/t/to-love-ru-tex.md) |  | texture | open tool |
-|  | [Together diagram](formats/t/together-diagram.md) | txvpck txvclassdiagram20 txvactivitydiagram20 | vector | original software |
+|  | [Together diagram](formats/t/together-diagram.md) | txvpck txvclassdiagram20 txvactivitydiagram20 txvusecasediagram20 txvsequencediagram20 | vector | original software |
 |  | [TomCat Image (TCSI)](formats/t/tomcat-image.md) | tcsi | raster | closed program only |
 |  | [TomTom points of interest (OV2)](formats/t/tomtom-ov2.md) | ov2 | scientific or geospatial | open tool |
 |  | [Tonkin House PFW character picture](formats/t/tonkin-house-pfw.md) | pfw | game graphics, sprite or bitmap font, document, catalogue or container | open tool |
@@ -6633,6 +6636,7 @@
 |  | [Zortrax Inkspire sliced model (ZCodex)](formats/z/zortrax-zcodex.md) | zcodex | raster | library |
 |  | [ZPL (Zebra Programming Language)](formats/z/zebra-programming-language.md) | zpl | vector, document, catalogue or container | open tool |
 |  | [ZSK USA embroidery](formats/z/zsk-usa-embroidery.md) | zsk | vector | open tool |
+|  | [ZX Spectrum snapshot (SIT)](formats/z/zx-spectrum-sit.md) | sit | document, catalogue or container | closed program only |
 |  | [ZX Spectrum snapshot (SZX)](formats/z/zx-spectrum-szx.md) | szx | document, catalogue or container | library |
 |  | [ZX Spectrum snapshot (Z80)](formats/z/zx-spectrum-z80.md) | z80 | document, catalogue or container | library |
 |  | [Zycor Graphics File](formats/z/zycor-graphics-file.md) | zgf | vector, scientific or geospatial | closed program only |

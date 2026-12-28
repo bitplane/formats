@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "samples"]
 ---
 
 # Adobe Binary Screen Font (ABF)
@@ -53,9 +53,9 @@ None recorded yet.
 
 ## Original software
 
-- PageStream 2 by Soft-Logik, 1991, for the Atari ST: only its manual was found, see above
+- PageStream 2.1 by Soft-Logik, 1991, for the Atari ST, four disks from [TOSEC's collection](https://archive.org/details/Atari_ST_TOSEC_2012_04_23): [1](https://archive.org/download/Atari_ST_TOSEC_2012_04_23/Atari_ST_TOSEC_2012_04_23.zip/Atari%20ST%20%5BTOSEC%5D/Applications/%5BST%5D/Atari%20ST%20-%20Applications%20-%20%5BST%5D%20%28TOSEC-v2011-08-31_CM%29/Page%20Stream%20v2.1%20%281991%29%28Soft-Logik%20Publishing%29%28Disk%201%20of%204%29.zip), [2](https://archive.org/download/Atari_ST_TOSEC_2012_04_23/Atari_ST_TOSEC_2012_04_23.zip/Atari%20ST%20%5BTOSEC%5D/Applications/%5BST%5D/Atari%20ST%20-%20Applications%20-%20%5BST%5D%20%28TOSEC-v2011-08-31_CM%29/Page%20Stream%20v2.1%20%281991%29%28Soft-Logik%20Publishing%29%28Disk%202%20of%204%29.zip), [3](https://archive.org/download/Atari_ST_TOSEC_2012_04_23/Atari_ST_TOSEC_2012_04_23.zip/Atari%20ST%20%5BTOSEC%5D/Applications/%5BST%5D/Atari%20ST%20-%20Applications%20-%20%5BST%5D%20%28TOSEC-v2011-08-31_CM%29/Page%20Stream%20v2.1%20%281991%29%28Soft-Logik%20Publishing%29%28Disk%203%20of%204%29.zip), [4](https://archive.org/download/Atari_ST_TOSEC_2012_04_23/Atari_ST_TOSEC_2012_04_23.zip/Atari%20ST%20%5BTOSEC%5D/Applications/%5BST%5D/Atari%20ST%20-%20Applications%20-%20%5BST%5D%20%28TOSEC-v2011-08-31_CM%29/Page%20Stream%20v2.1%20%281991%29%28Soft-Logik%20Publishing%29%28Disk%204%20of%204%29.zip). Its manual is linked above
 - BitMaker 1.1 by MegaType Software, 1992, for the Atari ST: only its announcement was found
-- FontConv 1.2 by Gary Knight, 1991, for the Amiga: on [Fish disk 528 at Aminet](https://aminet.net/package/misc/fish/fish-0528), with its readme. Not opened for this page
+- FontConv 1.2 by Gary Knight, 1991, for the Amiga: on [Fish disk 528 at Aminet](https://aminet.net/package/misc/fish/fish-0528), with its readme
 
 ## Related formats
 

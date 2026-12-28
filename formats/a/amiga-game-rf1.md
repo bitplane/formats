@@ -52,7 +52,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+Not found. The list names no game, so there was no title to look for.
 
 ## Related formats
 

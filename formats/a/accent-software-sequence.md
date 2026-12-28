@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "nothing found"
 status: researched
-needs: ["date", "samples", "original software", "specification", "software that opens it"]
+needs: ["date", "original software", "specification", "software that opens it"]
 ---
 
 # Accent Software sequence
@@ -50,7 +50,10 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+In the collection of dexvert, sorted there by the first bytes:
+
+- DemoMaker: [`credit.seq`](https://sembiance.com/fileFormatSamples/video/accentDemoMakerSequence/credit.seq) (19,799 bytes), [`time.seq`](https://sembiance.com/fileFormatSamples/video/accentDemoMakerSequence/time.seq) (19,906 bytes)
+- Show: [`AL47.SEQ`](https://sembiance.com/fileFormatSamples/video/accentShowSequence/AL47.SEQ) (9,065 bytes), [`AL23.SEQ`](https://sembiance.com/fileFormatSamples/video/accentShowSequence/AL23.SEQ) (12,217 bytes), [`AL49.SEQ`](https://sembiance.com/fileFormatSamples/video/accentShowSequence/AL49.SEQ) (13,186 bytes)
 
 ## Original software
 
@@ -66,7 +69,7 @@ Not described in the sources opened here. The files of Show have the ending `.SE
 
 ## Open questions and notes
 
-- This page rests on TrID alone. Searches for both programs found nothing.
+- What is said here of the files rests on TrID alone. Searches for both programs found nothing.
 - It is not known whether the two kinds are related.
 
 ## Sources

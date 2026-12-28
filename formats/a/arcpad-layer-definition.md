@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["date", "samples", "original software"]
+needs: ["date", "original software"]
 ---
 
 # ArcPad layer definition (APL)
@@ -46,7 +46,11 @@ None recorded.
 
 ## Samples
 
-None recorded yet.
+Each lies beside a shapefile of the same name:
+
+- [`county.APL`](https://github.com/APSU-GIS-Center/sinkhole-mapping/blob/a55377e35e30c04669c33d63b87d74fa8fadeaca/data/County%20Outline/county.APL) (519 bytes), a county outline
+- [`Cottonseed Stations-FR.APL`](https://github.com/jhedigerdvm/Survival/blob/1cbd3799a190636786b54a653e792826bb050c24/raw/faith_shp/Cottonseed%20Stations-FR.APL) (642 bytes) and [`Road-FR.APL`](https://github.com/jhedigerdvm/Survival/blob/1cbd3799a190636786b54a653e792826bb050c24/raw/faith_shp/Road-FR.APL) (5,851 bytes), feeding stations and roads
+- [`TomKat_ranch_boundary.APL`](https://github.com/pointblue/TomKat/blob/9037da287e17ec537649ae88c3c19152a5218153/GIS/TomKat_ranch_boundary.APL) (9,071 bytes), the boundary of a ranch
 
 ## Original software
 

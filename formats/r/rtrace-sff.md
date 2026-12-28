@@ -95,7 +95,7 @@ The fonts for code 7 are text files too (PPF). A line `/name` begins a character
 ## Open questions and notes
 
 - By the author, SFF is awkward to write by hand. He made the format [SCN](../r/rtrace-scn.md) to replace it, and a converter SCN2SFF.
-- The program itself was not looked at. A search in December 2026 found no copy of its source at a place that could be opened.
+- A search in December 2026 found no copy of its source at a place that could be opened.
 
 ## Sources
 
