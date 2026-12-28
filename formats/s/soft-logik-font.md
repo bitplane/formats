@@ -7,15 +7,15 @@ extensions: ["dmf", "fm"]
 mime_types: []
 platforms: ["Amiga", "Atari ST"]
 developers: ["Soft-Logik"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1991"
+date_basis: "sourced limit: list of fonts in a magazine of 1991"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
@@ -69,10 +69,11 @@ None found.
 
 ## Open questions and notes
 
-None recorded yet.
+- A list of fonts in an Australian Atari magazine of 1991 calls the `.DMF` files fonts for dot matrix printers, `.12H`, `.24H` and `.36H` screen fonts, and `.FM` the measures. The page above calls the `.DMF` files outlines
 
 ## Sources
 
 - Date: no source
 - [TrID's list](https://mark0.net/soft-trid-deflist.html): the marks
 - [PageStream manual: Installing fonts](https://pagestream.org/?action=Documents&id=1043)
+- [MAG, The Australian Atari Gazette, 1991: PageStream fonts](https://archive.org/details/mag-the-australian-atari-gazette-91-03)

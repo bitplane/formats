@@ -5,17 +5,17 @@ also_known_as: []
 kinds: ["vector"]
 extensions: ["ag"]
 mime_types: []
-platforms: []
+platforms: ["Unix", "Linux"]
 developers: ["Applix"]
-first_released: "~1992"
-date_basis: "estimate, with a sourced limit of <=1997"
+first_released: "~1993"
+date_basis: "estimate: the year the programs got the name Applixware; sourced limit of <=1997 for the file"
 registry_ids:
   just_solve: "Applixware Graphics"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -35,6 +35,8 @@ The file begins with the text `*BEGIN GRAPHICS `. The extension is `.ag`.
 | Version | Date | What changed | Source |
 |---|---|---|---|
 | 4.3, 4.4 and 5.0 | not found | The same text format; earlier versions were not found described | [Applix's description](https://web.archive.org/web/2020/https://hwiegman.home.xs4all.nl/fileformats/A/ag/gefileformat4.40.html) |
+
+The programs were first called Aster*x. Applix gave them the name Applixware in 1993.
 
 ## What opens it
 
@@ -58,6 +60,7 @@ None recorded yet.
 
 - ApplixWare 4.3.7 (1997); Linux; full program
 - ApplixWare For Red Hat Linux 4.3.7 on archive.org
+- [Applixware Office for FreeBSD](https://archive.org/details/Applixware_Office_for_FreeBSD_Walnut_Creek_November_1999) (November 1999) and [Applixware Office 5.0 for Linux](https://archive.org/details/applixware-office-5.0-linux-x-86) (2000), disc images at the Internet Archive. Neither was opened for this page
 
 ## Related formats
 
@@ -80,3 +83,5 @@ Pictures inside a drawing are described on the [Applixware Bitmap](../a/applixwa
 - <https://archive.org/details/applixware-rh-437>
 - [Applixware Graphics file format](https://web.archive.org/web/2020/https://hwiegman.home.xs4all.nl/fileformats/A/ag/gefileformat4.40.html), archived copy
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Applixware Graphic`
+- [Unigram/X, newsletters 417 to 467, 1993: the new name](https://archive.org/details/UnigramX1993417-467)
+- [HP Professional, May 1994: Applixware](https://archive.org/details/HP-Professional_Vol._08_No._05_May_1994)

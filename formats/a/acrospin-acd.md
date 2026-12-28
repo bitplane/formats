@@ -6,18 +6,18 @@ kinds: ["3D model or scene", "vector"]
 extensions: ["acd"]
 mime_types: []
 platforms: ["DOS"]
-developers: []
-first_released: "<=1991"
-date_basis: "sourced limit: the [manual of snap3dv](https://github.com/teuben/nemo/blob/ff3d3ef9b81cb51e97f32c014d780646b961bad9/man/man1/snap3dv.1) dates its support for the format to 10 October 1991"
+developers: ["David Parker"]
+first_released: "<=1990"
+date_basis: "sourced limit: the program is named in Dr. Dobb's Journal, February 1990. The [manual of snap3dv](https://github.com/teuben/nemo/blob/ff3d3ef9b81cb51e97f32c014d780646b961bad9/man/man1/snap3dv.1) dates its support for the format to 10 October 1991"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "documentation only"
+opened_by: "original software"
 status: researched
-needs: ["developer", "samples", "specification"]
+needs: ["samples", "specification", "original software"]
 ---
 
 # AcroSpin data (ACD)
@@ -46,6 +46,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [Manual of snap3dv](https://github.com/teuben/nemo/blob/ff3d3ef9b81cb51e97f32c014d780646b961bad9/man/man1/snap3dv.1): the form with points only
 - [acro.cmd](https://github.com/squall321/KooSurfaceEvolver/blob/1f805ba1d024699cc5a7ef4eb84ee32db7ba00e9/examples/workshop/fe/acro.cmd) and [line3d.cpp](https://github.com/LegalizeAdulthood/iterated-dynamics/blob/1874ec377bdb8a62119aaf9975b1444bf087d478/libid/geometry/line3d.cpp): two writers of the form with lines
+- [Derive User Group Newsletter 24](https://archive.org/details/Derive_User_Group_Newsletter_24) (December 1996): Josef Böhm on ACD, his tool that writes these files from formulas of the program Derive
 
 ## Samples
 
@@ -92,7 +93,7 @@ R0C0 R0C1
 
 - The manual of snap3dv names AcroTran, a DOS program that turns a binary form of AutoCAD into this one. The manual calls that form DCX.
 - This rests on writers alone. No reader was found.
-- Still to find: maker and manual of AcroSpin
+- Still to find: a copy and the manual of AcroSpin. MathWare sold it in 1995 for 30 dollars. The author later let the Derive User Group give it to its members, with the files of newsletter 24
 - Still to find: the other commands of the format
 
 ## Sources
@@ -100,3 +101,6 @@ R0C0 R0C1
 - [NEMO: snap3dv.1](https://github.com/teuben/nemo/blob/ff3d3ef9b81cb51e97f32c014d780646b961bad9/man/man1/snap3dv.1), [snap3dv.c](https://github.com/teuben/nemo/blob/ff3d3ef9b81cb51e97f32c014d780646b961bad9/src/nbody/io/snap3dv.c)
 - [Iterated Dynamics: line3d.cpp](https://github.com/LegalizeAdulthood/iterated-dynamics/blob/1874ec377bdb8a62119aaf9975b1444bf087d478/libid/geometry/line3d.cpp)
 - [acro.cmd for Surface Evolver](https://github.com/squall321/KooSurfaceEvolver/blob/1f805ba1d024699cc5a7ef4eb84ee32db7ba00e9/examples/workshop/fe/acro.cmd)
+- [Derive User Group Newsletter 24](https://archive.org/details/Derive_User_Group_Newsletter_24)
+- [Dr. Dobb's Journal, February 1990: letter on AcroSpin](https://archive.org/details/dr-dobbs-journal-161-vol-15-no-2-1990-02)
+- [The AMATYC Review, 1995-96: advertisement of MathWare](https://archive.org/details/micro_IA41153347_0140)

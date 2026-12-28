@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["drDrawDrawing"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering"]
 ---
@@ -38,7 +38,7 @@ No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+- [DR Draw User's Guide](https://archive.org/details/bitsavers_digitalResGuideMar84_7740930), March 1984: how to use the program. It says that the program adds `.PIX` to every name and reads no other files. The layout isn't described
 
 ## Samples
 
@@ -64,3 +64,4 @@ None recorded yet.
 
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (DR Draw drawing)
 - Date: [WinWorld: DR Draw](https://winworldpc.com/product/dr-draw)
+- [DR Draw User's Guide, March 1984](https://archive.org/details/bitsavers_digitalResGuideMar84_7740930)

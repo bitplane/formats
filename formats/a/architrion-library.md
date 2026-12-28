@@ -5,17 +5,17 @@ also_known_as: ["Mac Architrion library", "BibA", "BACC", "BHUI"]
 kinds: ["vector", "3D model or scene"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Gimeor"]
-first_released: ""
-date_basis: ""
+first_released: "<=1985"
+date_basis: "sourced limit: a French magazine shows the program for the Apple II in November 1985; the date of the Macintosh version was not found"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions"]
 ---
@@ -30,7 +30,11 @@ A Macintosh file without a data part. Its resource part holds resources of the t
 
 ## Versions and variants
 
-These come from version 4.21E. Other versions were not seen.
+- **Apple II**: shown in a French magazine in November 1985
+- **Mac Architrion**: the samples come from version 4.21E
+- **Architrion II**: the successor, in colour, was shipping in May 1989
+
+Files of the other versions were not seen.
 
 ## What opens it
 
@@ -116,3 +120,5 @@ In all 63 items the three drawings fill the file exactly. The view from above ha
 ## Sources
 
 - Layout: worked out for this page from the samples on DiscMaster, December 2026
+- [Golden, November 1985](https://archive.org/details/golden-20)
+- [MacWEEK, 16 May 1989: Architrion II](https://archive.org/details/mac-week-v-3-n-20)

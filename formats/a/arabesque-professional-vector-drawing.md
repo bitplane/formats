@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["arabesqueVectorDrawing"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["versions", "specification", "samples", "reverse engineering"]
 ---
@@ -34,11 +34,15 @@ None recorded yet.
 
 ## What opens it
 
+| Program | What it does |
+|---|---|
+| Arabesque Professional, Arabesque 2 (Atari ST, closed) | the original programs |
+
 No open reader for the full picture was found.
 
 ## Documentation
 
-None found yet.
+- [Manual of Arabesque 2](https://archive.org/details/atari-arabesque-2-manuel-francais) (French, 1996). Chapter 4.2 says that `.AOB` is the program's own format and serves to exchange drawings between its versions. It has no layout
 
 ## Samples
 
@@ -68,3 +72,4 @@ None recorded yet.
 - <https://www.atarimania.com/utility-atari-st-arabesque-professional_43833.html>
 - [Atarimania: Arabesque Professional](https://www.atarimania.com/games/atari-st-utilities-arabesque-professional-43833)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `Arabesque Professional vector drawing`
+- [Manual of Arabesque 2](https://archive.org/details/atari-arabesque-2-manuel-francais)

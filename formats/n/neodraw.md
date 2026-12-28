@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["neoDrawDrawing"]
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["versions", "specification", "reverse engineering", "documentation"]
 ---
@@ -32,7 +32,7 @@ Names other tools give it: `NeoDraw drawing`.
 
 ## Versions and variants
 
-None recorded yet.
+The program was first sold as "Vincent" by the small French firm B&L Logiciels, says a Czech magazine of 1996. NeoSoft took it over.
 
 ## What opens it
 
@@ -75,3 +75,4 @@ Not known.
 - [dexvert: `src/format/image/neoDrawDrawing.js`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/format/image/neoDrawDrawing.js)
 - [dexvert: `src/program/image`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/src/program/image)
 - [TrID's definitions](https://mark0.net/soft-trid-deflist.html)
+- [Amatérské Radio 6/1996: NeoDraw (in Czech)](https://archive.org/details/amaterske_radio_1996)

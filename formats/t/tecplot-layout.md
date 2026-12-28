@@ -7,8 +7,8 @@ extensions: ["lay", "lpk"]
 mime_types: []
 platforms: []
 developers: ["Tecplot (first Amtec Engineering)"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2003"
+date_basis: "sourced limit: reference manual of version 10. The manual gives 1988 as the first year of its copyright"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -49,6 +49,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [File types and an example macro](https://tecplot.com/2013/09/24/tecplot-tip-file-types-and-an-example-macro/), by Tecplot
 - [STY, LAY, LPK: differences and uses](https://tecplot.com/2016/06/28/saving-your-plot-stylesheets-and-layouts/), by Tecplot
+- [Tecplot Reference Manual, version 10](https://archive.org/details/manualzilla-id-5674962) (2003): the commands of the macro language, which the layout files use too
+- [Tecplot 360 User's Manual, 2009](https://archive.org/details/manualzilla-id-5673186)
 
 ## Samples
 
@@ -113,3 +115,5 @@ $!FRAMELAYOUT
 - Developer: [Wikipedia](https://en.wikipedia.org/wiki/Tecplot)
 - [File types and an example macro](https://tecplot.com/2013/09/24/tecplot-tip-file-types-and-an-example-macro/)
 - [STY, LAY, LPK: differences and uses](https://tecplot.com/2016/06/28/saving-your-plot-stylesheets-and-layouts/)
+- [Tecplot Reference Manual, version 10](https://archive.org/details/manualzilla-id-5674962)
+- [Tecplot 360 User's Manual, 2009](https://archive.org/details/manualzilla-id-5673186)

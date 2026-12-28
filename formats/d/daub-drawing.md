@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["daubDrawing"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "reverse engineering"]
 ---
@@ -52,7 +52,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Documentation
 
-- Description: <https://github.com/Sembiance/dexvert/blob/master/SUPPORTED.md>
+- Description: <https://github.com/Sembiance/dexvert/blob/9bf9cc42f2bd7f02c18d07bf0de8919cda49c876/SUPPORTED.md>
 
 ## Samples
 

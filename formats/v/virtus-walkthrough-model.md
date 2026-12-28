@@ -3,19 +3,19 @@ id: virtus-walkthrough-model
 name: "Virtus WalkThrough model"
 also_known_as: []
 kinds: ["3D model or scene"]
-extensions: []
+extensions: ["wlk", "wlb"]
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Virtus Corporation"]
-first_released: ""
-date_basis: "unknown"
+first_released: "<=1991"
+date_basis: "sourced limit: a review in February 1991 calls the program brand new"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions"]
 ---
@@ -30,7 +30,7 @@ Begins with `FORM`, a u32 length and `VMDL`. The next chunk is `VERS`.
 
 ## Versions and variants
 
-All samples have 1.0 (`0100 0000`) in `VERS`. Files of the later WalkThrough Pro weren't looked at. Pro 1.0 brought pictures on surfaces, and Pro 2.0 (1994) also takes QuickTime films for them. A list of endings gives `.wlk` for the models.
+All samples have 1.0 (`0100 0000`) in `VERS`. Files of the later WalkThrough Pro weren't looked at. Pro 1.0 brought pictures on surfaces, and Pro 2.0 (1994) also takes QuickTime films for them. The Windows version keeps models as `.wlk` and libraries of things as `.wlb`. Its files were not compared with those of the Macintosh.
 
 ## What opens it
 
@@ -44,15 +44,18 @@ No open reader was found.
 ## Documentation
 
 None found.
+- The manual of the Windows version, as `.WRI` texts in `VIRTUS/MANUAL` on disc 1 of [Virtual Reality Madness and More](https://archive.org/details/Virtual.Reality.Madness.And.More.Discs). It was not opened for this page
 
 ## Samples
 
 - Eight models in the folder `Misc/Virtual Reality/Virtus VR ⁄ WalkThrough  Files` of Ultra Mac Games 1, on [DiscMaster](https://discmaster.textfiles.com/browse/22152)
+- 21 `.WLK` models in `VIRTUS/MODELS` and 4 `.WLB` libraries in `VIRTUS/LIBRARY` on disc 1 of [Virtual Reality Madness and More](https://archive.org/details/Virtual.Reality.Madness.And.More.Discs) (1994), for Windows
 
 ## Original software
 
 - A demo from 1991 on the Apple Color Graphics Sampler, on [DiscMaster](https://discmaster.textfiles.com/browse/27242)
 - [Virtus WalkThrough Pro 2.0](https://www.macintoshrepository.org/295-virtus-walkthrough-pro-2-0) (1994) at Macintosh Repository. It was not opened for this page
+- The Windows version is in the folder `VIRTUS` on disc 1 of [Virtual Reality Madness and More](https://archive.org/details/Virtual.Reality.Madness.And.More.Discs) (1994). It was not opened for this page
 
 ## Related formats
 
@@ -146,3 +149,5 @@ The place counts from a corner of the face. On the sides of a solid with axis z,
 
 - <https://discmaster.textfiles.com/browse/22152>
 - [Virtus WalkThrough Pro 2.0 at Macintosh Repository](https://www.macintoshrepository.org/295-virtus-walkthrough-pro-2-0)
+- [Computer Graphics World, February 1991: review](https://archive.org/details/computer-graphics-world-february-1991)
+- [Virtual Reality Madness and More: list of files](https://archive.org/details/Virtual.Reality.Madness.And.More.Discs)

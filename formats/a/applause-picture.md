@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["applausePicture"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -34,7 +34,7 @@ None recorded yet.
 
 ## What opens it
 
-No open reader for the full picture was found.
+Applause itself (DOS, closed). No open reader for the full picture was found.
 
 ## Documentation
 

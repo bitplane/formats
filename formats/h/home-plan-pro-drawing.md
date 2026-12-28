@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["homePlanPro5Plan"]
-opened_by: "nothing found"
+opened_by: "closed program only"
 status: researched
 needs: ["date"]
 ---

@@ -44,6 +44,7 @@ No description was found.
 
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/o/odf-opus1.trid.xml), from 45 files
 - [WinWorld](https://winworldpc.com/product/opus-i): what the program is
+- [Windows Shopping](https://archive.org/details/bitsavers_microsoftbpingMay88_9576227), brochure by Microsoft of May 1988, with a page on the program: "over 30,000 licenses already sold", and a free demo disk
 
 ## Samples
 
@@ -71,3 +72,4 @@ None recorded yet.
 
 - Date: [WinWorld](https://winworldpc.com/product/opus-i), which dates version 2.04 to 1988
 - [TrID's definition](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/o/odf-opus1.trid.xml)
+- [Windows Shopping, May 1988](https://archive.org/details/bitsavers_microsoftbpingMay88_9576227)

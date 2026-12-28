@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["atariGraphDiagram"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---

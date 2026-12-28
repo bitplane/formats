@@ -5,10 +5,10 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: ["dw"]
 mime_types: []
-platforms: ["Macintosh", "Windows"]
+platforms: ["Classic Mac OS", "Windows"]
 developers: ["Artifice"]
-first_released: ""
-date_basis: ""
+first_released: "<=1994"
+date_basis: "sourced limit: Macworld of January 1995 names its test of version 1.0 in August 1994"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -133,3 +133,4 @@ The number counts the views from 1. `ViewType:` is `Perspective`, `Plan`, `North
 ## Sources
 
 - Layout: worked out for this page from the samples on DiscMaster and from drawings made with version 1.8 for Windows, December 2026
+- [Macworld, January 1995](https://archive.org/details/MacWorld_9501_January_1995)

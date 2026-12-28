@@ -7,8 +7,8 @@ extensions: ["ffi"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Atech Software"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1991"
+date_basis: "sourced limit: a Microsoft brochure of 1991 advertises FastFonts for Windows"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -45,6 +45,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 None found from the maker.
 
 - [NewDeal documentation: fonts](https://geos-infobase.de/ND_DOCS/220.HTM): names the format, the maker and the program
+- [ALLTYPE 2.0](https://archive.org/details/alltype-for-dos-and-windows-v-2.0-atech-1992) (1992) at the Internet Archive, the converter by Atech itself. It was not opened for this page
 
 ## Samples
 
@@ -52,7 +53,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- FastFonts for Windows, which took in the older Publisher's PowerPak. No copy was found
 
 ## Related formats
 
@@ -70,3 +71,5 @@ None recorded yet.
 
 - Date: no source
 - [NewDeal documentation: fonts](https://geos-infobase.de/ND_DOCS/220.HTM)
+- [Microsoft brochure of Windows programs, 1991](https://archive.org/details/bitsavers_microsoftbBrochure1991_41413580)
+- [ALLTYPE 2.0](https://archive.org/details/alltype-for-dos-and-windows-v-2.0-atech-1992)

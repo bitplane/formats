@@ -7,8 +7,8 @@ extensions: ["3pi"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["El Dorado Software"]
-first_released: ""
-date_basis: ""
+first_released: "<=2002"
+date_basis: "sourced limit: an advertisement in Model Railroader, February 2002"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -142,3 +142,4 @@ A `TPTurnout` has two points in x, y, z, a direction, 2 bytes, a name such as `N
 
 - 20 examples from the demo of version 4.03.003 on DiscMaster (item 15604)
 - Checked with a reader written for this page; four layouts were drawn from above, with their tracks, land, buildings, trees and texts in the right places. Two texts in one layout give the radius of tracks as 30 and 33 inches, and the file has 0.762 and 0.8382
+- [Model Railroader, February 2002: advertisement](https://archive.org/details/model-railroad-feb-2002)

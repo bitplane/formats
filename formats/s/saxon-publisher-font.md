@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["reverse engineering", "samples", "date"]
 ---
@@ -45,6 +45,7 @@ None recorded.
 No description was found.
 
 - [TrID's definition of the font](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/sxf-font.trid.xml) and [of the document](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/sp-saxon.trid.xml)
+- [.info, November 1990](https://archive.org/details/info_Issue_34_1990-11.info_Publications_US): review of Saxon Publisher 1, the program only
 
 ## Samples
 
@@ -74,3 +75,4 @@ The layout isn't described anywhere that was found. TrID's list gives words that
 - [Saxon Publisher at the Internet Archive](https://archive.org/details/Saxon_Publisher_1990_Saxon_Industries)
 - [TrID's definition of the font](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/sxf-font.trid.xml)
 - [of the document](https://github.com/digipres/digipres.github.io/blob/a94ad492780f717ae2b3157b6e61f6ac5bd7b86f/_sources/registries/trid/triddefs_xml/defs/s/sp-saxon.trid.xml)
+- [.info, November 1990: Saxon Publisher](https://archive.org/details/info_Issue_34_1990-11.info_Publications_US)

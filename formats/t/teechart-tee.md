@@ -5,10 +5,10 @@ also_known_as: ["TeeChart Office graphics data", "native TeeChart format"]
 kinds: ["vector"]
 extensions: ["tee"]
 mime_types: []
-platforms: []
-developers: ["Steema"]
-first_released: ""
-date_basis: "no source"
+platforms: ["Windows"]
+developers: ["David Berneda", "Steema"]
+first_released: "<=2001"
+date_basis: "sourced limit: the dates of the samples; the copyright in the manual of TeeChart Pro 3 begins in 1995"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["date", "samples", "documentation", "second reader"]
+needs: ["date", "documentation", "second reader"]
 ---
 
 # TeeChart chart
@@ -52,11 +52,12 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- 41 charts of 2001 in the folder `Samples` of TeeChart Office below, such as `Bar.tee`, `Pie.tee` and `Contour.tee`
 
 ## Original software
 
 TeeChart and TeeChart Office by Steema.
+- [TeeChart Office](https://archive.org/details/tucows_199038_TeeChart_Office) (2001) for Windows, at the Internet Archive. It was not opened for this page
 
 ## Related formats
 
@@ -78,3 +79,5 @@ None recorded yet.
 - [SaveChartToFile](https://www.steema.com/docs/teechart/vclfmx/tutorials/Library/SaveChartToFile.html)
 - [the unit TeeStore](https://www.steema.com/docs/teechart/vclfmx/tutorials/Library/TeeStore.html)
 - [Exporting a graph to a native format](https://desktop.arcgis.com/en/arcmap/10.3/map/graphs/exporting-a-graph-to-a-native-format.htm)
+- [TeeChart Office at the Internet Archive](https://archive.org/details/tucows_199038_TeeChart_Office)
+- [Manual of TeeChart Pro 3, 1997](https://archive.org/details/manualzilla-id-5967613)

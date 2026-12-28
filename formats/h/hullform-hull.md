@@ -7,15 +7,15 @@ extensions: ["hud"]
 mime_types: []
 platforms: ["DOS", "Windows"]
 developers: ["Blue Peter Marine Systems"]
-first_released: ""
-date_basis: ""
+first_released: "<=1991"
+date_basis: "sourced limit: the manual of version 3"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date"]
 ---

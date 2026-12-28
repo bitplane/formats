@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples", "second reader"]
+needs: ["second reader"]
 ---
 
 # EazyDraw drawing

@@ -7,8 +7,8 @@ extensions: ["edg"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Pacestar Software"]
-first_released: "<=1999"
-date_basis: "sourced limit: version 3.00 of the program came out in June 1999, according to its maker; the oldest file seen is of version 3.50"
+first_released: "<=1996"
+date_basis: "sourced limit: the program is described in a magazine of July 1996. Version 3.00 of the program came out in June 1999, according to its maker; the oldest file seen is of version 3.50"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -110,3 +110,4 @@ A `Connector` has a number, a `Style`, the numbers of the two figures that it jo
 - First lines: [TrID](https://mark0.net/soft-trid-deflist-e.html)
 - [EdgeFileParser.java](https://github.com/Iste422FrontRow/FrontRowProj/blob/62625280dc5f67dc8c90e9ea52fe9371d4f79e4d/src/main/java/EdgeFileParser.java)
 - [Revision history](https://www.pacestar.com/edge/revision.htm)
+- [Amatérské Radio 7/1996: EDGE Diagrammer (in Czech)](https://archive.org/details/amaterske_radio_1996)

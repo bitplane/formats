@@ -5,17 +5,17 @@ also_known_as: ["Aldus Super 3D"]
 kinds: ["3D model or scene"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Silicon Beach Software", "Aldus"]
-first_released: ""
-date_basis: ""
+first_released: "<=1988"
+date_basis: "sourced limit: reviewed in MacWEEK in September 1988; announced in 1987"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date"]
 ---
@@ -30,7 +30,7 @@ A drawing begins with `00 01`, then `00 00` or `00 01`. Its size, less the start
 
 ## Versions and variants
 
-All samples come with version 2.5, some from older versions. With 1 in the second word, a drawing has its colours at the start.
+Silicon Beach announced the program in 1987, and version 2.0 was on sale in 1989. All samples come with version 2.5, some from older versions. With 1 in the second word, a drawing has its colours at the start.
 
 ## What opens it
 
@@ -110,3 +110,6 @@ A text file with tabs and CR line ends. A frame begins with `time`, then has lin
 ## Sources
 
 - Layout: worked out for this page from the samples on DiscMaster, December 2026
+- [MacWEEK, 1987: announcement](https://archive.org/details/mac-week-v-1-n-7)
+- [MacWEEK, 6 September 1988: review](https://archive.org/details/mac-week-v-2-n-36)
+- [MacWEEK, 1989: version 2.0](https://archive.org/details/mac-week-v-3-n-21)

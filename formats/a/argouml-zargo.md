@@ -5,7 +5,7 @@ also_known_as: ["zargo", "Zipped ArgoUML project"]
 kinds: ["vector", "document, catalogue or container"]
 extensions: ["zargo", "uml", "argo"]
 mime_types: []
-platforms: []
+platforms: ["Windows", "Linux", "macOS"]
 developers: ["ArgoUML project"]
 first_released: ""
 date_basis: "no source; ArgoUML itself first came out in April 1999, says Wikipedia"
@@ -51,6 +51,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 - [UmlFilePersister.java](https://github.com/argouml-tigris-org/argouml/blob/be952fcfa77451e594a41779db83e1a0d7221002/src/argouml-app/src/org/argouml/persistence/UmlFilePersister.java), the joined XML file and the version number
 - [argo.tee](https://github.com/argouml-tigris-org/argouml/blob/be952fcfa77451e594a41779db83e1a0d7221002/src/argouml-app/src/org/argouml/persistence/argo.tee), [PGML.tee](https://github.com/argouml-tigris-org/argouml/blob/be952fcfa77451e594a41779db83e1a0d7221002/src/argouml-app/src/org/argouml/persistence/PGML.tee) and [todo.tee](https://github.com/argouml-tigris-org/argouml/blob/be952fcfa77451e594a41779db83e1a0d7221002/src/argouml-app/src/org/argouml/persistence/todo.tee), the templates from which the program writes the project list, the diagrams and the to-do list
 - [argo.dtd](https://github.com/argouml-tigris-org/argouml/blob/be952fcfa77451e594a41779db83e1a0d7221002/src/argouml-app/src/org/argouml/persistence/argo.dtd) and [pgml.dtd](https://github.com/argouml-tigris-org/argouml/blob/be952fcfa77451e594a41779db83e1a0d7221002/src/argouml-app/src/org/argouml/persistence/pgml.dtd), the grammars of the two
+- [User manual of ArgoUML](https://archive.org/details/manualzilla-id-5727126): says that a `.zargo` is a zipped file with the PGML and XMI parts, and how to take it apart by hand
 
 ## Samples
 
@@ -111,3 +112,4 @@ PGML has no notion of classes and associations, so ArgoUML hides its own data in
 - [todo.tee](https://github.com/argouml-tigris-org/argouml/blob/be952fcfa77451e594a41779db83e1a0d7221002/src/argouml-app/src/org/argouml/persistence/todo.tee)
 - [argo.dtd](https://github.com/argouml-tigris-org/argouml/blob/be952fcfa77451e594a41779db83e1a0d7221002/src/argouml-app/src/org/argouml/persistence/argo.dtd)
 - [pgml.dtd](https://github.com/argouml-tigris-org/argouml/blob/be952fcfa77451e594a41779db83e1a0d7221002/src/argouml-app/src/org/argouml/persistence/pgml.dtd)
+- [User manual of ArgoUML](https://archive.org/details/manualzilla-id-5727126)

@@ -7,8 +7,8 @@ extensions: ["flo"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["RFF Electronics"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=1989"
+date_basis: "sourced limit: the date of the sample drawing in the shareware copy of 1990"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -52,11 +52,14 @@ No description of the format was found.
 ## Samples
 
 - 46 different files on [DiscMaster](https://discmaster.textfiles.com/search?format=rfFlowDiagram), many of them the maker's own examples
+- `SAMPLE.FLO` of January 1989 in the [shareware copy of 1990](https://archive.org/details/msdos_shareware_fb_RFFLOW)
+- About 20 `.flo` drawings, such as `fishbone.flo` and `orgchar3.flo`, in the [trial of version 4.03](https://archive.org/details/rftri403_zip)
 
 ## Original software
 
 - [RFFlow](https://www.rfflow.com/), current version
 - Trial copies of version 4 on [DiscMaster](https://discmaster.textfiles.com/search?format=rfFlowDiagram), beside the samples
+- [Shareware copy of 1990](https://archive.org/details/msdos_shareware_fb_RFFLOW), [trial of version 4.03](https://archive.org/details/rftri403_zip) (1999) and a [later trial](https://archive.org/details/tucows_244586_RFFlow_Professional_Flowcharting) (2003) at the Internet Archive. None of them was opened for this page.
 
 ## Related formats
 
@@ -105,3 +108,6 @@ A line doesn't say which shapes it joins. Its ends only lie on them. No field wa
 - <https://www.rfflow.com/>
 - <https://discmaster.textfiles.com/search?format=rfFlowDiagram>
 - [dexvert](https://github.com/Sembiance/dexvert), which names the format `rfFlowDiagram`
+- [Shareware copy of RFFlow, 1990: list of files](https://archive.org/details/msdos_shareware_fb_RFFLOW)
+- [Trial of RFFlow 4.03: list of files](https://archive.org/details/rftri403_zip)
+- [Later trial of RFFlow](https://archive.org/details/tucows_244586_RFFlow_Professional_Flowcharting)

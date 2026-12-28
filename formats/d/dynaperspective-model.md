@@ -5,17 +5,17 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS", "DOS"]
 developers: ["Dynaware"]
-first_released: ""
-date_basis: "unknown"
+first_released: "<=1987"
+date_basis: "sourced limit: a review of the PC version in August 1987; the Macintosh version came about a year later"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date"]
 ---
@@ -30,11 +30,11 @@ Buildings and interiors from DynaPerspective, a program for drawing 3D models in
 
 ## Versions and variants
 
-Only files with `V2.0` were seen, from version 2.04 of the program.
+The program was first sold for the PC, by 1987, and came to the Macintosh in 1988. Only Macintosh files with `V2.0` were seen, from version 2.04 of the program.
 
 ## What opens it
 
-Nothing found.
+DynaPerspective itself. No open reader was found.
 
 ## Documentation
 
@@ -81,3 +81,5 @@ In larger models there are also rows that begin with two letters, `h` or `i` eac
 ## Sources
 
 - [DiscMaster](https://discmaster.textfiles.com/browse/21171)
+- [Online Today, August 1987: review of the PC version](https://archive.org/details/Online_Today_Vol_06_08_1987_Aug)
+- [MacWEEK, 1988: the Macintosh version](https://archive.org/details/mac-week-v-2-n-37)

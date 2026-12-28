@@ -7,15 +7,15 @@ extensions: ["vtd"]
 mime_types: []
 platforms: ["Windows", "Classic Mac OS"]
 developers: ["Marc J. Rochkind", "Advanced Programming Institute"]
-first_released: "<=1990"
-date_basis: "sourced"
+first_released: "<=1989"
+date_basis: "sourced limit: named in BYTE, March 1989"
 registry_ids:
   just_solve: "XVT-Draw"
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["specification", "samples", "reverse engineering", "documentation"]
 ---
@@ -69,10 +69,12 @@ Not written yet.
 
 ## Open questions and notes
 
-None recorded yet.
+- BYTE of March 1989 calls it a sample program like MacDraw that comes with XVT 1.1. A list of programs of a Macintosh club has a version 1.0B2 with a file date of July 1987
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/XVT-Draw>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/XVT-Draw), CC0
 - <https://archive.org/details/XVTDRAW_ZIP>
+- [BYTE, March 1989: XVT](https://archive.org/details/eu_BYTE-1989-03_OCR)
+- [CAMP News, December 2000: file list](https://archive.org/details/capital-apple-mac-performa-user-group-2000-12)

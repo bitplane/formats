@@ -17,7 +17,7 @@ registry_ids:
   dexvert: ["pmDraw"]
 opened_by: "unproven decoder only"
 status: researched
-needs: []
+needs: ["date", "developer"]
 ---
 
 # PmDraw (OS/2)

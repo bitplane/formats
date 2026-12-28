@@ -61,10 +61,16 @@ No public description was found. The section below was read from [one example of
 ## Samples
 
 - [Proc4a.cdx](https://github.com/ralmond/FSURGroup/blob/94bc83c01a3ec6d44d37e0fd7540e560c28a3fdb/posts/QuartoPresentations/img/Proc4a.cdx), a flowchart with four boxes and four arrows.
+- About 28 `.cdd` drawings of 1999 in the folder `Samples` of the demo of ConceptDraw 1.1 below, such as `Face.cdd` and `HomeDraw.cdd`. Its folder `Libraries` has shapes (`.cdl`) and templates (`.cdt`)
 
 ## Original software
 
 ConceptDraw DIAGRAM, earlier ConceptDraw PRO, for Windows and macOS.
+- [ConceptDraw 1.1](https://archive.org/details/cdraw11_zip) (1999), demo for Windows, at the Internet Archive
+- [ConceptDraw V Professional](https://archive.org/details/tucows_340009_ConceptDraw_V_Professional) (2003), trial copy for Windows
+- [ConceptDraw MEDICAL](https://archive.org/details/tucows_234089_ConceptDraw_MEDICAL) (2001), for the Macintosh
+
+None of them was opened for this page.
 
 ## Related formats
 
@@ -112,3 +118,4 @@ The y axis runs downwards: the box with the smallest `GPinY` is at the top of th
 
 - Date and list of endings: [Wikipedia](https://en.wikipedia.org/wiki/ConceptDraw_PRO)
 - [one example of the XML form](https://github.com/ralmond/FSURGroup/blob/94bc83c01a3ec6d44d37e0fd7540e560c28a3fdb/posts/QuartoPresentations/img/Proc4a.cdx)
+- [ConceptDraw 1.1 at the Internet Archive](https://archive.org/details/cdraw11_zip)

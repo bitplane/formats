@@ -6,16 +6,16 @@ kinds: ["3D model or scene"]
 extensions: ["poly"]
 mime_types: []
 platforms: []
-developers: ["University of Iowa"]
-first_released: ""
-date_basis: ""
+developers: ["University of Iowa", "VayTek"]
+first_released: "<=1998"
+date_basis: "sourced limit: a NASA report names version 1.4 of 1998"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "documentation only"
+opened_by: "original software"
 status: researched
 needs: ["samples", "original software", "date"]
 ---
@@ -34,7 +34,7 @@ A binary variant has `BINOBJECT n` and `BINVERTEX n` in place of the first two. 
 
 ## What opens it
 
-No other program that opens these files was found.
+VoxBlast itself. No other program that opens these files was found.
 
 ## Documentation
 
@@ -46,7 +46,7 @@ None recorded yet.
 
 ## Original software
 
-None recorded yet.
+- VoxBlast was sold by VayTek in Iowa City. No copy was found
 
 ## Related formats
 
@@ -92,3 +92,4 @@ The four parts can come in any order, each only once. Capital and small letters 
 ## Sources
 
 - [Paul Bourke: Polygon data files](https://paulbourke.net/dataformats/poly/)
+- [NASA report that names VoxBlast 1.4](https://archive.org/details/NASA_NTRS_Archive_20000057395)

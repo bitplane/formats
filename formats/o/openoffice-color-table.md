@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "date", "specification"]
+needs: ["date", "specification"]
 ---
 
 # OpenOffice colour, gradient and bitmap tables
@@ -67,7 +67,15 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+From LibreOffice, all in [one folder](https://github.com/LibreOffice/core/tree/3522c0c1d1b0d1ef3ab59d1e3b5622731611688c/extras/source/palettes):
+
+- Colours: [standard.soc](https://github.com/LibreOffice/core/blob/3522c0c1d1b0d1ef3ab59d1e3b5622731611688c/extras/source/palettes/standard.soc)
+- Blends: [standard.sog](https://github.com/LibreOffice/core/blob/3522c0c1d1b0d1ef3ab59d1e3b5622731611688c/extras/source/palettes/standard.sog)
+- Pictures: [standard.sob](https://github.com/LibreOffice/core/blob/3522c0c1d1b0d1ef3ab59d1e3b5622731611688c/extras/source/palettes/standard.sob)
+- Ends of lines: [standard.soe](https://github.com/LibreOffice/core/blob/3522c0c1d1b0d1ef3ab59d1e3b5622731611688c/extras/source/palettes/standard.soe)
+- Dashes: [standard.sod](https://github.com/LibreOffice/core/blob/3522c0c1d1b0d1ef3ab59d1e3b5622731611688c/extras/source/palettes/standard.sod)
+- Hatches: [standard.soh](https://github.com/LibreOffice/core/blob/3522c0c1d1b0d1ef3ab59d1e3b5622731611688c/extras/source/palettes/standard.soh)
+- Patterns: [standard.sop](https://github.com/LibreOffice/core/blob/3522c0c1d1b0d1ef3ab59d1e3b5622731611688c/extras/source/palettes/standard.sop)
 
 ## Original software
 
@@ -103,7 +111,7 @@ One element `fill-image` for each, with `name` and a link `href` in the space of
 ## Open questions and notes
 
 - LibreOffice's reader of the XML itself was not opened. The names come from SwatchBooker and, for colours, also from Scribus.
-- Still to find: the tables for lines, hatches, arrows and patterns
+- The files of LibreOffice have one element for each entry here too: `stroke-dash` for dashes, `marker` for the ends of lines, whose shape is an SVG path in `d`, and `hatch` for hatches
 
 ## Sources
 

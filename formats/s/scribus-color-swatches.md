@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "date"]
+needs: ["date"]
 ---
 
 # Scribus colour swatches
@@ -50,7 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [Gnome.xml](https://github.com/scribusproject/scribus/blob/5aa8e710903e396cca7e3d6bd8326fe35d36c850/resources/swatches/Gnome.xml) and [All_Color_Kit.xml](https://github.com/scribusproject/scribus/blob/5aa8e710903e396cca7e3d6bd8326fe35d36c850/resources/swatches/All_Color_Kit.xml), from Scribus. Both write a colour as one word; the second also has `Spot` and `Register`. The [same folder](https://github.com/scribusproject/scribus/tree/5aa8e710903e396cca7e3d6bd8326fe35d36c850/resources/swatches) has many more
 
 ## Original software
 

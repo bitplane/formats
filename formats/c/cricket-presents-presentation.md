@@ -5,7 +5,7 @@ also_known_as: ["Xerox Presents"]
 kinds: ["vector"]
 extensions: ["cpp"]
 mime_types: []
-platforms: ["Windows"]
+platforms: ["Windows", "Classic Mac OS"]
 developers: ["Computer Associates"]
 first_released: "<=1990"
 date_basis: "sourced limit: version 1.3"
@@ -30,7 +30,7 @@ The file starts with `CPxx`, 04 and 00 (hexadecimal), by TrID's list. The two le
 
 ## Versions and variants
 
-None recorded.
+In February 1993 the maker sold version 1.5 for Windows and version 2.1 for the Macintosh. Whether both write the same files was not found.
 
 ## What opens it
 
@@ -44,6 +44,7 @@ No description was found.
 
 - [TrID's definition](https://mark0.net/soft-trid-deflist-c.html), `cpp-ca-present.trid.xml` in its pack of definitions, from 57 files
 - [WinWorld](https://winworldpc.com/product/cricket-presents): what the program is
+- [Computer Associates Desktop Software Guide 1993](https://archive.org/details/computerassociatesguide-1993), pages 35 and 36: what the program does
 
 ## Samples
 
@@ -73,3 +74,4 @@ None recorded yet.
 
 - Date: [WinWorld](https://winworldpc.com/product/cricket-presents), which dates version 1.3 to 1990
 - [TrID's definition](https://mark0.net/soft-trid-deflist-c.html), `cpp-ca-present.trid.xml` in its pack of definitions
+- [Computer Associates Desktop Software Guide 1993](https://archive.org/details/computerassociatesguide-1993)

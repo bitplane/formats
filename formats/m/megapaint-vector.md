@@ -7,17 +7,17 @@ extensions: ["vek", "vlb"]
 mime_types: []
 platforms: ["Atari ST", "DOS", "Windows"]
 developers: ["TommySoftware"]
-first_released: "~1989"
-date_basis: "unsourced estimate"
+first_released: "1990"
+date_basis: "sourced; the maker's press release says that vector drawing came with MegaPaint II Professional, for sale from February 1990"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: ["megaPaintVector"]
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
-needs: ["date", "versions", "specification", "samples", "reverse engineering", "documentation"]
+needs: ["versions", "specification", "samples", "reverse engineering", "documentation"]
 ---
 
 # MegaPaint vector
@@ -33,15 +33,21 @@ Names other tools give it: `MegaPaint Vector format`, `MegaPaint Vector symbols 
 
 ## Versions and variants
 
-None recorded yet.
+MegaPaint II drew only with pixels. MegaPaint II Professional of 1990 added the vector part.
 
 ## What opens it
 
-No reader was found.
+| Program | What it does |
+|---|---|
+| MegaPaint II Professional (Atari ST, closed) | the original program |
+| Arabesque 2 (Atari ST, closed) | its manual has a chapter on taking over `.vek` files |
+
+No open reader was found.
 
 ## Documentation
 
 None found.
+- [Manual of Arabesque 2](https://archive.org/details/atari-arabesque-2-manuel-francais) (French, 1996), chapter 4.10: says that `.vek` holds the vector objects of MegaPaint. It has no layout
 
 ## Samples
 
@@ -68,3 +74,5 @@ Not written yet.
 
 - Date: no source
 - [TrID's definition list](https://mark0.net/soft-trid-deflist.html) (MegaPaint Vector format)
+- [Atari magazine, March 1990: press release of TommySoftware](https://archive.org/details/atari_acc190)
+- [Manual of Arabesque 2](https://archive.org/details/atari-arabesque-2-manuel-francais)

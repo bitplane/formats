@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -64,8 +64,7 @@ None recorded yet.
 
 ## Original software
 
-- Aegis Draw Plus 2.0 (1985); Amiga; full program
-- Aegis Draw Plus 2.0 and 2.01 (1985) on archive.org, with a manual "Inside Aegis Draw"
+- [Aegis Draw Plus 2.0](https://archive.org/details/Aegis_DRAW_Plus_v2.0_1985_Aegis) and [2.01](https://archive.org/details/Aegis_DRAW_Plus_v2.01_1985_Aegis) (Amiga, full program) at the Internet Archive, which gives the year 1985
 - [Aegis Draw demo](https://m68k.aminet.net/gfx/misc/AegisDrawDemo.readme) on Aminet; saving is turned off
 
 ## Related formats
@@ -102,3 +101,5 @@ Angles are in radians, counter-clockwise from the right. A part file is 40186 fo
 - [Inside Aegis Draw, 1986](https://archive.org/details/Inside_Aegis_Draw_1986_Aegis_Development_first_edition), read through its text copy
 - [Aminet: AegisDrawDemo](https://m68k.aminet.net/gfx/misc/AegisDrawDemo.readme)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): the `Aegis Draw` entries
+- [Aegis Draw Plus 2.0](https://archive.org/details/Aegis_DRAW_Plus_v2.0_1985_Aegis)
+- [Aegis Draw Plus 2.01](https://archive.org/details/Aegis_DRAW_Plus_v2.01_1985_Aegis)

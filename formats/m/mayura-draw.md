@@ -7,8 +7,8 @@ extensions: ["md", "pdx"]
 mime_types: []
 platforms: ["Windows"]
 developers: ["Mayura Software"]
-first_released: "<=1996"
-date_basis: "sourced; the date archive.org gives PageDraw 2.0"
+first_released: "<=1995"
+date_basis: "sourced limit: the files of PageDraw 1.7 are of September 1995"
 registry_ids:
   just_solve: "Mayura Draw"
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["versions", "specification", "samples"]
+needs: ["date", "versions", "specification"]
 ---
 
 # Mayura Draw
@@ -32,6 +32,7 @@ The extensions are `.pdx` and `.md`. The ArchiveTeam wiki says that the files se
 
 | Version | Date | What changed | Source |
 |---|---|---|---|
+| PageDraw 1.7 | September 1995 | The oldest version found | [archive.org](https://archive.org/details/PGDRAW17_ZIP) |
 | PageDraw 2.0 | 1996 or earlier | For Windows 3.1 | [archive.org](https://archive.org/details/pagedraw20) |
 | Mayura Draw 4.5 | not found | Can write SVG that browsers show | [Mayura](https://mayura.com/) |
 
@@ -54,12 +55,14 @@ None found for the file format.
 
 ## Samples
 
-None recorded yet.
+- Five `.PDX` drawings (`ARTWORK`, `CARTOON`, `DIAGRAM`, `FLIER`, `TEXTDEMO`) in [PageDraw 1.7](https://archive.org/details/PGDRAW17_ZIP)
+- Five `.PDX` drawings (`ADCOPY`, `ARTWORK`, `DIAGRAM`, `FLIER`, `SKEWED`) in [the PageDraw item of 1996](https://archive.org/details/pagedraw20)
 
 ## Original software
 
 - [PageDraw 2.0](https://archive.org/details/pagedraw20) on archive.org
 - [Mayura Draw](https://mayura.com/), from its maker
+- [PageDraw 1.7](https://archive.org/details/PGDRAW17_ZIP) (1995) on archive.org. None of these programs was opened for this page
 
 ## Related formats
 
@@ -79,3 +82,4 @@ None recorded yet.
 - `Formats.txt` from [NConvert](https://www.xnview.com/en/nconvert/), line 270
 - Date: <https://archive.org/details/pagedraw20>
 - <https://mayura.com/>
+- [PageDraw 1.7: list of files](https://archive.org/details/PGDRAW17_ZIP)

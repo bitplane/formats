@@ -5,17 +5,17 @@ also_known_as: []
 kinds: ["3D model or scene"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
-developers: ["Macromedia", "Electric Café"]
-first_released: ""
-date_basis: "unknown"
+platforms: ["Classic Mac OS"]
+developers: ["Paracomp", "Macromedia", "Electric Café"]
+first_released: "<=1989"
+date_basis: "sourced limit: an advertisement in Macworld, September 1989"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions"]
 ---
@@ -31,7 +31,7 @@ Models from ModelShop, a Macintosh program for drawing interiors, buildings and 
 
 ## Versions and variants
 
-Only files that come with version 2.5 were seen. ModelShop II, the version sold by Macromedia, wasn't checked.
+The first ModelShop came from Paracomp in San Francisco, by 1989. Only files that come with version 2.5 were seen. ModelShop II, the version sold by Macromedia, wasn't checked.
 
 ## What opens it
 
@@ -48,10 +48,12 @@ No open reader was found.
 ## Samples
 
 - 4 models in the demo kit of version 2.5, in [an AOL file library](https://discmaster.textfiles.com/browse/12775)
+- Models of 1991 with the demo of ModelShop II on the [Apple demo CD of 1992](https://archive.org/details/apple-macintosh-demo-applications-cd-1.0-1992), such as `Final Demo File` and `San Francisco II`. They have the type `MODL` and the creator `MDSP`
 
 ## Original software
 
 - The demo of version 2.5 is in the same kit.
+- The [Apple demo CD of 1992](https://archive.org/details/apple-macintosh-demo-applications-cd-1.0-1992) has a demo of ModelShop II 1.2, of December 1991. It was not opened for this page
 
 ## Related formats
 
@@ -136,3 +138,5 @@ A view has the point it looks at in f32 at 120, the angle of view at 160, two an
 
 - [DiscMaster](https://discmaster.textfiles.com/browse/12775)
 - ModelShop 2.5 Tutorial, Electric Café, 1996
+- [Macworld, September 1989: advertisement of Paracomp](https://archive.org/details/MacWorld_8909_September_1989)
+- [Apple demo CD of 1992: list of files](https://archive.org/details/apple-macintosh-demo-applications-cd-1.0-1992)

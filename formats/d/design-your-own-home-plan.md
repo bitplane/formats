@@ -5,17 +5,17 @@ also_known_as: ["DYOH Architecture plan", "DYOH Landscape plan"]
 kinds: ["vector"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Abracadata"]
-first_released: ""
-date_basis: ""
+first_released: "<=1989"
+date_basis: "sourced limit: the manual of January 1989 for the Apple II names the Macintosh version"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "nothing found"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions"]
 ---
@@ -30,15 +30,16 @@ A house plan begins with `DYAH`, a garden plan with `DYLH`. These are also the n
 
 ## Versions and variants
 
-Bytes 4 to 7 are `01 01 00 01` in 64 samples and `01 01 00 02` in 2. No difference was looked for. The Windows program Design Your Own Home 3D is a different one, and its files were not looked at.
+Bytes 4 to 7 are `01 01 00 01` in 64 samples and `01 01 00 02` in 2. No difference was looked for. The programs were also sold for the Apple II, the Apple IIGS and IBM computers. Whether those files are alike was not looked at. The Windows program Design Your Own Home 3D is a different one, and its files were not looked at.
 
 ## What opens it
 
-No program was tried. Without its first 512 bytes the rest is a [PICT](../p/pict.md) of version 1, so a PICT reader that takes files without a header may open it.
+The original programs. No other program was tried. Without its first 512 bytes the rest is a [PICT](../p/pict.md) of version 1, so a PICT reader that takes files without a header may open it.
 
 ## Documentation
 
 - The picture itself is documented in Apple's Inside Macintosh, as PICT version 1. Nothing was found about the header and the comments
+- [Manual of Design Your Own Home Interiors](https://archive.org/details/Design_Your_Own_Home_Interiors-Manual) for the Apple II (1989): the program, not the file
 
 ## Samples
 
@@ -47,6 +48,7 @@ No program was tried. Without its first 512 bytes the rest is a [PICT](../p/pict
 ## Original software
 
 - In the same folders on that disc
+- [Design Your Own Home Suite](https://archive.org/details/design-your-own-home-suite) (2001) for later Macintosh systems, at the Internet Archive. It was not opened for this page
 
 ## Related formats
 
@@ -92,3 +94,5 @@ Starts and ends match in all files. Walls are thick lines without a comment of t
 ## Sources
 
 - Layout: worked out for this page from the samples on DiscMaster, December 2026
+- [Manual of Design Your Own Home Interiors](https://archive.org/details/Design_Your_Own_Home_Interiors-Manual)
+- [Design Your Own Home Suite](https://archive.org/details/design-your-own-home-suite)

@@ -5,7 +5,7 @@ also_known_as: ["Mesh"]
 kinds: ["3D model or scene"]
 extensions: ["mesh"]
 mime_types: []
-platforms: ["Classic Mac OS"]
+platforms: ["Classic Mac OS", "macOS"]
 developers: ["Codenautics"]
 first_released: "<=2003"
 date_basis: "sourced limit: date of the manual, 9 May 2003"
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "documentation only"
+opened_by: "original software"
 status: researched
 needs: ["date", "samples"]
 ---
@@ -50,6 +50,7 @@ None recorded yet.
 ## Original software
 
 [Meshwork](http://codenautics.com/meshwork/) at Codenautics.
+- [Copies for Mac OS X and for older PowerPC Macs](https://archive.org/details/tucows_209509_Meshwork) (2003) at the Internet Archive. They were not opened for this page
 
 ## Related formats
 
@@ -119,3 +120,4 @@ A line with the word `END`.
 - Date: <http://codenautics.com/meshwork/doc/sec3.html>
 - [Just Solve the File Format Problem: Meshwork model](http://fileformats.archiveteam.org/wiki/Meshwork_model)
 - [Meshwork manual, section 3.4](http://codenautics.com/meshwork/doc/sec3.html)
+- [Meshwork at the Internet Archive: list of files](https://archive.org/details/tucows_209509_Meshwork)

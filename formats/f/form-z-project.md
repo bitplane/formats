@@ -3,7 +3,7 @@ id: form-z-project
 name: "form·Z project"
 also_known_as: ["formZ", "form-Z"]
 kinds: ["3D model or scene"]
-extensions: []
+extensions: ["fmz"]
 mime_types: []
 platforms: ["Classic Mac OS"]
 developers: ["auto·des·sys"]
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "closed program only"
 status: researched
-needs: ["samples"]
+needs: []
 ---
 
 # form·Z project
@@ -44,7 +44,7 @@ form·Z. No open reader was found.
 
 ## Documentation
 
-None found.
+- [Manual of form·Z Free 8](https://archive.org/details/form-z-free-8): a much later version of the program. It gives `.fmz` as the extension of its projects and says nothing about the layout
 
 ## Samples
 
@@ -142,3 +142,4 @@ Each symbol has a name, a comment of the kind `Creation time : …` and a previe
 ## Sources
 
 - Layout: worked out for this page from the samples on DiscMaster, December 2026
+- [Manual of form·Z Free 8](https://archive.org/details/form-z-free-8)

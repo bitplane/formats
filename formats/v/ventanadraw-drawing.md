@@ -30,7 +30,7 @@ The file starts with `VR`, 03 and 00 (hexadecimal; the byte at 3 isn't named), a
 
 ## Versions and variants
 
-None recorded.
+VentanaDraw 1.2 was tested by PC Magazine in October 1991.
 
 ## What opens it
 
@@ -71,3 +71,4 @@ None recorded yet.
 
 - Date: [WinWorld](https://winworldpc.com/product/dro), which dates version 1.5 to 1991
 - [TrID's definition](https://mark0.net/soft-trid-deflist-v.html), `vdr.trid.xml` in its pack of definitions
+- [PC Magazine, 29 October 1991: test of VentanaDraw 1.2](https://archive.org/details/PC-Mag-1991-10-29)

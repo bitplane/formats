@@ -5,17 +5,17 @@ also_known_as: []
 kinds: ["3D model or scene", "vector"]
 extensions: []
 mime_types: []
-platforms: ["Macintosh"]
+platforms: ["Classic Mac OS"]
 developers: ["Challenger Software"]
-first_released: ""
-date_basis: "unknown"
+first_released: "<=1985"
+date_basis: "sourced limit: an advertisement in Macworld, November 1985"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions"]
 ---
@@ -49,10 +49,12 @@ None found for the format. The help file with the program describes what a drawi
 ## Samples
 
 - 11 drawings with the program on [a disc of Macintosh programs](https://discmaster.textfiles.com/browse/41919)
+- The drawings `Armored Cruiser`, `Pipe`, `Spaceship` and `Spaceship II` in `Tasty Drive/Applications/Drawing Programs/Mac3D Folder` of [Old Mac Stuff](https://archive.org/details/old-mac-stuff-se-30)
 
 ## Original software
 
 - Mac3D is on the same disc.
+- Mac3D of July 1986 in the same folder of [Old Mac Stuff](https://archive.org/details/old-mac-stuff-se-30). It was not opened for this page
 
 ## Related formats
 
@@ -105,3 +107,5 @@ Last come u16 length and the Macintosh's print settings, 120 bytes or none, and 
 ## Sources
 
 - [DiscMaster](https://discmaster.textfiles.com/browse/41919)
+- [Macworld, November 1985: advertisement of Challenger](https://archive.org/details/MacWorld_8511_November_1985)
+- [Old Mac Stuff: list of files](https://archive.org/details/old-mac-stuff-se-30)

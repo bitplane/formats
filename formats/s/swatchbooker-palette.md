@@ -7,8 +7,8 @@ extensions: ["sbz"]
 mime_types: ["application/swatchbook"]
 platforms: ["Linux", "Windows", "Macintosh"]
 developers: ["Olivier Berten"]
-first_released: ""
-date_basis: "no source"
+first_released: "<=2010"
+date_basis: "sourced limit: first package of version 0.7, 20 June 2010"
 registry_ids:
   just_solve: ""
   pronom: []
@@ -17,7 +17,7 @@ registry_ids:
   dexvert: []
 opened_by: "original software"
 status: researched
-needs: ["samples", "date"]
+needs: ["date"]
 ---
 
 # SwatchBooker palette
@@ -48,7 +48,8 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 ## Samples
 
-None recorded yet.
+- [sample.sbz](https://github.com/olivierberten/SwatchBooker/blob/c5c8b021c8f9420c26c11372c95a4a6f440dcc97/data/sample.sbz), from the program itself
+- Scribus comes with [CIE-HLC.sbz](https://github.com/scribusproject/scribus/blob/5aa8e710903e396cca7e3d6bd8326fe35d36c850/resources/swatches/CIE-HLC.sbz) and [CIE-LAB.sbz](https://github.com/scribusproject/scribus/blob/5aa8e710903e396cca7e3d6bd8326fe35d36c850/resources/swatches/CIE-LAB.sbz)
 
 ## Original software
 
@@ -97,3 +98,4 @@ Values run from 0 to 1, but Lab is in its usual numbers.
 
 - Date: no source
 - [sbz.py](https://github.com/olivierberten/SwatchBooker/blob/c5c8b021c8f9420c26c11372c95a4a6f440dcc97/src/swatchbook/codecs/sbz.py)
+- [Changes of SwatchBooker](https://github.com/olivierberten/SwatchBooker/blob/c5c8b021c8f9420c26c11372c95a4a6f440dcc97/debian/changelog)

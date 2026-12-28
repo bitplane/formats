@@ -7,15 +7,15 @@ extensions: ["prj"]
 mime_types: []
 platforms: ["DOS"]
 developers: ["The Electric Quilt Company"]
-first_released: ""
-date_basis: ""
+first_released: "<=1993"
+date_basis: "sourced limit: the date in the samples, 11 April 1993"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date"]
 ---

@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "versions", "specification", "samples", "reverse engineering"]
 ---
@@ -70,10 +70,11 @@ Not written yet.
 
 - Whether the demo can save drawings was not found.
 - The date is a limit: the oldest demo known was built on 13 May 1991.
+- The package of the working model has only the program, its help and a read-me file, and no drawings
 
 ## Sources
 
 - Date: <http://fileformats.archiveteam.org/wiki/WinDraw_(John_D._Keene)>
 - Description and quoted sections: [ArchiveTeam wiki](https://fileformats.archiveteam.org/wiki/WinDraw_(John_D._Keene)), CC0
-- <https://archive.org/details/WNDRW10A>
 - [TrID definitions](https://mark0.net/soft-trid-e.html)
+- [WinDraw Working Model at the Internet Archive](https://archive.org/details/WNDRW10A)

@@ -48,6 +48,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 - [dexvert: `artWorks.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/artWorks/artWorks.txt), AI-written notes from 100 sample files
 - [ArtWorks website](http://www.mw-software.com/software/artworks/artworks2.html)
+- [Manuals of ArtWorks 1.0 and 1.5](https://archive.org/details/cc-artworks-10-15) (Computer Concepts): user manual, short guide and release notes. They were not opened for this page
 
 ## Samples
 
@@ -89,3 +90,4 @@ Numbers are little-endian. Lengths are counted in units of 1/46,080 inch, with t
 - [Wikipedia: ArtWorks](https://en.wikipedia.org/wiki/ArtWorks)
 - [dexvert: `artWorks.txt`](https://github.com/Sembiance/dexvert/blob/a9fe8564c2e0b1aae1631529debc871bd0f6c6e9/bin/vibe2svg/artWorks/artWorks.txt)
 - [TrID definitions](https://mark0.net/soft-trid-e.html): `ArtWorks drawing`, from 704 files
+- [Manuals of ArtWorks 1.0 and 1.5: list of files](https://archive.org/details/cc-artworks-10-15)

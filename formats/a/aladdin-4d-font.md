@@ -6,16 +6,16 @@ kinds: ["vector"]
 extensions: ["4dff", "4df"]
 mime_types: []
 platforms: ["Amiga"]
-developers: ["Nova Design"]
-first_released: "<=1998"
-date_basis: "sourced limit: the date of the review"
+developers: ["Adspec Programming", "Nova Design"]
+first_released: "<=1992"
+date_basis: "sourced limit: Draw-4D Pro, which had the same fonts, was replaced by Aladdin 4D in 1992"
 registry_ids:
   just_solve: ""
   pronom: []
   wikidata: []
   loc: []
   dexvert: []
-opened_by: "closed program only"
+opened_by: "original software"
 status: researched
 needs: ["date", "specification", "samples", "software that opens it"]
 ---
@@ -30,7 +30,12 @@ From TrID's list: `FT3D`
 
 ## Versions and variants
 
-None recorded.
+| Ending | Use, by the maker's newsletter |
+|---|---|
+| `.4df` | outlines, for drawings that go to a page layout program, and for the sides of solid letters in Draw-4D |
+| `.4dff` | letters that can be filled, for pictures in 3D |
+
+Draw-4D and Draw-4D Pro, the forerunners of Aladdin 4D by the same maker, used the same fonts.
 
 ## What opens it
 
@@ -45,6 +50,7 @@ This comes from the tool's own source, documentation or format list. No files ha
 None found from the maker.
 
 - [Obligement: Aladdin 4D 5.0](http://obligement.free.fr/articles/aladdin4d5.php) (review, in French)
+- [Aladdin's Lamp](https://archive.org/details/aladdins-lamp-aladdin-4-d-newsletter-issue-12), the maker's newsletter, issue 8 (1993), "Fonts Galore!": what the two kinds are for
 
 ## Samples
 
@@ -64,10 +70,12 @@ None found.
 
 ## Open questions and notes
 
-None recorded yet.
+- The disk of issue 8 of the newsletter had all fonts made until then. It was not found
 
 ## Sources
 
 - Date: [Obligement: Aladdin 4D 5.0](http://obligement.free.fr/articles/aladdin4d5.php)
 - [TrID's list](https://mark0.net/soft-trid-deflist.html): the mark
 - [Obligement: Aladdin 4D 5.0](http://obligement.free.fr/articles/aladdin4d5.php)
+- [Aladdin's Lamp, issues 6 to 16](https://archive.org/details/aladdins-lamp-aladdin-4-d-newsletter-issue-12)
+- [Amazing Computing, October 1992: Aladdin 4D](https://archive.org/details/amazing-amiga-vol7-no10-october-1992)
