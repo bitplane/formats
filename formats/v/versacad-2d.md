@@ -51,6 +51,7 @@ vcadview was not run for this page.
 - [`SEGS.H`](https://discmaster.textfiles.com/view/29651/ibm0330-0339/ibm0336.tar/ibm0336/FSW_CAD1.ZIP/SEGS.EXE/SEGS.H), the maker's own C header for version 8.0, with every record and all the limits
 - [`segs.h`](https://discmaster.textfiles.com/view/21171/Eagles_Nest_Mac_Collection_Disc_2.TOAST/CAD%20%26%20Drafting/VersaCadIIb/HyperCAD%20Stacks%201%20of%202/Source/segs.h/segs.h), the same for version 5.4 on the Macintosh. Its notice allows anyone to use and change it
 - [vcadview: description of the format](https://github.com/dbrant/vcadview/blob/master/docs/FORMAT.md), worked out from files
+- [Notes and readers for 2D drawings, libraries, 3D scenes, 3D objects and shaded pictures](https://github.com/bitplane/old-software-notes/tree/master/versacad), worked out from about 160 drawings made in version 5.3
 
 ## Samples
 
@@ -63,13 +64,14 @@ vcadview was not run for this page.
 - [VersaCAD Entry Level](https://winworldpc.com/product/versacad/1985) (Tandy 2000, 1985) at WinWorld, with its manual
 - [VersaCAD 2.1 and VersaCAD 3D](https://www.macintoshrepository.org/8520-versacad-2-1-3d) (Classic Mac OS, 1988, German) at Macintosh Repository
 
-None of them was run for this page.
+Version 5.3 runs in DOSBox-X and asks for no key. The `VPROMPT.EXE` on WinWorld's disk 1 is damaged, and the plotting and translator menus hang without it. The others were not run.
 
 ## Related formats
 
-- `.2dl` symbol libraries start like a drawing, with `00 08` and the version.
-- `.3d`, from the 3D module, is a different format. The 9 samples start with `01 00` and then 50 or 53 as a 16-bit number.
-- `.shd` is a shaded picture from the 3D module. Neither this nor `.3d` was worked out.
+- `.2dl` symbol libraries start like a drawing, with `00 08` and the version. See [below](#symbol-libraries).
+- `.3d`, from the 3D module, is a different format. See [below](#3d-scenes).
+- `.3do` is one object from the 3D module's object editor. See [below](#3d-objects).
+- `.shd` is a shaded picture from the 3D module. See [below](#shaded-pictures).
 
 ## Technical specification
 
@@ -121,6 +123,43 @@ All objects start alike:
 | 9 | angular dimension | the measured points, angle, arrows |
 | 10 | reference drawing | a 2 by 2 matrix and a file name |
 
+### Hatching, splines and dimensions
+
+From drawings made in version 5.3:
+
+- A hatch is saved as ordinary lines, with the number of the hatch set as a 16-bit number at offset 96. The spacing, the angle and the boundary are not saved.
+- A spline becomes one Bézier curve for each span. A multiline becomes separate lines.
+- A regular polygon is an ellipse record with 0x80000000 plus the number of sides at offset 112. An arc that runs clockwise has 0x40000000 there.
+- A dimension is two records: the lines, then a text with the number. Nothing links them.
+- A point (u, v) of a symbol lands at the symbol's x and y plus (scale x × u, scale y × v) turned by the rotation. A mirrored symbol has a negative y scale and half a turn added.
+
+### Symbol libraries
+
+The same 128-byte records, without the padding to 512. The first record holds 16-bit numbers at byte 8 for 4 plus the last box in use, at 10 for the record after the last object, and at 12 for the number of boxes. Box n is record 3 + n, all zero when empty, and the objects follow the boxes. A box is a symbol record: library name at 2, symbol name at 11, number at 20, first object at 22, number of objects at 24, then the width and height at 26 and the handle at 42 as 8-byte floating-point numbers. The objects are measured from the lower left corner of the symbol.
+
+### 3D scenes
+
+Records of 32 bytes, each starting with a 16-bit kind. The first is kind 1, with the version (50 or 53) at byte 2. An object is a run of records:
+
+| Kind | Contents |
+|---|---|
+| 18 | number of points at 2, of polygons at 4, colour at 6 |
+| 4 | number of points at 2, of polygons at 4 (both 0 for an object from the object editor), object name at 6, group name at 14, 8 characters each |
+| 2, six times | the first 16 of 18 numbers are a 4 by 4 matrix, row by row: the object's x, y and z axes, then its position |
+| 2, once for each point | x, y and z at 2, 8-byte floating-point numbers, before the matrix is applied |
+| 5 | one polygon: number of lines at 2, colour at 10 |
+| 6 | up to five lines, each with three 16-bit numbers: first point, second point, hole. Points count from 0 |
+
+The view, window and settings records before the first object were not worked out.
+
+### 3D objects
+
+Records of 32 bytes again, with other kinds. The first has the version, 50, at byte 0, and the numbers of points, surfaces and objects at 4, 6 and 8. The points start at offset 512. Kind 16 is a point, with x, y and z at byte 4. Kind 18 is an object, with its name at 2 and group at 10. Kind 19 is a surface, with the number of corners at 4 and the colour at 8, and kind 20 after it lists the point numbers from 1. A surface with two corners is a line.
+
+### Shaded pictures
+
+A 16-bit height and width of the view and a 4-byte floating-point number of unknown meaning, then the polygons: 16-bit number of corners, 16-bit colour, brightness from 0 to 1, then x and y for each corner, all 4-byte floating-point numbers with y going up.
+
 ### Limits
 
 | What | Limit |
@@ -145,6 +184,7 @@ The file holds only numbers for colours, line patterns and fonts. What they look
 ## Sources
 
 - Date: no source
+- <https://github.com/bitplane/old-software-notes/tree/master/versacad>
 - <https://github.com/dbrant/vcadview>
 - <https://github.com/dbrant/vcadview/blob/master/docs/FORMAT.md>
 - [`SEGS.H`](https://discmaster.textfiles.com/view/29651/ibm0330-0339/ibm0336.tar/ibm0336/FSW_CAD1.ZIP/SEGS.EXE/SEGS.H) and [`segs.h`](https://discmaster.textfiles.com/view/21171/Eagles_Nest_Mac_Collection_Disc_2.TOAST/CAD%20%26%20Drafting/VersaCadIIb/HyperCAD%20Stacks%201%20of%202/Source/segs.h/segs.h) by Versacad Corp.
