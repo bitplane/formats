@@ -267,7 +267,7 @@ Blocks of kind 0 that are longer than 5 bytes are settings and tables, and the b
 | Byte at 5 | Table | Contents |
 |---|---|---|
 | 0 | settings | u8 background colour at 28; the box around the drawing, 6 f32 from 32; f32 at 60, inches in a unit, 0.03937 for millimetres |
-| 2 | sets of views | u16 number of the current set at 10. The first entry starts at 18: u32 length, name of 32 bytes, u32 number of windows; from 58 width, height and centre of the view in the first window |
+| 2 | sets of views | u16 number of sets at 14, and of the current one at 16, from 0. The first entry starts at 18: u32 length, name of 32 bytes, u32 number of windows; from 58 width, height and centre of the view in the first window |
 | 3 | layers | from 16: u16 number at 4, u8 flags at 6 (1 hidden, 2 frozen), name at 10 |
 | 6 | line styles | from 18, see below |
 | 7 | fills | from 16, see below |

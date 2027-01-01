@@ -147,7 +147,7 @@ A drawing starts with record 2. After it come settings, then symbols and objects
 | 9 | 54, 36 or 12 | 155 on | the window. 54 bytes: 9 reals, not known. 36 (`.dcw`): x and y scale, left, bottom, width and height. 12 (2.15): x and y scale. The `.dch` files of 201 to 204 have none |
 | 10 | 34 | 141 to 200 | 17 u16 switches |
 | 11 | 17 | 200 on | one layer, below |
-| 12 | 33 | 200 on | a named view: length byte 8, 8 characters, then reals for the left, bottom, x scale and y scale. There are 8 |
+| 12 | 33 | 200 on | a named view: length byte 8, 8 characters, then reals for the left, bottom, x scale and y scale. There are 8. The scales are dots of the screen to a metre. Drawings saved with everything in view fit an area of 405 dots high and about 585 wide |
 | 13 | 150 | 201 on | sizes, below |
 | 14 | 66 | 201 on | choices, below |
 | 15 | 23 | 201 on | switches, one byte each |
