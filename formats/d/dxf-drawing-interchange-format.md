@@ -86,6 +86,27 @@ This comes from the tool's own source, documentation or format list. No files ha
 
 A list of pairs: a number called the group code, which says what kind of value follows, and the value. In text files each is on its own line. In binary files the code is one byte and the value a 2-byte integer, an 8-byte floating-point number or a string ending in zero. The pairs make up sections, for settings, tables, blocks and drawing objects.
 
+### Paper
+
+A drawing can have paper beside the model. What's on it has a 67 of 1. `$TILEMODE` in the header is 0 if the paper was open when it was saved, and 1 if the model was.
+
+A window on the model is a `VIEWPORT` on the paper, with its centre (10, 20), width (40) and height (41). The one whose 69 is 1 is the paper itself. What it shows is written in two ways:
+
+| | R11 and R12 | from R13 |
+|---|---|---|
+| where | after 1001 `ACAD` and 1000 `MVIEW` | in the object |
+| what's looked at | first 1010 | 17 |
+| direction to the eye | second 1010 | 16 |
+| twist | first 1040, **in radians** | 51, in degrees |
+| height of the part that shows | second 1040 | 45 |
+| its middle, as it's seen | third and fourth 1040 | 12, 22 |
+
+The scale is the height on the paper over the height of the part that shows. FelixCAD 3.1 showed files that were made from this table just as they should be, turned and twisted ones too.
+
+R12 has one paper, and `$PLIMMIN` and `$PLIMMAX` are its corners. From R2000 on there can be many. Each is a `LAYOUT` in the section `OBJECTS`, with its name (1), its place among the tabs (71), its corners (10 and 11), the size of the paper in millimetres (44, 45) and the number of its block (330, after `AcDbLayout`). What's on the one that was open last is with the other objects, and what's on the others is in blocks called `*Paper_Space0` and so on.
+
+TurboCAD 4 writes the middle and height of what a window shows, but on its own screen it puts that in the lower left corner of the window. So its DXF doesn't look the same as its drawing.
+
 ## Open questions and notes
 
 What old programs could read, from a [translator made for CADKEY](https://discmaster.textfiles.com/view/30131/13.iso/p/p069/4.img/DXF.LIF/ALCADMY.DOC) in 1992:
