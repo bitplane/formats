@@ -304,6 +304,32 @@ So a hatch moves with its shape, but doesn't turn or scale with it, also in a pl
 
 Unused bytes can hold bits of memory. Stop a name at its 0 and a table at its end.
 
+#### Sheets for printing
+
+FastCAD 32 has sheets that it calls print assemblies. Each is an object of kind 128, whose length counts its views too. These are the places in the object:
+
+| Place | Type | What |
+|---|---|---|
+| 26 | text | name of the sheet |
+| 61 | u16 | which way the paper is: 1 upright, 2 sideways (this is how Windows has it for printers, only 1 was seen) |
+| 63 | u16 | kind of paper: 1 for Letter |
+| 65 | 2 u16 | length and width of the paper, in tenths of a millimetre |
+| 127 | u16 | number of views |
+| 129 | | the views, of 362 bytes each |
+
+A view has:
+
+| Place | Type | What |
+|---|---|---|
+| 0 | u32 | its length, 362 |
+| 4 | 4 f32 | left, bottom, right and top on the paper in millimetres, from the bottom left |
+| 20 | u32 | what it shows: 0 everything, 2 what was in the window on the screen |
+| 28 | 2 f32 | always 1 |
+| 36 | u32 | flags: 1 a frame, 2 all in black |
+| 70 | text | the file that it shows. It starts with `$` if that's in the folder of the drawing |
+
+What it shows is made as big as fits and put in the middle. This was checked with two sheets against the program's own window for them. Other scales weren't tried.
+
 #### Colours
 
 The 256 colours of 5.16, read from the screen, as RGB with 8 in a row. All were checked against a second picture of the screen. 31 has no colour of its own and shows the one drawn before it, here 30, or that of the symbol. Whether 6.03 has the same colours is not known.
@@ -370,7 +396,7 @@ Only what the small C program writes is known. The first line is a file name. Ea
 
 - Campaign Cartographer, a map drawing program, is based on FastCAD and uses `.fcw` files. Most of the found samples of 6.03 are its maps
 - An archive.org search for either name found nothing
-- Not worked out in FCW: the other flags and the second colour in 6.03, the number before a picture's path, arrowheads other than the first, sets of views with several windows, most of tables 4, 5, 9, 16 and 17, and layouts for printing
+- Not worked out in FCW: the other flags and the second colour in 6.03, the number before a picture's path, arrowheads other than the first, sets of views with several windows, and most of tables 4, 5, 9, 16 and 17
 - Dimensions, attributes, 3D objects and Bézier paths of 6.03 were not seen
 - People [write add-ons for Campaign Cartographer in C++ or C#](https://forum.profantasy.com/discussion/comment/5095/); whether the documents for that describe the file was not checked
 
