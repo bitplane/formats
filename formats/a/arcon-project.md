@@ -172,7 +172,7 @@ In a record of 394 bytes there is more:
 | In a door of 394 bytes | Type | Meaning |
 |---|---|---|
 | 8 | u32 | number of the storey |
-| 64, 68 | 2 × f32 | how far the left and the right leaf are open, in radians |
+| 64, 68 | 2 × f32 | how far the left and the right leaf are open, in radians. 0 is shut. The plan shows the leaf that far open |
 | 72, 76 | 2 × f32 | width and height |
 | 80 | u8 | 1 if it opens outwards |
 | 81 | u8 | 1 if the hinge is at the other end |
