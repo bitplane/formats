@@ -255,6 +255,9 @@ The maker gives 1 for the grid and 2 for numbers from the bottom. In files of ve
 | 836 | u16, i16, f64 | 1 if there is a template, its dots per inch, its angle |
 | 864 | 4 i32 | print window |
 | 888 | f64 | print scale |
+| 924 | f64 | zoom of the screen, 4 for 4X. At 0 it opens at 4X |
+
+A scale below 1 doesn't last: OCAD opens a map of 1:0.5 as 1:10000. It took 1, 1.5, 25.4 and everything up to 10,000,000.
 
 A point x, y in mm on paper is in the real world at
 
@@ -265,15 +268,28 @@ A point x, y in mm on paper is in the real world at
 
 Read from the EPS files, for a reader that wants the same picture:
 
-- A length along a line isn't measured exactly. For each straight piece the program takes the longer of its width and height and half the shorter. A piece of 6 by 4 counts as 8, and is 7.21 long. So dashes on slanted lines come out up to a tenth shorter than on level ones. This was found from the numbers and isn't in the maker's text.
+- A length along a line isn't measured exactly. For each straight piece the program takes the longer of its width and height and half the shorter. A piece of 6 by 4 counts as 8, and is 7.21 long. So dashes on slanted lines come out up to a tenth shorter than on level ones. This was found from the numbers and isn't in the maker's text. A curve is measured as four chords in this way, and between their ends it's even.
 - A corner mark begins the pattern of dashes anew. A line with a pattern has a whole number of gaps between two corners. The gaps keep their length and the dashes are stretched or shrunk, all by the same factor.
+- With L for the length so measured, the number of gaps is round((L - 2 * end length + main length) / (main length + main gap)). The edges of a double line have at least one dash, and round(L / (dash + gap)) of them. They are worked out on the middle line and then moved out at right angles, with a mitre at each corner between. An edge that the scissors removed is left out from point to point.
 - The second gap lies in the middle of each dash, and the gap at 366 in the middle of the first and last one. In the one example where the least number of gaps had to be forced on a short piece, both were left out.
 - Main symbols stand in the middle of the gaps. If there are no gaps, the dash lengths are the distances between the symbols. Second symbols stand between them.
-- Symbols that shrink do so in even steps, and their distances shrink with them. On a line with corners this happens only in the first and last piece.
+- Symbols that shrink do so in even steps, and their distances shrink with them. On a line with corners this happens only in the first and last piece. Their number is that of a plain line whose L is divided by the mean of the largest and smallest size, and each distance is in proportion to the mean size of the two symbols at its ends.
 - A corner symbol is stretched across the bend, like the point of a mitre.
-- A pointed end is two thirds as wide in the middle of the point as at its foot.
+- A pointed end is two thirds as wide in the middle of the point as at its foot. The plain part of such a line has round ends.
 - The edges of a double line lie outside its filling.
-- Hatching and small symbols are placed from the point 0,0 of the map, turned by their angle. So they run on from one area to the next. The small symbols themselves stay upright.
+- Hatching and small symbols are placed from the point 0,0 of the map, turned by their angle. So they run on from one area to the next. The small symbols themselves stay upright. In shifted rows, every odd row from 0,0 is moved by half a width.
+- The grid of a rectangle has round(size / cell) cells each way. Its lines are two thirds as wide as the frame. The numbers are bold Arial, two thirds as large as the cell is high, 0.13 of their size from its left side, with the baseline 0.863 of their size below its top.
+- On the screen, a colour is 255 * max(0, 1 - ink - black) for red, green and blue, with cyan, magenta and yellow for the ink.
+- The EPS cuts the filling of a long road in pieces, and a closed line has one piece that lies over the first.
+
+Texts, for Arial, with em for the size of the font:
+
+- The point of a text is on its first baseline. The top of a box is 1.023 em above the first baseline of its text, and the bottom is 0.212 em below the last.
+- The space between letters is in percent of the width of a space. It follows each letter, the last one too.
+- The distance of the lines is in percent of an em. A line below the text moves the next line down by its distance and its width.
+- A justified line that isn't the last of its paragraph gets the rest of the width in its spaces.
+- The second font has its letters where those of the first are.
+- Along a line, each letter stands on the line where it begins, and is turned like the line is at the middle of the letter. Spread letters have (L - width of the text) / (letters - 1) more between them, and here L is the real length.
 
 ### Checks
 
@@ -288,7 +304,9 @@ Read from the EPS files, for a reader that wants the same picture:
 
 - Bit 2 in the grid of rectangles
 - Versions 7 and 8 weren't seen as such. No map of a whole area in version 6 was found
-- The length of a line of text and its break into lines depend on the font and weren't worked out
+- Where the program breaks a text into lines depends on the widths of its font, so another font gives other lines
+- Where the scissors left a very short curve at the end of a road, its edges begin up to 0.2 mm from where the curve says
+- The most points in an object. Lines of 2000 points opened and were saved again. More weren't tried
 
 ## Sources
 
