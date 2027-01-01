@@ -35,7 +35,7 @@ Technical drawings from X-CAD, a drawing program for the Amiga. Shops sold it by
 | font of X-CAD 2000 | `ACXF` |
 | screen menus | `ACSM` |
 
-The rows for symbols, `.sft` fonts and menus are from TrID. The others were seen in files that came with X-CAD 2000. There is only one 3D model among them. The sheet that the standard font was drawn on is a flat drawing too, but has no extension.
+The rows for `.sft` fonts and menus are from TrID. The others were seen in files that came with X-CAD 2000. There is only one 3D model among them. The sheet that the standard font was drawn on is a flat drawing too, but has no extension.
 
 Names other tools give it: `X-CAD Drawing`.
 
@@ -162,12 +162,12 @@ Any object can have a block 4 for its line or fill, and 22 for attributes.
 | 16 | doubles: scale across and up, angle; then u16 flags. Bit 0 is upside down, before it is turned |
 | 17 | dimension style: u32 flags; floats for gap, extension, arrow length and width; double scale; u16 fraction; u8 places; u8 units; two floats for tolerance. The last two are missing in older files |
 | 18 | double: scale of the viewport, such as 100 for 1:100 |
-| 19 | dimension: u8 type (0 horizontal, 1 vertical, 2 linear, 3 point, 4 angular, 5 diametric, 6 radial), u8 flags, five points, double radius, u8 viewport, u8 number of points used. The radius is left over from memory in types that do not use it † |
+| 19 | dimension: u8 type (0 horizontal, 1 vertical, 2 linear, 3 point, 4 angular, 5 diametric, 6 radial), u8 flags, five points, double radius, u8 viewport, u8 number of points used. The radius is left over from memory in types that do not use it †. An angle has its corner, its two ends and a point on the arc. A radius or a diameter counts only one point, the outer end of its line. The centre is in the third, and the first number of the fifth is the radius again † |
 | 20 | pairs of points, for parts of a line that are hidden |
 | 21 | s16: how many lines a terminal can take, or -1 for any number |
 | 22 | u16 number of the attribute, then its value, by subtype: 1 none, 2 s32, 3 doubles, 4 text |
 
-The text that a dimension shows is not stored, unless it was typed in. † The flags of block 17 and the reasons in 13 to 15 are listed in the description.
+The text that a dimension shows is not stored, unless it was typed in. † The description says that bit 0 of the flags in block 19 puts a typed text in place of the measurement, but X-CAD Designer writes the measurement all the same when it opens a file without strokes. † The flags of block 17 and the reasons in 13 to 15 are listed in the description.
 
 A viewport has 98 bytes:
 
@@ -218,7 +218,7 @@ In a fill, bit 6 of the flags means its own colour, bit 7 an outline in the colo
 
 None of this is in the description. †
 
-An arc is drawn from its start angle to its end angle, whichever way the numbers go: clockwise if the end is smaller. The same is true of an ellipse, but its angles are the real directions from the centre. For radii a and b, the direction `d` is at `(a cos t, b sin t)`, where `t = atan2(a sin d, b cos d)`.
+An arc is drawn from its start angle to its end angle, whichever way the numbers go: clockwise if the end is smaller. The same is true of an ellipse, but its angles are the real directions from the centre. For radii a and b, the direction `d` is at `(a cos t, b sin t)`, where `t = atan2(a sin d, b cos d)`. X-CAD Designer draws an ellipse wrongly if its first angle is below 0.
 
 A spline goes through all its points. For the part from B to C, with A before and D after:
 
@@ -259,7 +259,7 @@ The data is made of u16. For type 1 (lines), 2 (a filled area) and 3 (a filled l
 2. For fills with bit 6 in the style, a 12-byte name of a pattern.
 3. The box around it, 4 numbers, or a single `FFFF`.
 4. For type 3 only, the width.
-5. The number of parts. Each has a size, a number of lines, and one point more than that.
+5. The number of parts. Each has its length along the line, a number of lines, and one point more than that. X-CAD Designer draws a line whose length is 0 as a dot †
 
 The parts of a fill are even-odd together. Type 4 is a mark that is always the same size: its shape, the number of points, and the points. The shapes are 0 a plus, 1 a triangle and 2 a diamond with a cross. X-CAD 2000 draws any other as a dot. † Marks are shown on the screen but not printed.
 
@@ -272,15 +272,32 @@ Points are in display units from the top left corner of the viewport, with y poi
 | 6, 7 | pattern, and whether its background is the colour of the layer |
 | 8, 9 | half-tone, shadow |
 
-An object that has no strokes, in a drawing where others do, is not shown. When a drawing has no strokes at all, X-CAD 2000 works them out as it opens it.
+An object that has no strokes, in a drawing where others do, is not shown. When a drawing has no strokes at all, X-CAD Designer and X-CAD 2000 work them out as they open it. If any of it is then outside its viewport, X-CAD Designer stops with error 1000, and there is no drawing. †
 
 In real drawings the strokes were nearly always the same as the exact shapes, to within 2.5 display units. All 2,779 lines in `OXFORD-MODEL.xdr` were.
+
+### Symbols
+
+Each `.sym` is one symbol. † These were saved by X-CAD Designer:
+
+| Byte | Size | Meaning |
+|---|---|---|
+| 0 | 4 | `ACSY` |
+| 4 | 2 | 1 |
+| 6 | 4 | size of everything after the first 128 bytes |
+| 10 | 4 | number of objects |
+| 48 | 16 | the point that it is held by, as two doubles |
+| 128 |  | the objects |
+
+An object here starts with a u16 of 1 and a u32 for the size of the rest: u16 number, u16 and u16 flags, u16 number of blocks and a u32 pointer. Then come the blocks, each with its type, subtype, u32 size and data, and 4 bytes between one and the next. The flags and blocks are the ones that drawings have. There are no strokes, and nothing says what unit it is in. The points are where they were in the drawing that it was made from, so the point that it is held by has to be taken off.
+
+A drawing has the name of the file, such as `symbols:mark`, and not what is in it.
 
 ## Open questions and notes
 
 - The layout of the 3D models is not known. X-CAD's own files call them drawings too.
-- Symbols, fonts and pattern files were not looked at.
-- Attributes, terminals, netlines, text nodes, hidden parts and named line fonts were only read from files that we built, because X-CAD 2000 has no commands for them. No angular dimension was seen.
+- Fonts and pattern files were not looked at.
+- Attributes, terminals, netlines, text nodes, hidden parts and named line fonts were only read from files that we built, because X-CAD 2000 has no commands for them.
 - Fills with their own colours, outlines and half-tones were only seen in one drawing, from version 1.3, and a pattern in one other. How they look was not compared with the programs that made them. No shadow was seen.
 - X-CAD 2000 draws the whole of a line that has hidden parts.
 - Some drawings that we built made X-CAD 2000 hang or crash. They had polygons that were not closed, or hatching with odd values. The exact cause was not found.
