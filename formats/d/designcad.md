@@ -152,6 +152,8 @@ An object has its kind as u16, then the u16 length of its head. With length 0 it
 
 A material also has eight numbers of one byte (tags 4024 to 4031), and its colour in tag 7010. In the table of layers, 6024 is the number of the layer and 5003 its name; layers 2001 and 2003 are called `Paper Space` and `Animation`. Tag 6026 has its flags: 2 for visible, 4 if it can be changed. 6025 is the current layer.
 
+Paper space has a folder of its own, `PAPER SPACE`. `Layout Table` has the names of the folders in it, such as `Layout1`, as tags 5022. In each, `Layout Configuration` has the name of the layout (5021), the width and height of the sheet (1103, 1104), its four margins (1105 to 1108) and whether it is the current one (4061, 1 if so). `Contents` is like that of a drawing. A window on the sheet is an object of kind 91 on a layer from 2001: the corners of its frame, the first one again and its centre, in the units of the sheet times 8. What it shows comes after the points, between tags 150 and 151, and always has the same values in the two samples with any, so which of them is the scale isn't known.
+
 In all the known drawings, coordinates and widths are the drawing's units times 8, the number in tag 1000. Older samples have other numbers there, such as 16, and it was not checked what they do.
 
 In 3D files y points up.
