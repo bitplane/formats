@@ -105,7 +105,8 @@ Kind 4 lists the storeys of one building, so there is one for each building: u32
 | 40 | beams |
 | 41 | dormers |
 | 46 | windows of dormers |
-| 53 | blocks |
+| 53 | blocks of the first building. Those of the second one are kind 54 with 14 in the first two bytes, as the two numbers are one u32 that goes up by 16 for each building from 0x35FFFE |
+| 56 | the last number that was given to anything, a u32 at 8. |
 
 Kinds 8, 9, 18, 19, 22 to 29, 32, 36, 40, 46 and 53 were named from one or two objects each in the test drawings.
 
@@ -133,14 +134,29 @@ A wall that stands alone has four sides, as its ends count. Between two other wa
 | 26 | f32 | depth of a suspended ceiling |
 | 30 | f32 | from the floor's lower face up to the walking height |
 | 34 | f32 | height of the storey |
+| 8 | u8 | 3 for the ground floor, 5 for an attic. With 6 the storey keeps its own name, and with the others the program names it |
+| 619 | u32 | one bit, which is the one that the number at 9 says |
+| 691 | u32 | its own number, as in kind 56 |
 | 424 | text | name, such as `Ground floor`. Old English files have `Er` in front, as in `ErGround story` |
 
 | In a wall | Type | Meaning |
 |---|---|---|
 | 8 | 4 × f32 | the two ends of its middle line, x and y |
 | 32 | f32 | thickness |
+| 24, 139 | u32 | its place among the walls of the storey, from 0 |
+| 143 | u32 | its own number, as in kind 56 |
 
 A wall has no height of its own, only that of its storey. A side has its two end points, the numbers of the corners and its own surface: a colour and a texture.
+
+| In a side | Type | Meaning |
+|---|---|---|
+| 8 | u32 | the room that it faces, which is the u32 at 20 in the room's record of kind 26, or 0 |
+| 12, 28 | 2 × f32 | its ends, with the wall on the left |
+| 20, 36 | 2 × u32 | the two walls that meet at each end, by their places in the storey |
+| 44, 91, 138 | | three surfaces of 47 bytes. The last is the one that shows |
+| 205 | u32 | its own number |
+
+A surface has a colour as 3 × f32 at 2. At 36 is a byte that isn't 0 if it has a picture, and at 35 the picture's number.
 
 ### Doors and windows
 
@@ -205,12 +221,24 @@ A dormer has the storey at 8, its front line as 4 × f32 at 28 and the text `GAU
 
 **The finished faces of a roof aren't in the file.** The test drawing with eight roofs has no room for them outside the settings, and the height of a ridge isn't in it as a number. A reader has to work them out from the outline, pitch and overhang. Stairs and dormers were found only as settings too.
 
+### What the program accepts
+
+These were found by opening changed and made files in version 5.04.
+
+- It warns that a project is corrupted if any of the sums is wrong. After that it may not open anything else until it's started again.
+- New walls are simplest with exactly four sides that go all the way round, 0 for the walls that meet there, 0 at 24 and 139, and 1 in each of the three u32 at 91. The program then joins the corners and cuts the sides where other walls meet them. With more sides, or with an open line of them, walls are missing or crooked. If a wall is taken out, the places in the sides of all the others are wrong, and some of them don't show.
+- A room only keeps its name if the sides round it have its number at 8. If they don't, it's called "Room 1" and so on.
+- A designed window needs no names of library files. A door doesn't show without them.
+- The names of textures in kind 10 can be empty.
+- A block without any height whose outline is only there and back, so it has two corners, is a thin black line on the plan. 5,000 of them opened. No other record is only a line: "Insert transparency" keeps only the name of a file, guidelines are endless, and virtual walls take part in finding rooms.
+- A text of kind 9 is always level, whatever angle its font has.
+
 ## Open questions and notes
 
 - The other settings of roofs, stairs and dormers, and the settings of designed windows
 - Settings in versions before 5.04
 - u32 at 24, which grows with the drawing
-- Sections 1, 2, 11, 12, 24, 30, 31, 35, 43, 44, 54, 55 and 56
+- Sections 1, 2, 11, 12, 24, 30, 31, 35, 43, 44 and 55
 
 ## Sources
 
