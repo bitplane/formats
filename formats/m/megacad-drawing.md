@@ -110,6 +110,22 @@ The rest of the file is one record after another.
 | 4 | u8 layer |
 | 5 | u8 group number |
 
+A line of width n is 2n − 1 dots wide on the screen. Style 1 is solid. The dashes and gaps of the others are, in dots on the screen or quarters of a millimetre in a plot:
+
+| Style | Dashes and gaps | Style | Dashes and gaps |
+|---|---|---|---|
+| 2 | 4 4 | 9 | 3 1 2 1 4 1 2 2 |
+| 3 | 8 8 | 10 | 3 1 |
+| 4 | 9 3 1 3 | 11 | 1 3 |
+| 5 | 1 7 | 12 | 2 6 |
+| 6 | 8 2 1 2 1 2 | 13 | 3 5 |
+| 7 | 7 3 3 3 | 14 | 6 2 |
+| 8 | 1 1 | | |
+
+**Keep a record small if you write one.** MegaCAD 1.5 Lt opens outlines of 2000 points and sets of 1000 lines. With 2700 points, or 2000 lines, it shows them but the letters in the next drawings are damaged, and it can crash later. Its own biggest set has 895 lines.
+
+Layers that are switched off are still drawn when a file is opened, until the next time that the program draws everything.
+
 An object is in one layer and one group. That byte is all there is of a group.
 
 In versions 8 to 11 the data starts at 6. In version 12 there are 2 more bytes first, except in types 13 and 21.
@@ -179,9 +195,24 @@ The texts are such as `105`, `H7` or `112`, `±0.1`. The sign for a diameter is 
 
 **Show the stored text, and take the size from the points.** The number is stored as text and as a value, and neither has a link to the shape. After a drawing was made twice as large, a dimension of 80 mm still said 40. The same happens to a part that is placed as a symbol with a scale. The scale is in the symbol's record, so the real size of such a part can be worked out. One drawing in mm has 634 dimensions in symbols placed at 0.4, and 625 of them are 0.4 of their number. The other nine are at 0.8, probably details drawn twice as large. 56 loose ones in the same drawing are at 0.4 too, with nothing that tells why. In the found files a number can also be typed over, such as `ca. 1600` for 1585.5. The fourth of the switches has a bit for that, 40 in version 11 and 02 in 8 to 10, in hexadecimal. Without the bit the text fits the value in 4,933 of 5,165 dimensions. Of the other 232, 202 are in one drawing in metres, which writes sizes below 1 m in centimetres: 0.875 is `87` and a raised 5.
 
-By the notes from the program, the third switch has the kinds of the two arrow heads, three bits each: 1 filled, 2 hollow, 3 slash, 4 open, 5 circle, 6 bar.
+The six bytes of switches in version 11, found by changing them in files and opening those:
 
-Type 12 is used for labels with a pointer, such as the names and numbers of parts, for tolerances of form and place, such as `0.011` and `A`, and for the letter that marks a reference edge. The frame is made of letters FF.
+| Byte | Meaning |
+|---|---|
+| 0 | colour of the text in the low four bits |
+| 1 | where the text is, in the high four: above, below, or 80 in a gap in the line |
+| 2 | the kinds of the two heads, three bits each: 1 filled, 2 hollow, 3 slash, 4 open, 5 circle, 6 nothing, 7 a triangle with its base at the point |
+| 3 | 80 if the arrows are inside, 40 if the text was typed over. The low three bits: 0 everything, 1 only the first end, 2 only the second, 3 only the extension lines, 4 no extension lines |
+| 4 | 1 if type 11 has a pointer to its text, or type 12 a frame |
+| 5 | 0 |
+
+The numbers are hexadecimal. 30 in byte 3 and 40 in byte 2 do nothing that can be seen. With the arrows outside, each has a tail as long as the fifth size, and the line between them is there too.
+
+The first five sizes are the length and width of an arrow, the size of a slash, the radius of a circle and the length of a pointer. The sixth of the 12 numbers of the text isn't the line spacing here: it's how far the extension lines go past the dimension line, and 0 means 2/3.5 of the height of the text. A diameter or radius of type 11 whose text is further away has the two ends of the text as its third and fourth point. If they're the same point, the program draws a line under the text anyway.
+
+Raised digits stand between two FF in version 11, and are the letters D6 to DF before that.
+
+Type 12 is used for labels with a pointer, such as the names and numbers of parts, for tolerances of form and place, such as `0.011` and `A`, and for the letter that marks a reference edge. The frame is made of letters FF. Each takes the room of one letter and has an upright line in its middle, and the frame is two letters tall. The stored place is the middle of the first letter.
 
 **A DWG from the program has the number of a dimension only in its drawn block.** This was read in three drawings of a bush, written for AutoCAD 12 by MegaCAD 1.5 Lt. The records of all 16 dimensions have no text of their own. The sign for a diameter and the tolerances are only letters in the block as well, and the style of the dimension has its tolerances off and at 0. So a program that draws the block shows the same as MegaCAD, and one that measures again doesn't. MegaCAD's own converter measures again: the 40 over 80 mm comes back as `80.00`, and the tolerances are gone. A diameter of 16 with a pointer is written as a radius, with its two points 16 apart, and comes back as `R16.00`. The DXF has no dimensions at all, only blocks of lines and texts, and there the 40 stays.
 
@@ -203,11 +234,23 @@ The hatch has an outline of its own, with no link to the lines around it.
 
 ### Older files
 
-In files with `Vers`, the records begin at 444 and are as in version 9. In `struktur2` and `struktur3` the type is one byte, and it is followed by one more byte at the end of the 6. Type 0 has 14 bytes and only the handle point, and type 16 has 6 and nothing else. The type can have C0 added, which wasn't worked out. 16 of 19 such files were read to the end. The others are a `Struktur1` drawing, a `struktur3` with dimensions, and a `Struktur2` with a text.
+In files with `Vers`, the records begin at 444 and are as in version 9. All 19 older files were read to the end, and those that MegaCAD 1.5 Lt opens look the same as after it saved them as version 11.
+
+In `struktur2` and `struktur3` the records begin at 444 too. The type is one byte, and the 6 bytes before the data end with one that isn't used. Most records are as in version 9, except for these:
+
+| Type | What's different |
+|---|---|
+| 0 | 14 bytes, only the handle point |
+| 6 to 12 | three sizes, then the 12 numbers of the text at 50 without the last, three bytes of switches at 99, the lengths of three texts at 102, 104 and 106, the value at 108 and the texts at 112 |
+| 14 | 20 bytes. The lines follow as records of type 3 |
+| 15 | in version 2 there's the number of lines at 56, and no length |
+| 16 | 6 bytes and nothing else |
+
+`Struktur1` has its records from 36 on, and no settings. They have 26 bytes each for points, lines, circles and arcs. Type 6 is a dimension, upright if the lowest bit of the second byte is set: two points and where the line is. Its text comes after it at 76, up to a 0. Type 30 is a text, with the letters at 50. Three colours have another number: 1 is 4, 4 is 6, and 6 is 3 in newer files.
 
 ## Open questions and notes
 
-- Not known: most of the values in a placed symbol, the other switches of a dimension, some settings and the views in version 12
+- Not known: most of the values in a placed symbol, some settings and the views in version 12
 - The program can also keep many symbols in one library, `.mtl`, which starts with `MEGALIB`. It wasn't looked at
 - In some files the number of many loose dimensions doesn't fit the distance of their points, for example 1.5 times the number in 100 of 114. The parts were probably scaled after they were drawn
 - Versions after 12 were not seen
