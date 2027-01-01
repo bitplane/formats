@@ -123,7 +123,7 @@ Some twenty other kinds, among them stairs and materials, were not worked out.
 
 All 1,906 wall ends lie on a corner point. In 952 of 953 walls the list holds exactly the points that lie on the wall, so a wall knows every other wall that meets it, also in the middle.
 
-**Door and window:** f64 distance of the middle from the start of the wall at 6, f64 width at 14, u16 height of the top at 30 and of the bottom at 32. They belong to the last wall before them. All 657 lie within it. Doors have 60 bytes and windows 54, or 90 for both in the newer version. Shorter records of the same two kinds hold defaults.
+**Door and window:** f64 distance of the middle from the start of the wall at 6, f64 width at 14, u16 height of the top at 30 and of the bottom at 32. They belong to the last wall before them. All 657 lie within it. Doors have 60 bytes and windows 54, or 90 for both in the newer version. Shorter records of the same two kinds hold defaults. A door of 60 bytes also has these u16: at 46 whether its hinge is at the end of the wall and not its start, at 48 whether it opens to the right of the way from start to end, and at 50 its sort. That's 0 for a doorway, 1 hinged, 2 with two leaves, 3 sliding, 4 sliding into the wall, 5 folding and 6 a garage door.
 
 **Cabinet and other placed objects:** point, direction and width as for a wall, at 6, 24 and 40.
 

@@ -171,45 +171,9 @@ A wall is cut into parts where others meet it. A part has:
 | 2 f64 | height of its bottom and its top |
 | 24 bytes | not known |
 
-Left and right are as seen from the start of the wall. The four numbers at the ends differ because the faces are cut at a corner. The first two at the start are for the left and the right face, and the first two at the end for the right and the left. Together with the thickness they give the corners of the room in 98 of 100 cases. The other two are often the same and weren't understood.
+Left is the edge that the distance along the wall is for. At 0 degrees the door opens to the right of the way from the start of the wall to its end, and at 180 to the left. The frame starts at the face of the wall on the side that the door opens to, and goes inwards from there. So does a leaf that's shut.
 
-The top is the floor level plus the wall height of the storey, except where the user changed it. The bottom of a wall upstairs is often lower than its floor, so that it meets the wall below.
-
-A surface has a u32 of 4, 5 or 6 for its layout, 9, 65 or 70 bytes with the texture that weren't worked out, a u32 number, a name in 17 bytes, red, green, blue and a zero byte, and two u32. The names are `Interior`, `Exterior`, `Baseboard`, `Trim`, and later also `Wainscot`, `Chair rail` and `Frieze`. So each side of a wall has a colour of its own.
-
-### Door and window
-
-It stands in the record of its wall, and it goes with the wall.
-
-| Type | Meaning |
-|---|---|
-| | number, kind 12, 0 and the next place, as above |
-| u32 | 5, or 6 in files with 8, where 2 more bytes follow |
-| u32 | how far it stands open, in percent |
-| 2 bytes | 1, 0 |
-| pointer | its type |
-| f64 | distance along the wall |
-| f64 | distance across, from the line of the wall |
-| f64 | height of its bottom, counted from the ground floor and not from its own storey |
-| f64 | 0 or 180 degrees |
-| pointer | the wall |
-
-Then come surfaces, such as `Frame`, `Sash` and `Glass`.
-
-The distance along the wall is that of one edge. At 0 degrees the opening goes on from there, and at 180 it goes back. **For a door it is the outer edge of the frame**, so the middle is the distance, the width of the frame and half the width of the door. For a window the frame is part of its width. An entry door has the distance of its middle.
-
-The width of the frame is in the type and isn't always the same: 38.1 in 429 doors, and 40, 38 or 25.4 in 22. Eight of the plans made for this page have a door or window put at the same place. With the number from the type, the middle is 1493.77 in all of them, also in the one that was turned. In all plans, none of 576 pairs in the same wall overlap when they are read like this.
-
-A door's type has these f64, counted back from its end:
-
-| Bytes before the end | Meaning |
-|---|---|
-| 272 | width |
-| 264 | height |
-| 256 | depth of the frame |
-| 248 | width of the frame |
-
-The width and height of most windows begin 104 bytes before the end, with 116, 108 and 88 for the kinds 2, 8 and 9. The side of the hinge is in the type as well: the byte 296 before the end is 0 for a left swing and 1 for a right one, in all 82 types with a swing in their name.
+On the plan a hinged door is always drawn wide open, whatever it says in percent. A folding one has each leaf in three parts at 45 degrees, a garage door is a rectangle that comes 304.8 out of the wall, and a sliding glass one is two panes that overlap. This is from version 7, with the types in its own library and with plans that were made for it. How it draws the sorts 8 and 9 wasn't seen.
 
 ### Room
 
