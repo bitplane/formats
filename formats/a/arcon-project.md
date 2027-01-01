@@ -167,7 +167,22 @@ Each has a head of 12 bytes, u32 12, 0 and a number that is 3 for windows and 2 
 | 0 | u32 | length: 86, 90, 142, 394 or 470 |
 | 12 | 2 × f32 | x and y |
 
-In a record of 394 bytes there is also the number of the storey at 8, width and height as f32 at 72, and the height above the floor as f32 at 142.
+In a record of 394 bytes there is more:
+
+| In a door of 394 bytes | Type | Meaning |
+|---|---|---|
+| 8 | u32 | number of the storey |
+| 64, 68 | 2 × f32 | how far the left and the right leaf are open, in radians |
+| 72, 76 | 2 × f32 | width and height |
+| 80 | u8 | 1 if it opens outwards |
+| 81 | u8 | 1 if the hinge is at the other end |
+| 86 | u32 | own number |
+| 142 | f32 | height above the floor |
+| 406 | 2 × u32 | lengths of the two names that follow at 418, with their zeros. The second is 0 if there's only one |
+
+The names are of library files, first the frame and then the leaf, such as `aztr01.aco` and `azt01.aco`.
+
+With 0 at 80 and 81, a door in an outer wall opens to the inside, and its hinge is at the left end as seen from outside. Which way the wall was drawn doesn't matter. Outer walls are the ones with the outside on one side of them, going by all the walls that are joined together. A wall can be an outer one for only part of its length. In a wall with rooms on both sides, or with none, the door opens to the left of the way from the start of the wall to its end, with the hinge at the end that's nearer to the start. With 1 at 80 it's turned half round, so the hinge is at the other end as well. 1 at 81 then moves only the hinge.
 
 | In a window | Type | Meaning |
 |---|---|---|
@@ -228,7 +243,8 @@ These were found by opening changed and made files in version 5.04.
 - It warns that a project is corrupted if any of the sums is wrong. After that it may not open anything else until it's started again.
 - New walls are simplest with exactly four sides that go all the way round, 0 for the walls that meet there, 0 at 24 and 139, and 1 in each of the three u32 at 91. The program then joins the corners and cuts the sides where other walls meet them. With more sides, or with an open line of them, walls are missing or crooked. If a wall is taken out, the places in the sides of all the others are wrong, and some of them don't show.
 - A room only keeps its name if the sides round it have its number at 8. If they don't, it's called "Room 1" and so on.
-- A designed window needs no names of library files. A door doesn't show without them.
+- A designed window needs no names of library files. A door does. If the file of the frame isn't there, there's no door and no hole. If only the one of the leaf isn't there, there's a frame in a hole. There's no message, and a door without its frame is gone when the project is saved again.
+- Doors and cutouts where another wall joins theirs are left out, and are gone when the project is saved again.
 - The names of textures in kind 10 can be empty.
 - A block without any height whose outline is only there and back, so it has two corners, is a thin black line on the plan. 5,000 of them opened. No other record is only a line: "Insert transparency" keeps only the name of a file, guidelines are endless, and virtual walls take part in finding rooms.
 - A text of kind 9 is always level, whatever angle its font has.
