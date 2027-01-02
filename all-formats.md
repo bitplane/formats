@@ -1,6 +1,6 @@
 # All formats
 
-6640 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+6641 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -465,6 +465,7 @@
 | ?1988 | [Atari ST ColorSTar / MonoSTar](formats/a/atari-st-colorstar-monostar.md) | bil obj | raster | open tool |
 | 1988 | [AVATAR](formats/a/avatar.md) | avt | text or character art | open tool |
 | <=1988 | [Bakutoushi Patton-kun packed tiles](formats/p/patton-kun-rle-tiles.md) |  | raster, game graphics, sprite or bitmap font | original software |
+| ~1988 | [BeckerCAD drawing](formats/b/beckercad-drawing.md) | cad sym | vector | open tool |
 | <=1988 | [Bradford font (BF2)](formats/b/bradford-font.md) | bf2 | game graphics, sprite or bitmap font | original software |
 | 1988 | [BUFR](formats/b/bufr.md) | bufr | scientific or geospatial | open tool |
 | <=1988 | [Captain Comic image](formats/c/captain-comic-image.md) | ega | raster, game graphics, sprite or bitmap font | open tool |
@@ -616,7 +617,7 @@
 | <=1989 | [Dreams drawing](formats/d/dreams-drawing.md) |  | vector | nothing found |
 | <=1989 | [DTIF](formats/d/dtif.md) | dtif | document, catalogue or container | original software |
 | 1989 | [Dungeon Master champion portrait (CMP)](formats/d/dungeon-master-portrait.md) | cmp | raster, game graphics, sprite or bitmap font | open tool |
-| ~1989 | [DynaCADD](formats/d/dynacadd.md) | dpt prt def fnt | vector, 3D model or scene | original software |
+| ~1989 | [DynaCADD](formats/d/dynacadd.md) | dpt prt fig dwg def fnt | vector, 3D model or scene | open tool |
 | <=1989 | [Dynamix pictures (BMP, SCR)](formats/d/dynamix-bmp.md) | bmp scr blk map | raster, game graphics, sprite or bitmap font | open tool |
 | <=1989 | [ECAT 6](formats/e/ecat6.md) | img | scientific or geospatial | open tool |
 | 1989 | [Everex Everfax](formats/e/everex-everfax.md) | fax efx ef3 | fax or scanned page | closed program only |
@@ -7310,6 +7311,7 @@
 - BC MOEP: see [MOEP map file](formats/b/bc-moep.md)
 - BC4: see [DirectDraw Surface](formats/d/directdraw-surface.md)
 - BC5: see [DirectDraw Surface](formats/d/directdraw-surface.md)
+- BCAD: see [BeckerCAD drawing](formats/b/beckercad-drawing.md)
 - BCD: see [Cosmi Business Card Maker (BCD)](formats/c/cosmi-business-card-maker.md)
 - BCF: see [ASCII and Binary Color Format](formats/a/ascii-binary-color-format.md)
 - BCF: see [Bruker composite file](formats/b/bruker-bcf.md)
