@@ -42,6 +42,7 @@ Files start with `00 08`: a word whose top five bits are the kind of the first r
 
 | Program | What it does |
 |---|---|
+| [oldcad](https://github.com/bitplane/oldcad) (Python) | reads and writes drawings of version 5.3 and its libraries, and turns them into other formats |
 | vcadview (runs in a web browser, 2026) | shows and converts drawings; its author says it was written with the help of AI; tried on 3,007 drawings of versions 5.2 to 7.0 |
 
 vcadview was not run for this page.
@@ -132,6 +133,29 @@ From drawings made in version 5.3:
 - A regular polygon is an ellipse record with 0x80000000 plus the number of sides at offset 112. An arc that runs clockwise has 0x40000000 there.
 - A dimension is two records: the lines, then a text with the number. Nothing links them.
 - A point (u, v) of a symbol lands at the symbol's x and y plus (scale x × u, scale y × v) turned by the rotation. A mirrored symbol has a negative y scale and half a turn added.
+
+### What version 5.3 shows
+
+Measured on its screen, with the settings that a new drawing has. The sizes are 8-byte floating-point numbers in the drawing's unit, whatever that is, so the marks grow and shrink with the window:
+
+| Offset in the file | Size of | Usual value |
+|---|---|---|
+| 0x1B0 | an arrowhead | 0.15625 |
+| 0x1B8 | half its angle, in radians | 0.13963 |
+| 0x1C8 | one step of line width | 0.015625 |
+| 0x1D8 | each arm of a cross | 0.125 |
+| 0x1E0 | each half of a slash, along its slope | 0.0625 |
+| 0x1E8 | the gap before an extension line, and how far it goes past the dimension line | 0.0625 |
+| 0x1F0 | the line outside the extension lines | 0.25 |
+
+- Line width 1 is a thin line, and each number after it adds a step. Width 0 floods the screen.
+- Dashes are 16 dots of the screen long in all, however far the window is zoomed in. In dots, drawn and then not: style 2 is 4 4, 3 is 6 2, 4 is 13 1 1 1, 5 is 10 2 2 2, 6 is 6 2 2 2 2 2, 7 is 1 7 and 8 is 1 3. Style 9 is solid again like style 1, and so on.
+- Colour 0 is black and can't be seen. 1 to 15 are white, red, green, blue, cyan, magenta, yellow, `555500`, `AA5500`, `00AA55`, `5500FF`, `AAAAAA`, `550055`, `AA0000` and `550000`, and 16 is white again.
+- Fonts 1 to 3 are square letters, outlined letters and slanted ones. A letter takes up 1.5 times its width, with the gap after it. In other fonts, and for characters from 128 on, it shows question marks.
+- It opens a drawing with 4,000 objects, 100 symbols and about 1,495 records inside symbols as it's installed. With more symbols it says how many its work library needs, and with many more objects it shows nothing. The setup program has those numbers.
+- Opening and saving a drawing changes only byte 14, and sometimes the last digit of a window.
+
+The Macintosh version has the same records with the high byte first and the bit fields from the other end. There, the numbers of a placed symbol start at byte 92 and not 91.
 
 ### Symbol libraries
 
