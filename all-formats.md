@@ -174,7 +174,7 @@
 | <=1984 | [Winnie the Pooh and Mickey's Space Adventure picture](formats/w/winnie-the-pooh-picture.md) | pic ooo | vector, game graphics, sprite or bitmap font | open tool |
 | 1985 | [ACR-NEMA 1.0 / 2.0](formats/a/acr-nema-1-0-2-0.md) | acr ima | scientific or geospatial | open tool |
 | 1985 | [Advanced Art Studio](formats/a/advanced-art-studio.md) | ocp scr win pal | raster | open tool |
-| 1985 | [Aegis Draw (Amiga)](formats/a/aegis-draw.md) | draw1 drawing | vector | original software |
+| 1985 | [Aegis Draw (Amiga)](formats/a/aegis-draw.md) | draw1 drawing part | vector | open tool |
 | 1985 | [Amiga BASIC shape](formats/a/amiga-basic-shape.md) | shp | raster, game graphics, sprite or bitmap font | open tool |
 | ~1985 | [Amiga bitmap font (strike)](formats/a/amiga-bitmap-font.md) | font | game graphics, sprite or bitmap font | open tool |
 | 1985 | [Amiga Workbench icon](formats/a/amiga-workbench-icon.md) | info | icon or cursor | library |
