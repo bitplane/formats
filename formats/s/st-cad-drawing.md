@@ -86,13 +86,13 @@ Numbers have the high byte first. A float has 4 bytes. Lengths are millimetres i
 | 4 | mostly 0; in two files a time a few seconds after the first |
 | 4 | when it was last saved |
 | 4 | number of objects |
-| 4, 4 | floats: the origin, in millimetres from the lower left corner of the sheet, mostly 0, 0 |
+| 4, 4 | floats: the origin, in millimetres from the lower left corner of the sheet, mostly 0, 0. Places in the file are always from the corner of the sheet, and the program shows them from the origin |
 | 4 | number of objects that were selected when it was saved |
 | 4, 4 | floats: width and height of the sheet in millimetres |
-| 2 | size of the sheet: 0 to 4 for A0 to A4, 6 for a free size. 5 is probably A5 |
+| 2 | size of the sheet: 0 to 4 for A0 to A4, 6 for a free size. 5 for A5 |
 | 2 | 0 upright, 1 on its side, 2 for a free size |
 | 4 | float: scale. 0.5 is 1:2 |
-| 2 | unit: 0 millimetres, 1 centimetres, 5 inches. 2 to 4 are probably dm, m and km |
+| 2 | unit: 0 millimetres, 1 centimetres, 5 inches. 2 decimetres, 3 metres, and 4 is probably kilometres |
 | 2 | not known, always 0 |
 | 2, 2 | decimals of lengths, and the way to write them: 0 decimal |
 | 2, 2 | the same for angles |
@@ -126,15 +126,15 @@ The settings:
 | 4 | float: angle of the snap |
 | 4, 4 | floats: spacing of the snap |
 
-Colours of pens: 0 white, 1 black, 2 red, 3 green, 4 blue, 5 cyan, 6 yellow, 7 magenta, 8 grey, 9 dark grey, 10 to 15 darker colours.
+Colours of pens: 0 white, 1 black, 2 red, 3 green, 4 blue, 5 cyan, 6 yellow, 7 magenta, 8 grey, 9 dark grey, 10 to 15 pale versions of 2 to 7. These are the colours on the screen: the "colour in the output" of a pen changes nothing there.
 
 **Versions 0095 to 0101:**
 
 | Size | Meaning |
 |---|---|
 | texts | the names of 256 layers. Most are empty |
-| 44 | settings |
-| 13 | settings |
+| 45 | settings, the same as in version 0110 |
+| 12 | switches |
 | 256 | a byte for each layer: mostly 8, 1 for a few in use |
 
 ### Objects
@@ -191,6 +191,19 @@ Many things that can be drawn aren't kept as such:
 
 A dimension has no lines or arrows of its own in the file. The program draws them.
 
+### What the program draws
+
+Seen on the screen of version 1.63, in an emulator that showed all text level and left out the crosses and squares of points.
+
+- **Dashes** are lengths in the drawing, and not on the paper, whatever the scale or the zoom. Lines and gaps in millimetres: style 2 has 10, 1.25, 1.25, 1.25; 3 has 3, 4; 4 has 5, 1.25; 5 has 10, 1.25, 1.25, 1.25, 1.25, 1.25; 6 has 1, 2
+- **Lines** are all thin on the screen, whatever their pen's width
+- **A filled area** is its pen's colour on that many 256ths of its dots, and white between them, so it hides what's behind it even with strength 0. 255 is solid
+- **Extension lines** start at the measured point and go 2 mm past the dimension line, on paper. An angle whose line is nearer to its centre than the points has them go 2 mm inwards. An end of the kind "none" has no extension line either
+- **Arrows** are thin triangles, 0.7 of the height of the numbers long and 0.2 wide. An arrow outside has a tail of 4 mm. A dot is a circle with a radius of 0.09 of that height
+- **Numbers** have a decimal comma, and with a unit end in " mm", " cm", " dm", " m" or "in.". Style of dimensions 1 puts them above the line and 2 in a gap of it
+- **A radius** whose first end is "none" has a line from the centre. Otherwise only the pointer line is drawn
+- **A font that isn't there** gives one message when a file is opened, and the system's font is used
+
 ### Symbol library
 
 | Size | Meaning |
@@ -217,7 +230,8 @@ The objects keep the coordinates of the drawing they came from. To place a symbo
 - The numbers of the format do not match those of the program: 0110 and 1.03 are close, but no list was found
 - The u32 between the two dates and the u16 after the unit are always 0 or nearly so, and not known
 - Types 8, 13 and 14 were not seen. No command that was tried in version 1.63 writes them
-- Settings of versions before 0110 were not worked out
+- The switches after the settings are only partly known, in any version
+- Without a registration, version 1.63 opens files with up to 200 objects
 
 ## Sources
 
