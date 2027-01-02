@@ -5344,7 +5344,7 @@
 |  | [CalComp raster format (CCRF)](formats/c/calcomp-raster-format.md) | crf ccrf prn | raster | nothing found |
 |  | [Calculus EZ-Fax page](formats/c/calculus-ez-fax.md) | 001 exf | fax or scanned page | closed program only |
 |  | [Cameca SIMS image (IM)](formats/c/cameca-sims-im.md) | im | scientific or geospatial | open tool |
-|  | [Campus CAD drawing](formats/c/campus-cad-drawing.md) | cad dra sym | vector | closed program only |
+|  | [Campus CAD drawing](formats/c/campus-cad-drawing.md) | cad dra tdr plt tpl sym tsy | vector | open tool |
 |  | [Candy Soft BMPRLE picture](formats/c/candy-soft-bmprle.md) | bmp | raster | open tool |
 |  | [Candy Soft EPF picture](formats/c/candy-soft-epf.md) | epf | raster | open tool |
 |  | [Canon CAPT printer data](formats/c/canon-capt.md) |  | raster | open tool |
@@ -12869,6 +12869,7 @@
 - Talisman ANI: see [Talisman animation](formats/t/talisman-animation.md)
 - Taxman's Retro Engine Sprite info: see [Retro Engine animation](formats/r/retro-engine-animation.md)
 - TechSmith Screen Codec 2: see [TechSmith Screen Capture Codec](formats/t/techsmith-screen-codec.md)
+- Technobox Drafter: see [Campus CAD drawing](formats/c/campus-cad-drawing.md)
 - Tecplot ASCII data: see [Tecplot text file](formats/t/tecplot-ascii.md)
 - TeeChart Office graphics data: see [TeeChart chart](formats/t/teechart-tee.md)
 - Teen Agent graphics: see [Teenagent graphics](formats/t/teenagent-graphics.md)
