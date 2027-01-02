@@ -3,7 +3,7 @@ id: dynacadd
 name: "DynaCADD"
 also_known_as: ["DynaCADD part", "DEF"]
 kinds: ["vector", "3D model or scene"]
-extensions: ["dpt", "prt", "def", "fnt"]
+extensions: ["dpt", "prt", "fig", "dwg", "def", "fnt"]
 mime_types: []
 platforms: ["Atari ST", "Amiga", "DOS"]
 developers: ["Ditek International"]
@@ -15,7 +15,7 @@ registry_ids:
   wikidata: []
   loc: []
   dexvert: ["dynaCADDPart", "dynaCADDVectorFont"]
-opened_by: "original software"
+opened_by: "open tool"
 status: researched
 needs: ["date"]
 ---
@@ -28,9 +28,10 @@ The drawing files, called parts, of DynaCADD, a 2D and 3D CAD program by Ditek I
 
 | Kind | Extension | How it starts |
 |---|---|---|
-| Part | `.dpt`, `.prt` | `DYNACADD` and a version, such as `DYNACADD2.0` |
+| Part, sheet, figure | `.prt`, `.dpt`, `.fig` | `DYNACADD` and a version: `DYNACADD2.0` from the Atari, `DYNACADD200` from the Amiga |
+| Settings of a sheet | `.dwg` | nothing to go by. Version 2 on the Atari has 21,262 bytes that start with `00 C8`, or 21,166 without the colours. The Amiga has 19,704 or 19,608 |
 | Font | `.fnt` | `DYNAVECTFNT` and a zero byte |
-| DEF | `.def` | text |
+| DEF | `.def` | the text `*** DynaCADD Exchange File`, then the version |
 
 TrID also knows drawings by the names `DynaCADD Drawing` (`.dwg`, versions 1.8 and 2.0), which are not AutoCAD files, and a newer kind for Windows (`.prw`).
 
@@ -45,13 +46,13 @@ DEF is at version 3.0 in the manual of 1992.
 
 ## What opens it
 
-No open reader was found.
-
 | Program | What it does |
 |---|---|
 | DynaCADD (Atari, Amiga, DOS; closed) | the original program. Imports and exports DXF and DEF ([manual](https://archive.org/details/DynaCADD_1992_Ditek_International), appendix A) |
 
-The program was not run for this page.
+| [oldcad](https://github.com/bitplane/oldcad) | reads and writes version 2 of all of these but the fonts |
+
+Programs run for this page: 2.04.06 for the Atari ST, which opened DEF files made from this description. Its native files and those of the Amiga version were compared.
 
 ## Documentation
 
@@ -65,6 +66,8 @@ The program was not run for this page.
 ## Original software
 
 - Demo of version 2.04 for the Amiga, on Fred Fish's library disks 603 to 605. It does everything but save and export ([catalogue entry](https://discmaster.textfiles.com/view/12730/GoldFishApril1994_CD1.img/bbs/d6xx/d604/dynacadd.lha.pi)). Version 1.84 is on disks 434 and 435
+
+- Parts and DEF files that were made for testing, from both the Atari and the Amiga, are with [oldcad](https://github.com/bitplane/oldcad/tree/master/tests/data)
 
 ## Related formats
 
@@ -96,64 +99,125 @@ Flat objects in 3D also have the angles of the plane they lie in.
 | Planes, views, saved windows | 16, 4, 16 |
 | Characters in a text | 800 |
 
+These were seen in the Atari program, and aren't in the manual:
+
+- A file has to set `Color`, as an object without one gets the colour of the paper.
+- Places are measured from the sheet's origin. What a window shows is moved by its origin and by its scroll, and the program adds the sheet's origin to both of those, so a model in a window is moved by that twice.
+- It shows every layer after an import, also those that are off in the file.
+- Letters past 127 are in the character set of the computer, with `%%c` for ø, `%%d` for ° and `%%p` for ±, and `%%` and three digits for any code. Lines end in CR LF on the Atari and in LF on the Amiga.
+- An export has the groups after everything else, and lists only the views that are on.
+
 There is nothing for dimensions, hatching or symbols. The manual says that hatching is stored as a group of lines.
 
 ### Parts
 
-No description was found. This was worked out from the 54 samples on DiscMaster, 48 of version 2.0 and 6 of version 1.5. All were read to the last byte, 67,000 objects in all. Nine of the 2D parts and both of the parts with 3D objects were drawn, and they look right. The program was not run.
+A part is a `.prt` file with what's in space, and a folder of the same name with its sheets. Each sheet is a `.dpt` with its flat objects and a `.dwg` with its settings. A figure (`.fig`) has the same layout as those two.
 
-Numbers have the high byte first. A float has 8 bytes in version 2.0, and in version 1.5 it has 10, the 80-bit kind: sign and exponent in 2 bytes, then 8 bytes with the leading 1 written out. Below, "float" means the kind of the version.
+Numbers have the high byte first. A float has 8 bytes in version 2, and in version 1.5 it has 10, the 80-bit kind: sign and exponent in 2 bytes, then 8 bytes with the leading 1 written out. Lengths are in inches, whatever the unit of the drawing is, and angles in radians. Flat objects are measured from the corner of the sheet, before the drawing's scale.
 
-The records begin at 35 in version 2.0 and at 42 in version 1.5. They follow each other without gaps, at odd addresses too, until a kind of `FFFF`.
+The records begin at 35 in version 2 on the Atari, at 36 on the Amiga and at 42 in version 1.5. They follow each other without gaps, at odd addresses too, until a kind of `FFFF`.
 
 | In a record | Size | Contents |
 |---|---|---|
 | kind | 2 | see below |
-| length | 2 | only in texts: the number of characters, with a zero at the end |
-| links | 8 | two addresses from the memory of the program. Skip them |
+| count | 2 | only in texts and free curves: the characters with a zero at the end, or the pairs of numbers |
+| links | 8 | only on the Atari: two addresses from the memory of the program |
 | properties | 12 | see the next table |
 | numbers | | by kind |
 
 | Property | Meaning |
 |---|---|
-| 0 | the kind again |
+| 0 | the kind again, modulo 256 |
 | 1 | layer |
-| 2 | colour, 1 to 15 |
+| 2 | colour, 0 to 15, where 0 is the paper |
 | 3 | line style, 0 to 63 |
-| 4 | weight, 0 to 2 |
-| 5 to 7 | 80, then a u16: 1 in 2D objects, 2 or 30 in 3D objects |
-| 8, 9 | junk |
-| 10 | u16, number of the group, 0 for none |
-
-Which of the bytes 1, 3 and 4 is the layer, the style and the weight comes from their ranges in the DEF format, and wasn't seen on a screen.
+| 4 | weight, 0 to 2, for lines of 1 to 3 dots |
+| 5 | 80, and 40 more if the object is hidden |
+| 6 | a bit for each view that it's left out of |
+| 7 | 1 in 2D. In 3D, bits 1 to 4 for the views where it's inside the window |
+| 8 to 11 | on the Atari two junk bytes and then a u16 with the number of the group, or 0. On the Amiga the group comes first |
 
 | Kind | Object | Floats |
 |---|---|---|
 | 1 | point | 2 |
 | 2 | line | 4: both ends |
-| 3, 4 | circle, arc | 7: centre, radius along x and y, turn, start and end angle |
+| 3, 4 | circle, arc | 7: centre, two radii, turn, start and end angle |
 | 6, 7 | ellipse, part of an ellipse | the same |
 | 8 | text | see below |
-| 11 | filled area | 8: four corners |
-| 102 | 3D line | 6 for both ends, then 4 for each of four views |
-| 103, 104 | 3D circle, arc | 11: centre, two radii, turn, start and end angle, three angles of its plane. Then 7 for each of four views |
+| 9, 10 | B-spline, Bézier curve | the count again as u16, then that many pairs. The last pair is the length of the lines between the points, and 0 |
+| 11 | filled area | 8: four corners, where a triangle has the last one twice |
+| 101 | 3D point | 3, then 2 for each of four views |
+| 102 | 3D line | 6, then 4 for each view |
+| 103, 104, 106, 107 | 3D circle, arc, ellipse, part of an ellipse | 11: centre, two radii, turn, start and end angle, three angles of its plane. Then 7 for each view |
 | 108 | 3D text | see below |
+| 109, 110 | 3D B-spline, Bézier curve | the count again, three for each point, then the pairs of a 2D one for each view |
+| 111 | face | 12: four corners |
 
-Angles are in radians, anticlockwise.
+**Four views.** The numbers for each view are the object as it was last seen there. A reader doesn't need them.
 
-A **text** has 6 floats: place, width and height of a letter, slant, turn. Then u16 0 or 1, one float, u16 0, and 10 bytes for the name of the font, such as `LEROY_R`. Then 8 floats for the corners of its box, the length again as u16, the characters, and as many bytes of junk. In all 678 texts the box has the height and the turn that the numbers say. A 3D text has 200 bytes in version 2.0 between the properties and the characters: 9 floats that begin with the place, 12 bytes, the font and the box, and ends in the same way.
+**Planes.** The three angles are about z, x and y, in that order. With counterclockwise rotations Rx, Ry and Rz, a point on a plane goes to `Ry(y) Rz(z) Rx(-x) p`, and a view shows a point of the model at `Rx(x) Rz(-z) Ry(-y) p`. These were checked against the numbers that the program keeps for each view.
 
-**Four views.** A 3D object also keeps its picture as it looks in each of four views, as a flat object in the coordinates of the screen. For the lines of `TUTOR3D.PRT` one simple rule for each view turns the 3D ends into the flat ones without any difference: from above, from the front, from the side, and at an angle. A view that isn't used holds junk, as in `3D_SHOW.PRT`. A reader needs only the 3D numbers.
+**Curves.** A Bézier curve is one curve of whatever degree its number of points gives. A B-spline is the uniform cubic one over its points P0 to Pn, with 2P0 - P1 in front and Pn twice more behind: that fits the drawn curves to 0.006 mm.
 
-**Dimensions** are a group of lines, two filled areas for the arrows and a text, or the same without a group. Hatching is lines.
+A **text** has 6 floats: place, width and height of a letter, slant, turn. Then, on the Atari:
 
-A 3D part is a `.prt` file, and has a folder with the same name for its drawings, which are `.dpt` files.
+| Size | Contents |
+|---|---|
+| u16 | spacing: 0 the same for each letter, 1 proportional, 2 kerned |
+| float | extra space. It counts twice between two letters |
+| u16 | 0 |
+| 10 | name of the font, such as `LEROY_R` |
+| 8 floats | corners of a box round it, from the first line of the first letter to the last line of the last one |
+| u16 | the count again |
+| count | the characters and a zero |
+| count | junk |
+
+On the Amiga the box comes before the spacing and the font, and there's one more byte at the end. A 3D text starts with 3 floats for its place and 3 for its plane, and its box has 12 floats, with another for each view.
+
+With equal spacing, letters are 1.4436 widths apart. Each letter of `LEROY_R` is in the middle of that.
+
+**Dimensions** are a group of lines, two filled areas for the arrows and a text, or the same without a group. Hatching is a group of lines. An inserted figure is a group too.
+
+### Settings of a sheet
+
+The `.dwg` has a fixed size. Places here are for version 2 on the Atari; on the Amiga everything after a point is some bytes earlier. Lengths are floats in inches.
+
+| Place | Amiga | Contents |
+|---|---|---|
+| 38 | same | u16 for each of four windows: the number of its plane |
+| 46 | same | 6 floats for each window: its two corners, and where the model's origin is on the sheet |
+| 238 | same | zoom of each window |
+| 270 | same | 3 angles for each window |
+| 366 | same | scale of each window |
+| 398 | same | 2 floats for each: how far it's scrolled, with the sheet's origin added |
+| 462 | same | whether each window is on, as u16. One byte on the Amiga |
+| 470 | -4 | names of 16 planes, 9 bytes each |
+| 624 | -4 | 3 angles for each plane |
+| 1032 | -4 | 3 floats for each: how far it's moved |
+| 1440 | -4 | names of 16 saved pictures, 9 bytes each |
+| 1584 | -4 | 4 floats for each, the corners of a box |
+| 2096 | -4 | origin of the sheet |
+| 2220 | -20 | u16 unit, as in DEF |
+| 2222 | -20 | width and height of the sheet |
+| 2238 | -20 | scale of the drawing |
+| 2246 | -20 | what the screen shows, as the corners of a box on paper |
+| 2278 | -20 | the last 10 of those, without the scale: 10 left sides, 10 bottoms, 10 rights, 10 tops |
+| 2602 | -24 | how many units there are in an inch |
+| 2746 | -38 | u16 active layer |
+| 2844 | -54 | scale of line styles |
+| 2852 | -54 | 64 line styles of 170 bytes: name (32), u16 number of runs, u16 number of dots, lengths of runs from 34, on or off for each from 98, scale at 162 |
+| 13732 | -54 | names of 256 layers, 18 bytes each |
+| 18340 | -54 | for each layer, whether it's locked |
+| 18596 | -54 | whether it shows |
+| 18852 | -54 | its colour, then 256 styles and 256 weights |
+| 19622 | -54 | colours: three u16 up to 1000 for each of 16. On the Amiga one u16 `0RGB` for each. Older files end before these |
+
+The dots of a line style are one inch long on paper, times the style's scale and the scale of all styles. The program stretches them so that a whole number fits a line or circle, and a line that's shorter than one is solid. B-splines and Bézier curves are always solid.
 
 ## Open questions and notes
 
-- B-splines and Bézier curves, which DEF has, aren't in the samples. Kinds 5, 9, 10 and 12 were not seen
-- The float after the first numbers of a text, 0 or 1/720
-- `.dwg` drawings, which lie beside many of the parts on DiscMaster, were not looked at
+- Two bytes in a text that are always 0, and some of the settings in a `.dwg`
+- Version 1.5 of the `.dwg` was not looked at
 - Many of the parts are dated 19 November 1985, which looks like an unset clock
 
 ## Sources
