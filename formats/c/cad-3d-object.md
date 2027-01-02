@@ -130,7 +130,15 @@ A coordinate has three bytes of fraction, then a byte with the sign in bit 7 and
 
 Colours 1 to 7 are the shades of the first colour and 8 to 14 those of the second. It is the brightest shade that the face can get. Which two colours they are isn't in the file; the program starts with red and blue. The light from all sides and the camera aren't there either.
 
+If no side of any triangle of an object is shown, the program gives them all to it when it opens the file, and saves it so. An object where only some triangles have none keeps them.
+
+The program opens files with triangles that don't close, such as a flat drawing made of thin strips.
+
 Three of the four found files have bytes `1A` after the last object, up to a multiple of 128, and the fourth has 18 of them. They are probably from sending the files by modem.
+
+Shade s of the first colour is s × `100` in the computer's own colours and that of the second is s × `001`, with the red and blue that the program starts with.
+
+When a file is opened, the camera stands at the right, on the side of +x, and looks at the middle with z up and y to the right. At zoom 200 and perspective 350, a point is at y × k and z × k dots from the middle of the window, with k = 1400 / (450 - x). That was measured on 34 screens, and is right to a dot or two. Triangles are painted from the furthest to the nearest, each as a whole, so a thin one just in front of a big one can be hidden. 3 units between them was enough in nearly all cases.
 
 A solid that was joined or cut has no record of its parts, only its faces keep the colours of the objects that they came from. The program moves one object by 0.005 in each direction before a join, and rounds the result to hundredths. So a cut solid can have very thin faces, and sides that don't quite meet.
 
@@ -145,7 +153,7 @@ The program also saves a list of pictures, with no fixed extension. It is the fi
 | 4 | 16 colours, `0RGB` |
 | 36 | the pictures. Each is a zero byte and then its triangles. `FF` ends the file |
 
-A triangle is a byte 3, a byte with the sides in the upper half and the colour in the lower one, and x and y of four corners, where the last is the first again. If it isn't drawn as wires, the smallest and the largest y come before the corners.
+A triangle is a byte 3, a byte with the sides in the upper half and the colour in the lower one, and x and y of four corners, where the last is the first again. If it isn't drawn as wires, the smallest and the largest y come before the corners. The colour is a place in the list of 16. With hidden lines it's 0 and the lines are white. In black and white it's how dark the pattern is, from 1 to 14, and wires have 1.
 
 ## Open questions and notes
 
