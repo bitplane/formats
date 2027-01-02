@@ -1,6 +1,6 @@
 # All formats
 
-6641 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
+6642 formats, oldest first. Built by `tools/check.py`; don't edit by hand.
 
 | Year | Format | Extensions | Kind | Opened by |
 |---|---|---|---|---|
@@ -504,6 +504,7 @@
 | 1988 | [Instant Graphics and Sound](formats/i/instant-graphics-and-sound.md) | ig igs | vector | original software |
 | <=1988 | [InterFont font](formats/i/interfont-font.md) | if | font, vector | original software |
 | <=1988 | [IRAF OIF image](formats/i/iraf-imh.md) | imh pix | raster, scientific or geospatial | open tool |
+| <=1988 | [JIL2D drawing](formats/j/jil2d.md) | dwg fig fnt lib | vector | open tool |
 | <=1988 | [Jovian Logic VI](formats/j/jovian-logic-vi.md) | vi | raster | open tool |
 | <=1988 | [Kings of the Beach font](formats/k/kings-of-the-beach-font.md) | fnt | game graphics, sprite or bitmap font | open tool |
 | <=1988 | [Kings of the Beach PAK](formats/k/kings-of-the-beach-pak.md) | pak | raster, game graphics, sprite or bitmap font | open tool |
@@ -9828,6 +9829,9 @@
 - JIA: see [Digital Photo Navigator album](formats/d/digital-photo-navigator-album.md)
 - JIF: see [JPEG](formats/j/jpeg.md)
 - JIF: see [Jeff's Image Format](formats/j/jeff-s-image-format.md)
+- JIL drawing: see [JIL2D drawing](formats/j/jil2d.md)
+- JIL figure: see [JIL2D drawing](formats/j/jil2d.md)
+- JIL figure library: see [JIL2D drawing](formats/j/jil2d.md)
 - JME3 binary export: see [jMonkeyEngine binary object (J3O)](formats/j/jmonkeyengine-j3o.md)
 - JMF: see [J.A.C.K. map (JMF)](formats/j/jackhammer-map-jmf.md)
 - JMG: see [JAMES JMG picture](formats/j/james-jmg.md)
