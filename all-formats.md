@@ -292,6 +292,7 @@
 | 1986 | [FrameMaker (FM, BOOK)](formats/f/framemaker.md) | fm book bk mml | document, catalogue or container | original software |
 | 1986 | [GEM WordChart chart](formats/g/gem-wordchart.md) | wch | vector | original software |
 | 1986 | [GeoPaint](formats/g/geopaint.md) | cvt | raster | open tool |
+| <=1986 | [GFA Draft](formats/g/gfa-draft.md) | 000 sym | vector | open tool |
 | 1986 | [Giga Cad](formats/g/giga-cad.md) | gcd | raster | open tool |
 | 1986 | [gnuplot script (GP, PLT)](formats/g/gnuplot-script.md) | gp plt gnu gplt gnuplot | vector, scientific or geospatial | open tool |
 | ~1986 | [Graphics Processor](formats/g/graphics-processor.md) | pg1 pg2 pg3 | raster | open tool |
@@ -380,7 +381,6 @@
 | 1987 | [FaceSaver](formats/f/facesaver.md) | face fac fs txt | raster | library |
 | >=1987 | [FRACTALS! picture (Geneve 9640)](formats/f/fractals-geneve.md) |  | raster | original software |
 | 1987 | [GFA Artist](formats/g/gfa-artist.md) | art | raster | open tool |
-| <=1987 | [GFA Draft](formats/g/gfa-draft.md) | 000 sym | vector | original software |
 | 1987 | [GIF](formats/g/gif.md) | gif | raster | library |
 | 1987 | [GLE (Graphics Layout Engine) script](formats/g/gle-graphics-layout-engine.md) | gle | vector, scientific or geospatial | open tool |
 | 1987 | [GRABBER](formats/g/grabber.md) | com exe | raster | open tool |
@@ -9024,6 +9024,7 @@
 - GF: see [METAFONT generic font (GF)](formats/m/metafont-gf.md)
 - GFA Raytrace: see [Atari ST GFA Raytrace](formats/a/atari-st-gfa-raytrace.md)
 - GFA-DRAFT plus: see [GFA Draft](formats/g/gfa-draft.md)
+- GFA-Draft: see [GFA Draft](formats/g/gfa-draft.md)
 - GFB: see [GPK2 GFB picture](formats/g/gpk2-gfb.md)
 - GFI: see [Greenfish Icon Editor Pro document](formats/g/greenfish-icon-editor.md)
 - GFIE: see [Greenfish Icon Editor Pro document](formats/g/greenfish-icon-editor.md)
