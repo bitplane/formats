@@ -199,7 +199,7 @@
 | 1985 | [GEM Raster](formats/g/gem-raster.md) | img ximg timg | raster | library |
 | <=1985 | [GEM resource file (RSC)](formats/g/gem-resource-rsc.md) | rsc | document, catalogue or container, icon or cursor | open tool |
 | 1985 | [GEM VDI Metafile](formats/g/gem-vdi-metafile.md) | gem gdi | vector | unproven decoder only |
-| ~1985 | [Generic CADD](formats/g/generic-cadd.md) | gcd dwg | vector | closed program only |
+| ~1985 | [Generic CADD](formats/g/generic-cadd.md) | gcd dwg cmp fnt atb | vector | closed program only |
 | 1985 | [GKS metafile](formats/g/gks-metafile.md) |  | vector | open tool |
 | ~1985 | [Golden Software Surfer grid](formats/g/golden-software-surfer-grid.md) | grd | scientific or geospatial | open tool |
 | ?1985 | [Graph](formats/g/graph.md) | all | raster | open tool |
